@@ -1734,7 +1734,8 @@
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxOejFMYU45V054OExFZllIVGtrREFCRVhkanZHS1IzdGoyVFJURkItWFRraDlHOU40XzBRTDlWemdXOGx1M0ZJR1RHNUZDUUM2Q3VYNTVTemVmbjlJTXpVOGtxNXFwc242YnlWblhZUU16VDZ1LXNMMUlpSVdKdHJBMFJmUVN6R1pCNHRNVWZaRlBiUEdoS0N4cjl1Mkp3MGpoSlRvTGNRZmdBRTlfX2wyYi0ycGc?oc=5": 1795898450.0846622,
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Bb1ppZnV1NkIySlhFbVpNbDI2ZmJpYTY3dU1YLTg1UXFhQzFjdkpHWUhyOTE0QldnWEhLNlZOdEphcW1FdzlLVU4xZWpJTlB4SG5pU0VJVFg4dTYz?oc=5": 1795898450.0846622,
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTA4dUNFcWJJcm9BcjVwZFNnel85d0FVMXJxMmUzSVAyS3o4Sy1CQzJSMzFGenl3a1V5QUlaMlhKYm9CdXd4TkVlaUhkNXY2RmhOWTZOc2Y1ZGdBbzhuRHBVNXFXZk9QQjJLUjBLS18wQjcwZlFSVWZEakxjNmMtNktfMVlyVjJsWWlFN3R6OEhvVUNVQ2c?oc=5": 1795900254.327237,
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZmpKa2psRkc4WmJuaUdUc0UxeHRPamNtMld0aVhiOWxKTW1sWHBUVVdyNjQ1bmFOeDFDdXlnaUlJTmJRZnpOV2NUUUd5NVJmTXBxSE9SX2VUbzFaX2lSdThtMEQ?oc=5": 1795902049.537128
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9HZmpKa2psRkc4WmJuaUdUc0UxeHRPamNtMld0aVhiOWxKTW1sWHBUVVdyNjQ1bmFOeDFDdXlnaUlJTmJRZnpOV2NUUUd5NVJmTXBxSE9SX2VUbzFaX2lSdThtMEQ?oc=5": 1795902049.537128,
+  "http://english.ratopati.com/story/88736/real-madrid-shocked-by-alaves-losing-2-1-at-home": 1795905657.707988
  },
  "queue": [
   {
@@ -1826,28 +1827,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Govt expedites printing of smart driving license; an average of 62,000 units per month",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZU1wdmRqcTdWUThVSTEwLWJ2WHhEX2FUUERFUDZRQjRmdGRzZkJzdWtqTmpmNkRmRFl4RjMxNmZYemxxdVZ4UV95UlZDa2lUZWZwZ25MdUx3YURKTWw5VE1nbndvYVQxUHoxR0o1dXJ4TDhIbGpNUFZlb01TUHozQXhsSnBLV1gwbExCdTJUckR5cGw5R2J2VXVpYWlScGZnNjZWOHJlc0x1VnhPc0NZaWdQMkwtQUVfWVNfUFJyOHcycXNPbWUtc1l3?oc=5",
-   "source": "myRepublica",
-   "ts": 1795876800,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt expedites printing of smart driving license; an average of 62,000 units per month",
-   "en": "Govt expedites printing of smart driving license; an average of 62,000 units per month",
-   "ne": "Govt expedites printing of smart driving license; an average of 62,000 units per month",
-   "imp": 3,
-   "tags": [
-    "SmartDrivingLicense",
-    "Transport"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2382,6 +2361,28 @@
    ],
    "cat": "culture",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Deportivo Alaves Defeats Real Madrid 2-1 in La Liga",
+   "summary": "Kathmandu. In a Spanish La Liga football match held on Sunday morning, Deportivo Alaves secured a 2-1 victory over Real...",
+   "link": "http://english.ratopati.com/story/88736/real-madrid-shocked-by-alaves-losing-2-1-at-home",
+   "source": "Ratopati EN",
+   "ts": 1795905560,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/real-madrid_vjmD2Q3v0u.webp",
+   "lang": "en",
+   "hl": "Deportivo Alaves Defeats Real Madrid 2-1 in La Liga",
+   "en": "Deportivo Alaves Defeats Real Madrid 2-1 in La Liga",
+   "ne": "Deportivo Alaves Defeats Real Madrid 2-1 in La Liga",
+   "imp": 1,
+   "tags": [
+    "DeportivoAlaves",
+    "RealMadrid"
+   ],
+   "cat": "sports",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -5479,7 +5480,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1795905083,
+ "updated": 1795905661,
  "pending_since": 1795904449.750531,
  "fb_blocks": [
   1790350880.4125228,
