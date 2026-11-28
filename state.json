@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLU5aa19fYkxHYkgzZFRsaDBIQnZSR0MxZjBuUHlLTC03TkdSVGFrUHJKY2ZNVUllRGJBYWc3WWhOd0VnZHFmMU5FN0VocDk4VVMzQzE4WEtJbmJnUGF0TnpSRlhBSEVXSUdEaVZDeEpJQ0cyRDJrX2FUNmlpakMxU3dUenRfWUtmZUM1WTdMUGhkaDNTeUxDcGtkaS1PQk1KN09PbmVIRnVseGpfa0I5aXJIQTZyYVI2eGJxcXktT0FHVy12UmxheHhpV09sQnlOZVAzbzRKV2VqU1hxeXBB?oc=5": 1795734649.3126657,
   "https://risingnepaldaily.com/news/89068": 1795737048.6433353,
   "https://www.ujyaaloonline.com/detail/133883": 1795738250.775858,
   "https://www.ujyaaloonline.com/detail/133884": 1795738847.5891469,
@@ -1757,53 +1756,6 @@
    "val": 1,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "पोखरामा दाइँ महोत्सव, विदेशी पर्यटकले लिए नेपाली कृषि परम्पराको अनुभव",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508516",
-   "source": "Baahrakhari",
-   "ts": 1795878457,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पोखरामा दाइँ महोत्सव, विदेशी पर्यटकले लिए नेपाली कृषि परम्पराको अनुभव",
-   "en": "पोखरामा दाइँ महोत्सव, विदेशी पर्यटकले लिए नेपाली कृषि परम्पराको अनुभव",
-   "ne": "पोखरामा दाइँ महोत्सव, विदेशी पर्यटकले लिए नेपाली कृषि परम्पराको अनुभव",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "Festival",
-    "Tourism",
-    "दाइँमहोत्सव"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Inside Nepal's growing digital healthcare industry",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2RXN2ZmWHpjRzlhT00zeTNwMFRaaEIyVFIwd2l2R3RjRk16bUwyUUhkeXBfMGFjMWg5SUNmWHFWYWNqMzAxM0NVUTl5ZjNNamZ3LVFXN2o4XzY3V1drUHQ1eHF4NU5lNXV5NFFMR2dmWVNrTHZXbEE2ZVd4UUsydDBDYnNPdTdQekkyRW9kWXdmeGZWYTBuaEdYcWs?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1795878417,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Inside Nepal's growing digital healthcare industry",
-   "en": "Inside Nepal's growing digital healthcare industry",
-   "ne": "Inside Nepal's growing digital healthcare industry",
-   "imp": 3,
-   "tags": [
-    "Nepal",
-    "DigitalHealth",
-    "Healthcare"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Today's News in a Nutshell",
@@ -5430,8 +5382,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1795906889,
- "pending_since": null,
+ "updated": 1795907453,
+ "pending_since": 1795907450.87612,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
