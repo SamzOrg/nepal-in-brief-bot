@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/visual-stories/2026/11/27/photos-where-the-august-floods-began": 1795750276.8490386,
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmxESWdzUmU0elZxX2pyT05iVG9QSU8tOElaTG9qbTliZmZwZ3lNMWJMTkVreU1KRENEQm9jSVZGbGljcTNIRUkyaFJJdVZSLXNyVERjSFo1RWFQQWsxcHRXc0NLMFd3Q01VMGxOVkNObWpNcU81Rm1xOFdwYnpjUlMtUUtOZjZmMFRyMEJ3UllHalU1S1FnNm10bmYxVTk2c19UMTVjcWJVNjNMb0tzOWQ0UWdtbTFqbDdnOWZQQdIBxAFBVV95cUxPcEU2c3V3YjBSR0FNaGxubkJ5YWhCMXRLN1ltUGYyLXZuT3RxNS05OVZBVzZKZGRkcHlRUWVPQ2dLdzhDNXRkRk0tT3Z0dEpJckNvbUdkQWNTNEdINHU1blZURjRaV0h6dzlhVGpHTEQ0RXcyWDlCMXAzTXpaMmVYajJtMW1EWkd0VkFkR29WWVU5LXdPcWhzQkIzRkhKNXFGVWVHNFJGRUdtWnctT3BNRzlBYUxoZi04eWFiNW5iVVMwX2tj?oc=5": 1795750276.8490386,
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMzRrclFhbjhTcHM3NFBWd3JqTjVVZlg4ODF1ZVE4Qm9hRkdtRExGTWMwR1RzRkN6VzVEOUpWdlBOUE1aRm9oV0kxR2xOUC1zd0tmcWpRQWllaUJWZHZVdERDRjFCcG9Wa21kWF9aNHhpQUZSQUxjelhrSHd6T1JyczhVQ1NDMUdvYWRZalljQkxoZGUzdkVaV2s2eEcweTdieVc0U0Z3T0I?oc=5": 1795750850.3716888,
   "https://www.ujyaaloonline.com/detail/133892": 1795750850.3716888,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNHUzZWQ1WkVacnFUd3pVTVZjdjZsTjZqMmdhaHpxaXJ6aU1VR0tkbndLbEpIQ0dodFp6Tnk2aTkzb2FTRnFYUEZzX0ZlM3pEaHlhTzhwb21uZ3N2ZS1xQnBfa2x1THhMQlNfRm9RU2ROYnJFZEF3RUt4bTQ0Wl9aa3daYkQxcEV1WG5hZjBCdkl0YjMwVENCeGZHTFRJSmotY1p1dFVB?oc=5": 1795751447.2446003,
@@ -1722,7 +1720,10 @@
   "https://theannapurnaexpress.com/story/69136": 1795922447.053902,
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNG5OX1ktWUpwS2tRVjhhU25JM291bDRnc0dPT2VZZlRPMzkwQ3loUHZ5aC0zNDhXc1lYcE4xYkZWc3E0WkNwVHlqVUltWDdHaTBFZHMtTk9aSmlpbTltSTBlak0td3prd21YSjYwTnNoV09KWnQySTZQclN1UnRrMzBmUkdSeGVtOENSb1dFX1h4YURQVGw0d2FtYW96bzl3X3RKVm1ZVnMwNEpWM0xFYUw1VG4tWVAzMmxCTTREaE5LUGY4MEtkZQ?oc=5": 1795923066.554543,
   "https://theannapurnaexpress.com/story/69138": 1795923066.554543,
-  "https://gorkhapatraonline.com/news/230800": 1795923066.554543
+  "https://gorkhapatraonline.com/news/230800": 1795923066.554543,
+  "https://english.khabarhub.com/2026/29/577439/": 1795923648.2156188,
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE85U09idURBMlFsLVBTNTdwTmE2blJKR0dTUnVZYnRDM2FFZVlfaV9ZVHJlREt4S1BzUU05YV8wYkZvdk56Znc1NkJ0MHE1OHNRN3RULUNhUnp5LXAtZzVMblRBaWEzWjhqNVVfc3h3?oc=5": 1795923648.2156188,
+  "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road": 1795923648.2156188
  },
  "queue": [
   {
@@ -1974,7 +1975,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Police continue recording Sapkota's statement as he alleges coercion",
@@ -3605,6 +3606,30 @@
     "TruckAccident",
     "RoadSafety",
     "सवारीदुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+   "summary": "The absence of a temporary road link has left residents of Gosainkunda and Aamachhodingmo reliant on helicopters for medical emergencies, while authorities aim to install a Bailey bridge by mid-December.",
+   "link": "https://kathmandupost.com/national/2026/11/29/three-months-after-bhotekoshi-flood-rasuwa-remains-cut-off-by-road",
+   "source": "Kathmandu Post",
+   "ts": 1795909249.212245,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+   "en": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+   "ne": "Three months after Bhotekoshi flood, Rasuwa remains cut off by road",
+   "imp": 4,
+   "tags": [
+    "Bhotekoshi",
+    "Rasuwa",
+    "Flood",
+    "भोटेकोशी"
    ],
    "cat": "disaster",
    "val": 3,
@@ -6705,7 +6730,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1795923070,
+ "updated": 1795923652,
  "pending_since": 1795922447.053902,
  "fb_blocks": [
   1790350880.4125228,
