@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/403488": 1795752650.589115,
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEU2c3V3YjBSR0FNaGxubkJ5YWhCMXRLN1ltUGYyLXZuT3RxNS05OVZBVzZKZGRkcHlRUWVPQ2dLdzhDNXRkRk0tT3Z0dEpJckNvbUdkQWNTNEdINHU1blZURjRaV0h6dzlhVGpHTEQ0RXcyWDlCMXAzTXpaMmVYajJtMW1EWkd0VkFkR29WWVU5LXdPcWhzQkIzRkhKNXFGVWVHNFJGRUdtWnctT3BNRzlBYUxoZi04eWFiNW5iVVMwX2tj0gHEAUFVX3lxTE9wRTZzdXdiMFJHQU1obG5uQnlhaEIxdEs3WW1QZjItdm5PdHE1LTk5VkFXNkpkZGRweVFRZU9DZ0t3OEM1dGRGTS1PdnR0SklyQ29tR2RBY1M0R0g0dTVuVlRGNFpXSHp3OWFUakdMRDRFdzJYOUIxcDNNeloyZVhqMm0xbURaR3RWQWRHb1ZZVTktd09xaHNCQjNGSEo1cUZVZUc0UkZFR21ady1PcE1HOUFhTGhmLTh5YWI1bmJVUzBfa2M?oc=5": 1795752650.589115,
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzX0poT2VYR01oTnRNb1ZhaXVZWmR6czNtZFFDbEJSYktVYlVrdXY4SUxfbVhENURPelF3SW01enVRZVJrRGxFUnhOVVRnS2JWMnVtQmdoUQ?oc=5": 1795753251.9434042,
   "https://theannapurnaexpress.com/story/69099": 1795753251.9434042,
   "http://english.ratopati.com/story/88466/trump-urges-putin-to-stop-military-attacks-in-europe": 1795753251.9434042,
@@ -1725,7 +1723,9 @@
   "https://gorkhapatraonline.com/news/230797": 1795924884.4446933,
   "https://gorkhapatraonline.com/news/230795": 1795924884.4446933,
   "https://risingnepaldaily.com/news/89152": 1795924884.4446933,
-  "https://www.setopati.com/social/403613": 1795924884.4446933
+  "https://www.setopati.com/social/403613": 1795924884.4446933,
+  "https://kathmandupost.com/world/2026/11/29/honduras-bus-crash-kills-at-least-9-and-injures-28-more": 1795925451.3715289,
+  "http://english.ratopati.com/story/88758/major-blow-to-the-ruling-labor-party-in-victoria": 1795925451.3715289
  },
  "queue": [
   {
@@ -2922,7 +2922,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दैलेखको मिथेन ग्यास खानी उत्खनन उच्च प्राथमिकतामा : रवि लामिछाने",
@@ -4021,6 +4021,29 @@
     "WeddingAttack"
    ],
    "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Liberal-National Coalition Returns to Power in Victoria After 12 Years, Defeating Labor",
+   "summary": "Victoria. In Australia's second most populous state of Victoria, Prime Minister Anthony Albanese's Labor Party has suffered a devastating defeat.According...",
+   "link": "http://english.ratopati.com/story/88758/major-blow-to-the-ruling-labor-party-in-victoria",
+   "source": "Ratopati EN",
+   "ts": 1795924982,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/aus_gonU0sMudp.webp",
+   "lang": "en",
+   "hl": "Liberal-National Coalition Returns to Power in Victoria After 12 Years, Defeating Labor",
+   "en": "Liberal-National Coalition Returns to Power in Victoria After 12 Years, Defeating Labor",
+   "ne": "Liberal-National Coalition Returns to Power in Victoria After 12 Years, Defeating Labor",
+   "imp": 1,
+   "tags": [
+    "Australia",
+    "Victoria",
+    "Politics"
+   ],
+   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -7130,7 +7153,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1795924904,
+ "updated": 1795925465,
  "pending_since": 1795924884.4446933,
  "fb_blocks": [
   1790350880.4125228,
