@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/230539": 1795743065.706607,
-  "https://baahrakhari.com/detail/508397": 1795743065.706607,
   "https://risingnepaldaily.com/news/89075": 1795743645.5764358,
   "https://english.khabarhub.com/2026/27/577216/": 1795743645.5764358,
   "http://english.ratopati.com/story/88442/what-is-the-committee-doing-to-resolve-the-land-issue-within-a-thousand-days": 1795743645.5764358,
@@ -1727,7 +1725,8 @@
   "https://baahrakhari.com/detail/508522": 1795915250.7135243,
   "https://gorkhapatraonline.com/news/230776": 1795915250.7135243,
   "https://kathmandupost.com/national/2026/11/29/embassy-s-refusal-stalls-supreme-court-ruling-on-video-testimony-from-abroad-1795913560": 1795915250.7135243,
-  "https://english.khabarhub.com/2026/29/577418/": 1795915250.7135243
+  "https://english.khabarhub.com/2026/29/577418/": 1795915250.7135243,
+  "http://english.ratopati.com/story/88743/ayodhya-janakpur-train-opens-doors-to-tourism-challenge-to-retain-tourists": 1795915865.9074512
  },
  "queue": [
   {
@@ -2520,17 +2519,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795310456.5870237,
-   "en": "From Nepal to Delhi, 21-year manhunt for Bahraich fugitive ends at family wedding",
-   "ne": "From Nepal to Delhi, 21-year manhunt for Bahraich fugitive ends at family wedding",
-   "link": "https://timesofindia.indiatimes.com/city/lucknow/from-nepal-to-delhi-21-year-manhunt-for-bahraich-fugitive-ends-at-family-wedding/articleshow/136062094.cms",
-   "source": "The Times of India",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1795312261.822787,
    "en": "Nepal considers holding 2028 local (753) and provincial (550) elections together to save costs",
@@ -5623,7 +5611,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1795915280,
+ "updated": 1795915869,
  "pending_since": 1795915250.7135243,
  "fb_blocks": [
   1790350880.4125228,
