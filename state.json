@@ -1719,7 +1719,9 @@
   "https://gorkhapatraonline.com/news/230785": 1795920649.5907931,
   "https://gorkhapatraonline.com/news/230784": 1795920649.5907931,
   "https://gorkhapatraonline.com/news/230783": 1795920649.5907931,
-  "https://gorkhapatraonline.com/news/230782": 1795920649.5907931
+  "https://gorkhapatraonline.com/news/230782": 1795920649.5907931,
+  "http://english.ratopati.com/story/88751/nepali-congress-to-hold-orientation-for-we-are-ready-campaign-today": 1795921283.9708948,
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSDliX3pDb2pCNXNQRjR1MWp1NXEwX2xXQ3I4NEFSTzdFYVB3RlNXMDAwTTJOVlJzai1YN1VIOVJqVVFYWXd4RkhfcjdQcGlCV3VXRzAyTmtJTm5PWVd2akQ2TWNodjRXTGM2OUVMMEt5S1Zla3ZZaWJRV2RmNzF6aU53SDZpeDlqWDd2dkdMM1habXgyd0FUWjh0Y0pVTlZfaWtFWWZKYUJGZUhNdFJhNFdEb2FTaUJISVRwbnBkVjA?oc=5": 1795921283.9708948
  },
  "queue": [
   {
@@ -1881,7 +1883,7 @@
    "cat": "development",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "वर्षमा आठ हजार शल्यक्रिया",
@@ -3220,17 +3222,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795315859.943953,
-   "en": "एसिया कप राइजिङ स्टार्स क्रिकेटमा आज नेपाल र युएई भिड्दै",
-   "ne": "एसिया कप राइजिङ स्टार्स क्रिकेटमा आज नेपाल र युएई भिड्दै",
-   "link": "https://www.setopati.com/sports/cricket/403097",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795317658.1403499,
    "en": "Nepal Chief Justice Sharma fails to form Constitutional Bench amid pile-up of 246 cases",
@@ -6323,7 +6314,7 @@
    "cat": "society"
   }
  ],
- "updated": 1795920670,
+ "updated": 1795921287,
  "pending_since": 1795920649.5907931,
  "fb_blocks": [
   1790350880.4125228,
