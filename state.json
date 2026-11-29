@@ -1619,29 +1619,6 @@
    "hits": 1
   },
   {
-   "title": "Acting PM Netanyahu and Opposition Leader Eisenkot Hold Talks on Unity Government",
-   "summary": "Kathmandu. Acting Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot held talks on Sunday with the aim of creating...",
-   "link": "http://english.ratopati.com/story/88841/initiative-to-form-a-national-unity-government-in-israel-discussions-between-netanyahu-and-eisenkot",
-   "source": "Ratopati EN",
-   "ts": 1795965087,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/netanahu2_Fdih1J6ANZ.webp",
-   "lang": "en",
-   "hl": "Acting PM Netanyahu and Opposition Leader Eisenkot Hold Talks on Unity Government",
-   "en": "Acting PM Netanyahu and Opposition Leader Eisenkot Hold Talks on Unity Government",
-   "ne": "Acting PM Netanyahu and Opposition Leader Eisenkot Hold Talks on Unity Government",
-   "imp": 1,
-   "tags": [
-    "Israel",
-    "Netanyahu",
-    "Eisenkot"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Banke Tractor Accident Claims Driver's Life",
    "summary": "Banke. A tractor accident in Banke has resulted in the driver's death. On Sunday evening at 7 PM, a tractor...",
    "link": "http://english.ratopati.com/story/88844/tractor-accident-in-banke-driver-dies",
@@ -1821,29 +1798,6 @@
     "Infrastructure"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-   "summary": "पाँचथर, मङ्सिर १३ गते । कोशी प्रदेशका मुख्यमन्त्री हिक्मतकुमार कार्कीले पहाडमा निर्माण भएका सडक बसाइँसराइको माध्यम बन्न नहुने बताउनुभएको छ ।कालोपत्र सडक बनेपछि पनि बसाइँ सर्नेक्रम...",
-   "link": "https://www.gorkhapatraonline.com/news/230901",
-   "source": "Gorkhapatra",
-   "ts": 1795972487,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394032/conversions/Rabindra-Kafle_Pachathar_KTM_RSS_13_CM-Hikmat-karki-original.jpg",
-   "lang": "ne",
-   "hl": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-   "en": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-   "ne": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-   "imp": 3,
-   "tags": [
-    "HikkamatKarki",
-    "Migration",
-    "Roads"
-   ],
-   "cat": "society",
    "val": 2,
    "teaser": false,
    "hits": 2
@@ -5134,9 +5088,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1795994457.250838,
+   "en": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
+   "ne": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
+   "link": "https://www.gorkhapatraonline.com/news/230901",
+   "source": "Gorkhapatra",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1795993856,
+ "updated": 1795994471,
  "pending_since": 1795993852.8698392,
  "fb_blocks": [
   1790350880.4125228,
