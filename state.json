@@ -1553,7 +1553,12 @@
   "https://www.gorkhapatraonline.com/news/230895": 1795971051.7894135,
   "https://www.gorkhapatraonline.com/news/230894": 1795971051.7894135,
   "https://www.gorkhapatraonline.com/news/230897": 1795971051.7894135,
-  "https://gorkhapatraonline.com/news/230897": 1795971694.2849798
+  "https://gorkhapatraonline.com/news/230897": 1795971694.2849798,
+  "https://www.gorkhapatraonline.com/news/230901": 1795972853.974485,
+  "https://baahrakhari.com/detail/508607": 1795972853.974485,
+  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3pZSE9PaERlQ1IzVmFHUWtIVHVvT0x2Zy1fOXBvdDFLNEVZR0JGeTVtaGNmQkhEV3pEeS1EZ2taZW5UZ2YxZXJsUUR2WFhrRTl1SmpRY0RUcE9JZ2FiaE5BYVZBNWRqcXBCZHF5Njh5OUh1YWRrQlYwU2xQekNkNWU5UHZmcDA4aFdXUjlIcmE?oc=5": 1795972853.974485,
+  "https://www.gorkhapatraonline.com/news/230899": 1795972853.974485,
+  "https://baahrakhari.com/detail/508606": 1795972853.974485
  },
  "queue": [
   {
@@ -1596,71 +1601,6 @@
     "List"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "आयोगको निर्णयपछि देउवा पक्षको महाधिवेशनको वैधानिकतामाथि प्रश्न",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508576",
-   "source": "Baahrakhari",
-   "ts": 1795943594,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "आयोगको निर्णयपछि देउवा पक्षको महाधिवेशनको वैधानिकतामाथि प्रश्न",
-   "en": "आयोगको निर्णयपछि देउवा पक्षको महाधिवेशनको वैधानिकतामाथि प्रश्न",
-   "ne": "आयोगको निर्णयपछि देउवा पक्षको महाधिवेशनको वैधानिकतामाथि प्रश्न",
-   "imp": 2,
-   "tags": [
-    "Deuwa",
-    "Mahadhiveshan"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "चीनका ग्रामीण बस्तीमा एआई प्रतिभा केन्द्र",
-   "summary": "चीन, मङ्सिर १३ गते । चीनका स्थानीय अधिकारीले कम जनसङ्ख्या भएका ग्रामीण बस्तीलाई कृत्रिम बौद्धिकता (एआई) प्रतिभा केन्द्रका रूपमा विकास गर्न थालेका छन् । सहरको व्यस्त जीवनबाट टाढा शा...",
-   "link": "https://gorkhapatraonline.com/news/230851",
-   "source": "Gorkhapatra",
-   "ts": 1795943538,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393970/conversions/cc-original.jpg",
-   "lang": "ne",
-   "hl": "चीनका ग्रामीण बस्तीमा एआई प्रतिभा केन्द्र",
-   "en": "चीनका ग्रामीण बस्तीमा एआई प्रतिभा केन्द्र",
-   "ne": "चीनका ग्रामीण बस्तीमा एआई प्रतिभा केन्द्र",
-   "imp": 1,
-   "tags": [
-    "China"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Teachers' federation warns of decisive protest if seven demands are not met",
-   "summary": "Kathmandu, November 29 The Nepal Teachers' Federation has warned of launching a decisive protest if the government fails to address its seven demands, accusing the government of being insensitive to the concerns of...",
-   "link": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1795943934,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2025/04/Teachers-protest-27th-day-2-1024x632-1.jpg",
-   "lang": "en",
-   "hl": "Teachers' federation warns of decisive protest if seven demands are not met",
-   "en": "Teachers' federation warns of decisive protest if seven demands are not met",
-   "ne": "Teachers' federation warns of decisive protest if seven demands are not met",
-   "imp": 3,
-   "tags": [
-    "TeachersFederation",
-    "Protest"
-   ],
-   "cat": "education",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -4529,6 +4469,119 @@
    "val": 2,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
+   "summary": "पाँचथर, मङ्सिर १३ गते । कोशी प्रदेशका मुख्यमन्त्री हिक्मतकुमार कार्कीले पहाडमा निर्माण भएका सडक बसाइँसराइको माध्यम बन्न नहुने बताउनुभएको छ ।कालोपत्र सडक बनेपछि पनि बसाइँ सर्नेक्रम...",
+   "link": "https://www.gorkhapatraonline.com/news/230901",
+   "source": "Gorkhapatra",
+   "ts": 1795972487,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394032/conversions/Rabindra-Kafle_Pachathar_KTM_RSS_13_CM-Hikmat-karki-original.jpg",
+   "lang": "ne",
+   "hl": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
+   "en": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
+   "ne": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
+   "imp": 3,
+   "tags": [
+    "HikkamatKarki",
+    "Migration",
+    "Roads"
+   ],
+   "cat": "society",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/508607",
+   "source": "Baahrakhari",
+   "ts": 1795972485,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
+   "en": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
+   "ne": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
+   "imp": 3,
+   "tags": [
+    "Gymnastics",
+    "NationalGames",
+    "जिम्न्यास्टिक"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal Calls for Stronger Action to End Violence Against Women",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3pZSE9PaERlQ1IzVmFHUWtIVHVvT0x2Zy1fOXBvdDFLNEVZR0JGeTVtaGNmQkhEV3pEeS1EZ2taZW5UZ2YxZXJsUUR2WFhrRTl1SmpRY0RUcE9JZ2FiaE5BYVZBNWRqcXBCZHF5Njh5OUh1YWRrQlYwU2xQekNkNWU5UHZmcDA4aFdXUjlIcmE?oc=5",
+   "source": "DD News",
+   "ts": 1795968588,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal Calls for Stronger Action to End Violence Against Women",
+   "en": "Nepal Calls for Stronger Action to End Violence Against Women",
+   "ne": "Nepal Calls for Stronger Action to End Violence Against Women",
+   "imp": 3,
+   "tags": [
+    "ViolenceAgainstWomen",
+    "Nepal"
+   ],
+   "cat": "society",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "बेपत्ता बालकको खोजी कार्य जारी",
+   "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर १३ गते । तनहुँको आँबुखैरेनी गाउँपालिका-४ डम्पिङस्थित पृथ्वी राजमार्गबाट भिरमा खसेर बेपत्ता भएका १५ वर्षीय बालक फेला पार्न सकिएको छैन । चितवनको भरतपुर महा...",
+   "link": "https://www.gorkhapatraonline.com/news/230899",
+   "source": "Gorkhapatra",
+   "ts": 1795971485,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394030/conversions/%E0%A4%B5%E0%A5%87%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BE-%E0%A4%AC%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A4%95%E0%A5%8B-%E0%A4%96%E0%A5%8B%E0%A4%9C%E0%A5%80-%E0%A4%97%E0%A4%B0%E0%A5%8D%E0%A4%A6%E0%A5%88-%E0%A4%B8%E0%A5%81%E0%A4%B0%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A5%80-2-original.jpg",
+   "lang": "ne",
+   "hl": "बेपत्ता बालकको खोजी कार्य जारी",
+   "en": "बेपत्ता बालकको खोजी कार्य जारी",
+   "ne": "बेपत्ता बालकको खोजी कार्य जारी",
+   "imp": 2,
+   "tags": [
+    "MissingChild",
+    "बेपत्ता"
+   ],
+   "cat": "society",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "ऋणीले ऋण तिर्न नसक्ने, बैंकले धितो बेच्न नसक्ने- गैर-बैंकिङ सम्पत्ति पौने ५८ अर्ब",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/508606",
+   "source": "Baahrakhari",
+   "ts": 1795971180,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "ऋणीले ऋण तिर्न नसक्ने, बैंकले धितो बेच्न नसक्ने- गैर-बैंकिङ सम्पत्ति पौने ५८ अर्ब",
+   "en": "ऋणीले ऋण तिर्न नसक्ने, बैंकले धितो बेच्न नसक्ने- गैर-बैंकिङ सम्पत्ति पौने ५८ अर्ब",
+   "ne": "ऋणीले ऋण तिर्न नसक्ने, बैंकले धितो बेच्न नसक्ने- गैर-बैंकिङ सम्पत्ति पौने ५८ अर्ब",
+   "imp": 4,
+   "tags": [
+    "Banking",
+    "NonBankingAssets",
+    "अर्थतन्त्र"
+   ],
+   "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
@@ -7657,8 +7710,8 @@
    "cat": "health"
   }
  ],
- "updated": 1795972273,
- "pending_since": 1795971051.7894135,
+ "updated": 1795972866,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
