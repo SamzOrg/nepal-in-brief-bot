@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOM2lieGt1Q2E0akZWSjVLR0FSTGtnMDdmak1vTnYwdVlsRXByYmtNS3R3MGpTaHJndUJJQ3pqYWVnNjRidk94WGg2bjNTT1AyRS1wWmdWSU8xVTlOWF9DSmZOZWlzT2JYSkl2SnRVYkpRZjhMaGJjWUhwcDgzemt3MXV0UEludjJ1dmFEY0wxWDNGWmwtRkZwelp4NU9LTWNSY0tsWjE4cEtWTWQ0UkNqRXA2eGhsYVFmSEdVLXVKUm1fMVFmTFFDblB0S1dTbFU?oc=5": 1795786851.7156155,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWkJfQWxVaUhKUnlVUWF6eDBmZWhtN1M3ZUQ2eTdoNmEyWFVGbC16MENUajg3clhtNDVYSV9sVGc0cENHM2xuTjZ5WHFwTHJ1Qm5lR20yZlBEbzVNdUNmcG9aM2hQcmxzbEUyQTQwU09LT3lhSU5IWVZMRmtDRDVld1VMQ3owX0xnRnhHNmJGbmRrQnRTNmlJQnBxRkgwdFZhQThBZFZnNzQwS0J2bFpQRTZqM3NhR005R1JURmx3?oc=5": 1795787450.5586584,
   "https://nagariknews.nagariknetwork.com/social-affairs/50-000-handed-over-to-the-family-of-the-elderly-rai-who-died-in-an-elephant-attack-for-funeral-expenses-95-59.html": 1795788086.7322555,
   "https://www.setopati.com/politics/403545": 1795788662.0432355,
@@ -1583,7 +1582,17 @@
   "https://gorkhapatraonline.com/news/230884": 1795959651.6491919,
   "https://gorkhapatraonline.com/news/230883": 1795959651.6491919,
   "https://gorkhapatraonline.com/news/230881": 1795959651.6491919,
-  "https://gorkhapatraonline.com/news/230882": 1795959651.6491919
+  "https://gorkhapatraonline.com/news/230882": 1795959651.6491919,
+  "https://www.gorkhapatraonline.com/news/230889": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230888": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230887": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230886": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230884": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230883": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230881": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230882": 1795960249.2308466,
+  "https://www.gorkhapatraonline.com/news/230890": 1795960249.2308466,
+  "https://kathmandupost.com/world/2026/11/29/spain-s-snap-election-why-it-matters-and-who-might-win": 1795960249.2308466
  },
  "queue": [
   {
@@ -1633,29 +1642,6 @@
    "hits": 2
   },
   {
-   "title": "साफा अवार्डबाट सम्मानित हुने पहिलो नेपाली जीवन बीमा कम्पनी बन्यो नेपाल लाइफ",
-   "summary": "",
-   "link": "https://www.setopati.com/kinmel/banking/403618",
-   "source": "Setopati",
-   "ts": 1795931254,
-   "weight": 3,
-   "img": "https://www.setopati.com/uploads/posts/nepal-life-1707376649.jpg",
-   "lang": "ne",
-   "hl": "साफा अवार्डबाट सम्मानित हुने पहिलो नेपाली जीवन बीमा कम्पनी बन्यो नेपाल लाइफ",
-   "en": "साफा अवार्डबाट सम्मानित हुने पहिलो नेपाली जीवन बीमा कम्पनी बन्यो नेपाल लाइफ",
-   "ne": "साफा अवार्डबाट सम्मानित हुने पहिलो नेपाली जीवन बीमा कम्पनी बन्यो नेपाल लाइफ",
-   "imp": 2,
-   "tags": [
-    "NepalLife",
-    "Insurance",
-    "Award"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Salman Khan Granted Relief by Rajasthan High Court in Rajshree Pan Masala Case",
    "summary": "Mumbai. The Rajasthan High Court has provided relief to actor Salman Khan in a case related to the alleged misleading...",
    "link": "http://english.ratopati.com/story/88772/false-advertisement-case-salman-khan-gets-relief",
@@ -1674,29 +1660,6 @@
     "Court"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सहकारीमार्फत दूधको बजारीकरण भएपछि किसान उत्साहित",
-   "summary": "बागलुङ, मङ्सिर १३ गते । सहकारीमार्फत दूधको बजारीकरण भएपछि जिल्लाको जैमिनी नगरपालिकाका किसान उत्साहित भएका छन् । त्यस नगरपालिकामा किसानले उत्पादन गरेको दूध सहकारीमार्फत पोखरा निर्य...",
-   "link": "https://gorkhapatraonline.com/news/230824",
-   "source": "Gorkhapatra",
-   "ts": 1795931378,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393937/conversions/dudha-(1)-original.jpg",
-   "lang": "ne",
-   "hl": "सहकारीमार्फत दूधको बजारीकरण भएपछि किसान उत्साहित",
-   "en": "सहकारीमार्फत दूधको बजारीकरण भएपछि किसान उत्साहित",
-   "ne": "सहकारीमार्फत दूधको बजारीकरण भएपछि किसान उत्साहित",
-   "imp": 2,
-   "tags": [
-    "Dairy",
-    "Farmers",
-    "Market"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -1725,29 +1688,6 @@
    "hits": 4
   },
   {
-   "title": "किस्ट र मेदान्ताबीचको एकवर्षे सहकार्य पूरा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508550",
-   "source": "Baahrakhari",
-   "ts": 1795930945,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "किस्ट र मेदान्ताबीचको एकवर्षे सहकार्य पूरा",
-   "en": "किस्ट र मेदान्ताबीचको एकवर्षे सहकार्य पूरा",
-   "ne": "किस्ट र मेदान्ताबीचको एकवर्षे सहकार्य पूरा",
-   "imp": 1,
-   "tags": [
-    "KistHospital",
-    "Medanta",
-    "Partnership"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "OPEC+ Nations to Determine Production Quotas Amidst Market Uncertainty",
    "summary": "Saudi Arabia, Russia, and 19 other member nations of OPEC+ will hold an online meeting on Sunday to determine their...",
    "link": "http://english.ratopati.com/story/88770/opec-ready-for-oil-production-talks",
@@ -1766,29 +1706,6 @@
     "Economy"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Rishab Shetty Awarded Best Actor at 57th IFFI 2026",
-   "summary": "Mumbai. Bollywood actor Rishab Shetty has been declared Best Actor. He was awarded the 'Silver Peacock' award for Best Actor...",
-   "link": "http://english.ratopati.com/story/88767/kantara-actor-rishabh-shetty-won-the-best-actor-award",
-   "source": "Ratopati EN",
-   "ts": 1795931055,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture1_ouCjsvivYf.webp",
-   "lang": "en",
-   "hl": "Rishab Shetty Awarded Best Actor at 57th IFFI 2026",
-   "en": "Rishab Shetty Awarded Best Actor at 57th IFFI 2026",
-   "ne": "Rishab Shetty Awarded Best Actor at 57th IFFI 2026",
-   "imp": 1,
-   "tags": [
-    "RishabShetty",
-    "IFFI",
-    "Cinema"
-   ],
-   "cat": "culture",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4168,28 +4085,6 @@
    "hits": 1
   },
   {
-   "title": "NASIRS established to promote IR studies",
-   "summary": "The Nepal Academic Society for International Relations Studies (NASIRS) has been formed with the objective of bringing together academics, researchers, experts, and practitioners working in the fields of international...",
-   "link": "https://theannapurnaexpress.com/story/69158",
-   "source": "Annapurna Express",
-   "ts": 1795930859.313551,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "NASIRS established to promote IR studies",
-   "en": "NASIRS established to promote IR studies",
-   "ne": "NASIRS established to promote IR studies",
-   "imp": 2,
-   "tags": [
-    "NASIRS",
-    "IRStudies"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Teachers' federation warns of decisive protest if seven demands are not met",
    "summary": "Kathmandu, November 29 The Nepal Teachers' Federation has warned of launching a decisive protest if the government fails to address its seven demands, accusing the government of being insensitive to the concerns of...",
    "link": "https://english.onlinekhabar.com/teachers-federation-warns-of-decisive-protest-if-seven-demands-are-not-met.html",
@@ -6341,7 +6236,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आइएमई प्लाटिनम गल्फको उपाधि अश्मांक कार्कीलाई",
@@ -6502,7 +6397,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "14 Individuals Detained from Various Locations in Kathmandu for Illegal Activities",
@@ -6570,7 +6465,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कानुन निर्माणमा निजी क्षेत्रलाई प्राथमिकता दिन्छौँ : सभामुख अर्याल",
@@ -6593,7 +6488,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "फत्तेबाल आँखा अस्पताललाई नेत्र विज्ञान अध्ययन संस्थान बनाउने प्रक्रिया सुरु",
@@ -6616,7 +6511,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "भेरी अस्पताललाई डायलाइसिस मेसिन हस्तान्तरण",
@@ -6639,7 +6534,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कमला पुल पुसको पहिलो हप्ता सञ्चालनमा आउने",
@@ -6662,7 +6557,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "उत्कृष्ट स्वास्थ्य संस्था सम्मानित",
@@ -6685,6 +6580,51 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
+   "hits": 2
+  },
+  {
+   "title": "बाढी पहिरोको दीगो व्यवस्थापनमा सरकारको जोड : मन्त्री श्रेष्ठ",
+   "summary": "बागलुङ, मङ्सिर १३ गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले बाढीपहिरोको दीगो व्यवस्थापनमा सरकारको जोड रहेको बताउनुभएको छ । बागलुङ नगरपालिका-१० दब्ल्याङको पहिरो तथा...",
+   "link": "https://www.gorkhapatraonline.com/news/230890",
+   "source": "Gorkhapatra",
+   "ts": 1795959839,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394019/conversions/1000092905-original.jpg",
+   "lang": "ne",
+   "hl": "बाढी पहिरोको दीगो व्यवस्थापनमा सरकारको जोड : मन्त्री श्रेष्ठ",
+   "en": "बाढी पहिरोको दीगो व्यवस्थापनमा सरकारको जोड : मन्त्री श्रेष्ठ",
+   "ne": "बाढी पहिरोको दीगो व्यवस्थापनमा सरकारको जोड : मन्त्री श्रेष्ठ",
+   "imp": 4,
+   "tags": [
+    "FloodManagement",
+    "MinisterShrestha",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Spain's snap election - why it matters and who might win",
+   "summary": "Polls suggest a potential conservative and far-right coalition could secure a parliamentary majority, ending Socialist Prime Minister Pedro Sánchez's government amid housing discontent, corruption allegations and...",
+   "link": "https://kathmandupost.com/world/2026/11/29/spain-s-snap-election-why-it-matters-and-who-might-win",
+   "source": "Kathmandu Post",
+   "ts": 1795945849.9787307,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Spain's snap election - why it matters and who might win",
+   "en": "Spain's snap election - why it matters and who might win",
+   "ne": "Spain's snap election - why it matters and who might win",
+   "imp": 1,
+   "tags": [
+    "SpainElection",
+    "SnapElection"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": true,
    "hits": 1
   }
  ],
@@ -9792,8 +9732,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1795959659,
- "pending_since": null,
+ "updated": 1795960256,
+ "pending_since": 1795960249.2308466,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
