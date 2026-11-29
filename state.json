@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89103": 1795761650.3546052,
-  "https://baahrakhari.com/detail/508415": 1795762252.5819108,
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVVNSMTNMSW5RR2RBcVNNLU1aSmg4aEs5Qk5SRlpNSHRaT0c1aHhDSUVOdWxTRUw1NDVfSkRWRnRJV29KQkVkQ0R0TzBkLVI4UVRKTEl0U0lGNEdPaVZzRS16TGxUWjV3X0RfdzVydlhjdlRaRHBSWWNGZ2Z6RktHbFdhbkVRSy11b0lucmZhazVmM01lU0s1OVFmWHltRWNfTzY1SXd0anhIUjZwTXc?oc=5": 1795762252.5819108,
-  "https://gorkhapatraonline.com/news/230599": 1795762252.5819108,
-  "https://english.onlinekhabar.com/bhotekoshi-782-public-transport.html": 1795762252.5819108,
   "https://english.onlinekhabar.com/fines-imposed-within-one-month.html": 1795762881.8985398,
   "https://english.onlinekhabar.com/trust-gives-24-hour-ultimatum.html": 1795762881.8985398,
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpSmNPOFZzLVk3X0ctMzZrWDFCZjN0WEJ6TzRtdjJJLW1HTzdDa1JCVkxmLVliUEh3Mzl0cDRJRUNVeENwbmdlMmdMU2VwLWIzaFFHQkZlNG5tS1ZB?oc=5": 1795762881.8985398,
@@ -1689,7 +1684,10 @@
   "https://gorkhapatraonline.com/news/230830": 1795934449.2711725,
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYzUxZGozcVRLSEJIQlEwaWs5MGNOallfa2FNWkc3X0tBLUxpYjYtNl9hd2dIVDlDYU5Ub2hPWkpXeWNrUjBLSnVFbXJoSTA0WDhpY0otdFUtVEhjS3d6bGpyVVk4aEpwUUphaC1zREx4ZHZndkkyZmJEeU9XY09lWWhjclZjSm9CbVpxRnJrQlZMWW03aVBDNUtsZU1BdEJ0LWNtUWlPR2tTU0RCRmtVUDN5UUFlQnBKM19MWXY3M0hPZw?oc=5": 1795934449.2711725,
   "http://english.ratopati.com/story/88779/preparations-are-underway-for-prime-ministers-visit-to-china-but-the-date-has-not-been-set-foreign-minister-khanal": 1795934449.2711725,
-  "https://gorkhapatraonline.com/news/230829": 1795934449.2711725
+  "https://gorkhapatraonline.com/news/230829": 1795934449.2711725,
+  "https://english.khabarhub.com/2026/29/577460/": 1795935053.3035011,
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XTS1EQ3c1OEU4SVJ2SGlXMUpOZk9OVlNXS3JRTWxZZ3hKV3E3S05FR0p0cGh3UVp3VU9KNXc3Z2RHT3NuNGc5bHZWdzREWG5KSmRGYzl5S2p6MzItUnp3c0UxWEMxQkI4UWhTaw?oc=5": 1795935053.3035011,
+  "https://risingnepaldaily.com/news/89156": 1795935053.3035011
  },
  "queue": [
   {
@@ -1829,27 +1827,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54bmQyQ0g0Zm54SUN1dWlFWkxUdG5wZTBHbFZYanZ3WFlnR3pKa3RLVjk4RVpuNjl0cTRCT1BoMVZNMjBWZWkyaVF4UWlPLTlpNEJfNUZmN3NHQm44cmhZRGJUakc?oc=5",
-   "source": "myRepublica",
-   "ts": 1795905808,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "आवास निर्माणको तयारी",
@@ -5883,7 +5860,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सर्लाहीमा तीन स्थानमा आगलागी, तीन घरमा क्षति",
@@ -5905,6 +5882,30 @@
    ],
    "cat": "disaster",
    "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
+   "summary": "Myagdi, Nov 29: Energy, Water Resources and Irrigation Minister Biraj Bhakta Shrestha visited flood-damaged areas in Mya...",
+   "link": "https://risingnepaldaily.com/news/89156",
+   "source": "Rising Nepal",
+   "ts": 1795934533,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
+   "en": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
+   "ne": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
+   "imp": 4,
+   "tags": [
+    "Flood",
+    "Myagdi",
+    "Parbat",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -9013,7 +9014,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1795934464,
+ "updated": 1795935061,
  "pending_since": 1795934449.2711725,
  "fb_blocks": [
   1790350880.4125228,
