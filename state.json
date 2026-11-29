@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/230608": 1795765252.4712453,
-  "https://gorkhapatraonline.com/news/230607": 1795765252.4712453,
-  "https://english.onlinekhabar.com/nast-employees-protest-ordinance-demand-minister-mahabir-puns-resignation.html": 1795765252.4712453,
   "http://english.ratopati.com/story/88511/former-chief-secretary-aryal-taken-to-court": 1795765849.472909,
   "http://english.ratopati.com/story/88510/nast-employees-warn-minister-pun-the-move-to-drive-away-skilled-manpower-is-unacceptable": 1795765849.472909,
   "https://baahrakhari.com/detail/508421": 1795765849.472909,
@@ -1686,7 +1683,9 @@
   "https://english.onlinekhabar.com/excavation-of-methane-gas-in-dailekh-is-top-priority-rsp-chair-lamichhane.html": 1795937470.9359658,
   "http://english.ratopati.com/story/88792/police-headquarters-proposes-establishment-of-rapid-action-team-to-control-riots": 1795938049.1957307,
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOc3o3QjEzMU50bzRSZ0N5bDNoWW1LMmhMY2hSeEs5V290c3ZBNk1XaG84UkxKV2U3aC13VHVud215elRPY3JYdlMxc2JSbmJpR2hhcHgtaENBRzREVldseGg1VkJZQm5ZU19DRTdxblAzZkh3dDNEdGViSUVkaWQ3UEZDTHloLWtmVDVFVF9xRktia00wZVE?oc=5": 1795938049.1957307,
-  "https://theannapurnaexpress.com/story/69153": 1795938049.1957307
+  "https://theannapurnaexpress.com/story/69153": 1795938049.1957307,
+  "https://gorkhapatraonline.com/news/230840": 1795938648.3370538,
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSGllQmpzbjhLQi0tclpqSTBJY3hjOWpxZ1pjMENrdGkwZWtUd0p3Q1Z5aGVFTVJTcGxjTDI1NV9BblRNY1FfbU5acF82QXFsZUhRNjJFYzVDbnRtNmZMdk5ab2U5aGhLclpkd2ZjdUYyYXp5REJ2WVd3Yk8wYjlmQUdkcHVUMjFGRmtUc0k2aWVWSGlSS25zRDBtVQ?oc=5": 1795938648.3370538
  },
  "queue": [
   {
@@ -3354,29 +3353,6 @@
    "hits": 5
   },
   {
-   "title": "Why Madhes must no longer be left behind",
-   "summary": "Dr Sudha SharmaOn 9 September 2026, Babita Kumari Paswan gave birth on the pavement outside Gajendra Narayan Singh Hospital in Rajbiraj after her husband, who had only Rs2,000, could not arrange the Rs3,200 reportedly...",
-   "link": "https://theannapurnaexpress.com/story/69137",
-   "source": "Annapurna Express",
-   "ts": 1795909848.115016,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Why Madhes must no longer be left behind",
-   "en": "Why Madhes must no longer be left behind",
-   "ne": "Why Madhes must no longer be left behind",
-   "imp": 3,
-   "tags": [
-    "Madhes",
-    "Development",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "अमेरिकी सेनामाथि आक्रमण गर्न इरानले इलन मस्कको स्टारलिंक प्रयोग गरेको खुलासा",
    "summary": "यस्तो इन्टरनेट सुविधाले सेनालाई टाढाबाटै सूचना पठाउन र प्राप्त गर्न मद्दत गर्छ। ड्रोनको सञ्चालनमा पनि सञ्चार सम्पर्क कायम राख्न सकिन्छ।",
    "link": "https://www.setopati.com/social/403612",
@@ -3444,28 +3420,6 @@
    "val": 1,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "summary": "Human rights groups have criticised Costa Rica's decision to ban a prominent UN expert from entering the country to collect an honorary doctorate, BBC reported. Francesca Albanese, who serves as the UN's Special...",
-   "link": "https://theannapurnaexpress.com/story/69135",
-   "source": "Annapurna Express",
-   "ts": 1795909848.115016,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "en": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "ne": "Costa Rica bars UN Special Rapporteur from entering country for award",
-   "imp": 1,
-   "tags": [
-    "CostaRica",
-    "HumanRights"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "विष्टको 'समयशालामा नृत्यमग्न आकृति' बजारमा",
@@ -4601,7 +4555,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 6
+   "hits": 7
   },
   {
    "title": "Driver flees, leaving behind 237kg marijuana haul in Bara",
@@ -9765,7 +9719,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1795938053,
+ "updated": 1795938651,
  "pending_since": 1795938049.1957307,
  "fb_blocks": [
   1790350880.4125228,
