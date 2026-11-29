@@ -1558,7 +1558,10 @@
   "https://baahrakhari.com/detail/508607": 1795972853.974485,
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3pZSE9PaERlQ1IzVmFHUWtIVHVvT0x2Zy1fOXBvdDFLNEVZR0JGeTVtaGNmQkhEV3pEeS1EZ2taZW5UZ2YxZXJsUUR2WFhrRTl1SmpRY0RUcE9JZ2FiaE5BYVZBNWRqcXBCZHF5Njh5OUh1YWRrQlYwU2xQekNkNWU5UHZmcDA4aFdXUjlIcmE?oc=5": 1795972853.974485,
   "https://www.gorkhapatraonline.com/news/230899": 1795972853.974485,
-  "https://baahrakhari.com/detail/508606": 1795972853.974485
+  "https://baahrakhari.com/detail/508606": 1795972853.974485,
+  "https://gorkhapatraonline.com/news/230901": 1795973467.0877597,
+  "https://gorkhapatraonline.com/news/230899": 1795973467.0877597,
+  "https://gorkhapatraonline.com/news/230898": 1795973467.0877597
  },
  "queue": [
   {
@@ -1580,28 +1583,6 @@
    ],
    "cat": "tech",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "थर सूचीकरणको विवाद र वास्तविकता",
-   "summary": "",
-   "link": "https://www.ujyaaloonline.com/detail/133972",
-   "source": "Ujyaalo",
-   "ts": 1795944060,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/1-(2)-1795943577.png",
-   "lang": "ne",
-   "hl": "थर सूचीकरणको विवाद र वास्तविकता",
-   "en": "थर सूचीकरणको विवाद र वास्तविकता",
-   "ne": "थर सूचीकरणको विवाद र वास्तविकता",
-   "imp": 2,
-   "tags": [
-    "Thar",
-    "List"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2799,29 +2780,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "NC sets dates for district conventions, Himalayan districts to hold elections in December",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2h0cU9wc2RpX0MxNDJadDhBajMzSXRWVHl3YnZrRGJBUWk5LWF5UTBvaWMzeTAyN0lZSnJ2X20tQkZDR0J4UVhBc0ZXcjdNanZlOE9fSUY1NlpXazQwZWhkUjhzVFBuVktHQm16NDA5TkR2cHBodEZ0dndwOFpRclZuZml5dHpISGlTb1ZYUUR1QWxtUlRpX05QS0NkWHBhTTJLWkFaTG1SUzRiTjFkRVc5ekE2cUdFdU9tbmkwSEoxLWl4QjF3VVNR?oc=5",
-   "source": "myRepublica",
-   "ts": 1795944178,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "NC sets dates for district conventions, Himalayan districts to hold elections in December",
-   "en": "NC sets dates for district conventions, Himalayan districts to hold elections in December",
-   "ne": "NC sets dates for district conventions, Himalayan districts to hold elections in December",
-   "imp": 2,
-   "tags": [
-    "NepaliCongress",
-    "DistrictConvention",
-    "Election"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "'सहकारी अबको बाटो' पुस्तक लोकार्पण",
@@ -4491,7 +4449,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
@@ -4558,7 +4516,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ऋणीले ऋण तिर्न नसक्ने, बैंकले धितो बेच्न नसक्ने- गैर-बैंकिङ सम्पत्ति पौने ५८ अर्ब",
@@ -4581,6 +4539,29 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
+   "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर १३ गते । इस्मा गाउँपालिका वडा नम्वर दुईका ७१ वर्षीय लालबहादुर कुमार शुक्रबार दिउँसो तम्घासको एक होटलमा बास बस्नुभयो ।रेसुङगा नगरपालिका वडा नम्बर २ उदिनढ...",
+   "link": "https://gorkhapatraonline.com/news/230898",
+   "source": "Gorkhapatra",
+   "ts": 1795973311,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394028/conversions/cwadh-madira-original.jpg",
+   "lang": "ne",
+   "hl": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
+   "en": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
+   "ne": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
+   "imp": 3,
+   "tags": [
+    "Alcohol",
+    "Health",
+    "मदिरा"
+   ],
+   "cat": "health",
+   "val": 1,
+   "teaser": true,
    "hits": 1
   }
  ],
@@ -7710,8 +7691,8 @@
    "cat": "health"
   }
  ],
- "updated": 1795972866,
- "pending_since": null,
+ "updated": 1795973474,
+ "pending_since": 1795973467.0877597,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
