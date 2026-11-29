@@ -1628,29 +1628,6 @@
    "hits": 1
   },
   {
-   "title": "इरानमा डलरको भाउ ३० लाख रियाल नाघ्यो, पुनः तोडियो कीर्तिमान",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508589",
-   "source": "Baahrakhari",
-   "ts": 1795950550,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "इरानमा डलरको भाउ ३० लाख रियाल नाघ्यो, पुनः तोडियो कीर्तिमान",
-   "en": "इरानमा डलरको भाउ ३० लाख रियाल नाघ्यो, पुनः तोडियो कीर्तिमान",
-   "ne": "इरानमा डलरको भाउ ३० लाख रियाल नाघ्यो, पुनः तोडियो कीर्तिमान",
-   "imp": 1,
-   "tags": [
-    "Iran",
-    "Currency",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पावर लिफ्टर मनोज श्रेष्ठसँग शिवम् सिमेन्टको सहकार्य",
    "summary": "",
    "link": "https://www.setopati.com/kinmel/business/403649",
@@ -1669,52 +1646,6 @@
     "Powerlifting"
    ],
    "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पाँच रुपियाँका १५ करोड सिक्का छाप्दै राष्ट्र बैङ्क",
-   "summary": "काठमाडौँ, मङ्सिर १३ गते । बजारमा पाँच रुपियाँका सिक्काको आपूर्ति सहज बनाउने उद्देश्यले नेपाल राष्ट्र बैङ्कले १५ करोड थान नयाँ सिक्का उत्पादन गर्ने प्रक्रिया अघि बढाएको छ । यसका लाग...",
-   "link": "https://gorkhapatraonline.com/news/230868",
-   "source": "Gorkhapatra",
-   "ts": 1795950580,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393989/conversions/Nepal-Rastra-Bank-Building-original.jpg",
-   "lang": "ne",
-   "hl": "पाँच रुपियाँका १५ करोड सिक्का छाप्दै राष्ट्र बैङ्क",
-   "en": "पाँच रुपियाँका १५ करोड सिक्का छाप्दै राष्ट्र बैङ्क",
-   "ne": "पाँच रुपियाँका १५ करोड सिक्का छाप्दै राष्ट्र बैङ्क",
-   "imp": 3,
-   "tags": [
-    "NepalRastraBank",
-    "Coin",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "द्विपक्षीय सुरक्षा सहकार्य थप सुदृढ बनाउने इरान र इराकको प्रतिबद्धता",
-   "summary": "तेहरान, मङ्सिर १३ गते । इरान र इराकले आपसी सम्मान, मैत्रीपूर्ण सम्बन्ध तथा पारस्परिक विश्वासलाई उच्च प्राथमिकता दिँदै द्विपक्षीय सुरक्षा सहकार्यलाई थप सुदृढ बनाउने प्रतिबद्धता व्यक...",
-   "link": "https://gorkhapatraonline.com/news/230867",
-   "source": "Gorkhapatra",
-   "ts": 1795950099,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393988/conversions/Iran-Iraq-original.jpg",
-   "lang": "ne",
-   "hl": "द्विपक्षीय सुरक्षा सहकार्य थप सुदृढ बनाउने इरान र इराकको प्रतिबद्धता",
-   "en": "द्विपक्षीय सुरक्षा सहकार्य थप सुदृढ बनाउने इरान र इराकको प्रतिबद्धता",
-   "ne": "द्विपक्षीय सुरक्षा सहकार्य थप सुदृढ बनाउने इरान र इराकको प्रतिबद्धता",
-   "imp": 1,
-   "tags": [
-    "Iran",
-    "Iraq",
-    "Security"
-   ],
-   "cat": "world",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -6770,8 +6701,8 @@
    "cat": "health"
   }
  ],
- "updated": 1795978890,
- "pending_since": 1795978885.9091778,
+ "updated": 1795979453,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
