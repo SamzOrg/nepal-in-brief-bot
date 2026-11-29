@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVlNLNnhKS2lHc0VlTHVEY211VjY2ZHJxb0FLLTNlNlRPZlhqNXdfQjRObE42MDhpQ1U3MXROcmNPck5vRVI1cW5kZ2t1dU1kVWQwb2xKZlU1blhEMmJYV2JSMG1fSm8wMGV1ZVdTUml5MEFjcVFxVTRYMFE3TG5KRHdBQmRSNDFfMXJXa0JmTlJEUDdMckRqNUhjcE9yb2ltdmlqWm9la19OMnA2b3Y1ZWQyX2dJSmVNUmxQQnQ0bDBnRnVabEtPdXNIeHNXRzA?oc=5": 1795800675.041088,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaWgyNFB4MWd2RGp6ckdsUGltWnZyS0J2anAxeklOcFB6akl1VHNZenhjT25PYjdUSENGeWZGcnVQZDdRTGdoQmUzeTFtdi1XVXhQamRSd1BucVhuN3lIQzBVMXNTSFQtd1Z1Q3JUUDY5c2d4MkxockxMa0ZKQXpPREFiWm5TbXZETlptUzl2Qm1LbzlDOVFfakJHREUzRHE1djdrT01TSFVfby1kT0ZR?oc=5": 1795800675.041088,
-  "https://nagariknews.nagariknetwork.com/social-affairs/7-middlemen-arrested-for-harassing-service-recipients-98-26.html": 1795801248.6485193,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQb3FqQ2hxWWl3RjBiQ3kzNWlOczF5bmRwTWREOHNsN0k4ZHBMamdpa01fa0F1R1pyZHRRcVloTVdBU0czS0dydWJxOWRjMF9xVzQ0eE5LcFZxX292bmVXanF6SVZyTUFQLXkxNEIyLUg4YXFjdmk0YU5CM0V3bVNBd3Ywa0ozcDgwSkFPRXRjTnBtNHRhemZTQW0zcF9BZS1qUzRFZ0JWYnJkcUZjSUo1bXNsN0pIM2p0Uy16QmtIYUgwc3dBUEZ3NWFn?oc=5": 1795801848.3677578,
   "https://www.setopati.com/politics/403546": 1795801848.3677578,
   "https://baahrakhari.com/detail/508471": 1795801848.3677578,
@@ -1565,28 +1562,6 @@
  },
  "queue": [
   {
-   "title": "North Korea's Cyber Army: From Hollywood Attacks to Global Heists",
-   "summary": "JC Yeung. North Korea is one of the world's 'poorest' and most secretive countries. Most of its citizens have no...",
-   "link": "http://english.ratopati.com/story/88810/how-did-north-korea-build-the-worlds-most-powerful-hacker-army",
-   "source": "Ratopati EN",
-   "ts": 1795944970,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/north-korea-army_PwLMrojkcp.webp",
-   "lang": "en",
-   "hl": "North Korea's Cyber Army: From Hollywood Attacks to Global Heists",
-   "en": "North Korea's Cyber Army: From Hollywood Attacks to Global Heists",
-   "ne": "North Korea's Cyber Army: From Hollywood Attacks to Global Heists",
-   "imp": 1,
-   "tags": [
-    "NorthKorea",
-    "CyberArmy"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पुरुष क्रिकेटमा लुम्बिनीको सुखद सुरुआत",
    "summary": "",
    "link": "https://baahrakhari.com/detail/508584",
@@ -1697,29 +1672,6 @@
     "AwamiLeague"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Hiralal Gautam elected HAN Madhesh Province president",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZTUwS1ZxVFh6WjVRY2o5NzRoQWpuZURzaDRXeTVObkJfOGVNc2lNalg1bFR3RFEwd1NVY1RDdTVDY1BBY2lfTDliYklUQnM5Z2xXRmhnR0JlSVp1UDRxNHRGUjNFaEw2eTJKYW5JTndJSkU0SGdKTUo5QkQweTRKQ1I1eVBlcDV4YmNvWUpLNG5pb1RER29JVnhQeGdQcUg1NThB?oc=5",
-   "source": "The Tourism Times",
-   "ts": 1795945140,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Hiralal Gautam elected HAN Madhesh Province president",
-   "en": "Hiralal Gautam elected HAN Madhesh Province president",
-   "ne": "Hiralal Gautam elected HAN Madhesh Province president",
-   "imp": 2,
-   "tags": [
-    "HAN",
-    "Madhesh",
-    "HiralalGautam"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -7691,7 +7643,7 @@
    "cat": "health"
   }
  ],
- "updated": 1795973474,
+ "updated": 1795974056,
  "pending_since": 1795973467.0877597,
  "fb_blocks": [
   1790350880.4125228,
