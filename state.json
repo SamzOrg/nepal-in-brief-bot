@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://nagariknews.nagariknetwork.com/social-affairs/50-000-handed-over-to-the-family-of-the-elderly-rai-who-died-in-an-elephant-attack-for-funeral-expenses-95-59.html": 1795788086.7322555,
   "https://www.setopati.com/politics/403545": 1795788662.0432355,
   "https://baahrakhari.com/detail/508459": 1795788662.0432355,
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeFQybjlSbFlYWllZQ0xFcU84bWdxSjJnamdmNXMxRlZaRnRMYmxGdkRsdnlMRjdWRlF1TmhhZk55TVR1Y2ZkSUR5WjFGX0lCdGprd3R3MlFSMWptV1YwWHNuX1lqRFNSXzg0TnQyOU0wSGV3YzB6VGI4ZXpoRlhzTzFzNUgzZ0dOdG5XOTFmblZ1TF9Jck1fMm9PMUViRDQ3NkVFOW5Nc3hKdko1ak9EcmFITQ?oc=5": 1795788662.0432355,
@@ -2260,29 +2259,6 @@
     "धान"
    ],
    "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "जुवातास खेलिरहेको अवस्थामा १० जना पक्राउ",
-   "summary": "बिन्द्र राई उदयपुर, मङ्सिर १३ गते । उदयपुरको त्रियुगा नगरपालिका-३, मोतिगडामा जुवातास खेलिरहेको अवस्थामा १० जना पक्राउ परेका छन् ।जिल्ला प्रहरी कार्यालय उदयपुरका अनुसार विशेष सूचनाक...",
-   "link": "https://gorkhapatraonline.com/news/230826",
-   "source": "Gorkhapatra",
-   "ts": 1795932356,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393939/conversions/arrest_new-original.jpg",
-   "lang": "ne",
-   "hl": "जुवातास खेलिरहेको अवस्थामा १० जना पक्राउ",
-   "en": "जुवातास खेलिरहेको अवस्थामा १० जना पक्राउ",
-   "ne": "जुवातास खेलिरहेको अवस्थामा १० जना पक्राउ",
-   "imp": 2,
-   "tags": [
-    "Gambling",
-    "Police",
-    "जुवा"
-   ],
-   "cat": "crime",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -6148,29 +6124,6 @@
    "hits": 1
   },
   {
-   "title": "Gagan Thapa warns of action against leaders joining Deuba faction's convention: 'No more tolerance'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX2JzWFBWR1NxbGx2Y0FQQXA5MHlwekZhNDJ2YnRLNVpVdktLS1BlN1lnWjU0OXhmMjR3V016SFNVdHE0OEJWTHBmRU1mWXdic251V2FGN0ZiamNHeTdQekoybFdMbTdPNDdHRHozU00za1o4eEktS2xnbkgxcmt5QXRVVzk0UUdkUi1ER2ROZHhjbUtockF5dG5IbHVQeVUzUHN5VE95X3YyVE9rQm9May00ZTh5cWVEcVYtdVdGQ1o0a3FWNDlaeDRB?oc=5",
-   "source": "myRepublica",
-   "ts": 1795948080,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Gagan Thapa warns of action against leaders joining Deuba faction's convention: 'No more tolerance'",
-   "en": "Gagan Thapa warns of action against leaders joining Deuba faction's convention: 'No more tolerance'",
-   "ne": "Gagan Thapa warns of action against leaders joining Deuba faction's convention: 'No more tolerance'",
-   "imp": 4,
-   "tags": [
-    "GaganThapa",
-    "NepaliCongress",
-    "Deuba"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "The goodest doggos: Nepal honours loyal dogs with special worship during Tihar festival",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3VTBQOTNEYUNIcERBd2NOUDFYMlZzcUJtV2pFSnJaeDFhSHQxS3BCQUFHNlM0SC00VFJHbDZJS2JSajlzcVpNRl9MTDNVT0xqVlVGQUJsbk5EcENkV0E?oc=5",
@@ -9524,9 +9477,20 @@
    "n_ig": 1,
    "brk": true,
    "cat": "disaster"
+  },
+  {
+   "ts": 1795961459.299769,
+   "en": "Nepali Congress's Thapa warns leaders joining Deuba faction of action",
+   "ne": "Nepali Congress's Thapa warns leaders joining Deuba faction of action",
+   "link": "https://myrepublica.nagariknetwork.com/news/gagan-thapa-warns-of-action-against-leaders-joining-deuba-factions-conventi-27-33.html",
+   "source": "myRepublica",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1795960905,
+ "updated": 1795961470,
  "pending_since": 1795960249.2308466,
  "fb_blocks": [
   1790350880.4125228,
