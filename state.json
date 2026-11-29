@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxLWcwSTlxdk1KWFpSd2tza3padG1wVkVmYmpSQ3A4Q0tYWUtUX0JDR0tlV2diYjVkNklYTnNnSFlRVkxDcVN1b3VPaWlET05PcjZVR1VxMUZwbUph?oc=5": 1795768272.7044177,
-  "https://kathmandupost.com/national/2026/11/27/rabi-lamichhane-meets-president-paudel": 1795768272.7044177,
   "https://gorkhapatraonline.com/news/230612": 1795768860.3926914,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pejNsazFRdEpmcnRHclBEV2FHTk8xNEpLR3JEV0t4Sm85UkFqWmxMbnhLVHdYOFJ2d21rNDA5dUVObGZHbWwzcHBpRlFZTEpWdkZRakdYNHk?oc=5": 1795768860.3926914,
   "https://english.khabarhub.com/2026/27/577266/": 1795768860.3926914,
@@ -1704,97 +1702,6 @@
  },
  "queue": [
   {
-   "title": "Tanahu Hydropower Project Constructs Alternative Habitats for Bats",
-   "summary": "Tanahu. The under-construction 140 MW Tanahu Hydropower Project has started constructing three alternative habitats for the conservation of bats in...",
-   "link": "http://english.ratopati.com/story/88740/tanahun-hydropower-project-creating-three-alternative-habitats-for-bats",
-   "source": "Ratopati EN",
-   "ts": 1795912718,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/tanahun-hydro-(14)_y6emb4ZeRv.jpg",
-   "lang": "en",
-   "hl": "Tanahu Hydropower Project Constructs Alternative Habitats for Bats",
-   "en": "Tanahu Hydropower Project Constructs Alternative Habitats for Bats",
-   "ne": "Tanahu Hydropower Project Constructs Alternative Habitats for Bats",
-   "imp": 2,
-   "tags": [
-    "TanahuHydropower",
-    "Bats",
-    "Environment"
-   ],
-   "cat": "development",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
-  },
-  {
-   "title": "वर्षमा आठ हजार शल्यक्रिया",
-   "summary": "काठमाडौँ, मङ्सिर १३ गते । राष्ट्रिय ट्रमा सेन्टरमा उपचारका लागि आउने बिरामीको सङ्ख्या बढ्दै गएको छ । आर्थिक वर्ष २०८२/८३ मा सेन्टरबाट एक लाख २४ हजार ११२ जनाले बहिरङ्ग सेवा लिएका छन...",
-   "link": "https://gorkhapatraonline.com/news/230775",
-   "source": "Gorkhapatra",
-   "ts": 1795912659,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393875/conversions/Trama-center-original.jpg",
-   "lang": "ne",
-   "hl": "वर्षमा आठ हजार शल्यक्रिया",
-   "en": "वर्षमा आठ हजार शल्यक्रिया",
-   "ne": "वर्षमा आठ हजार शल्यक्रिया",
-   "imp": 2,
-   "tags": [
-    "Health",
-    "Surgery",
-    "शल्यक्रिया"
-   ],
-   "cat": "health",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "दशौँ राष्ट्रिय खेलकुदमा आइतबार यी आठ खेलमा प्रतिस्पर्धा हुँदै",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508521",
-   "source": "Baahrakhari",
-   "ts": 1795912534,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "दशौँ राष्ट्रिय खेलकुदमा आइतबार यी आठ खेलमा प्रतिस्पर्धा हुँदै",
-   "en": "दशौँ राष्ट्रिय खेलकुदमा आइतबार यी आठ खेलमा प्रतिस्पर्धा हुँदै",
-   "ne": "दशौँ राष्ट्रिय खेलकुदमा आइतबार यी आठ खेलमा प्रतिस्पर्धा हुँदै",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "Cricket",
-    "Sports"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "आवास निर्माणको तयारी",
-   "summary": "काठमाडौँ, मङ्सिर १३ गते । रसुवा-भोटेकोशीमा आएको विनाशकारी हिमबाढीबाट प्रभावित भएकाहरूले चाहे अनुसार सरकारले अस्थायी र स्थायी आवास निर्माण गर्ने तयारी गरेको छ । विपत्पछिको आवश्यकता...",
-   "link": "https://gorkhapatraonline.com/news/230774",
-   "source": "Gorkhapatra",
-   "ts": 1795912423,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393874/conversions/Nepal-Valley-Relief-and-Reconstruction-original.jpg",
-   "lang": "ne",
-   "hl": "आवास निर्माणको तयारी",
-   "en": "आवास निर्माणको तयारी",
-   "ne": "आवास निर्माणको तयारी",
-   "imp": 2,
-   "tags": [
-    "Housing",
-    "आवास"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
    "title": "मन्त्री श्रेष्ठद्वारा म्याग्दी र पर्वतका बाढी प्रभावित क्षेत्रको निरीक्षण",
    "summary": "म्याग्दी, मङ्सिर १३ गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले कालीगण्डकी नदीमा आएको बाढीबाट क्षति पुगेका म्याग्दी र पर्वतका विभिन्न क्षेत्रको शनिबार स्थलगत निरीक्ष...",
    "link": "https://gorkhapatraonline.com/news/230777",
@@ -1924,28 +1831,6 @@
    ],
    "cat": "disaster",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "'4 la 4' portrays an individualistic society",
-   "summary": "By Bibek Regmi, Kathmandu, Nov. 29: What goes through people's minds before death? How do they perceive themselves in th...",
-   "link": "https://risingnepaldaily.com/news/89142",
-   "source": "Rising Nepal",
-   "ts": 1795912843,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "'4 la 4' portrays an individualistic society",
-   "en": "'4 la 4' portrays an individualistic society",
-   "ne": "'4 la 4' portrays an individualistic society",
-   "imp": 1,
-   "tags": [
-    "4la4",
-    "Society"
-   ],
-   "cat": "culture",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -10336,8 +10221,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1795941093,
- "pending_since": null,
+ "updated": 1795941652,
+ "pending_since": 1795941647.7479749,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
