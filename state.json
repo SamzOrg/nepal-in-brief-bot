@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tUjZmWDFWVndrd20xTk1ndXpfTXg1aHRLTG1Pc2p6c0FvVnFlRFhXdUdvWmpZTjNfTFo4T1NoM0VXWEswNEpwTEJ3UEMtVVhW?oc=5": 1795792264.7297957,
   "https://baahrakhari.com/detail/508461": 1795792861.89721,
   "http://english.ratopati.com/story/88588/three-indian-nationals-arrested-with-16-kg-of-thai-marijuana-at-tribhuvan-international-airport": 1795792861.89721,
   "https://kathmandupost.com/national/2026/11/27/two-killed-five-seriously-injured-in-tractor-accident-in-bajura": 1795793474.6461504,
@@ -1579,7 +1578,8 @@
   "http://english.ratopati.com/story/88838/measles-spreading-again-around-the-world-vaccine-shortage-the-main-reason": 1795964480.943714,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaVF0bXdtNXJPOFZsdjdwWTNPbl9oS21kczVDcW1MVUhUY2U0U0F3LW9CZnRrWjB6TnRLeDFSbTYzTVZ4SXllbHI1R3BiamdDOFBnZnN3bXYxRVBYbktyLUpELTFocHhERENoSEh1UWtTbzA5N0FjSWVFbkJyNmxrRXRwOFBwY3JINGxkRHdGR2JkamV1ZF9NdEVyUktqUzR3a1k2ODJQa2cwUlBQUFpBRGV4V3NVVThsMlctRnZaeG4xUWN6N04zQU5B?oc=5": 1795964480.943714,
   "https://baahrakhari.com/detail/508600": 1795964480.943714,
-  "http://english.ratopati.com/story/88837/pressure-to-evict-by-starving-government-strategy-to-vacate-settlements-by-tricking-them": 1795964480.943714
+  "http://english.ratopati.com/story/88837/pressure-to-evict-by-starving-government-strategy-to-vacate-settlements-by-tricking-them": 1795964480.943714,
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlJtUHk1ejZCN1Z1dE5RcUFOQkdfRGRVb1g5em1hb2hqeWV2RTVwdHNpektZMlZCdjl0N1dFd0t5SUJBUWdjaDllMHdIZjFCdm5RX0w4dDk3YWlkQWFsSUo5UnpnRWZhaW1GS0VLbTI5aW1aUDJWbGVrU0d3X3JrQkhkZDcwRFBCVDAtdGVNMld2RWM?oc=5": 1795965651.4316313
  },
  "queue": [
   {
@@ -1671,29 +1671,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Spain Holds General Election Today, Deciding PM Pedro Sanchez's Fate",
-   "summary": "Spain. General elections are being held in Spain today (November 29). The election will decide whether Prime Minister Pedro Sanchez...",
-   "link": "http://english.ratopati.com/story/88791/general-elections-in-spain-sanchezs-challenge-to-retain-power",
-   "source": "Ratopati EN",
-   "ts": 1795936514,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
-   "lang": "en",
-   "hl": "Spain Holds General Election Today, Deciding PM Pedro Sanchez's Fate",
-   "en": "Spain Holds General Election Today, Deciding PM Pedro Sanchez's Fate",
-   "ne": "Spain Holds General Election Today, Deciding PM Pedro Sanchez's Fate",
-   "imp": 1,
-   "tags": [
-    "Spain",
-    "Election",
-    "PedroSanchez"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Four injured as microbus crashes into truck in Simara",
@@ -8811,7 +8788,7 @@
    "cat": "crime"
   }
  ],
- "updated": 1795965089,
+ "updated": 1795965661,
  "pending_since": 1795965052.8303587,
  "fb_blocks": [
   1790350880.4125228,
