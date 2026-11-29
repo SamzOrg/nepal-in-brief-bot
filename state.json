@@ -1,10 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/88593/10-am-10-news-balen-and-ravi-meet-the-president-at-sheetal-niwas-shekhar-group-at-the-initiative-of-ekta": 1795797664.6169953,
-  "https://baahrakhari.com/detail/508469": 1795798250.267819,
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMjhPal9VS2xuT3ZvOVdNWlhxQ2lRNjV2d21NOTBTZjlWWFMydmpWVDZUUnVlMFcweHBuZEstb0tKY3RKbm1BTGZ2ZHBjMHZvTmZ4dHhwS210THdaLW1qS3N6Q2NBX1pOS2p5dEpsSjNkZWh4ZmVGeFZzWEpLNkNNejVRTFRmMkdKZE0yNGVCZnVKNGZPenBjSU1VSDdnRDdlWklvVXNXOVNfUm9lcnFQc180WWJYT2lIVGpkYU9JVG9VSTlfcjh2MWk0RDBaY28?oc=5": 1795798250.267819,
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEF0elhxcS1Vd1otOTdpQ0t3a1lmdFJESWM2RmVaN3BMRTh4ZGJUaEhtcFZTNTBiTmVDU08ySkdUVjdQZHdHNlVMVHhDcnR2MHRmRkNmTkNSN3ZwNE9lS0ZZMU9mdHhDRmxydmc0dnhjdUZjWW9QVTVRZV9sZXZ6SFFzSUo?oc=5": 1795798250.267819,
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNzREcWtsNVpTSXRSN0szOTQ4dVlsMGpqME9tODRsOWR5T2R4aDhvdmVkUWdiNGwyRWtfaEptOFp5LXJwTkoyZFFfZXFYMkdiNnFpYXdaTzRJMDZyRnk1ejNJWktvSG5OZU92QlpHbTFrTEJXR1A4bldrOG9US3RDd1pEUUFlWTExSE5ZZUNYM0pRc3JRekE?oc=5": 1795798250.267819,
   "https://baahrakhari.com/detail/508470": 1795798882.5093582,
   "http://english.ratopati.com/story/88596/malaysia-prepares-to-phase-out-use-of-coal-petroleum-and-gas": 1795798882.5093582,
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdmgybTN3bG9tSGllTktwNHR2VGJrOEJGMnRzU0dBajAzeERZYlVaSXJ5VjZjeS1CenpZMmxBWHptbGtXSW43LVRDRFc1ei1xM2FiVEdaWG9ITWJGU3V1a1U1clVwdWpEZThneTBCZ0puRjRQQ2VIYXRBcVl1T1FESFZaWDJYQ05CQU5RWU9mRzN4LTdBSnZQRW1WVVFsdEZ0TVhUTm5RdkxTa253Q3M5QTdveG9yeGJETXZZUEhhTFRId1FLYUlpTHREeEZZTW8zSmhaUDJGLUkwMXl3MXc?oc=5": 1795798882.5093582,
@@ -1564,7 +1559,11 @@
   "https://gorkhapatraonline.com/news/230895": 1795970450.854497,
   "https://baahrakhari.com/detail/508604": 1795970450.854497,
   "https://risingnepaldaily.com/news/89164": 1795970450.854497,
-  "https://gorkhapatraonline.com/news/230894": 1795970450.854497
+  "https://gorkhapatraonline.com/news/230894": 1795970450.854497,
+  "https://www.gorkhapatraonline.com/news/230896": 1795971051.7894135,
+  "https://www.gorkhapatraonline.com/news/230895": 1795971051.7894135,
+  "https://www.gorkhapatraonline.com/news/230894": 1795971051.7894135,
+  "https://www.gorkhapatraonline.com/news/230897": 1795971051.7894135
  },
  "queue": [
   {
@@ -1657,28 +1656,6 @@
    "hits": 2
   },
   {
-   "title": "Kanye West surprise drops new song 'OUT OF MY MIND'",
-   "summary": "WASHINGTON DC: Ye, formerly known as Kanye West, has surprise-released a new standalone single titled 'OUT OF MY MIND', marking his first new song since 'GEMINI SEASON' last year. The 1-minute-46-second track arrived at...",
-   "link": "https://english.khabarhub.com/2026/29/577476/",
-   "source": "Khabarhub EN",
-   "ts": 1795941758,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/11/Kanye-West-Reuters-400x220.jpg",
-   "lang": "en",
-   "hl": "Kanye West surprise drops new song 'OUT OF MY MIND'",
-   "en": "Kanye West surprise drops new song 'OUT OF MY MIND'",
-   "ne": "Kanye West surprise drops new song 'OUT OF MY MIND'",
-   "imp": 1,
-   "tags": [
-    "KanyeWest",
-    "Music"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'जेनजी' आन्दोलनका घाइते बोहरालाई भेटेर रवि लामिछानेले के भने ?",
    "summary": "",
    "link": "https://baahrakhari.com/detail/508573",
@@ -1701,28 +1678,6 @@
    "hits": 1
   },
   {
-   "title": "स्थानीय चुनाव लक्ष्य गरी कांग्रेसले केही पालिकामा गर्‍यो सर्वेक्षण",
-   "summary": "उनका अनुसार सर्वेक्षणमार्फत कुन पालिकामा कांग्रेसको अवस्था कस्तो छ, कुन समुदाय र उमेर समूहमा पार्टीको प्रभाव कति छ तथा महिला उम्मेदवारको जित्ने सम्भावना कहाँ बढी छ भन्ने विषयको अध्ययन भइरहेको छ।",
-   "link": "https://www.setopati.com/politics/403637",
-   "source": "Setopati",
-   "ts": 1795941780,
-   "weight": 3,
-   "img": "https://www.setopati.com/uploads/posts/1795931880-71hcc-1795940179.jpg",
-   "lang": "ne",
-   "hl": "स्थानीय चुनाव लक्ष्य गरी कांग्रेसले केही पालिकामा गर्‍यो सर्वेक्षण",
-   "en": "स्थानीय चुनाव लक्ष्य गरी कांग्रेसले केही पालिकामा गर्‍यो सर्वेक्षण",
-   "ne": "स्थानीय चुनाव लक्ष्य गरी कांग्रेसले केही पालिकामा गर्‍यो सर्वेक्षण",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Election"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "रोग प्रतिरोधात्मक क्षमता बढाउन 'स्वर्णविन्दु प्राशन' उपचार सुरु",
    "summary": "पुरुषोत्तम सुवेदीपश्चिम नवलपरासी, मङ्सिर १३ गते । आयुर्वेद चिकित्सा पद्धतिबाट बालबालिकाको स्वास्थ्य प्रवर्द्धन तथा रोग प्रतिरोधात्मक क्षमता अभिवृद्धि गर्ने उद्देश्यले पश्चिम नवलपरा...",
    "link": "https://gorkhapatraonline.com/news/230848",
@@ -1741,72 +1696,6 @@
    ],
    "cat": "health",
    "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Rastriya Swatantra Party Faces Internal Questions on Governance Amidst Leader Discussions",
-   "summary": "Kathmandu. It has been 8 months since the government was formed under the leadership of the Rastriya Swatantra Party (RSP),...",
-   "link": "http://english.ratopati.com/story/88801/ravi-and-balens-union-is-mandatory-it-will-not-cause-any-embarrassment-to-the-party",
-   "source": "Ratopati EN",
-   "ts": 1795942189,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rabi-balen_iidxlkmam4_NFdCguAjP9.jpg",
-   "lang": "en",
-   "hl": "Rastriya Swatantra Party Faces Internal Questions on Governance Amidst Leader Discussions",
-   "en": "Rastriya Swatantra Party Faces Internal Questions on Governance Amidst Leader Discussions",
-   "ne": "Rastriya Swatantra Party Faces Internal Questions on Governance Amidst Leader Discussions",
-   "imp": 3,
-   "tags": [
-    "RSP",
-    "RastriyaSwatantraParty"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "जन्मजात रोग पहिचान गर्न नवजात शिशु स्क्रिनिङ आवश्यक",
-   "summary": "नेपालमा प्रति एक हजार जीवित जन्ममा १७ नवजात शिशुको मृत्यु हुने गरेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/133969",
-   "source": "Ujyaalo",
-   "ts": 1795941660,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/infant-1795941443.JPG",
-   "lang": "ne",
-   "hl": "जन्मजात रोग पहिचान गर्न नवजात शिशु स्क्रिनिङ आवश्यक",
-   "en": "जन्मजात रोग पहिचान गर्न नवजात शिशु स्क्रिनिङ आवश्यक",
-   "ne": "जन्मजात रोग पहिचान गर्न नवजात शिशु स्क्रिनिङ आवश्यक",
-   "imp": 2,
-   "tags": [
-    "Health",
-    "Newborn"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "इराकसँगको आर्थिक सम्बन्धमा 'विदेशी' ले हस्तक्षेप नगर्न आग्रह",
-   "summary": "तेहरान, मङ्सिर १३ गते । इराकसँगको आर्थिक सम्बन्धमा 'विदेशीहरू' ले हस्तक्षेप नगर्न इरानी सुरक्षा प्रमुख मोहसेन रेजाइले आइतबार आग्रह गर्नुभएको छ। बगदादले तेल तस्करी रोक्ने प्रयासका ल...",
-   "link": "https://gorkhapatraonline.com/news/230847",
-   "source": "Gorkhapatra",
-   "ts": 1795941991,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393965/conversions/Iran-original.jpg",
-   "lang": "ne",
-   "hl": "इराकसँगको आर्थिक सम्बन्धमा 'विदेशी' ले हस्तक्षेप नगर्न आग्रह",
-   "en": "इराकसँगको आर्थिक सम्बन्धमा 'विदेशी' ले हस्तक्षेप नगर्न आग्रह",
-   "ne": "इराकसँगको आर्थिक सम्बन्धमा 'विदेशी' ले हस्तक्षेप नगर्न आग्रह",
-   "imp": 2,
-   "tags": [
-    "Iraq",
-    "ForeignRelations"
-   ],
-   "cat": "world",
-   "val": 2,
    "teaser": false,
    "hits": 2
   },
@@ -1896,28 +1785,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "RPP updates membership records of 110,000 active members ahead of general convention",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjJSeHpOZklteUNWSjQ1VTBiXzFQSmg1RTRhbVZsLUoyWTJjZExGYm01NUdmMWpCam13MkJCeUZPb3ludVJMNkZaYWZHTUxSWjh6eFI2YnYyNUJ1ellMNHg5eXdqTWdkejNXVDNqRUQ4czlENHRVU0t4dmRnWktlelE4dC1KRklGbEVRWHpwbFUtaUdYdmcteS1IZm1TZlg1N2xXV3pRaml2NnI0a3JIS1o4enhFOUZQOFh3M1pFeVgydlZib1BDT2xR?oc=5",
-   "source": "myRepublica",
-   "ts": 1795941725,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "RPP updates membership records of 110,000 active members ahead of general convention",
-   "en": "RPP updates membership records of 110,000 active members ahead of general convention",
-   "ne": "RPP updates membership records of 110,000 active members ahead of general convention",
-   "imp": 2,
-   "tags": [
-    "RPP",
-    "Membership"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Teachers' federation warns of decisive protest if seven demands are not met",
@@ -4663,7 +4530,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "भलिबलमा पुलिस क्लब र किङ्स, एपीएफ र गण्डकी सेमिफाइनलमा",
@@ -4846,7 +4713,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "देउवा पक्षको महाधिवेशन : दर्ता शुल्क तीन हजार, आवासको व्यवस्था आफैँले गर्नुपर्ने",
@@ -4914,6 +4781,29 @@
    ],
    "cat": "politics",
    "val": 2,
+   "teaser": false,
+   "hits": 2
+  },
+  {
+   "title": "रुकुमपश्चिममा जिप दुर्घटना हुँदा चालकको मृत्यु, पाँच जना घाइते",
+   "summary": "राजु लामिछानेरुकुमपश्चिम, मङ्सिर १३ गते । रुकुम पश्चिममा जिप दुर्घटना हुँदा एक जनाको मृत्यु भएको छ भने पाँच जना घाइते भएका छन् । आइतबार बेलुका बाँफिकोट गाउँपालिका ८ दुलीस्थित भित्र...",
+   "link": "https://www.gorkhapatraonline.com/news/230897",
+   "source": "Gorkhapatra",
+   "ts": 1795970432,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394027/conversions/Accident1-original.jpg",
+   "lang": "ne",
+   "hl": "रुकुमपश्चिममा जिप दुर्घटना हुँदा चालकको मृत्यु, पाँच जना घाइते",
+   "en": "रुकुमपश्चिममा जिप दुर्घटना हुँदा चालकको मृत्यु, पाँच जना घाइते",
+   "ne": "रुकुमपश्चिममा जिप दुर्घटना हुँदा चालकको मृत्यु, पाँच जना घाइते",
+   "imp": 4,
+   "tags": [
+    "RukumPaschim",
+    "JeepAccident",
+    "दुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -8033,8 +7923,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1795970470,
- "pending_since": null,
+ "updated": 1795971060,
+ "pending_since": 1795971051.7894135,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
