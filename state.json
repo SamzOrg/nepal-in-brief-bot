@@ -1684,7 +1684,13 @@
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZTFfLVpBbV95RmRRaDlmelN2TVBvbHMwdjhrai1vcjI4NGlNNmZfaG5zb2Q5WXRCUDVXSnBVWlBrbHNaWUpNYTRGclg4NTh6cUsxVmJaUktnVDF3MS1qemRzY2xlRi1Ud3N0U1BTQXB4ektYNWp4bHROS2xmUklmUHVOZDUwcWJuZ2xQSmpNVUlyejg?oc=5": 1795936250.400045,
   "https://english.onlinekhabar.com/muriuki-wins-nepalgunj-marathon.html": 1795936250.400045,
   "http://english.ratopati.com/story/88788/fao-joins-hands-in-treatment-and-management-of-flood-affected-livestock-organizes-free-animal-health-camp-in-bidur": 1795936250.400045,
-  "http://english.ratopati.com/story/88790/10th-national-games-army-defeats-sudur-in-womens-cricket-final": 1795936409.8951972
+  "http://english.ratopati.com/story/88790/10th-national-games-army-defeats-sudur-in-womens-cricket-final": 1795936409.8951972,
+  "https://english.onlinekhabar.com/minister-shrestha-inspects-flood-hit-areas-in-myagdi-and-parbat.html": 1795936850.905041,
+  "https://english.khabarhub.com/2026/29/577468/": 1795936850.905041,
+  "https://english.onlinekhabar.com/five-fake-inspectors-arrested.html": 1795936850.905041,
+  "https://english.onlinekhabar.com/infrastructure-at-korala-checkpoint-remains-incomplete-four-years-after-dpr-survey.html": 1795936850.905041,
+  "https://english.khabarhub.com/2026/29/577464/": 1795936850.905041,
+  "https://baahrakhari.com/detail/508562": 1795936850.905041
  },
  "queue": [
   {
@@ -3168,29 +3174,6 @@
    "hits": 1
   },
   {
-   "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "summary": "At least 10 students have been killed and 110 others have been injured following an explosion near a school in Afghanistan, a spokesperson has told the BBC.The incident happened on Saturday morning in the Anderseir area...",
-   "link": "https://theannapurnaexpress.com/story/69136",
-   "source": "Annapurna Express",
-   "ts": 1795908048.5820515,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "en": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "ne": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "imp": 1,
-   "tags": [
-    "Afghanistan",
-    "Explosion",
-    "Students"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पेसागत स्वतन्त्रता र फौजदारी न्यायको परीक्षा",
    "summary": "दुवैको सम्बन्ध विधिको शासन सुदृढ गर्ने पूरक भूमिका हो । ल फर्म, अदालत परिसर र हिरासतमै नागरिक तथा कानुन व्यवसायी असुरक्षित रहन्छन् भने स्वतन्त्र प्रतिरक्षा र निष्पक्ष सुनुवाइको संवैधानिक प्रत्याभूति व्यवहारमा कसरी लागू...",
    "link": "https://baahrakhari.com/detail/508540",
@@ -3418,7 +3401,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Migratory Birds Arrive at Yamuna Ghat in New Delhi",
@@ -5000,7 +4983,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "कालीकोटमा शैक्षिक गुणस्तर सुधार गर्ने सामूहिक प्रतिबद्धता",
@@ -5742,7 +5725,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Four years after DPR, Korala border infrastructure yet to take off",
@@ -5765,7 +5748,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "Foreign Minister Khanal: Prime Minister Shah's China Visit Date Not Yet Set",
@@ -5810,30 +5793,6 @@
    ],
    "cat": "disaster",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
-   "summary": "Myagdi, Nov 29: Energy, Water Resources and Irrigation Minister Biraj Bhakta Shrestha visited flood-damaged areas in Mya...",
-   "link": "https://risingnepaldaily.com/news/89156",
-   "source": "Rising Nepal",
-   "ts": 1795934533,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
-   "en": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
-   "ne": "Minister Shrestha inspects flood-hit areas in Myagdi and Parbat",
-   "imp": 4,
-   "tags": [
-    "Flood",
-    "Myagdi",
-    "Parbat",
-    "बाढी"
-   ],
-   "cat": "disaster",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -9450,7 +9409,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1795936422,
+ "updated": 1795936868,
  "pending_since": 1795935682.5352237,
  "fb_blocks": [
   1790350880.4125228,
