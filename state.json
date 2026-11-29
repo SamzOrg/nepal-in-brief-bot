@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://nagariknews.nagariknetwork.com/international/trump-urges-putin-to-stop-military-attacks-in-europe-50-17.html": 1795759283.339447,
-  "https://gorkhapatraonline.com/news/230585": 1795759283.339447,
-  "https://nagariknews.nagariknetwork.com/health/1-422-people-benefited-from-eye-camp-br-82-21.html": 1795759283.339447,
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbzlHRjhoUGJISDFha3NEbkhWVVhXS0ZuNEVxYXVaTDNrb0NPWTlMWVBGNHByYlJuSjBraW92UkFFeUpUSTBLOWFNRTdwWDJjNXBobTZBZXoxZWxoaTlLR0FCcHgweHJZZEN0Ml82RllFUk9md2pHVVE5YkRhNk1JUEhCVWR0akxTc0NkOVh5MGVXemNoRkVxdzRaeUNpdGM?oc=5": 1795759283.339447,
   "https://risingnepaldaily.com/news/89100": 1795759859.2809832,
   "https://baahrakhari.com/detail/508413": 1795759859.2809832,
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9SbF9KVC1keGpKRUtZWXFveWFJRDRhaWlGdXRCWHMzTUw5WW1iVnEyZmk4ZWJ2SGdHYk02VktDZVVxbmJXbWtmU2djcmRhLS1x?oc=5": 1795759859.2809832,
@@ -1711,7 +1707,11 @@
   "https://theannapurnaexpress.com/story/69145": 1795932082.4268184,
   "http://english.ratopati.com/story/88770/opec-ready-for-oil-production-talks": 1795932082.4268184,
   "https://baahrakhari.com/detail/508551": 1795932082.4268184,
-  "http://english.ratopati.com/story/88767/kantara-actor-rishabh-shetty-won-the-best-actor-award": 1795932082.4268184
+  "http://english.ratopati.com/story/88767/kantara-actor-rishabh-shetty-won-the-best-actor-award": 1795932082.4268184,
+  "https://baahrakhari.com/detail/508553": 1795932651.331722,
+  "https://baahrakhari.com/detail/508555": 1795932651.331722,
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjRFYzNRNWlfUlRyakZ6eDUzVGl1OERCV1NkMVl6YjdEbGUwLUFpVWhVU1NGekZvMWlYcExBd01nck9MdVNZcWIyd3kyaG9PZHZVMUtRcTNqVGs2cy12NXBHYW8xRnFyRlUtRklCbUtMZVJXZ0laRnh3ZVppbTdxOVZrejVpdw?oc=5": 1795932651.331722,
+  "https://theannapurnaexpress.com/story/69148": 1795932651.331722
  },
  "queue": [
   {
@@ -3120,7 +3120,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "११३ वर्ष अघिको गोर्खापत्र",
@@ -4468,7 +4468,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "धेरै चुलबुल नगर बहिनी",
@@ -5253,7 +5253,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Salman Khan Granted Relief by Rajasthan High Court in Rajshree Pan Masala Case",
@@ -8590,8 +8590,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1795932110,
- "pending_since": null,
+ "updated": 1795932654,
+ "pending_since": 1795932651.331722,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
