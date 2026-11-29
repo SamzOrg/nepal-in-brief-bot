@@ -1719,7 +1719,10 @@
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sdGtxaDd5cnhuekdFZFU3X2paeHlOUUhUYmRfMTlidDdQZWpVMVNPQTdHeVNnWEJvLURJWkVwVXdLUlZwMkVJT052bkN0MmNTaUFnNTdydXlYMmFlLVdLWkxONW5DaTVzTkpvODNGdnZ5bXRpVENJY21XVWU?oc=5": 1795922447.053902,
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmFRQXAzSkpTSzVDWDNkTkFJNWZieGZUNC1PbVJfMVV5RVNocFh6LXBiY2dVWl81UjZEaHdCMDZuVlhHczByajNFVkZWTmtmYW9TQl9qQktzalE4QmpFNTkzZXpwMURrdTBWVlBZYldadElyYk9tVmpqM0swdEE5WkJ0UGhHVTFONHRzVmhxQk53enpTV1dxSXFCdHE1bkFmYl9lbDFaeWxPRVVGLTQ2QkZKX1NDZWx3Wmt2UTZHLUJtclBUOVcyY3hPUVotNEF60gHQAUFVX3lxTE4yYVFBcDNKSlNLNUNYM2ROQUk1ZmJ4ZlQ0LU9tUl8xVXlFU2hwWHotcGJjZ1VaXzVSNkRod0IwNm5WWEdzMHJqM0VWRlZOa2Zhb1NCX2pCS3NqUThCakU1OTNlenAxRGt1MFZWUFliV1p0SXJiT21WamozSzB0QTlaQnRQaEdVMU40dHNWaHFCTnd6elNXV3FJcUJ0cTVuQWZiX2VsMVp5bE9FVUYtNDZCRkpfU0NlbHdaa3ZRNkctQm1yUFQ5VzJjeE9RWi00QXo?oc=5": 1795922447.053902,
   "https://theannapurnaexpress.com/story/69134": 1795922447.053902,
-  "https://theannapurnaexpress.com/story/69136": 1795922447.053902
+  "https://theannapurnaexpress.com/story/69136": 1795922447.053902,
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNG5OX1ktWUpwS2tRVjhhU25JM291bDRnc0dPT2VZZlRPMzkwQ3loUHZ5aC0zNDhXc1lYcE4xYkZWc3E0WkNwVHlqVUltWDdHaTBFZHMtTk9aSmlpbTltSTBlak0td3prd21YSjYwTnNoV09KWnQySTZQclN1UnRrMzBmUkdSeGVtOENSb1dFX1h4YURQVGw0d2FtYW96bzl3X3RKVm1ZVnMwNEpWM0xFYUw1VG4tWVAzMmxCTTREaE5LUGY4MEtkZQ?oc=5": 1795923066.554543,
+  "https://theannapurnaexpress.com/story/69138": 1795923066.554543,
+  "https://gorkhapatraonline.com/news/230800": 1795923066.554543
  },
  "queue": [
   {
@@ -2285,7 +2288,7 @@
    "cat": "other",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "A Mithila writer falls for Gandaki's hills",
@@ -3399,7 +3402,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Simple Steps To Prevent Fall Injuries",
@@ -3584,20 +3587,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "ट्रकको ठक्करबाट पिकअप चालकको मृत्यु",
+   "summary": "नवलपुर समाचारदातानवलपुर, मङ्सिर १३ गते । पूर्व-पश्चिम राजमार्ग अन्तर्गत नवलपुरको विनयी त्रिवेणी गाउँपालिका-१ होङ्सी गेटमा ट्रकको ठक्करबाट पिकअप चालकको मृत्यु भएको छ । सडक किनारमा र...",
+   "link": "https://gorkhapatraonline.com/news/230800",
+   "source": "Gorkhapatra",
+   "ts": 1795922712,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/393906/conversions/accident-original.jpg",
+   "lang": "ne",
+   "hl": "ट्रकको ठक्करबाट पिकअप चालकको मृत्यु",
+   "en": "ट्रकको ठक्करबाट पिकअप चालकको मृत्यु",
+   "ne": "ट्रकको ठक्करबाट पिकअप चालकको मृत्यु",
+   "imp": 4,
+   "tags": [
+    "TruckAccident",
+    "RoadSafety",
+    "सवारीदुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795317658.1403499,
-   "en": "Nepal Chief Justice Sharma fails to form Constitutional Bench amid pile-up of 246 cases",
-   "ne": "Nepal Chief Justice Sharma fails to form Constitutional Bench amid pile-up of 246 cases",
-   "link": "https://kathmandupost.com/national/2026/11/22/chief-justice-sharma-fails-to-form-constitutional-bench-even-as-cases-pile-up",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795319463.494165,
    "en": "इरानद्वारा बहराइनस्थित अमेरिकी सैन्य अखडामा क्षेप्यास्त्र र ड्रोन आक्रमण",
@@ -6690,7 +6705,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1795922467,
+ "updated": 1795923070,
  "pending_since": 1795922447.053902,
  "fb_blocks": [
   1790350880.4125228,
