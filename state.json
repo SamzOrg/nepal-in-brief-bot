@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://theannapurnaexpress.com/story/69120": 1795783249.78829,
-  "https://gorkhapatraonline.com/news/230639": 1795783249.78829,
   "http://english.ratopati.com/story/88580/nepali-congress-central-working-committee-meeting-concludes-decision-to-be-made-public-on-saturday": 1795783854.6904578,
   "https://nagariknews.nagariknetwork.com/sports/sports-festival-to-be-held-for-the-first-time-in-madhyapur-thimi-71-69.html": 1795783854.6904578,
   "http://english.ratopati.com/story/88583/arbitrary-rule-prevails-in-the-country-instead-of-the-rule-of-law-sushil-pyakurel": 1795784483.899351,
@@ -1590,7 +1588,8 @@
   "https://baahrakhari.com/detail/508593": 1795954254.7150416,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVmtwcW81M0dTSUZjUHdrblNRNTVCN1p5bURPQnZ0WkhuSV9adG5GVlhyVGFlVExCdVdMMmowVGJEaExwR3JjQktLLUh2bllIemJDZTdkbHlLaHJXTDN0X0kxN0pScEhEai1JY0VFbEoxcThsci1KTXRJcF9IX21mMHhRRnZZY29hQ2NrRmFIamNqM0ZYOFVsQ2ZRZkFrYzlLb19OWWZuNA?oc=5": 1795954254.7150416,
   "https://www.ujyaaloonline.com/detail/133978": 1795954855.0942466,
-  "https://gorkhapatraonline.com/news/230877": 1795955472.2962658
+  "https://gorkhapatraonline.com/news/230877": 1795955472.2962658,
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVDZ3YjVlUzhJQVp0c3dXanc5LTRiWjVKajlrS1JFUFY4M1Nxelg0WWxoWVU4ZEl5WVBpWnpKWHN6SjdEWTh2cmRTR3NmYkMzeWVTLW04TmFZNFlkYzNoREt3MFJKX2VON2dpbWpOd3pFd19WU19TcEV0RWJRR1hJNXF0QnpFbTBPajlHNVJGRWJjdERaUzVV?oc=5": 1795956051.9058871
  },
  "queue": [
   {
@@ -1777,29 +1776,6 @@
    "hits": 1
   },
   {
-   "title": "Congress Demands Parliamentary Probe Committee on Inam Sapkota Case",
-   "summary": "Kathmandu. The main opposition party Nepali Congress has demanded the immediate formation of a parliamentary probe committee to conduct an...",
-   "link": "http://english.ratopati.com/story/88761/congress-demands-formation-of-parliamentary-inquiry-committee-to-investigate-allegations-raised-in-inam-sapkota-case",
-   "source": "Ratopati EN",
-   "ts": 1795926941,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bhismaraj-an_1K3T50oKOl.jpg",
-   "lang": "en",
-   "hl": "Congress Demands Parliamentary Probe Committee on Inam Sapkota Case",
-   "en": "Congress Demands Parliamentary Probe Committee on Inam Sapkota Case",
-   "ne": "Congress Demands Parliamentary Probe Committee on Inam Sapkota Case",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Parliament",
-    "InamSapkota"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 5
-  },
-  {
    "title": "धेरै चुलबुल नगर बहिनी",
    "summary": "गाउँघरमा हुने बिहेबटुलोमा जब माइक खुल्थ्यो पेमालाई कतिबेला त्यो माइक समातौँ र गीत गाऊँ जस्तो लाग्थ्यो । रेडियो नेपालमा त्यतिबेला बच्चु कैलाश, माणिकरत्न र कुमार सुब्बाका स्वरमा गीत...",
    "link": "https://gorkhapatraonline.com/news/230814",
@@ -1819,52 +1795,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "कालीकोटमा विवाहमा गएका दुई युवकमाथि कुटपिट",
-   "summary": "पीडित पक्षबाट जिल्ला प्रहरी कार्यालय कालीकोटमा जाहेरी दरखास्त दिइएको छ । घटनाको निष्पक्ष अनुसन्धान र दोषीमाथि कारबाही गर्न उनीहरूले माग गरेका छन् ।",
-   "link": "https://baahrakhari.com/detail/508545",
-   "source": "Baahrakhari",
-   "ts": 1795926822,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कालीकोटमा विवाहमा गएका दुई युवकमाथि कुटपिट",
-   "en": "कालीकोटमा विवाहमा गएका दुई युवकमाथि कुटपिट",
-   "ne": "कालीकोटमा विवाहमा गएका दुई युवकमाथि कुटपिट",
-   "imp": 2,
-   "tags": [
-    "Kalikot",
-    "Assault",
-    "Crime"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Government Support Price Paddy Purchase Begins in Rapti Rural Municipality",
-   "summary": "Dang. Paddy purchase at the government support price has started from Saturday in Rapti Rural Municipality in Deukhuri of the...",
-   "link": "http://english.ratopati.com/story/88760/paddy-procurement-begins-in-rapti",
-   "source": "Ratopati EN",
-   "ts": 1795926778,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/dhan-20_Plhm1n1cvt.webp",
-   "lang": "en",
-   "hl": "Government Support Price Paddy Purchase Begins in Rapti Rural Municipality",
-   "en": "Government Support Price Paddy Purchase Begins in Rapti Rural Municipality",
-   "ne": "Government Support Price Paddy Purchase Begins in Rapti Rural Municipality",
-   "imp": 2,
-   "tags": [
-    "Paddy",
-    "Agriculture",
-    "Rapti"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
    "hits": 2
   },
   {
@@ -1889,52 +1819,6 @@
    "val": 2,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "आठपहरिया समुदायको वडाङ्मेट चाडको रौनक",
-   "summary": "धनकुटा, मङ्सिर १३ गते । पूर्वी नेपालमा अरुण र तमोर नदीबिचको धनकुटालाई आफ्नो उद्गम थलो मान्दै आएका सीमान्तकृत जातिअन्तर्गत पर्ने आठपहरिया समुदायको मुख्य चाड वडाङ्मेट (मङ्सिरे) यतिबे...",
-   "link": "https://gorkhapatraonline.com/news/230796",
-   "source": "Gorkhapatra",
-   "ts": 1795926736,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393901/conversions/dhankuta-(2)-original.jpg",
-   "lang": "ne",
-   "hl": "आठपहरिया समुदायको वडाङ्मेट चाडको रौनक",
-   "en": "आठपहरिया समुदायको वडाङ्मेट चाडको रौनक",
-   "ne": "आठपहरिया समुदायको वडाङ्मेट चाडको रौनक",
-   "imp": 2,
-   "tags": [
-    "Athpahariya",
-    "Festival",
-    "Culture"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "दूध बिक्रीका आधारमा पाँच किसान पुरस्कृत",
-   "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर १३ गते । दुग्ध व्यवसायमा आबद्ध किसानलाई उत्पादनका आधारमा प्रोत्साहन गर्ने उद्देश्यले तनहुँमा सबैभन्दा बढी दूध बिक्री गर्ने पाँच जना किसानलाई नगदसहित पुरस...",
-   "link": "https://gorkhapatraonline.com/news/230812",
-   "source": "Gorkhapatra",
-   "ts": 1795926679,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/393918/conversions/IMG_9117-original.jpg",
-   "lang": "ne",
-   "hl": "दूध बिक्रीका आधारमा पाँच किसान पुरस्कृत",
-   "en": "दूध बिक्रीका आधारमा पाँच किसान पुरस्कृत",
-   "ne": "दूध बिक्रीका आधारमा पाँच किसान पुरस्कृत",
-   "imp": 2,
-   "tags": [
-    "Milk",
-    "Farmers",
-    "Award"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "भोजपुरको पाँचधारेमा आधुनिक कृषि उपज केन्द्र निर्माणका लागि बोलपत्र आह्वान",
@@ -5251,7 +5135,7 @@
    "cat": "sports",
    "val": 1,
    "teaser": false,
-   "hits": 8
+   "hits": 9
   },
   {
    "title": "Pontoon bridge installed across Trishuli river at Furke Khola",
@@ -9899,7 +9783,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1795955489,
+ "updated": 1795956055,
  "pending_since": 1795954254.7150416,
  "fb_blocks": [
   1790350880.4125228,
