@@ -1760,7 +1760,8 @@
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVXlWdTNaZ1llNm1hT1JzQ1BmTzZFYkR5VW1uVHB2ZE15TFdpYk9KcC1ELXBGTjVhX09jUFJ6MGJMLVp4SDFrSGJ5Y0VxLUowdWhfbEMwUHEzQld0YThNc3NyYUlsVVdfeWg0WkNYWVROS1hBdkhqbzRYTzUweHVJX1RKODd2TUtZX2xocm9sVHF5QlpfQkZkcEhNUE54bUEtX0x2S1hBd192dTdkbWUyZXd1a0pXV1hhSVRKdzI2X2FWRVlNb19IcUtNN0tmOFU?oc=5": 1796042457.1911633,
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEpYSkhNbFFUWVlDODltTHhZT3dkVi1ZNmg5Y0hSdEZXWGtma2oxLWpFaFVhRzNjZDJUNlpjQXo4TFEyNm03TlZaZWhGUUhZTVQ1d3k5aDlncXZjcGRwbmZncnFXaFN6NEpETFZ6Q2ZSVTBYaUlZallaRFpqQjBvU1NJMGlIVE9hU0lVRFRPR2NTa1pXQjF4RTJUWktVcVE1eERqZEZjMGNCXzM0ejZCWDVB?oc=5": 1796042457.1911633,
   "https://www.gorkhapatraonline.com/news/231007": 1796042457.1911633,
-  "https://www.gorkhapatraonline.com/news/231006": 1796042457.1911633
+  "https://www.gorkhapatraonline.com/news/231006": 1796042457.1911633,
+  "https://gorkhapatraonline.com/news/231014": 1796043054.436978
  },
  "queue": [
   {
@@ -1897,29 +1898,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "मन्त्रीपरिषद्को बैठक सुरु",
-   "summary": "काठमाडौँ, मङ्सिर १४ गते । मन्त्रीपरिषद्को बैठक सुरु भएको छ । सिंहदरबारस्थित प्रधानमन्त्री तथा मन्त्रीपरिषद्को कार्यालयमा केहीबेरअघि बैठक सुरु भएको हो ।बैठकमा समसामयिक विषय तथा सरका...",
-   "link": "https://www.gorkhapatraonline.com/news/230963",
-   "source": "Gorkhapatra",
-   "ts": 1796014249,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394109/conversions/cabinat-original.jpg",
-   "lang": "ne",
-   "hl": "मन्त्रीपरिषद्को बैठक सुरु",
-   "en": "मन्त्रीपरिषद्को बैठक सुरु",
-   "ne": "मन्त्रीपरिषद्को बैठक सुरु",
-   "imp": 2,
-   "tags": [
-    "Cabinet",
-    "NepalGovernment",
-    "मन्त्रिपरिषद"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "रेलसेवाले पर्यटन विकासको अपेक्षा",
@@ -2082,53 +2060,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "India's Parliament Special Session Begins, Women's Reservation Bill on Agenda",
-   "summary": "New Delhi. India's four-day special session of Parliament is starting today at 11 AM.In the session, the government will present...",
-   "link": "http://english.ratopati.com/story/88880/proposal-to-increase-lok-sabha-seats-to-815-constitution-amendment-bill-being-presented-in-special-session",
-   "source": "Ratopati EN",
-   "ts": 1796014170,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/india-loksabha_f6hVciu2Df.webp",
-   "lang": "en",
-   "hl": "India's Parliament Special Session Begins, Women's Reservation Bill on Agenda",
-   "en": "India's Parliament Special Session Begins, Women's Reservation Bill on Agenda",
-   "ne": "India's Parliament Special Session Begins, Women's Reservation Bill on Agenda",
-   "imp": 1,
-   "tags": [
-    "India",
-    "Parliament",
-    "WomensReservationBill"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "भारतबाट फर्किएका युवक मृत फेला",
-   "summary": "गुल्मी समाचारदातागुल्मी, मङ्सिर १४ गते । गुल्मीमा भारतबाट घर फर्किंदै गरेका एक युवक मृत अवस्थामा फेला परेका छन् ।जिल्ला प्रहरी कार्यालय गुल्मीका प्रहरी नायब उपरीक्षक वीरेन्द्र विश्...",
-   "link": "https://gorkhapatraonline.com/news/230942",
-   "source": "Gorkhapatra",
-   "ts": 1796013766,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394082/conversions/death-original.jpg",
-   "lang": "ne",
-   "hl": "भारतबाट फर्किएका युवक मृत फेला",
-   "en": "भारतबाट फर्किएका युवक मृत फेला",
-   "ne": "भारतबाट फर्किएका युवक मृत फेला",
-   "imp": 3,
-   "tags": [
-    "Death",
-    "Youth",
-    "India",
-    "मृत"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "Hearing continues in corruption case against Madhav Nepal",
@@ -3349,30 +3280,6 @@
    "hits": 1
   },
   {
-   "title": "India, Nepal and China: The triangular equation and how India can keep its edge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTk5ZWjFqRTZ5aFcxcExMTVF1LW9sZjVLYkdpSjEzQnhJSkJvS0VNLXRERnRSOXY1cFFOQW1ZMlNySkhvcHhaLVpBNHZyeGRqbkVRbGtwc2Jlang4YTVEMHVMLWdpcW44aFV3NG9WTk9pYy1tT1UwSG1pRmk0NWRXRFphQ3hpVDVBUjFMRlNzY0Y4eTVuZDViU0VxMTMwazhndi1TVHRONGtuOEhPLU5EOUNObmh6ck40MURDaVlYUTNBSGdUMzR2OUxVVHRyQmdZMWZtX2FaREo1bWc?oc=5",
-   "source": "Magzter",
-   "ts": 1796014076,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India, Nepal and China: The triangular equation and how India can keep its edge",
-   "en": "India, Nepal and China: The triangular equation and how India can keep its edge",
-   "ne": "India, Nepal and China: The triangular equation and how India can keep its edge",
-   "imp": 2,
-   "tags": [
-    "India",
-    "Nepal",
-    "China",
-    "Geopolitics"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "इस्टोनियाले रूससँगको सीमा बन्द गर्ने तयारी, तनाव बढ्दो",
    "summary": "नारभा, इस्टोनिया, मङ्सिर १४ गते । इस्टोनियाले रूससँगको सीमा बन्द गर्नुअघि पार गर्न चाहने अन्तिम व्यक्तिहरूलाई सोमबार अनुमति दिइरहेको छ । मस्कोद्वारा आयोजित भनिएको तोडफोड प्रयासका क...",
    "link": "https://gorkhapatraonline.com/news/230973",
@@ -4137,29 +4044,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Salman Khan, Chitrangada Singh, and Apoorva Lakhia step out in Mumbai to promote 'Maatrubhumi'",
-   "summary": "MUMBAI - Bollywood superstar Salman Khan, actress Chitrangada Singh, and filmmaker Apoorva Lakhia came together in Mumbai to ramp up promotions for their upcoming war drama, Maatrubhumi: May War Rest in Peace, ahead of...",
-   "link": "https://theannapurnaexpress.com/story/69189",
-   "source": "Annapurna Express",
-   "ts": 1796013674.3690374,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Salman Khan, Chitrangada Singh, and Apoorva Lakhia step out in Mumbai to promote 'Maatrubhumi'",
-   "en": "Salman Khan, Chitrangada Singh, and Apoorva Lakhia step out in Mumbai to promote 'Maatrubhumi'",
-   "ne": "Salman Khan, Chitrangada Singh, and Apoorva Lakhia step out in Mumbai to promote 'Maatrubhumi'",
-   "imp": 1,
-   "tags": [
-    "SalmanKhan",
-    "Mumbai",
-    "Bollywood"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "काठमाडौंमा यामाहा फ्यासिनो १२५ एफआई हाइब्रिड सार्वजनिक, यस्ता छन् विशेषता",
@@ -6579,7 +6463,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "No gap between Govt and party: RSP president Lamichhane",
@@ -10562,7 +10446,7 @@
    "cat": "crime"
   }
  ],
- "updated": 1796042483,
+ "updated": 1796043059,
  "pending_since": 1796041882.7654383,
  "fb_blocks": [
   1790350880.4125228,
