@@ -1749,77 +1749,13 @@
   "https://gorkhapatraonline.com/news/230984": 1796033457.273411,
   "https://www.gorkhapatraonline.com/news/230988": 1796034056.6244376,
   "https://www.gorkhapatraonline.com/news/230986": 1796034056.6244376,
-  "https://www.gorkhapatraonline.com/news/230984": 1796034056.6244376
+  "https://www.gorkhapatraonline.com/news/230984": 1796034056.6244376,
+  "https://baahrakhari.com/detail/508673": 1796034677.636242,
+  "https://www.setopati.com/social/403703": 1796034677.636242,
+  "http://english.ratopati.com/story/88945/mps-suggest-drafting-waste-management-laws-based-on-the-conditions-of-the-himalayas-hills-and-terai": 1796034677.636242,
+  "https://gorkhapatraonline.com/news/230990": 1796034677.636242
  },
  "queue": [
-  {
-   "title": "Government Criticized for Undermining Democratic Values and Press Freedom",
-   "summary": "The current government led by Balen Shah has become somewhat chaotic towards democratic values and principles, and criticism is being...",
-   "link": "http://english.ratopati.com/story/88866/congress-wants-to-avoid-having-to-choose-the-road-against-the-government",
-   "source": "Ratopati EN",
-   "ts": 1796005787,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/pp_s6ngvX0bKG.webp",
-   "lang": "en",
-   "hl": "Government Criticized for Undermining Democratic Values and Press Freedom",
-   "en": "Government Criticized for Undermining Democratic Values and Press Freedom",
-   "ne": "Government Criticized for Undermining Democratic Values and Press Freedom",
-   "imp": 3,
-   "tags": [
-    "Government",
-    "PressFreedom",
-    "Democracy"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Help The Displaced",
-   "summary": "A hundred days have gone by since the Bhotekoshi tragedy, but hundreds of families who have been uprooted from their hom...",
-   "link": "https://risingnepaldaily.com/news/89177",
-   "source": "Rising Nepal",
-   "ts": 1796005548,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Help The Displaced",
-   "en": "Help The Displaced",
-   "ne": "Help The Displaced",
-   "imp": 3,
-   "tags": [
-    "Displaced",
-    "Relief"
-   ],
-   "cat": "disaster",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "के स्मार्टफोनको युग सकिँदैछ? प्रविधि कम्पनीहरू किन खोज्दै छन् विकल्प?",
-   "summary": "पहिले कुनै काम गर्न एप खोल्नुपर्थ्यो। अब सामान्य भाषामा प्रश्न सोधेर वा निर्देशन दिएर पनि धेरै काम गर्न सकिन्छ। एआईले प्रयोगकर्ताले भनेको कुरा मात्र होइन, वरपर देखिएको दृश्य र सुनिएको आवाजसमेत बुझ्न सक्छ।",
-   "link": "https://www.setopati.com/kinmel/information-technology/403653",
-   "source": "Setopati",
-   "ts": 1796005320,
-   "weight": 3,
-   "img": "https://www.setopati.com/uploads/posts/glasses-1795962307.jpg",
-   "lang": "ne",
-   "hl": "के स्मार्टफोनको युग सकिँदैछ? प्रविधि कम्पनीहरू किन खोज्दै छन् विकल्प?",
-   "en": "के स्मार्टफोनको युग सकिँदैछ? प्रविधि कम्पनीहरू किन खोज्दै छन् विकल्प?",
-   "ne": "के स्मार्टफोनको युग सकिँदैछ? प्रविधि कम्पनीहरू किन खोज्दै छन् विकल्प?",
-   "imp": 2,
-   "tags": [
-    "Smartphone",
-    "Technology",
-    "प्रविधि"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": true,
-   "hits": 1
-  },
   {
    "title": "United Nations Tax Convention: A South Asian perspective and Nepal's priorities",
    "summary": "The intergovernmental negotiations on the United Nations Tax Convention (UNTC), which is seen as a decisive moment for tax and fiscal justice, will take place in Nairobi, Kenya, from 30 November to 10 December 2026. At...",
@@ -6545,7 +6481,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Minister Timilsina Addresses Exaggeration of Dalit Community Issues",
@@ -7368,7 +7304,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Rastriya Swatantra Party MP's Controversial Audio Sparks Political Debate",
@@ -10618,9 +10554,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796034706.242011,
+   "en": "कङ्गोमा इबोलाबाट ६,०२५ को मृत्यु, १२,२५४ सङ्क्रमित",
+   "ne": "कङ्गोमा इबोलाबाट ६,०२५ को मृत्यु, १२,२५४ सङ्क्रमित",
+   "link": "https://gorkhapatraonline.com/news/230990",
+   "source": "Gorkhapatra",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": true,
+   "cat": "disaster"
   }
  ],
- "updated": 1796034060,
+ "updated": 1796034719,
  "pending_since": 1796033457.273411,
  "fb_blocks": [
   1790350880.4125228,
