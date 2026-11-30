@@ -1587,7 +1587,16 @@
   "https://english.onlinekhabar.com/bidya-bhandari-reshapes-uml-oli.html": 1796005870.5436223,
   "https://gorkhapatraonline.com/news/230922": 1796005870.5436223,
   "https://gorkhapatraonline.com/news/230921": 1796005870.5436223,
-  "https://gorkhapatraonline.com/news/230918": 1796005870.5436223
+  "https://gorkhapatraonline.com/news/230918": 1796005870.5436223,
+  "https://www.gorkhapatraonline.com/news/230924": 1796006449.6984146,
+  "https://www.gorkhapatraonline.com/news/230923": 1796006449.6984146,
+  "https://www.gorkhapatraonline.com/news/230922": 1796006449.6984146,
+  "https://www.gorkhapatraonline.com/news/230921": 1796006449.6984146,
+  "https://theannapurnaexpress.com/story/69174": 1796006449.6984146,
+  "https://theannapurnaexpress.com/story/69172": 1796006449.6984146,
+  "https://www.ujyaaloonline.com/detail/133986": 1796006449.6984146,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc001MDZzdUxjSlh3cUJSb3hpVXJnOVVYN2ZWX1J2eWUySzNMZjltRUdCN3J3bUxZU19rWXMxUE04SGFVZ05famFxOFZGWU9qTTRkRmN5UU00Sl9zSVZWbWF5cTB5Vm5iaVJydTRSalp5ZW9ZVjVjdHlOYU0zcDdQNFYwWmptR0JfeE5Ta1ctSzF0UU9QZ3c0VjNSSVlYaGdfNmI2aUpWRmhBdUU?oc=5": 1796006449.6984146,
+  "https://theannapurnaexpress.com/story/69171": 1796006449.6984146
  },
  "queue": [
   {
@@ -3279,7 +3288,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "North Korea's Kim Jong Un to visit China at Xi's invitation",
@@ -3302,7 +3311,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Advertising Association of Nepal (AAN) News and Updates",
@@ -3417,7 +3426,7 @@
    "cat": "education",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Myanmar Nationalists Protest ICJ Ruling on Rohingya",
@@ -3440,7 +3449,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Disaster-hit families still homeless in Mugu",
@@ -3510,7 +3519,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "समाजवादको नारासँगै यथार्थ",
@@ -3533,21 +3542,76 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
+   "hits": 2
+  },
+  {
+   "title": "बाढी प्रभावित क्षेत्रमा पुनर्निर्माण र पुनःस्थापनालाई तीव्रता दिँदै प्रदेश सरकार",
+   "summary": "अवलोकनपछि जिल्ला सदरमुकाम धुञ्चेमा भएको छलफलमा पालिकाका जनप्रतिनिधि तथा बाढी प्रभावित नागरिकले पुनःस्थापना, जीविकोपार्जन र पूर्वाधार पुनर्निर्माणका काममा ढिलाइ नगर्न सरकारसँग आग्रह गरेका थिए ।",
+   "link": "https://www.ujyaaloonline.com/detail/133986",
+   "source": "Ujyaalo",
+   "ts": 1796006340,
+   "weight": 2,
+   "img": "https://www.ujyaaloonline.com/uploads/posts/Rasuwa_Bhotekoshi_Trishuli_Flood_NPL_6-1792204594.jpeg",
+   "lang": "ne",
+   "hl": "बाढी प्रभावित क्षेत्रमा पुनर्निर्माण र पुनःस्थापनालाई तीव्रता दिँदै प्रदेश सरकार",
+   "en": "बाढी प्रभावित क्षेत्रमा पुनर्निर्माण र पुनःस्थापनालाई तीव्रता दिँदै प्रदेश सरकार",
+   "ne": "बाढी प्रभावित क्षेत्रमा पुनर्निर्माण र पुनःस्थापनालाई तीव्रता दिँदै प्रदेश सरकार",
+   "imp": 4,
+   "tags": [
+    "FloodReconstruction",
+    "ProvinceGovernment"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Driver dies, five injured in jeep crash in Rukum West",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc001MDZzdUxjSlh3cUJSb3hpVXJnOVVYN2ZWX1J2eWUySzNMZjltRUdCN3J3bUxZU19rWXMxUE04SGFVZ05famFxOFZGWU9qTTRkRmN5UU00Sl9zSVZWbWF5cTB5Vm5iaVJydTRSalp5ZW9ZVjVjdHlOYU0zcDdQNFYwWmptR0JfeE5Ta1ctSzF0UU9QZ3c0VjNSSVlYaGdfNmI2aUpWRmhBdUU?oc=5",
+   "source": "myRepublica",
+   "ts": 1796003312,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Driver dies, five injured in jeep crash in Rukum West",
+   "en": "Driver dies, five injured in jeep crash in Rukum West",
+   "ne": "Driver dies, five injured in jeep crash in Rukum West",
+   "imp": 3,
+   "tags": [
+    "JeepCrash",
+    "RukumWest"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
+   "summary": "Spain's center-right People's Party (PP) won Spain's election on Sunday, toppling one of Europe's last remaining left-leaning governments, Reuters reported. It is expected to form a majority coalition with Vox, led by...",
+   "link": "https://theannapurnaexpress.com/story/69171",
+   "source": "Annapurna Express",
+   "ts": 1795992051.1360924,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
+   "en": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
+   "ne": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
+   "imp": 1,
+   "tags": [
+    "SpainElection",
+    "Vox"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
    "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795401088.9493375,
-   "en": "चार महिनामा दर्ता भएका विदेशी लगानीका उद्योगमध्ये ९८.८ प्रतिशत साना",
-   "ne": "चार महिनामा दर्ता भएका विदेशी लगानीका उद्योगमध्ये ९८.८ प्रतिशत साना",
-   "link": "https://baahrakhari.com/detail/508024",
-   "source": "Baahrakhari",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795402904.0552247,
    "en": "PM Modi, Nepal PM Balen Shah to discuss energy, connectivity, reconstruction today",
@@ -6662,8 +6726,8 @@
    "cat": "sports"
   }
  ],
- "updated": 1796005878,
- "pending_since": null,
+ "updated": 1796006457,
+ "pending_since": 1796006449.6984146,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
