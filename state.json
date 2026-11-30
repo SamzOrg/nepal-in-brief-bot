@@ -1712,7 +1712,11 @@
   "https://www.gorkhapatraonline.com/news/230977": 1796029857.0039394,
   "http://english.ratopati.com/story/88926/gunmen-kill-11-workers": 1796029857.0039394,
   "http://english.ratopati.com/story/88925/waste-management-bill-to-be-moved-forward-based-on-expert-suggestions": 1796029857.0039394,
-  "http://english.ratopati.com/story/88924/applications-open-for-various-positions-at-the-nepali-embassy-in-japan": 1796029857.0039394
+  "http://english.ratopati.com/story/88924/applications-open-for-various-positions-at-the-nepali-embassy-in-japan": 1796029857.0039394,
+  "https://english.khabarhub.com/2026/30/577493/": 1796030457.6668203,
+  "https://english.khabarhub.com/2026/30/577496/": 1796030457.6668203,
+  "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html": 1796030457.6668203,
+  "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html": 1796030457.6668203
  },
  "queue": [
   {
@@ -1964,30 +1968,6 @@
     "Book"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "श्रमिक ठग्ने कम्पनीमा श्रमिक आपूर्ति रोकिने",
-   "summary": "गोरखापत्र समाचारदाता काठमाडौँ, मङ्सिर १४ गते । मलेसियामा रहेको नेपाली राजदूतावासले नेपाली श्रमिकको राहदानी (पासपोर्ट) नियन्त्रणमा राख्ने तथा विभिन्न बहानामा दुःख दिने रोजगारदाता कम...",
-   "link": "https://www.gorkhapatraonline.com/news/230914",
-   "source": "Gorkhapatra",
-   "ts": 1796001154,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394047/conversions/15-original.jpg",
-   "lang": "ne",
-   "hl": "श्रमिक ठग्ने कम्पनीमा श्रमिक आपूर्ति रोकिने",
-   "en": "श्रमिक ठग्ने कम्पनीमा श्रमिक आपूर्ति रोकिने",
-   "ne": "श्रमिक ठग्ने कम्पनीमा श्रमिक आपूर्ति रोकिने",
-   "imp": 3,
-   "tags": [
-    "MigrantWorkers",
-    "Fraud",
-    "LabourMinistry",
-    "वैदेशिकरोजगार"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 2
@@ -3965,29 +3945,6 @@
     "Nepal"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-   "summary": "The five-day mission marks a milestone in Pakistan-China space cooperation, with Ali becoming the first Pakistani and foreign astronaut to visit Beijing's Tiangong space station.",
-   "link": "https://kathmandupost.com/world/2026/11/30/pakistani-astronaut-returns-to-earth-after-historic-trip-to-china-s-space-station",
-   "source": "Kathmandu Post",
-   "ts": 1796001648.9026494,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-   "en": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-   "ne": "Pakistani astronaut returns to Earth after historic trip to China's space station",
-   "imp": 1,
-   "tags": [
-    "Pakistan",
-    "Astronaut",
-    "ChinaSpaceStation"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5971,7 +5928,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "बाल स्वास्थ्य अनुसन्धान परियोजनाको तीन दशक : १३० विशेषज्ञ उत्पादन",
@@ -7221,6 +7178,54 @@
     "JobVacancy"
    ],
    "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+   "summary": "Kathmandu, November 30 The government is preparing to declare areas affected by the Rasuwa-Bhotekoshi floods as temporary no-construction zones, prohibiting the building of new structures within the flood-mark boundary....",
+   "link": "https://english.onlinekhabar.com/ban-new-construction-rasuwa-flood-areas.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1796030136,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/09/Trishuli-betrawati-devighat-16-1024x683.jpg",
+   "lang": "en",
+   "hl": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+   "en": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+   "ne": "Govt plans to ban new construction in Rasuwa-Bhotekoshi flood-affected areas",
+   "imp": 4,
+   "tags": [
+    "Bhotekoshi",
+    "Rasuwa",
+    "Flood",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+   "summary": "Kathmandu, November 30 The government is preparing to provide grants of up to Rs 800,000 and concessional loans of up to Rs 2.5 million to rebuild homes damaged by the Rasuwa-Bhotekoshi disaster. A meeting of the...",
+   "link": "https://english.onlinekhabar.com/govt-grants-loans-flood-rasuwa.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1796029882,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/09/Rasuwa-flood-syaphrubesi-bhotekoshi-16-1024x683.jpg",
+   "lang": "en",
+   "hl": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+   "en": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+   "ne": "Government plans grants of up to Rs 800,000 and loans of Rs 2.5 million for flood-damaged homes",
+   "imp": 4,
+   "tags": [
+    "FloodRelief",
+    "Government",
+    "Nepal",
+    "राहत"
+   ],
+   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10385,8 +10390,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1796029865,
- "pending_since": null,
+ "updated": 1796030462,
+ "pending_since": 1796030457.6668203,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
