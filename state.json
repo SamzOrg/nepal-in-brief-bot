@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMDJ0eUl4Z0FXMUU0c0REMTFhZ1pHSXRnMDNRN2lvYzlJOURHMEpSS01sUXg4cmpEeU9JVUhMWWNYTTZTaGUyNzhpV01jZDM4LVB3Q0I0LWNNQjJzSk1qejNEczdkRW9KdGVCMVdCdXdKTVpnanRSeXVFb2RoRW5oekdiVDZaWTFEaDlaWlNXRlJXZVpKZDZvUVZabURkRXA0ck44MUVCOEpPeENBV0MzUktZank?oc=5": 1795908052.0768232,
   "http://english.ratopati.com/story/88737/this-is-the-foreign-exchange-rate-on-sunday": 1795909853.2685049,
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUGZMOTlicC1EUXMtUDlCczVKdlpQUWZTTUROdHZ6M2FsMVM2T3pvRWJPMkZwMm1vLWhiX2FwNlFGS1NBV0NLd1NUaS1uZldLRjE3M3l0cUN4NlYxaFFJQ2F4MWV6MkI2OEZXRk54WHNrZC1PNjV1eWh0N3RWUklaQUdNcmhmNlR0eU1PUzRLNFlROFBmZzd1MVRmMzNmTHdwSFJPYk1WeXd6WlpEZDBmc2wxQ2g2TGtaVEw2THR0SQ?oc=5": 1795909853.2685049,
   "https://theannapurnaexpress.com/story/69132": 1795909853.2685049,
@@ -1808,29 +1807,6 @@
  },
  "queue": [
   {
-   "title": "Magnitude 6.8 Earthquake Strikes Southern Mexico",
-   "summary": "Kathmandu. A 6.8 magnitude earthquake centered in the southern Mexican state of Chiapas struck on Monday. The federal government has...",
-   "link": "http://english.ratopati.com/story/88981/68-magnitude-earthquake-hits-mexico-tremors-felt-in-guatemala-and-honduras",
-   "source": "Ratopati EN",
-   "ts": 1796051691,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/earthquake_uZ9IjKBdRr.webp",
-   "lang": "en",
-   "hl": "Magnitude 6.8 Earthquake Strikes Southern Mexico",
-   "en": "Magnitude 6.8 Earthquake Strikes Southern Mexico",
-   "ne": "Magnitude 6.8 Earthquake Strikes Southern Mexico",
-   "imp": 1,
-   "tags": [
-    "Earthquake",
-    "Mexico",
-    "WorldNews"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "एनआरएनएलाई लगानीको प्रतिफल विदेशी मुद्रामा फिर्ता लैजान सक्ने प्रबन्ध गर्दै सरकार",
    "summary": "",
    "link": "https://baahrakhari.com/detail/508701",
@@ -2175,29 +2151,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Women Farmers' Contribution to Agriculture Underestimated, Lack Access to Resources",
-   "summary": "Kathmandu. Stakeholders have said that although the contribution of women in Nepal's agriculture sector is significant, they have not been...",
-   "link": "http://english.ratopati.com/story/88985/demand-for-land-rights-concessional-loans-and-priority-in-agricultural-policies-for-women-farmers",
-   "source": "Ratopati EN",
-   "ts": 1796057619,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ropai-(26)_W1bHoEW8Uf.jpg",
-   "lang": "en",
-   "hl": "Women Farmers' Contribution to Agriculture Underestimated, Lack Access to Resources",
-   "en": "Women Farmers' Contribution to Agriculture Underestimated, Lack Access to Resources",
-   "ne": "Women Farmers' Contribution to Agriculture Underestimated, Lack Access to Resources",
-   "imp": 3,
-   "tags": [
-    "WomenFarmers",
-    "Agriculture",
-    "Resources"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "बौद्ध धर्मदर्शनसम्बन्धी दुई कृति प्रकाशित",
@@ -5587,10 +5540,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796080859.1732807,
+   "en": "Women Farmers in Nepal Drive 66 Percent of Agriculture Yet Lack Resource Access",
+   "ne": "Women Farmers in Nepal Drive 66 Percent of Agriculture Yet Lack Resource Access",
+   "link": "http://english.ratopati.com/story/88985/demand-for-land-rights-concessional-loans-and-priority-in-agricultural-policies-for-women-farmers",
+   "source": "Ratopati EN",
+   "n_fb": 1,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796080258,
- "pending_since": null,
+ "updated": 1796080865,
+ "pending_since": 1796080852.5692847,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
