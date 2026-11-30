@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/230757": 1795875051.1781166,
-  "https://baahrakhari.com/detail/508513": 1795875051.1781166,
   "https://english.khabarhub.com/2026/28/577408/": 1795876268.6003845,
   "https://gorkhapatraonline.com/news/230760": 1795876268.6003845,
   "https://baahrakhari.com/detail/508514": 1795876268.6003845,
@@ -1770,7 +1768,9 @@
   "https://baahrakhari.com/detail/508692": 1796046064.5065846,
   "https://gorkhapatraonline.com/news/231021": 1796046064.5065846,
   "https://gorkhapatraonline.com/news/231020": 1796046064.5065846,
-  "https://risingnepaldaily.com/news/89205": 1796046654.2494495
+  "https://risingnepaldaily.com/news/89205": 1796046654.2494495,
+  "https://english.khabarhub.com/2026/30/577539/": 1796047860.3127196,
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSEgzXzZwWXQ4ZXpwVTdTR0ZvMTRzbzhXUzFoRjNWR0YtY1FvS0hpSnJocWJXRThVNUNHSlNTVlRfcm9KUklqNWFrZVMzb21GNldoZW1SMUdCc3k0TkN1dTA5WmJXdWZyNm1XS2F3NTdJamd4X2tIU1o1NDlNeUJCYzVpdFpVN1dLYnFpNGxJSk96eVJf?oc=5": 1796047860.3127196
  },
  "queue": [
   {
@@ -1842,29 +1842,6 @@
    "hits": 3
   },
   {
-   "title": "Police Sub-Inspector arrested for gambling",
-   "summary": "Chitwan, Nov 30: Four people, including a Sub-Inspector, were caught gambling at the Ward Police Office in Narayangadh....",
-   "link": "https://risingnepaldaily.com/news/89191",
-   "source": "Rising Nepal",
-   "ts": 1796018749,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Police Sub-Inspector arrested for gambling",
-   "en": "Police Sub-Inspector arrested for gambling",
-   "ne": "Police Sub-Inspector arrested for gambling",
-   "imp": 2,
-   "tags": [
-    "Police",
-    "Gambling",
-    "Crime"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "Modi's plan to expand Parliament raises questions over India's political balance",
    "summary": "India's Parliament is set to debate legislation that would increase the size of the Lok Sabha by 50 per cent, as part of a major overhaul of parliamentary representation ahead of the 2029 general election. The proposed...",
    "link": "https://english.onlinekhabar.com/modis-plan-parliament-question.html",
@@ -1884,98 +1861,6 @@
    ],
    "cat": "world",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पाँच वर्षमा दूरसञ्चार क्षेत्रबाट सरकारको आम्दानी २ अर्ब बढीले घट्यो",
-   "summary": "नेपाल दूरसञ्चार प्राधिकरणको पछिल्लो तथ्यांकअनुसार आर्थिक वर्ष २०७८/७९ मा यी चार शीर्षकबाट सरकारले १८ अर्ब १३ लाख रुपैयाँ राजश्व प्राप्त गरेको थियो । तर, आर्थिक वर्ष २०८२/८३ मा यस्तो आम्दानी घटेर १५ अर्ब ९० करोड ३३ लाख...",
-   "link": "https://baahrakhari.com/detail/508637",
-   "source": "Baahrakhari",
-   "ts": 1796019060,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पाँच वर्षमा दूरसञ्चार क्षेत्रबाट सरकारको आम्दानी २ अर्ब बढीले घट्यो",
-   "en": "पाँच वर्षमा दूरसञ्चार क्षेत्रबाट सरकारको आम्दानी २ अर्ब बढीले घट्यो",
-   "ne": "पाँच वर्षमा दूरसञ्चार क्षेत्रबाट सरकारको आम्दानी २ अर्ब बढीले घट्यो",
-   "imp": 3,
-   "tags": [
-    "Telecom",
-    "Revenue",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अन्तर्राष्ट्रिय बजारसम्म फैलिँदै ताप्लेजुङको हाते कागज",
-   "summary": "साहारा लिम्बूताप्लेजुङ, मङ्सिर १४ गते । परम्परागत प्रविधि र स्थानीय सीपबाट उत्पादन हुँदै आएको नेपाली हाते कागजले स्वदेश तथा विदेशमा बजार विस्तार गर्दै गएको छ । ताप्लेजुङमा उत्पादित...",
-   "link": "https://www.gorkhapatraonline.com/news/230962",
-   "source": "Gorkhapatra",
-   "ts": 1796018906,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394108/conversions/Nepali-Hate-Kagaj-2-original.jpg",
-   "lang": "ne",
-   "hl": "अन्तर्राष्ट्रिय बजारसम्म फैलिँदै ताप्लेजुङको हाते कागज",
-   "en": "अन्तर्राष्ट्रिय बजारसम्म फैलिँदै ताप्लेजुङको हाते कागज",
-   "ne": "अन्तर्राष्ट्रिय बजारसम्म फैलिँदै ताप्लेजुङको हाते कागज",
-   "imp": 2,
-   "tags": [
-    "Taplejung",
-    "HandmadePaper",
-    "Exports"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Bollywood Actress Esha Gupta Visits Pashupatinath Temple on Birthday",
-   "summary": "Kathmandu. Bollywood actress and former Miss India International Esha Gupta is currently on a visit to Nepal. She informed about...",
-   "link": "http://english.ratopati.com/story/88893/isha-gupta",
-   "source": "Ratopati EN",
-   "ts": 1796018610,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture-2_jUoyOkh4v6.webp",
-   "lang": "en",
-   "hl": "Bollywood Actress Esha Gupta Visits Pashupatinath Temple on Birthday",
-   "en": "Bollywood Actress Esha Gupta Visits Pashupatinath Temple on Birthday",
-   "ne": "Bollywood Actress Esha Gupta Visits Pashupatinath Temple on Birthday",
-   "imp": 1,
-   "tags": [
-    "Bollywood",
-    "EshaGupta",
-    "Pashupatinath"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Tokha starts producing chaku ahead of Maghe Sankranti",
-   "summary": "Kathmandu, November 30 With around one and a half months remaining until Maghe Sankranti, entrepreneurs in Tokha, a northern area of Kathmandu, have started producing chaku (molasses-based sweet). Of the 18 industries...",
-   "link": "https://english.onlinekhabar.com/tokha-starts-producing-chaku-ahead-of-maghe-sankranti.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796019051,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/11/chaku-1024x599-1.jpg",
-   "lang": "en",
-   "hl": "Tokha starts producing chaku ahead of Maghe Sankranti",
-   "en": "Tokha starts producing chaku ahead of Maghe Sankranti",
-   "ne": "Tokha starts producing chaku ahead of Maghe Sankranti",
-   "imp": 2,
-   "tags": [
-    "Tokha",
-    "Chaku",
-    "MagheSankranti"
-   ],
-   "cat": "culture",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -5505,7 +5390,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेपाल टेलिकमका तत्कालीन प्रबन्ध निर्देशक पौडेलसहित सात जनाविरुद्ध भ्रष्टाचर मुद्दा",
@@ -6449,28 +6334,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal nabs 11 ex-officials over alleged RM45mil fund transfers to Malaysia",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWVVCUTMxTnFxTk9sOUthR3BZZ3g5ekFHdWEzM0dHVHlsZENjQWdhMFEyRmlwNjRXTjZTMU1DSjQ4MUJLUDJydkJvZGJxWFpGUnNEd1VLM0ljR3dha2RrZGp0aklOc0txOXltNk43eC10SHFkelRYaXdyMDZLWkNIblNDU2U0dU1UQWU1VjJRVEo0MWE5MU96MjhZTUR4S1ZHSkw4THdKUjZPcWRvZDgyQnlibmQwQkRoc0QwMFFlVVNQX0wyb0lQRHhoRFNULW9M?oc=5",
-   "source": "Free Malaysia Today",
-   "ts": 1796041319,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal nabs 11 ex-officials over alleged RM45mil fund transfers to Malaysia",
-   "en": "Nepal nabs 11 ex-officials over alleged RM45mil fund transfers to Malaysia",
-   "ne": "Nepal nabs 11 ex-officials over alleged RM45mil fund transfers to Malaysia",
-   "imp": 4,
-   "tags": [
-    "Corruption",
-    "Malaysia"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Lessons from Nepal",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LaWtnOEdYbXNFR2p6QS1DUU4yQnljUXZ6TGtiSHBnR1ktdS1TTVJVUHFFenMwUFNLOUdYUzFLRldMeUgxUnFOejFpMXJwTndsZjRUeXVHYTZSM05rZW9qWGozOWsyeGtaRXpEUFp4Y2FKTHB3d0t3?oc=5",
@@ -7055,17 +6918,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795442519.2953515,
-   "en": "PM Modi Praises Nepal PM Balen Shah's Vision During Bilateral Talks in New Delhi",
-   "ne": "PM Modi Praises Nepal PM Balen Shah's Vision During Bilateral Talks in New Delhi",
-   "link": "https://www.indiatoday.in/india/story/india-nepal-ties-pm-narendra-modi-praises-balen-shahs-vision-he-says-indias-a-trusted-partner-3044953-2026-11-23",
-   "source": "India Today",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795444289.8231156,
    "en": "Strong El Nino threatens Nepal with above-normal winter rain, raising flood, landslide and avalanche risk",
@@ -10233,9 +10085,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796047866.8685641,
+   "en": "Nepal Arrests 11 Ex-Officials Over RM45M Illegal Fund Transfers",
+   "ne": "Nepal Arrests 11 Ex-Officials Over RM45M Illegal Fund Transfers",
+   "link": "https://www.freemalaysiatoday.com/category/nation/2026/11/30/nepal-nabs-11-ex-officials-over-alleged-rm45mil-fund-transfers-to-malaysia",
+   "source": "Free Malaysia Today",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796047299,
+ "updated": 1796047878,
  "pending_since": 1796046654.2494495,
  "fb_blocks": [
   1790350880.4125228,
