@@ -1589,7 +1589,11 @@
   "https://gorkhapatraonline.com/news/230931": 1796009475.987927,
   "https://english.onlinekhabar.com/students-bode-holding-miss-school.html": 1796009475.987927,
   "https://risingnepaldaily.com/news/89179": 1796009475.987927,
-  "https://gorkhapatraonline.com/news/230930": 1796009475.987927
+  "https://gorkhapatraonline.com/news/230930": 1796009475.987927,
+  "https://english.onlinekhabar.com/nepal-head-coach-stuart-law-resigns.html": 1796010051.5838053,
+  "https://gorkhapatraonline.com/news/230934": 1796010051.5838053,
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1LdEJoWkVUNXRzZ19xd2xMYjEzQjJWdUgzTHFiQlc1MTlzYXpzdHc0aUNrWE1JVmxCQzZ1VzUxWHVwZ0xUak90RjBwbkJuOHVabWlzMEhsdTFZMmd1ZURzRWFOTF9zUzE1T3NxRERjdFdTOHQ3RnBzMm55amVPUQ?oc=5": 1796010051.5838053,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaVR0dk95NWNIRFJjU0pobkxpQnpxeVRzNzhqNHQ3dVRGMUpNZVEtVngtZVdsb2pkR2loWnFScS1POVJ0cWt6bEVfSl82dEdJQUFLdDZmLVgxZmdXS3pac1RkR00tTzRwcVBWLVBaeU5vYi1mWkVCaVZGN2FDUXB6S1RlYWRiZmdEM25qTjJaM2lhX0Z0bk5KX3JRa1RiVlBvWmFDOEZUWlhIandsc1dnMA?oc=5": 1796010051.5838053
  },
  "queue": [
   {
@@ -2889,7 +2893,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Nepal's New Air Route Will Be Judged at the Runway",
@@ -3487,7 +3491,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
@@ -4133,29 +4137,6 @@
    "hits": 1
   },
   {
-   "title": "Stuart Law resigns as Nepal men's cricket head coach",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc1dobm1SaHI4X3hIUGd3UEJTeVgyNmItTVlpeVVDM09rUnBVTVBKZ1p6YUtxOHV3cVg0cDdjZGFUSkM3V2dYeE5XVDBDaGlvMWNjY1lTdEFQend2ZjhLcDlzbnFWUkZNZ2F6ZTFYZURBMUFJVENLR2ZkLU9KUldIMjRyT0pzNlZfTTBoRmNRSk9JaGhveWtPOFlGSkdyQQ?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796008980,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Stuart Law resigns as Nepal men's cricket head coach",
-   "en": "Stuart Law resigns as Nepal men's cricket head coach",
-   "ne": "Stuart Law resigns as Nepal men's cricket head coach",
-   "imp": 4,
-   "tags": [
-    "StuartLaw",
-    "NepalCricket",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Batting remains Nepal's biggest concern ahead of the World Cup Qualifier Play-off",
    "summary": "Nepal has announced its 15-member squad for the ICC Men's Cricket World Cup Qualifier Play-off. The squad for the home tournament gives opportunities to some new faces, but veteran fast bowler Sompal Kami has not been...",
    "link": "https://english.onlinekhabar.com/batting-remains-nepals-concern.html",
@@ -4432,17 +4413,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795404714.4282608,
-   "en": "PM Shah urges Karnali to show support for the 10th National Games",
-   "ne": "PM Shah urges Karnali to show support for the 10th National Games",
-   "link": "https://risingnepaldaily.com/news/88924",
-   "source": "Rising Nepal",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795406491.5320454,
    "en": "मुग्लिन नजिकै घोप्टेभीरमा मर्मतका लागि दैनिक ५ घण्टा सडक बन्द",
@@ -7566,10 +7536,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796010058.3888636,
+   "en": "Stuart Law Resigns as Nepal Men's Cricket Head Coach",
+   "ne": "Stuart Law Resigns as Nepal Men's Cricket Head Coach",
+   "link": "https://kathmandupost.com/cricket/2026/11/30/stuart-law-resigns-as-nepal-men-s-cricket-head-coach",
+   "source": "The Kathmandu Post",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": true,
+   "cat": "sports"
   }
  ],
- "updated": 1796009482,
- "pending_since": null,
+ "updated": 1796010070,
+ "pending_since": 1796010051.5838053,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
