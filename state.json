@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWW9HaWlXM2VtdTZiQUR3eTdBc2ZBSnVOdHFsMjRCcWxibHNQbDBjTGVkbHlnLXBEYTlLd1NLMVNzOU1JQlJ4YlZzWElzRGU5N040SnVGT3Y?oc=5": 1795830048.2035072,
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVRTb2hPWlRwQ0pXUktjWmRfeDRjU2xIMXFId0REdmlTNUhiTFVYWlA0OUYzYTZmbEhkbDVRQjBUOUtKOTN6QUctZGpfOTJiVnVMZWg1U3liUVJubjJsODBxR3pMUS1UaFRnQ0cta2VJLU5oNlhsUVNfNnZmV2EtNVJwLVhabEhpU1VFbHpGajR3WlRmaC1mNEJwYU5iZHhFd2JxTHNR?oc=5": 1795830048.2035072,
   "https://www.setopati.com/sports/cricket/403553": 1795830653.3028085,
   "https://kathmandupost.com/national/2026/11/28/inam-sapkota-now-says-police-dictated-his-statement": 1795830653.3028085,
   "https://www.setopati.com/social/403554": 1795830653.3028085,
@@ -1576,7 +1574,14 @@
   "https://gorkhapatraonline.com/news/230904": 1796001051.1423721,
   "https://www.setopati.com/social/403664": 1796001651.179689,
   "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment": 1796001651.179689,
-  "https://kathmandupost.com/world/2026/11/30/spain-s-conservatives-win-election-expected-to-govern-with-far-right": 1796002270.3738737
+  "https://kathmandupost.com/world/2026/11/30/spain-s-conservatives-win-election-expected-to-govern-with-far-right": 1796002270.3738737,
+  "http://english.ratopati.com/story/88860/project-showcase-opportunity-at-nepal-infrastructure-summit-2026": 1796002850.8374348,
+  "https://www.gorkhapatraonline.com/news/230913": 1796002850.8374348,
+  "https://www.gorkhapatraonline.com/news/230912": 1796002850.8374348,
+  "https://www.gorkhapatraonline.com/news/230911": 1796002850.8374348,
+  "https://www.gorkhapatraonline.com/news/230910": 1796002850.8374348,
+  "https://www.gorkhapatraonline.com/news/230909": 1796002850.8374348,
+  "http://english.ratopati.com/story/88862/sri-lanka-defeats-pakistan-by-one-wicket-to-become-rising-stars-asia-cup-champions": 1796002850.8374348
  },
  "queue": [
   {
@@ -2196,7 +2201,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Opinion | Online abuse is how Nepal tells women to stay quiet in politics",
@@ -2267,7 +2272,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Jude Bellingham Insists on Contact After Red Card, Coach Mourinho Defends Player",
@@ -2431,7 +2436,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Arsenal Secures 2-2 Draw Against Manchester City After Late Equalizer",
@@ -2574,7 +2579,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "राइजिङ स्टार्स एशिया कपको उपाधि श्रीलंका 'ए'लाई",
@@ -2645,7 +2650,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "भोटेकोशीमै बग्यो चाडपर्वको खुसी",
@@ -2787,20 +2792,33 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Sri Lanka 'A' Defeats Pakistan 'A' by One Wicket to Win Rising Stars Asia Cup",
+   "summary": "Doha. Sri Lanka 'A' has become the champion by defeating Pakistan 'A' by one wicket in the low-scoring and highly...",
+   "link": "http://english.ratopati.com/story/88862/sri-lanka-defeats-pakistan-by-one-wicket-to-become-rising-stars-asia-cup-champions",
+   "source": "Ratopati EN",
+   "ts": 1796002679,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/rising-star-asia-cup_FhU1B4aWtW.webp",
+   "lang": "en",
+   "hl": "Sri Lanka 'A' Defeats Pakistan 'A' by One Wicket to Win Rising Stars Asia Cup",
+   "en": "Sri Lanka 'A' Defeats Pakistan 'A' by One Wicket to Win Rising Stars Asia Cup",
+   "ne": "Sri Lanka 'A' Defeats Pakistan 'A' by One Wicket to Win Rising Stars Asia Cup",
+   "imp": 1,
+   "tags": [
+    "SriLanka",
+    "Pakistan",
+    "Cricket",
+    "AsiaCup"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795397472.5610433,
-   "en": "Strong El Nino may bring heavy snow, rain to Himalayas, raise flood risk in Nepal",
-   "ne": "Strong El Nino may bring heavy snow, rain to Himalayas, raise flood risk in Nepal",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeXE5bzViemNTdGxxcWowZDQ1dFBmaFdzQTdZNjBQOTZMNUVNcTdiVTZ1NnZJZmlfSHp2YnpVeEhWd3MxUmhzT2Y3Qk44TVRIWjQzaUkyYTNWWmpRaWlYWUpFRC1JTjZrSzZoUXJWR0pqMFpXcHBZd1RVOHhJUXNjRXQzbFMybW5Xb0tqcW1JcUZSX050RXRUT0g3dDB6b0RkSW44QUFRMWFBX0tZMGtsbUtNT2haRkVnMWo2aXRXTdIBxAFBVV95cUxQRjNfb09sNGFwRlQwSDZQNGstN3BlWGNEU2tKakZlZVktQ25XdG1wU0FhbVRYVDQtcUM4U2J1d09DV3cxU3FmVkUyVUFYbmNHRlQxM3RWNm9UNjBsR0RqYzIyV2tkaTBfME84bVBMcHlGRXdqLUxURVgydHlWTlk2OURsWVRKVFQtZC12Z0x1V2JlQ192SDNpay1zVUEtaUxoOFlkTExRaXVFWXEyR3gya3hJQ1ptUkw1dFl3Y0ducGlqaXdj?oc=5",
-   "source": "India Today",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1795399287.5603502,
    "en": "20 years after peace accord, Nepal's transitional justice remains unfinished",
@@ -5915,7 +5933,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796002275,
+ "updated": 1796002857,
  "pending_since": 1796001651.179689,
  "fb_blocks": [
   1790350880.4125228,
