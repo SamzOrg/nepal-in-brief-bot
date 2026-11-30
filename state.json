@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/403551": 1795828260.7989323,
-  "https://www.setopati.com/social/403552": 1795828847.5802538,
-  "https://english.khabarhub.com/2026/28/577318/": 1795828847.5802538,
   "https://english.khabarhub.com/2026/28/577329/": 1795829467.441881,
   "https://english.khabarhub.com/2026/28/577326/": 1795829467.441881,
   "https://baahrakhari.com/detail/508478": 1795829467.441881,
@@ -1579,32 +1576,11 @@
   "https://gorkhapatraonline.com/news/230908": 1796001051.1423721,
   "https://gorkhapatraonline.com/news/230907": 1796001051.1423721,
   "https://gorkhapatraonline.com/news/230906": 1796001051.1423721,
-  "https://gorkhapatraonline.com/news/230904": 1796001051.1423721
+  "https://gorkhapatraonline.com/news/230904": 1796001051.1423721,
+  "https://www.setopati.com/social/403664": 1796001651.179689,
+  "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment": 1796001651.179689
  },
  "queue": [
-  {
-   "title": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508607",
-   "source": "Baahrakhari",
-   "ts": 1795972485,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
-   "en": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
-   "ne": "जिम्न्यास्टिकमा सुनिलले कर्णालीलाई दिलाए एक स्वर्णसहित पाँच पदक",
-   "imp": 3,
-   "tags": [
-    "Gymnastics",
-    "NationalGames",
-    "जिम्न्यास्टिक"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
    "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर १३ गते । इस्मा गाउँपालिका वडा नम्वर दुईका ७१ वर्षीय लालबहादुर कुमार शुक्रबार दिउँसो तम्घासको एक होटलमा बास बस्नुभयो ।रेसुङगा नगरपालिका वडा नम्बर २ उदिनढ...",
@@ -2130,29 +2106,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "गोप्य सूचना चुहावटमा संलग्न बहालवाला र पूर्वप्रहरीलाई कारबाहीको चेतावनी",
-   "summary": "फौजदारी मुद्दाको अनुसन्धान क्रममा संकलन गरिएका गोप्य सूचना, लिखत, प्रमाण तथा विद्युतीय अभिलेखहरू सम्बन्धित निकायको स्वीकृतिबिना अनधिकृत व्यक्ति वा सञ्चारमाध्यमलाई उपलब्ध गराउने, सार्वजनिक गर्ने वा चुहावट गर्ने कार्य...",
-   "link": "https://www.ujyaaloonline.com/detail/133979",
-   "source": "Ujyaalo",
-   "ts": 1795997008,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Nepl_Police__K7xvnaCHAO.jpg",
-   "lang": "ne",
-   "hl": "गोप्य सूचना चुहावटमा संलग्न बहालवाला र पूर्वप्रहरीलाई कारबाहीको चेतावनी",
-   "en": "गोप्य सूचना चुहावटमा संलग्न बहालवाला र पूर्वप्रहरीलाई कारबाहीको चेतावनी",
-   "ne": "गोप्य सूचना चुहावटमा संलग्न बहालवाला र पूर्वप्रहरीलाई कारबाहीको चेतावनी",
-   "imp": 3,
-   "tags": [
-    "Police",
-    "Security",
-    "प्रहरी"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "खसीको भन्दै बाख्राको मासु बिक्री",
@@ -2812,6 +2765,29 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Britain's ambassador on festivals, floods and foreign investment",
+   "summary": "Rob Fenn argues Nepal's biggest misconception is that it cannot create jobs, and says an investment-led revival is closer than most think.",
+   "link": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment",
+   "source": "Kathmandu Post",
+   "ts": 1795987251.9075456,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Britain's ambassador on festivals, floods and foreign investment",
+   "en": "Britain's ambassador on festivals, floods and foreign investment",
+   "ne": "Britain's ambassador on festivals, floods and foreign investment",
+   "imp": 2,
+   "tags": [
+    "Britain",
+    "ForeignInvestment",
+    "Festivals"
+   ],
+   "cat": "economy",
+   "val": 1,
+   "teaser": true,
    "hits": 1
   }
  ],
@@ -5939,10 +5915,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796001658.1319213,
+   "en": "गोप्य सूचना चुहाउने बहालवाला तथा पूर्वप्रहरीलाई कारबाहीको चेतावनी",
+   "ne": "गोप्य सूचना चुहाउने बहालवाला तथा पूर्वप्रहरीलाई कारबाहीको चेतावनी",
+   "link": "https://www.ujyaaloonline.com/detail/133979",
+   "source": "Ujyaalo",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796001059,
- "pending_since": null,
+ "updated": 1796001669,
+ "pending_since": 1796001651.179689,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
