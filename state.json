@@ -1605,7 +1605,19 @@
   "https://gorkhapatraonline.com/news/230944": 1796016048.5035138,
   "http://english.ratopati.com/story/88880/proposal-to-increase-lok-sabha-seats-to-815-constitution-amendment-bill-being-presented-in-special-session": 1796016048.5035138,
   "https://gorkhapatraonline.com/news/230943": 1796016048.5035138,
-  "https://gorkhapatraonline.com/news/230942": 1796016048.5035138
+  "https://gorkhapatraonline.com/news/230942": 1796016048.5035138,
+  "https://www.gorkhapatraonline.com/news/230950": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230949": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230948": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230947": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230946": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230945": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230944": 1796016669.812061,
+  "https://www.gorkhapatraonline.com/news/230942": 1796016669.812061,
+  "https://theannapurnaexpress.com/story/69177": 1796016669.812061,
+  "https://kathmandupost.com/politics/2026/11/30/president-to-consult-constitutional-experts-on-pending-ordinances": 1796016669.812061,
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVRjI2NkZTNzNyQXMxaHA1VUE4VmVmX3RaM3U1empqdzdKd09LdGtvVFFET09HQUktR3JGMkREZzhYR1ctdWpzRi1NZ1hDX3V6VkRGZkE0ei1MaE9VSWpTZlVwdjd5TFdqeFBXZEQ1eHAwRkRNNkJBemM3OVc?oc=5": 1796016669.812061,
+  "https://theannapurnaexpress.com/story/69178": 1796016669.812061
  },
  "queue": [
   {
@@ -2537,29 +2549,6 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Britain's ambassador on festivals, floods and foreign investment",
-   "summary": "Rob Fenn argues Nepal's biggest misconception is that it cannot create jobs, and says an investment-led revival is closer than most think.",
-   "link": "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment",
-   "source": "Kathmandu Post",
-   "ts": 1795987251.9075456,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Britain's ambassador on festivals, floods and foreign investment",
-   "en": "Britain's ambassador on festivals, floods and foreign investment",
-   "ne": "Britain's ambassador on festivals, floods and foreign investment",
-   "imp": 2,
-   "tags": [
-    "Britain",
-    "ForeignInvestment",
-    "Festivals"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -3661,7 +3650,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "म्याडिसनको दुई गोलमा टोटनहम विजयी",
@@ -4237,7 +4226,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Temperature in Hilsa plunges to -12°C",
@@ -4925,7 +4914,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सिन्धुलीमा लागु औषधसहित दुई जना पक्राउ",
@@ -5109,7 +5098,7 @@
    "cat": "accident",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Long Covid Patients Still Suffer Respiratory Issues Years Later",
@@ -5153,7 +5142,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "119 companies await SEBON approval to issue IPOs worth Rs 72 billion",
@@ -5199,7 +5188,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Health Benefits of Radish in Winter",
@@ -5245,7 +5234,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Sher Bahadur Deuba Group Completes District Conventions in 68 Districts",
@@ -5291,7 +5280,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Ranveer Singh's Film 'Pranay' Security Tightened After Set Photos Leak",
@@ -5338,7 +5327,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "India's Parliament Special Session Begins, Women's Reservation Bill on Agenda",
@@ -5384,6 +5373,29 @@
    ],
    "cat": "crime",
    "val": 3,
+   "teaser": false,
+   "hits": 2
+  },
+  {
+   "title": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener",
+   "summary": "An inspired Lorenzo Musetti led Italy to a fourth successive Davis Cup title on Sunday as the hosts beat Spain 2-1 in front of a partisan crowd inside the BolognaFiere stadium, Reuters reported. Musetti beat Rafael...",
+   "link": "https://theannapurnaexpress.com/story/69178",
+   "source": "Annapurna Express",
+   "ts": 1796002271.3378146,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener",
+   "en": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener",
+   "ne": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener",
+   "imp": 1,
+   "tags": [
+    "Italy",
+    "DavisCup",
+    "Tennis"
+   ],
+   "cat": "sports",
+   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -8536,8 +8548,8 @@
    "cat": "crime"
   }
  ],
- "updated": 1796016070,
- "pending_since": null,
+ "updated": 1796016681,
+ "pending_since": 1796016669.812061,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
