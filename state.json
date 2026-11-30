@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/28/577329/": 1795829467.441881,
-  "https://english.khabarhub.com/2026/28/577326/": 1795829467.441881,
-  "https://baahrakhari.com/detail/508478": 1795829467.441881,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZWW9HaWlXM2VtdTZiQUR3eTdBc2ZBSnVOdHFsMjRCcWxibHNQbDBjTGVkbHlnLXBEYTlLd1NLMVNzOU1JQlJ4YlZzWElzRGU5N040SnVGT3Y?oc=5": 1795830048.2035072,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMVRTb2hPWlRwQ0pXUktjWmRfeDRjU2xIMXFId0REdmlTNUhiTFVYWlA0OUYzYTZmbEhkbDVRQjBUOUtKOTN6QUctZGpfOTJiVnVMZWg1U3liUVJubjJsODBxR3pMUS1UaFRnQ0cta2VJLU5oNlhsUVNfNnZmV2EtNVJwLVhabEhpU1VFbHpGajR3WlRmaC1mNEJwYU5iZHhFd2JxTHNR?oc=5": 1795830048.2035072,
   "https://www.setopati.com/sports/cricket/403553": 1795830653.3028085,
@@ -1578,32 +1575,10 @@
   "https://gorkhapatraonline.com/news/230906": 1796001051.1423721,
   "https://gorkhapatraonline.com/news/230904": 1796001051.1423721,
   "https://www.setopati.com/social/403664": 1796001651.179689,
-  "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment": 1796001651.179689
+  "https://kathmandupost.com/interviews/2026/11/30/britain-s-ambassador-on-festivals-floods-and-foreign-investment": 1796001651.179689,
+  "https://kathmandupost.com/world/2026/11/30/spain-s-conservatives-win-election-expected-to-govern-with-far-right": 1796002270.3738737
  },
  "queue": [
-  {
-   "title": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
-   "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर १३ गते । इस्मा गाउँपालिका वडा नम्वर दुईका ७१ वर्षीय लालबहादुर कुमार शुक्रबार दिउँसो तम्घासको एक होटलमा बास बस्नुभयो ।रेसुङगा नगरपालिका वडा नम्बर २ उदिनढ...",
-   "link": "https://gorkhapatraonline.com/news/230898",
-   "source": "Gorkhapatra",
-   "ts": 1795973311,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394028/conversions/cwadh-madira-original.jpg",
-   "lang": "ne",
-   "hl": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
-   "en": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
-   "ne": "कमसल मदिरा नै मृत्युको प्रमुख कारक",
-   "imp": 3,
-   "tags": [
-    "Alcohol",
-    "Health",
-    "मदिरा"
-   ],
-   "cat": "health",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
   {
    "title": "Nepal News Highlights: Sukumbasi Issues, Political Developments, and Economic Matters",
    "summary": "Today is Sunday, Mansir 13, 2083 BS. We have presented the main 10 events of the day in RatoPati.com's regular...",
@@ -2789,20 +2764,32 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Spain's conservatives win election, expected to govern with far right",
+   "summary": "The People's Party is expected to form a coalition with Vox, potentially bringing the far right into central government for the first time since the end of Francisco Franco's dictatorship.",
+   "link": "https://kathmandupost.com/world/2026/11/30/spain-s-conservatives-win-election-expected-to-govern-with-far-right",
+   "source": "Kathmandu Post",
+   "ts": 1795987871.3930082,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Spain's conservatives win election, expected to govern with far right",
+   "en": "Spain's conservatives win election, expected to govern with far right",
+   "ne": "Spain's conservatives win election, expected to govern with far right",
+   "imp": 1,
+   "tags": [
+    "Spain",
+    "Election",
+    "Europe"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795396856.4322896,
-   "en": "Families burdened by delays in Nepal flood DNA results, death certificates",
-   "ne": "Families burdened by delays in Nepal flood DNA results, death certificates",
-   "link": "https://www.nst.com.my/news/nation/2026/11/1583586/families-burdened-delays-nepal-flood-dna-results-death-certificates",
-   "source": "NST Online",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1795397472.5610433,
    "en": "Strong El Nino may bring heavy snow, rain to Himalayas, raise flood risk in Nepal",
@@ -5928,7 +5915,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796001669,
+ "updated": 1796002275,
  "pending_since": 1796001651.179689,
  "fb_blocks": [
   1790350880.4125228,
