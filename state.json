@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/88650/ravi-on-candidates-you-cant-sell-tickets-by-showing-a-photo-with-a-leader-saying-i-will-get-them": 1795850449.950794,
-  "http://english.ratopati.com/story/88652/14-bodies-found-on-migrant-boat-near-spains-canary-islands": 1795850449.950794,
   "http://english.ratopati.com/story/88654/10th-national-games-gandakis-first-success-in-mens-cricket": 1795851069.1256683,
   "https://gorkhapatraonline.com/news/230709": 1795851652.6082127,
   "http://english.ratopati.com/story/88656/10th-national-games-league-stage-matches-for-womens-cricket-concluded": 1795851652.6082127,
@@ -1659,7 +1657,8 @@
   "http://english.ratopati.com/story/88900/10th-national-games-trophy-and-olympic-torch-tour-in-kalikot": 1796022085.073254,
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNXNjRzVjSnBlVmNGUlYxdkEwMWMzVnlRdVBQNGdjNkRGZE9rbF9RWEMwdXBGQ1pQSFI4SEZnaEF6LTU5Mmt0Z2EtT3FhMDdhY1JyNDFFQThtSVF5MGZpV1VlaGpHMFI2NExfdmZlaWtUTUR1elhBdjVTa3NCWEFCTVNPVXVmMFN4QUxzNTZXSWVORFRvM3RZc0treTJmdnkxMnIwaE16dnZQVXJV?oc=5": 1796022085.073254,
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWdGV3U5RVhoei1nUWFsWmV1LWIwcTI3bktQVU10bmpyaHMxMTlQR0NTR2JIQzFDMFM3ek8ybEk3d3FGZlhQQ2xUZG1vWE1IenM5TEltR0YweEtTSmNkcjd6ZHkxVFRoR3ZVUTN4dEFiNEMwa1BST2tNN3h0MUZiSkZ6UkhmN3ZkX3JLWGlLcVNXck5wWUc3SE5fcnE?oc=5": 1796022655.9742343,
-  "https://english.onlinekhabar.com/11-workers-shot-dead-in-pakistans-balochistan.html": 1796022655.9742343
+  "https://english.onlinekhabar.com/11-workers-shot-dead-in-pakistans-balochistan.html": 1796022655.9742343,
+  "https://gorkhapatraonline.com/news/230971": 1796023258.1233132
  },
  "queue": [
   {
@@ -6472,6 +6471,29 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "छुट्टाछुट्टै सवारी दुर्घटनामा आठ जनाको मृत्यु",
+   "summary": "काठमाडौँ, मङ्सिर १४ गते । छुट्टाछुट्टै सवारी दुर्घटनामा परी विभिन्न स्थानबाट आठ जनाको मृत्यु भएको केन्द्रीय प्रहरी समाचार कक्षले जनाएको छ । बाँकेको कोहलपुर नगरपालिका-४ किरण नालास्...",
+   "link": "https://gorkhapatraonline.com/news/230971",
+   "source": "Gorkhapatra",
+   "ts": 1796022542,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394125/conversions/accident-(1)-original.jpg",
+   "lang": "ne",
+   "hl": "छुट्टाछुट्टै सवारी दुर्घटनामा आठ जनाको मृत्यु",
+   "en": "छुट्टाछुट्टै सवारी दुर्घटनामा आठ जनाको मृत्यु",
+   "ne": "छुट्टाछुट्टै सवारी दुर्घटनामा आठ जनाको मृत्यु",
+   "imp": 4,
+   "tags": [
+    "RoadAccident",
+    "Nepal",
+    "सवारीदुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
@@ -9622,7 +9644,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1796022662,
+ "updated": 1796023262,
  "pending_since": 1796022085.073254,
  "fb_blocks": [
   1790350880.4125228,
