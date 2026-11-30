@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89137": 1795861255.7591848,
-  "http://english.ratopati.com/story/88672/fears-of-a-drop-in-tourists-to-nepal-after-floods-but-the-allure-of-the-mountains-overcame-fears": 1795861255.7591848,
   "http://english.ratopati.com/story/88687/what-citizens-need-is-courage-and-trust-not-fear-and-panic": 1795861883.8220327,
   "https://baahrakhari.com/detail/508504": 1795861883.8220327,
   "http://english.ratopati.com/story/88694/bagmati-cleanup-campaign-in-its-707th-week": 1795861883.8220327,
@@ -1748,7 +1746,10 @@
   "http://english.ratopati.com/story/88939/congress-leaders-are-suspicious-of-the-rsp-and-the-government-accusing-them-of-trying-to-play-inside-the-party": 1796033457.273411,
   "https://baahrakhari.com/detail/508667": 1796033457.273411,
   "https://www.setopati.com/literature/403714": 1796033457.273411,
-  "https://gorkhapatraonline.com/news/230984": 1796033457.273411
+  "https://gorkhapatraonline.com/news/230984": 1796033457.273411,
+  "https://www.gorkhapatraonline.com/news/230988": 1796034056.6244376,
+  "https://www.gorkhapatraonline.com/news/230986": 1796034056.6244376,
+  "https://www.gorkhapatraonline.com/news/230984": 1796034056.6244376
  },
  "queue": [
   {
@@ -1817,74 +1818,6 @@
    "cat": "tech",
    "val": 3,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
-   "summary": "Kathmandu, November 30 Former Nepal national cricket team captain Gyanendra Malla has been appointed batting coach of the United Arab Emirates (UAE) cricket team. Malla has been included in the support staff of the...",
-   "link": "https://english.onlinekhabar.com/gyanendra-malla-uae-batting-coach.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796004955,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/11/gyanendra-UAE-batting-coach.png",
-   "lang": "en",
-   "hl": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
-   "en": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
-   "ne": "Former Nepal captain Gyanendra Malla appointed UAE batting coach",
-   "imp": 3,
-   "tags": [
-    "GyanendraMalla",
-    "UAE",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "दुईदिने बिदाको प्रभाव",
-   "summary": "विश्वकै सबैभन्दा ठुलो अर्थतन्त्र भएको मुलुक अमेरिका र दोस्रो ठुलो अर्थतन्त्र भएको मुलुक चीनमा वर्षभरिमा कति दिन सार्वजनिक बिदा होला ? वल्र्ड स्ट्याटिस्टिक्सको तथ्याङ्क अनुसार अमेरि...",
-   "link": "https://gorkhapatraonline.com/news/230924",
-   "source": "Gorkhapatra",
-   "ts": 1796004695,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394061/conversions/333-original.jpg",
-   "lang": "ne",
-   "hl": "दुईदिने बिदाको प्रभाव",
-   "en": "दुईदिने बिदाको प्रभाव",
-   "ne": "दुईदिने बिदाको प्रभाव",
-   "imp": 2,
-   "tags": [
-    "PublicHoliday",
-    "विदा"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "Sandhikharka Municipality Launches 'Daughter Savings Piggy Bank Scheme' to Encourage Female Births",
-   "summary": "Arghakhanchi. Sandhikharka Municipality has launched the 'Daughter Savings Piggy Bank Scheme' to add enthusiasm to families giving birth to daughters.As...",
-   "link": "http://english.ratopati.com/story/88865/the-amount-of-the-chhori-bachat-khutruke-yojana-has-been-doubled-in-sandhikharka-municipality-and-six-thousand-rupees-will-be-given-as-soon-as-a-daughter-is-born",
-   "source": "Ratopati EN",
-   "ts": 1796005213,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/sandhikharka-nagarpalika_v0XgsFqcfR.jpg",
-   "lang": "en",
-   "hl": "Sandhikharka Municipality Launches 'Daughter Savings Piggy Bank Scheme' to Encourage Female Births",
-   "en": "Sandhikharka Municipality Launches 'Daughter Savings Piggy Bank Scheme' to Encourage Female Births",
-   "ne": "Sandhikharka Municipality Launches 'Daughter Savings Piggy Bank Scheme' to Encourage Female Births",
-   "imp": 3,
-   "tags": [
-    "Sandhikharka",
-    "DaughterSavings",
-    "Arghakhanchi"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2089,29 +2022,6 @@
     "राजनीति"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Ex-colonel arrested over 1980s civil war massacre in Guatemala",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY19iUTRBQkR5V2ZDeVY0VkJOOXVRVmo2NzNsU08xYWRfU2pldVU4NUZ2b0xyWm5wYlBDSzU0TjdxMmNqbGZydWlnWmZkY0REbFliZ2t5U1MzOUpqdGpQa1UwT3NlUlRnSEd4R0o3MGJtbVpzbmMzRVV5T3MyTDFJY1pYdnFVRWdCNFE5amhyYXN4Sm5fZDF6S3ZTNHh1dmpnLXVnZHNmOVUxekpHR05JQzBtSXBFclZw?oc=5",
-   "source": "myRepublica",
-   "ts": 1796004712,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Ex-colonel arrested over 1980s civil war massacre in Guatemala",
-   "en": "Ex-colonel arrested over 1980s civil war massacre in Guatemala",
-   "ne": "Ex-colonel arrested over 1980s civil war massacre in Guatemala",
-   "imp": 1,
-   "tags": [
-    "Guatemala",
-    "Arrest",
-    "International"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2435,29 +2345,6 @@
     "शेयर"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Six Indian Tourists Rescued by Helicopter After Heavy Snowfall Strands Them in Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOURxMVY0NWJjU2tla1JIWkNWcjd3UzlhUXNrWlg0OGFXTnlmSEFmZ29UVGJYN2V2MXkxd3ltN0dUdG1QbV94dnJ5c2dOOXlJZnBycExyclNnclhCcXRrUXZXSldrbXM4UTRSNWtHbW5nc0NlU2xja2JuRVVCWE1FTUxkbEE5cWU1bXVfaXVKN1JWTkZaR2NHU1A5VVM3d2c1dXdiVU5mdzNXdjNHWlNROWllTQ?oc=5",
-   "source": "INDIA New England News",
-   "ts": 1796005152,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Six Indian Tourists Rescued by Helicopter After Heavy Snowfall Strands Them in Nepal",
-   "en": "Six Indian Tourists Rescued by Helicopter After Heavy Snowfall Strands Them in Nepal",
-   "ne": "Six Indian Tourists Rescued by Helicopter After Heavy Snowfall Strands Them in Nepal",
-   "imp": 3,
-   "tags": [
-    "Snowfall",
-    "Rescue",
-    "उद्धार"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4253,29 +4140,6 @@
    ],
    "cat": "politics",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Government tightens rules on awarding construction contracts",
-   "summary": "A proposed ordinance would require public agencies to secure land, site access, environmental clearances and funding before inviting construction bids.",
-   "link": "https://kathmandupost.com/money/2026/11/30/government-tightens-rules-on-awarding-construction-contracts",
-   "source": "Kathmandu Post",
-   "ts": 1796005252.732672,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Government tightens rules on awarding construction contracts",
-   "en": "Government tightens rules on awarding construction contracts",
-   "ne": "Government tightens rules on awarding construction contracts",
-   "imp": 3,
-   "tags": [
-    "Construction",
-    "Contracts",
-    "NepalGovernment"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -7232,7 +7096,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Targets 9,801 MW Of Solar By 2040",
@@ -7504,7 +7368,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Rastriya Swatantra Party MP's Controversial Audio Sparks Political Debate",
@@ -7594,7 +7458,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -10756,7 +10620,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796033464,
+ "updated": 1796034060,
  "pending_since": 1796033457.273411,
  "fb_blocks": [
   1790350880.4125228,
