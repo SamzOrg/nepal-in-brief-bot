@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVJBMm5SamxJZERGWkJOSGctZEwtV1lkcXJWS2d4bkJOWF9VLUZOUHdRS3IzUGFYMnlFankwTy1FTVhYczBkU2ZDZHdpUFJycVg2NERDOTZKaTNrRGlEMDhna0RmSy1GR2JtaVFxeFNycjh0cjdqSkxPbjFQSHpmenV2dXQyWmhKZ29scFFDZERIMmo0U0d6aE55eUpvWTc4ZFdjWg?oc=5": 1795827050.8010256,
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVXZtOHgzdm54Ymt1elRNTmZfVDR3SEt3dTlwR0ZfSzJQc190YndxTzBMdzJmQVNVaUF2MldldkxFN0FZOXd1R0JSeFVHc0ViY0Jod3FLR25uQmlWeER0LVRxUDNIR1VIZ182cGQ5Y2lxTUh1NE5RSWxiT2VLQWRaanhoRWRhaHV6azhIeHFNbnlfM0N2dzYyWG8tazc5NGk2RVBHTlBiX1dQOExUekHSAa4BQVVfeXFMUFV2bTh4M3ZueGJrdXpUTU5mX1Q0d0hLd3U5cEdGX0syUHNfdGJ3cU8wTHcyZkFTVWlBdjJXZXZMRTdBWTl3dUdCUnhVR3NFYmNCaHdxS0dubkJpVnhEdC1UcVAzSEdVSGdfNnBkOWNpcU1IdTROUUlsYk9lS0FkWmp4aEVkYWh1ems4SHhxTW55XzNDdnc2MlhvLWs3OTRpNkVQR05QYl9XUDhMVHpB?oc=5": 1795827050.8010256,
-  "http://english.ratopati.com/story/88601/tractor-accident-in-bajura-one-more-injured-dies-death-toll-reaches-three": 1795827050.8010256,
   "http://english.ratopati.com/story/88600/need-for-eye-and-ear-health-services-high-in-karnali": 1795827679.8397431,
   "https://english.khabarhub.com/2026/28/577315/": 1795827679.8397431,
   "https://www.ujyaaloonline.com/detail/133918": 1795827679.8397431,
@@ -1568,7 +1565,12 @@
   "http://english.ratopati.com/story/88851/tourists-enjoy-the-narrow-streets-of-700-year-old-marfa-which-is-also-becoming-a-filming-destination": 1795999251.3609374,
   "https://www.ujyaaloonline.com/detail/133979": 1795999251.3609374,
   "https://www.gorkhapatraonline.com/news/230902": 1795999251.3609374,
-  "http://english.ratopati.com/story/88850/gandaki-provincial-government-announces-cash-awards-for-medal-winners-of-10th-national-games": 1795999251.3609374
+  "http://english.ratopati.com/story/88850/gandaki-provincial-government-announces-cash-awards-for-medal-winners-of-10th-national-games": 1795999251.3609374,
+  "https://gorkhapatraonline.com/news/230905": 1795999864.3522174,
+  "https://gorkhapatraonline.com/news/230903": 1795999864.3522174,
+  "https://gorkhapatraonline.com/news/230902": 1795999864.3522174,
+  "http://english.ratopati.com/story/88856/right-wing-party-heads-for-majority-spanish-pm-sanchez-admits-election-defeat": 1795999864.3522174,
+  "https://kathmandupost.com/sports/2026/11/30/pradhan-gurung-win-mixed-doubles-gold": 1795999864.3522174
  },
  "queue": [
   {
@@ -1887,7 +1889,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "पुरुष फुटबलको सेमिफाइनल र फाइनल जुम्लामा हुने",
@@ -1911,29 +1913,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Locals elated after inauguration of Lower Arun hydro project",
-   "summary": "By Nabin Gurung, Sankhuwasabha, Nov. 30: Residents of Sankhuwasabha district in eastern Nepal have welcomed the groundbr...",
-   "link": "https://risingnepaldaily.com/news/89170",
-   "source": "Rising Nepal",
-   "ts": 1795998363,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Locals elated after inauguration of Lower Arun hydro project",
-   "en": "Locals elated after inauguration of Lower Arun hydro project",
-   "ne": "Locals elated after inauguration of Lower Arun hydro project",
-   "imp": 3,
-   "tags": [
-    "LowerArun",
-    "Hydropower",
-    "Sankhuwasabha"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "'Aha Shuklaphanta' Campaign to Promote Shuklaphanta National Park",
@@ -2163,7 +2142,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गोप्य सूचना चुहावटमा संलग्न बहालवाला र पूर्वप्रहरीलाई कारबाहीको चेतावनी",
@@ -2209,7 +2188,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Gandaki Province Announces Cash Prizes for 10th National Games Medalists",
@@ -2233,20 +2212,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Spanish PM Pedro Sánchez Concedes Defeat After Conservative and Far-Right Parties Secure Majority",
+   "summary": "Madrid. Spanish Prime Minister Pedro Sánchez has accepted defeat after the conservative People's Party (PP) and the far-right Vox jointly...",
+   "link": "http://english.ratopati.com/story/88856/right-wing-party-heads-for-majority-spanish-pm-sanchez-admits-election-defeat",
+   "source": "Ratopati EN",
+   "ts": 1795999728,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/b16950f0-37ff-435b-8cde-9a763ae1e305jpg_aiVYzhy1r5.webp",
+   "lang": "en",
+   "hl": "Spanish PM Pedro Sánchez Concedes Defeat After Conservative and Far-Right Parties Secure Majority",
+   "en": "Spanish PM Pedro Sánchez Concedes Defeat After Conservative and Far-Right Parties Secure Majority",
+   "ne": "Spanish PM Pedro Sánchez Concedes Defeat After Conservative and Far-Right Parties Secure Majority",
+   "imp": 1,
+   "tags": [
+    "PedroSanchez",
+    "SpanishElection",
+    "PMDefeat"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795395054.2995143,
-   "en": "Nepal questions Gorkha recruitment halt under India's Agnipath scheme",
-   "ne": "Nepal questions Gorkha recruitment halt under India's Agnipath scheme",
-   "link": "https://english.onlinekhabar.com/will-nepal-resume-gorkha-recruitment.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795396856.4322896,
    "en": "Families burdened by delays in Nepal flood DNA results, death certificates",
@@ -5359,10 +5350,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1795999874.4178185,
+   "en": "Rajbir Pradhan and Shivali Gurung win mixed doubles tennis gold at 10th National Games",
+   "ne": "Rajbir Pradhan and Shivali Gurung win mixed doubles tennis gold at 10th National Games",
+   "link": "https://kathmandupost.com/sports/2026/11/30/pradhan-gurung-win-mixed-doubles-gold",
+   "source": "Kathmandu Post",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1795999258,
- "pending_since": null,
+ "updated": 1795999890,
+ "pending_since": 1795999864.3522174,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
