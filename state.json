@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZ2lyUFV0YW1hYk9EOGNsYjgzWno5VUY0M2VaSTQxbnRqSUZzcHRVMTRrSTF5b2Q2TnEwQl9hbmdSQ2RhTFFjOFFqRE5iZHc2ZW9tZWh3T0RQTmVKNEdiSHpjMFpKVTIyaXZtbmpsOHVaMXlGVFg4WkhPOWNkaWkzMUpzMXBfQQ?oc=5": 1795871450.3875232,
-  "https://kathmandupost.com/politics/2026/11/28/breaking-pm-shah-s-china-visit-in-cards-ahead-of-chinese-new-year": 1795871450.3875232,
   "https://kathmandupost.com/politics/2026/11/28/nepal-grants-one-year-extension-to-mcc-projects": 1795872670.7500334,
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2E4WTR2Nk54ZkkzMndSOVZuTnN0VU5leHZBMjJDOUNWMHZDbzBtS1NVbFlWd0VKLWtPUHpaeTc3RHpJZVlGSTBVcmpKY0hhMjNnZExkSjljT3V6Q0dWdjVmblFRQUFmRjRxTmJhalZfOGVRdmVRYS1PVjJ5TTBPbkxHakhtZGxaVnR6dXpMSEZ1SUVCYnRzVlMxUGpyb2Q5eDFUSk9ZZURxNHRqY0dsUUJMb1Y2NE1EQ3AwbA?oc=5": 1795872670.7500334,
   "https://english.khabarhub.com/2026/28/577400/": 1795873259.7985206,
@@ -1764,7 +1762,15 @@
   "https://www.gorkhapatraonline.com/news/231016": 1796043706.6668131,
   "https://www.gorkhapatraonline.com/news/231015": 1796043706.6668131,
   "https://www.gorkhapatraonline.com/news/231013": 1796043706.6668131,
-  "https://www.gorkhapatraonline.com/news/231012": 1796043706.6668131
+  "https://www.gorkhapatraonline.com/news/231012": 1796043706.6668131,
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0tkaFZ6YU1jcU41LUV0WFpKa2RGc3B5X3pZWXFjazFDTmtQX2RYVzAzNXpJQ3NrQjdrSWNrWUJKa2diQTNfYjloWUtyc2JOaU9KUEMtR3M0VDk0dERBWlktNXE5YUItVGFRR1d0b29HVEhtNmQzZ0VUYWdPZVpKbE1jYkFNNEhyX1E?oc=5": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231019": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231018": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231017": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231016": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231015": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231013": 1796044253.819977,
+  "https://gorkhapatraonline.com/news/231012": 1796044253.819977
  },
  "queue": [
   {
@@ -1854,52 +1860,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Health Benefits of Radish in Winter",
-   "summary": "Kathmandu. As the winter season begins, fresh and juicy radishes start appearing in the market. Radish, eaten as salad, paratha,...",
-   "link": "http://english.ratopati.com/story/88883/why-is-eating-radishes-in-winter-a-boon-for-health-learn-7-major-benefits",
-   "source": "Ratopati EN",
-   "ts": 1796015090,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/radish_ljy8O6N7Po.webp",
-   "lang": "en",
-   "hl": "Health Benefits of Radish in Winter",
-   "en": "Health Benefits of Radish in Winter",
-   "ne": "Health Benefits of Radish in Winter",
-   "imp": 1,
-   "tags": [
-    "Radish",
-    "WinterDiet",
-    "HealthBenefits"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "चिसो बढेपछि सुनखानीबाट सदरमुकाम फिर्ता भए प्रहरी",
-   "summary": "हुम्ला समाचारदाताहुम्ला, मङ्सिर १४ गते । नाम्खा गाउँपालिका-६ स्थित हिमालपारिको गाउँ लिमीको सुनखानी प्रहरी चौकीमा कार्यरत प्रहरी सदरमुकाम सिमकोट फिर्ता भएका छन् । अत्यधिक चिसो, आपत्...",
-   "link": "https://gorkhapatraonline.com/news/230947",
-   "source": "Gorkhapatra",
-   "ts": 1796015279,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394087/conversions/limi-police-firta-original.jpg",
-   "lang": "ne",
-   "hl": "चिसो बढेपछि सुनखानीबाट सदरमुकाम फिर्ता भए प्रहरी",
-   "en": "चिसो बढेपछि सुनखानीबाट सदरमुकाम फिर्ता भए प्रहरी",
-   "ne": "चिसो बढेपछि सुनखानीबाट सदरमुकाम फिर्ता भए प्रहरी",
-   "imp": 2,
-   "tags": [
-    "Police",
-    "Winter",
-    "Sunkhani"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 2
   },
@@ -7136,7 +7096,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अध्यादेशबारे राष्ट्रपति र कानुनविद्‌बीच परामर्श सुरु",
@@ -7398,7 +7358,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Lumbini Buddhist University Holds Fourth Convocation Ceremony",
@@ -7464,29 +7424,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Dr. Govinda KC Gives Government Until December 2nd to Implement Agreements",
-   "summary": "Kathmandu. Advocate for medical education reform Prof. Dr. Govinda KC has given the government until December 2nd as the final...",
-   "link": "http://english.ratopati.com/story/88971/govinda-kc",
-   "source": "Ratopati EN",
-   "ts": 1796041896,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/govinda-kc_8sAhGMMu4v.jpg",
-   "lang": "en",
-   "hl": "Dr. Govinda KC Gives Government Until December 2nd to Implement Agreements",
-   "en": "Dr. Govinda KC Gives Government Until December 2nd to Implement Agreements",
-   "ne": "Dr. Govinda KC Gives Government Until December 2nd to Implement Agreements",
-   "imp": 4,
-   "tags": [
-    "GovindaKC",
-    "Deadline"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "देश र लोकतन्त्र रक्षाका लागि लडिरहने छु : देउवा",
@@ -7508,7 +7446,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "तीन दिनदेखि निरन्तर दबाबमा सेयर बजार, नेप्से २६१६ अङ्कमा",
@@ -7530,7 +7468,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अपाङ्गताको सवाल साझा अभियानः मन्त्री बादी",
@@ -7552,7 +7490,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "फोहोर व्यवस्थापनका लागि महोत्सव",
@@ -7574,7 +7512,7 @@
    "cat": "environment",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -10745,10 +10683,21 @@
    "n_ig": 1,
    "brk": true,
    "cat": "world"
+  },
+  {
+   "ts": 1796044262.756968,
+   "en": "Dr. Govinda KC Gives Government Until Dec 2 to Implement Past Agreements",
+   "ne": "Dr. Govinda KC Gives Government Until Dec 2 to Implement Past Agreements",
+   "link": "http://english.ratopati.com/story/88971/govinda-kc",
+   "source": "Ratopati EN",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796043768,
- "pending_since": null,
+ "updated": 1796044275,
+ "pending_since": 1796044253.819977,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
