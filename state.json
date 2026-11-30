@@ -2073,29 +2073,6 @@
    "hits": 1
   },
   {
-   "title": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
-   "summary": "Kathmandu. The 1,200 MW national pride Budhi Gandaki Reservoir Multipurpose Project has been mired in a cycle of papers, studies,...",
-   "link": "http://english.ratopati.com/story/88859/the-500-million-dollar-budhi-gandaki-project-was-launched-with-a-budget-of-15-billion",
-   "source": "Ratopati EN",
-   "ts": 1795999893,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/untitled-1_vPZgBmvvHQ.webp",
-   "lang": "en",
-   "hl": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
-   "en": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
-   "ne": "Budhi Gandaki Project Enters Construction Phase Amidst Funding Uncertainty",
-   "imp": 3,
-   "tags": [
-    "BudhiGandaki",
-    "Hydropower",
-    "Construction"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "Opinion | Online abuse is how Nepal tells women to stay quiet in politics",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFlROWhDRjF0MkxaRHJXNWJfcUtKY1I3Nkozc2RnTkIxYmFOMlg5dmRDX0FPRU5WVzNCRnZWVTRXSE45SjV5SFJrOHF1Um81bkNnNVhkTUJTcjhxd2dQb3FxQTkyV2Radms2dkpzRG43R2VrVnVib3owWHZRNnVZbUlMQnM1U2sxVmZRT0lmaVh3LW9tUVVwQy14WmFfcVNVZlN3V3ZtQ3J1Vlhm?oc=5",
@@ -3351,28 +3328,6 @@
    "val": 1,
    "teaser": true,
    "hits": 2
-  },
-  {
-   "title": "Driver dies, five injured in jeep crash in Rukum West",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc001MDZzdUxjSlh3cUJSb3hpVXJnOVVYN2ZWX1J2eWUySzNMZjltRUdCN3J3bUxZU19rWXMxUE04SGFVZ05famFxOFZGWU9qTTRkRmN5UU00Sl9zSVZWbWF5cTB5Vm5iaVJydTRSalp5ZW9ZVjVjdHlOYU0zcDdQNFYwWmptR0JfeE5Ta1ctSzF0UU9QZ3c0VjNSSVlYaGdfNmI2aUpWRmhBdUU?oc=5",
-   "source": "myRepublica",
-   "ts": 1796003312,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Driver dies, five injured in jeep crash in Rukum West",
-   "en": "Driver dies, five injured in jeep crash in Rukum West",
-   "ne": "Driver dies, five injured in jeep crash in Rukum West",
-   "imp": 3,
-   "tags": [
-    "JeepCrash",
-    "RukumWest"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
@@ -8162,10 +8117,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796014262.9175878,
+   "en": "Budhi Gandaki Project Enters Construction Phase in Gorkha Amid Funding Uncertainty",
+   "ne": "Budhi Gandaki Project Enters Construction Phase in Gorkha Amid Funding Uncertainty",
+   "link": "http://english.ratopati.com/story/88859/the-500-million-dollar-budhi-gandaki-project-was-launched-with-a-budget-of-15-billion",
+   "source": "Ratopati EN",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796013665,
- "pending_since": null,
+ "updated": 1796014279,
+ "pending_since": 1796014255.1277678,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
