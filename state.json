@@ -1589,7 +1589,10 @@
   "https://gorkhapatraonline.com/news/230917": 1796004081.2951643,
   "https://gorkhapatraonline.com/news/230916": 1796004081.2951643,
   "https://gorkhapatraonline.com/news/230915": 1796004081.2951643,
-  "https://gorkhapatraonline.com/news/230914": 1796004081.2951643
+  "https://gorkhapatraonline.com/news/230914": 1796004081.2951643,
+  "https://baahrakhari.com/detail/508616": 1796004651.7370799,
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE53NXdqMmVKcWU4aHlYOXFoaE14dWFqbGRFR2ZqUVpmWTNPc3BhTW8zRkFYUHU1WWpmOUJpTG5hU1dWRVB3YUVQSGJMNlJjRU1HUzVpSTZZZFN0OEZ2Rk1yMUZ4bzJsd2RCMmZLWHVR?oc=5": 1796004651.7370799,
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR3ZOUUszeFRMOTFXNUtZTGg1VkVpT0xGQ2doUDdWbjF6SjBYSl9Ra1NSclY0ZXlpdk1STmwxRFBHOGhJbmhFUnF0QXZmSUgzT0V1RV9ZM19FaWNxMF9jYm1rMXNtTXo2TDQ4dGNNVWEwaDB0SERrZ01qSWxBMzViRHdQeEpLcmtsd0tMVnlRcC1RcFVGM2JndVlPVkRCN2xxMEItVHVtc0t6dVRMSzgxSUlMeTNObjRmVHliUnVkbHZJQUUtNXRkZS1aaGJhdw?oc=5": 1796004651.7370799
  },
  "queue": [
   {
@@ -3075,7 +3078,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "UN chief condemns Israeli killing of two Doctors Without Borders staff",
@@ -3192,20 +3195,33 @@
    "val": 3,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "After the flood, Nepal feared a visitor drought...",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR3ZOUUszeFRMOTFXNUtZTGg1VkVpT0xGQ2doUDdWbjF6SjBYSl9Ra1NSclY0ZXlpdk1STmwxRFBHOGhJbmhFUnF0QXZmSUgzT0V1RV9ZM19FaWNxMF9jYm1rMXNtTXo2TDQ4dGNNVWEwaDB0SERrZ01qSWxBMzViRHdQeEpLcmtsd0tMVnlRcC1RcFVGM2JndVlPVkRCN2xxMEItVHVtc0t6dVRMSzgxSUlMeTNObjRmVHliUnVkbHZJQUUtNXRkZS1aaGJhdw?oc=5",
+   "source": "Rediff.com",
+   "ts": 1796004575,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "After the flood, Nepal feared a visitor drought...",
+   "en": "After the flood, Nepal feared a visitor drought...",
+   "ne": "After the flood, Nepal feared a visitor drought...",
+   "imp": 3,
+   "tags": [
+    "Flood",
+    "Tourism",
+    "Nepal",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795399287.5603502,
-   "en": "20 years after peace accord, Nepal's transitional justice remains unfinished",
-   "ne": "20 years after peace accord, Nepal's transitional justice remains unfinished",
-   "link": "https://kathmandupost.com/editorial/2026/11/22/government-must-deliver-justice-to-conflict-victims-to-complete-the-peace-process",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795401088.9493375,
    "en": "चार महिनामा दर्ता भएका विदेशी लगानीका उद्योगमध्ये ९८.८ प्रतिशत साना",
@@ -6320,7 +6336,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796004087,
+ "updated": 1796004658,
  "pending_since": 1796004081.2951643,
  "fb_blocks": [
   1790350880.4125228,
