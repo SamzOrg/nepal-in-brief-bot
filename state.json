@@ -1551,7 +1551,9 @@
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQ1hhVGZsb2hkcDVwekw3RXEtUXpqbVlFbFA2V2JWSHNNQVBTMEN3LXZMUW9NSDZNR2JuZkhBNDJUdTF4Q0tZUFVxUUZpMUE3bGlCaGJCMEF0T1F5Ykg1STV3MHcyWVRXQ0hBbkd3alctN1pKUFFYSEF4anJFQ1FPOVc5RdIBigFBVV95cUxNeDNVMENlbTNELWgzRGR0VmFZWTJnMzc5NjZvUnk0YmVmbndQQjNiNUs1V2dUX1Q4TWJlekQyZnhrYUdycG95WV8wVlVjQjI1Smk4S1ZQX0JFdXRiUDFmdWlMcnU3NEVMa1Qyckw0WVZMY0k5OVNFR3dWZDNPQnQ5czJzTW4xX204eUE?oc=5": 1795996253.7356482,
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFJZLWJqa0NaZEthUXVRcl9CUWdTbDdXQjhsU0RYX0l1RmNLMTJiLUk0cU1hUzdkNUkxaHF4RnFCVktJLUEzSktKTGpxZ0piYUEyeHEyblZVbk9HUjl4aFYzUmpycVdlTnc0UWhYOGlBWU1wMXBVT1BZSDhTY0RlTktISWNBRmZiUzlMUlNPTU5nVzYzZlIyaUJQcUpwLXA4ZlgyU0pncGNPY3Fz0gG6AUFVX3lxTFAzTjVQcG9WVkZkc0RtQzU4MDZFMEExVXJ4UXg4R0ZOR2lzdkNLbm1SU1pVNTI5QndScTN6bmtPVEItUVczbExVZm1XejFDLU5TWmxDUFhLRU9KNkZJMlN1X2JlaHI4bzRjTzlMREpXSFFfdXprSGtaU2xuZTNOMDBveUJOQUFPandfM0lDSXBuei1uRlN6am82d0lpR0pSY1JRYV93TlpjLWJQNUwtb1NnbEllXzhJUE9tQQ?oc=5": 1795996253.7356482,
   "https://theannapurnaexpress.com/story/69169": 1795996253.7356482,
-  "https://theannapurnaexpress.com/story/69168": 1795996253.7356482
+  "https://theannapurnaexpress.com/story/69168": 1795996253.7356482,
+  "http://english.ratopati.com/story/88849/one-killed-three-injured-including-former-mp-shanti-chaudhary-in-mini-truck-accident-in-rajapur": 1795996892.9363945,
+  "https://risingnepaldaily.com/news/89168": 1795996892.9363945
  },
  "queue": [
   {
@@ -1621,29 +1623,6 @@
    ],
    "cat": "sports",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अनुसन्धानका गोप्य सूचना चुहाउने बहालवाला र पूर्वप्रहरीलाई कारबाही गर्ने चेतावनी",
-   "summary": "नेपाल प्रहरी प्रधान कार्यालयले फौजदारी मुद्दाको अनुसन्धान क्रममा संकलन गरिएका गोप्य सूचना तथा प्रमाण चुहाउने बहालवाला र पूर्वप्रहरी कर्मचारीलाई कारबाही गर्ने चेतावनी दिएको छ।",
-   "link": "https://www.setopati.com/politics/403662",
-   "source": "Setopati",
-   "ts": 1795967997,
-   "weight": 3,
-   "img": "https://www.setopati.com/uploads/posts/police-headquarter-1758850493.jpg",
-   "lang": "ne",
-   "hl": "अनुसन्धानका गोप्य सूचना चुहाउने बहालवाला र पूर्वप्रहरीलाई कारबाही गर्ने चेतावनी",
-   "en": "अनुसन्धानका गोप्य सूचना चुहाउने बहालवाला र पूर्वप्रहरीलाई कारबाही गर्ने चेतावनी",
-   "ne": "अनुसन्धानका गोप्य सूचना चुहाउने बहालवाला र पूर्वप्रहरीलाई कारबाही गर्ने चेतावनी",
-   "imp": 3,
-   "tags": [
-    "Police",
-    "Investigation",
-    "Crime"
-   ],
-   "cat": "crime",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2031,20 +2010,55 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Woman Dies, Three Injured in Bardiya Mini-Truck Accident",
+   "summary": "Bardia. One woman died in a mini-truck collision in Rajapur, Bardiya, while former federal parliamentarian Shanti Chaudhary and three others...",
+   "link": "http://english.ratopati.com/story/88849/one-killed-three-injured-including-former-mp-shanti-chaudhary-in-mini-truck-accident-in-rajapur",
+   "source": "Ratopati EN",
+   "ts": 1795996799,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/accident1_0hvvweueaj_opitpBEPf3.webp",
+   "lang": "en",
+   "hl": "Woman Dies, Three Injured in Bardiya Mini-Truck Accident",
+   "en": "Woman Dies, Three Injured in Bardiya Mini-Truck Accident",
+   "ne": "Woman Dies, Three Injured in Bardiya Mini-Truck Accident",
+   "imp": 3,
+   "tags": [
+    "Bardiya",
+    "Accident",
+    "सवारीदुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Power exports increase despite flood damage",
+   "summary": "Kathmandu, Nov. 30: Nepal has earned more than Rs. 20.48 billion from electricity exports during the first four months o...",
+   "link": "https://risingnepaldaily.com/news/89168",
+   "source": "Rising Nepal",
+   "ts": 1795996333,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Power exports increase despite flood damage",
+   "en": "Power exports increase despite flood damage",
+   "ne": "Power exports increase despite flood damage",
+   "imp": 3,
+   "tags": [
+    "PowerExport",
+    "Electricity",
+    "Nepal"
+   ],
+   "cat": "economy",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795391455.14822,
-   "en": "डेन्टल हाइजेनिस्ट एसोसिएसनद्वारा १० बुँदे माग राख्दै सोमबारदेखि आन्दोलनको घोषणा",
-   "ne": "डेन्टल हाइजेनिस्ट एसोसिएसनद्वारा १० बुँदे माग राख्दै सोमबारदेखि आन्दोलनको घोषणा",
-   "link": "https://gorkhapatraonline.com/news/230006",
-   "source": "Gorkhapatra",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1795393256.3858232,
    "en": "Indian and Nepali armies to hold 20th edition of Exercise Surya Kiran",
@@ -5170,8 +5184,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1795996280,
- "pending_since": null,
+ "updated": 1795996903,
+ "pending_since": 1795996892.9363945,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
