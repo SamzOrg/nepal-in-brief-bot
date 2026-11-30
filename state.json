@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYklERGMyS1JTb1lkaDlwbHdNc2MtckxpWDRmV21NZnEwU3ZzNXFIUUdRU2RyY3NObnNHNlpWZDlYY1E0VlZSa0MxbFlzWTgwdjZDZGZzMkR2cjBMTWFELUZTQUMxZTFJd3JUaGxXRDBjTU9BWjc2T3hlMnlCU0N6STNKUGNiVW5fVHYxbDI3ZGs3Z2VCQ053aU9FYUx2R0UzYjdVcFdmLUpKY1ZPcVdVbFdyLUJtcFFJZHRRZGJua3k4clFfT3B3dFN1TTR0SnZFMi1QVzlIRzRla2tfZ2poVmYxUktFNUHSAe4BQVVfeXFMTU81bzhlaUMweERITXF6b3FOeHctVllseE8zdGNMQXlMeG1RZld5Z3BIeFJidDRWTGdFSFJSSkphNTF6SloyWlRwbXI5Zk5tY3VrUG9kaGZNOFV6anNNYVdBOGNNbndRSl9CVWlEZ2hIS05YZm5oZExOTl8zem1JdGYzOVRqQk8yMlY3a3hDc0ZYYi13OUdlMlJWVXNid0FBdnVCcjJTRXJWWVZacG5ja1RoT1N1b0dLN19NeXppeWRsRzBHZnhyVFNNLUJOWktXcG5WMm1BckU4aUs4RlUwSEhpVFhxQ2VMU1Z0ZUZVQQ?oc=5": 1795834257.2739336,
-  "https://kathmandupost.com/money/2026/11/28/in-the-age-of-ai-nepali-brands-under-pressure-to-reinvent-themselves": 1795834257.2739336,
   "https://risingnepaldaily.com/news/89123": 1795834882.2449331,
   "https://www.setopati.com/kinmel/agriculture/403556": 1795834882.2449331,
   "https://gorkhapatraonline.com/news/230667": 1795834882.2449331,
@@ -1596,7 +1594,9 @@
   "https://theannapurnaexpress.com/story/69172": 1796006449.6984146,
   "https://www.ujyaaloonline.com/detail/133986": 1796006449.6984146,
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc001MDZzdUxjSlh3cUJSb3hpVXJnOVVYN2ZWX1J2eWUySzNMZjltRUdCN3J3bUxZU19rWXMxUE04SGFVZ05famFxOFZGWU9qTTRkRmN5UU00Sl9zSVZWbWF5cTB5Vm5iaVJydTRSalp5ZW9ZVjVjdHlOYU0zcDdQNFYwWmptR0JfeE5Ta1ctSzF0UU9QZ3c0VjNSSVlYaGdfNmI2aUpWRmhBdUU?oc=5": 1796006449.6984146,
-  "https://theannapurnaexpress.com/story/69171": 1796006449.6984146
+  "https://theannapurnaexpress.com/story/69171": 1796006449.6984146,
+  "https://theannapurnaexpress.com/story/69175": 1796007679.6402035,
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWU1jT3dFenFXaF8yUmpQZHU2TmFEblBjSHFSeE85T3pZNFIzdDZLdDA2VnlpeUJsU19NZGt1WWs0WlhEaHhRMXdyZ3BybGpqVkhrWXNHQW5LeUxmcTdLVEtQTDRDLS1IcS11S0tCakZCRGRMc0ZqTWo4Y3JMVU93d2lfdHVWRkZFZi1VZ3d30gGOAUFVX3lxTE5MaU44NmJTQ1hEcjBsTHgyQTRlSTJIZ1FuUEZwRWxCRG43VC1NbzlxRmVzUEtEelNqajJ5cDN5LUx1SzcwZDVkRldsZ19jbF9POFRleXFNVHV1NnF5TzhmalZzUU54UjgteFFlN1R0QnlteDFHOVdPQ3VGV2lrTnhuMFVmYVNNME1zcG94Tmc?oc=5": 1796007679.6402035
  },
  "queue": [
   {
@@ -3563,7 +3563,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Spain shifts right as PP wins election and Vox emerges as kingmaker",
@@ -3583,6 +3583,29 @@
     "Vox"
    ],
    "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal flood: Death toll tops 1,000 as rescue continues",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWU1jT3dFenFXaF8yUmpQZHU2TmFEblBjSHFSeE85T3pZNFIzdDZLdDA2VnlpeUJsU19NZGt1WWs0WlhEaHhRMXdyZ3BybGpqVkhrWXNHQW5LeUxmcTdLVEtQTDRDLS1IcS11S0tCakZCRGRMc0ZqTWo4Y3JMVU93d2lfdHVWRkZFZi1VZ3d30gGOAUFVX3lxTE5MaU44NmJTQ1hEcjBsTHgyQTRlSTJIZ1FuUEZwRWxCRG43VC1NbzlxRmVzUEtEelNqajJ5cDN5LUx1SzcwZDVkRldsZ19jbF9POFRleXFNVHV1NnF5TzhmalZzUU54UjgteFFlN1R0QnlteDFHOVdPQ3VGV2lrTnhuMFVmYVNNME1zcG94Tmc?oc=5",
+   "source": "DW.com",
+   "ts": 1795997802,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal flood: Death toll tops 1,000 as rescue continues",
+   "en": "Nepal flood: Death toll tops 1,000 as rescue continues",
+   "ne": "Nepal flood: Death toll tops 1,000 as rescue continues",
+   "imp": 5,
+   "tags": [
+    "NepalFlood",
+    "Flood",
+    "बाढी"
+   ],
+   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6714,7 +6737,7 @@
    "cat": "health"
   }
  ],
- "updated": 1796007078,
+ "updated": 1796007683,
  "pending_since": 1796006449.6984146,
  "fb_blocks": [
   1790350880.4125228,
