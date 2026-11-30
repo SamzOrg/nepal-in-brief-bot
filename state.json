@@ -1792,7 +1792,8 @@
   "https://risingnepaldaily.com/news/89206": 1796053857.072006,
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcWtoY0U4R29KNmJDOS1kSFVsY3dGdmQ1Ym5FbUd2cm1JSXpfY1VUcFA4UE85dkcyek5aZVFsV1lSOHFtSEY3OGpRbnlMNDJzdm9pQ3pkYl9qYTMwMVRoRjBidXdFRHVWMXVQNkJtd2otUEY1ZEtUc2oxQ2I4UGQ1bnh6eG9fYTNRX1B0emxpenJRUkNrUF9URmZQaFhIQ0Ytbm5obHFHYWhBX0NTcXpLTmxWT2lqaTdvYjRJMkRBTXJqRDhJUWVkSUNLajlsbWc?oc=5": 1796054488.8686562,
   "https://risingnepaldaily.com/news/89210": 1796054488.8686562,
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55TzJvRGl3T1B4OHFWblc0VFVIWWVFS2JGcFkxOG05bXN2bnlGZExlWktpZWRrb1dfb25acXRfLWJydlVyNm5OSVVtcUFhN2p4?oc=5": 1796054870.0198088
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55TzJvRGl3T1B4OHFWblc0VFVIWWVFS2JGcFkxOG05bXN2bnlGZExlWktpZWRrb1dfb25acXRfLWJydlVyNm5OSVVtcUFhN2p4?oc=5": 1796054870.0198088,
+  "https://kathmandupost.com/money/2026/11/30/government-offers-interest-subsidies-to-bhotekoshi-flood-hit-borrowers": 1796055056.3856688
  },
  "queue": [
   {
@@ -6174,29 +6175,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Rastra Bank keeps policy rate and reserve requirements unchanged",
-   "summary": "The central bank maintains its existing monetary policy settings amid sluggish economic activity and weaker-than-expected credit growth.",
-   "link": "https://kathmandupost.com/money/2026/11/30/nepal-rastra-bank-keeps-policy-rate-and-reserve-requirements-unchanged",
-   "source": "Kathmandu Post",
-   "ts": 1796038871.2601864,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Rastra Bank keeps policy rate and reserve requirements unchanged",
-   "en": "Nepal Rastra Bank keeps policy rate and reserve requirements unchanged",
-   "ne": "Nepal Rastra Bank keeps policy rate and reserve requirements unchanged",
-   "imp": 4,
-   "tags": [
-    "NepalRastraBank",
-    "MonetaryPolicy",
-    "NRB"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "उद्योगको कच्चा पदार्थमा लाग्ने भन्सारको पुनरावलोकन हुने",
    "summary": "",
    "link": "https://baahrakhari.com/detail/508699",
@@ -6263,6 +6241,28 @@
     "पहिरो"
    ],
    "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
+   "summary": "Loan and interest payments will be partially waived if borrowers have died or their businesses have suffered irrecoverable damage. The government has also announced grants of up to Rs800,000 to rebuild completely...",
+   "link": "https://kathmandupost.com/money/2026/11/30/government-offers-interest-subsidies-to-bhotekoshi-flood-hit-borrowers",
+   "source": "Kathmandu Post",
+   "ts": 1796040657.6387167,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
+   "en": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
+   "ne": "Government offers interest subsidies to Bhotekoshi flood-hit borrowers",
+   "imp": 3,
+   "tags": [
+    "Bhotekoshi",
+    "InterestSubsidy"
+   ],
+   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -9447,9 +9447,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796055065.2126985,
+   "en": "Nepal Rastra Bank Keeps Policy Rate And Reserve Requirements Unchanged",
+   "ne": "Nepal Rastra Bank Keeps Policy Rate And Reserve Requirements Unchanged",
+   "link": "https://kathmandupost.com/money/2026/11/30/nepal-rastra-bank-keeps-policy-rate-and-reserve-requirements-unchanged",
+   "source": "Kathmandu Post",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796054877,
+ "updated": 1796055084,
  "pending_since": 1796053857.072006,
  "fb_blocks": [
   1790350880.4125228,
