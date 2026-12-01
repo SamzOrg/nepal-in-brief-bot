@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPejhSVWdoN2dwZDBkS21tTGl1a21XcFkzQjZZbl9yQXhBYzdmcmZ0V3lzZGNjOHJ3cTl2T3R3dlRrM3pkUFgxd19mb2lySkF3OTlHNy1RYnFyTmc5WHpad2ttSTJsZGh5M0Rab19nTTFBUUkzLXFJSGRkMDFmYU5KcDE2dmFqb2paem1rYmYxVm9hTUlQYXZxSTdVZ3BPbkYwLXA2UDJEeEtsZ2otM1R5VG1SbDYxVWtK?oc=5": 1795914081.8834252,
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYnQ4X1N5REFWWnJJOHB1NTN3enVLQlE1VnFiZ2tXRUoyZHdCMDJfNDV0RWV1NEZrcVVWSjVTd0d0Wjdxb0syaXlHYlpTZEF3dnhBMFJ4RS1hMVpWT1kwVW9zMnNNX0JTRUJrbkpaTWF2eWpzS1FSNmxaX2U5Zy1hR25qbFhrU0RmZHdMVnc5WVVIUzhNSWhQZnoxdUpKM1I4a01VeUJMUkZTR1JWelE?oc=5": 1795914081.8834252,
   "https://kathmandupost.com/cricket/2026/11/29/nepal-announce-squad-for-world-cup-qualifier-play-off": 1795914659.978465,
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWXNQX2tZM0J4elkwYXBIZm1FYUVKT0ZYOGtCUUNFMXBySzJjYm9EbDExaUpWRkRTb2l3anUyOHoxZXU0Wk0waDA5LUpEMVFkNFRUQ3g4UTVldVB6WWgzZmFRVHVZZUtVNHNiMjR0VGxoVFhvQng4dkpud212VjU4dzJPa210UkNzalhLY2JyZDBMOFBrNnJSSDNwdVlWWHc?oc=5": 1795915250.7135243,
   "https://english.khabarhub.com/2026/29/577428/": 1795915250.7135243,
@@ -1804,7 +1802,8 @@
   "https://risingnepaldaily.com/news/89213": 1796085655.9896924,
   "https://gorkhapatraonline.com/news/231039": 1796085655.9896924,
   "https://baahrakhari.com/detail/508709": 1796085655.9896924,
-  "https://gorkhapatraonline.com/news/231038": 1796085655.9896924
+  "https://gorkhapatraonline.com/news/231038": 1796085655.9896924,
+  "https://english.khabarhub.com/2026/01/577556/": 1796086895.0179172
  },
  "queue": [
   {
@@ -1852,29 +1851,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Kala Samvad brings Indian and Nepali artists together through music",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNT2xKVnpCdVRSX1ZvdzhiUE5ud2FoMm1haTh2X2pCSnlBeDJ6a1ZVTzg4VnlRWFk3N1gtWG9TZ0ZXNGl4aFZtLVNCRVNZaU53UjUxZmFHUFowamI4WlZyYXFlMENHR0dzMk8wRlhES2RDdkw4UjNIVTRnQUFxYnJvRTVmaGtWVVlabHFRajhXSlNaNjk2LVd1bg?oc=5",
-   "source": "DD News",
-   "ts": 1796057892,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Kala Samvad brings Indian and Nepali artists together through music",
-   "en": "Kala Samvad brings Indian and Nepali artists together through music",
-   "ne": "Kala Samvad brings Indian and Nepali artists together through music",
-   "imp": 2,
-   "tags": [
-    "KalaSamvad",
-    "Music",
-    "Art"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "मन्त्री र सचिव झाडु बोकेर सडकमा",
@@ -2409,20 +2385,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Landslide-affected residents of Chumnubri to be relocated",
+   "summary": "GORKHA: The Disaster Risk Reduction and Management Executive Committee has approved the relocation of residents of Deval Gaun in Chumnubri Rural Municipality-3, Gorkha, to a safer settlement due to the persistent threat...",
+   "link": "https://english.khabarhub.com/2026/01/577556/",
+   "source": "Khabarhub EN",
+   "ts": 1796086464,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2025/10/rastriya-bipad-jokhim-niunikaran-tatha-bebasthapan-pradhikaran-400x220.jpg",
+   "lang": "en",
+   "hl": "Landslide-affected residents of Chumnubri to be relocated",
+   "en": "Landslide-affected residents of Chumnubri to be relocated",
+   "ne": "Landslide-affected residents of Chumnubri to be relocated",
+   "imp": 4,
+   "tags": [
+    "Landslide",
+    "Chumnubri",
+    "Relocation"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795481467.9995565,
-   "en": "PMs Shah and Modi digitally inaugurate 669 MW Lower Arun Hydropower Project in Sankhuwasabha",
-   "ne": "PMs Shah and Modi digitally inaugurate 669 MW Lower Arun Hydropower Project in Sankhuwasabha",
-   "link": "https://risingnepaldaily.com/news/88957",
-   "source": "Rising Nepal",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795483255.5609217,
    "en": "एशिया कप राइजिङ स्टार्स: नेपालले आज पाकिस्तान 'ए' सँग खेल्दै",
@@ -5603,7 +5591,7 @@
    "cat": "education"
   }
  ],
- "updated": 1796086277,
+ "updated": 1796086899,
  "pending_since": 1796086259.8112154,
  "fb_blocks": [
   1790350880.4125228,
