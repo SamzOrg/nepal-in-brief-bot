@@ -1807,32 +1807,17 @@
   "https://gorkhapatraonline.com/news/231055": 1796089847.7735808,
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE90QnJ0eFlJVmtRRWxOMXNQd0VVYnJGN05TdGRnbUxWcjZBeEJTLTdjT2NsN1JEaHpaYUR2WXBTNkVJbjV5X3FkMzdTcjA0amRhVG9wWl8yX2lVMFdtbUFFOFNhWWVPVC1vTjkxd2VBYU5wZVBhOG40Z2N3?oc=5": 1796089847.7735808,
   "https://kathmandupost.com/national/2026/12/01/job-security-and-benefits-top-teachers-demands-for-new-education-law": 1796089847.7735808,
-  "https://gorkhapatraonline.com/news/231054": 1796089847.7735808
+  "https://gorkhapatraonline.com/news/231054": 1796089847.7735808,
+  "https://risingnepaldaily.com/news/89224": 1796091053.867282,
+  "http://english.ratopati.com/story/88992/139-dsps-transferred-at-once-who-went-where-with-list": 1796091053.867282,
+  "https://www.gorkhapatraonline.com/news/231057": 1796091053.867282,
+  "https://www.gorkhapatraonline.com/news/231056": 1796091053.867282,
+  "https://www.gorkhapatraonline.com/news/231055": 1796091053.867282,
+  "https://www.gorkhapatraonline.com/news/231054": 1796091053.867282,
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnRQZWllOHVFZ25zYjU2SFZIdjUwSjFsSzVYTmYwWTUzeDB2ejdUY3kyM0Y2MU5MQ2NMdE1vYWNycWpwU1diZF81bTRpS0djaDdGLWt2c3VqWlV2dkFocVEzSVFJNDA5ODFoZ1dIUWNKY3hkeUFhUHhjcFZqcG96VDFHV2FvV2d6Nk9iZzhaV3phRTVVTmdmNWRJVzEtZ3R0cFhz?oc=5": 1796091053.867282,
+  "http://english.ratopati.com/story/88993/singer-and-composer-sudam-thapa-passes-away": 1796091053.867282
  },
  "queue": [
-  {
-   "title": "अमेरिकी संसद्को सामना गर्दैछन् जेन्सन, यस्ता छन् सांसदले उनलाई सोध्ने सम्भावित विषय",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508708",
-   "source": "Baahrakhari",
-   "ts": 1796062003,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अमेरिकी संसद्को सामना गर्दैछन् जेन्सन, यस्ता छन् सांसदले उनलाई सोध्ने सम्भावित विषय",
-   "en": "अमेरिकी संसद्को सामना गर्दैछन् जेन्सन, यस्ता छन् सांसदले उनलाई सोध्ने सम्भावित विषय",
-   "ne": "अमेरिकी संसद्को सामना गर्दैछन् जेन्सन, यस्ता छन् सांसदले उनलाई सोध्ने सम्भावित विषय",
-   "imp": 1,
-   "tags": [
-    "JensenHuang",
-    "USCongress",
-    "जेन्सन"
-   ],
-   "cat": "tech",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
   {
    "title": "French artist to turn Kathmandu Durbar Square into interactive digital canvas",
    "summary": "",
@@ -2479,7 +2464,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विश्वव्यापी तेल आपूर्ति सुरक्षा सुनिश्चित गर्न 'ओपेक प्लस' देशहरूको जोड",
@@ -2778,7 +2763,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "झोलुंगे पुल",
@@ -2941,7 +2926,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Opinion | A new chapter in Korea-Nepal climate cooperation",
@@ -3056,7 +3041,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Opinion | Nepal's airport immigration check starts too late",
@@ -3124,6 +3109,30 @@
     "बिमा"
    ],
    "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 2
+  },
+  {
+   "title": "Sudam Thapa, Nepali Singer and Musician, Dies in US",
+   "summary": "Kathmandu. Popular Nepali music sector's popular singer and musician Sudam Thapa has died in America. Husband of popular singer Sindhu...",
+   "link": "http://english.ratopati.com/story/88993/singer-and-composer-sudam-thapa-passes-away",
+   "source": "Ratopati EN",
+   "ts": 1796090534,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/sudam-thapa_ghoiPKrErC.webp",
+   "lang": "en",
+   "hl": "Sudam Thapa, Nepali Singer and Musician, Dies in US",
+   "en": "Sudam Thapa, Nepali Singer and Musician, Dies in US",
+   "ne": "Sudam Thapa, Nepali Singer and Musician, Dies in US",
+   "imp": 3,
+   "tags": [
+    "SudamThapa",
+    "Musician",
+    "USA",
+    "संगीत"
+   ],
+   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6310,7 +6319,7 @@
    "cat": "crime"
   }
  ],
- "updated": 1796090490,
+ "updated": 1796091061,
  "pending_since": 1796089847.7735808,
  "fb_blocks": [
   1790350880.4125228,
