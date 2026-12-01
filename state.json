@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/230890": 1795960879.753861,
   "https://kathmandupost.com/money/2026/11/29/nepali-oranges-dominate-in-season-but-imports-fill-gap-year-round": 1795962049.9550767,
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTGUtZ3Fqb2xqbXBYb3ZIZHZleERqRXFUd3NqMTRlUnBhSlVZVEpnNWx4SXdueWcwUW1VNF9HbkdObEszdWY0OFZsYklLazhJd0dXVVliRkJyX2pjaWRDQ2wwTkU0YTVSZnRTamFlNkRZai13SzhqRmZiUG5UZks4T0VScmhZMmpyQVd1YVhrS1lmdi1McW9iYW5PNTh3YXlrOVRuYmV2ejFTaWtQ?oc=5": 1795962049.9550767,
   "https://risingnepaldaily.com/news/89165": 1795962049.9550767,
@@ -1885,167 +1884,14 @@
   "https://www.setopati.com/politics/403806": 1796132455.0188339,
   "https://baahrakhari.com/detail/508798": 1796132455.0188339,
   "https://gorkhapatraonline.com/news/231160": 1796132455.0188339,
-  "https://gorkhapatraonline.com/news/231159": 1796132455.0188339
+  "https://gorkhapatraonline.com/news/231159": 1796132455.0188339,
+  "https://risingnepaldaily.com/news/89249": 1796133689.530094,
+  "https://www.gorkhapatraonline.com/news/231163": 1796133689.530094,
+  "https://www.gorkhapatraonline.com/news/231162": 1796133689.530094,
+  "https://www.gorkhapatraonline.com/news/231160": 1796133689.530094,
+  "https://www.gorkhapatraonline.com/news/231159": 1796133689.530094
  },
  "queue": [
-  {
-   "title": "Kalawang Ghaderi: A Serene Village Retreat Near Pokhara",
-   "summary": "Kaski. As soon as you climb a quiet hill a little away from the hustle and bustle of the tourist...",
-   "link": "http://english.ratopati.com/story/89022/kalawang-a-haven-from-the-hustle-and-bustle-of-the-city-from-where-you-can-see-the-mountains-and-fewa-lake-simultaneously",
-   "source": "Ratopati EN",
-   "ts": 1796104798,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kalawang-pokhara-11_f2SlLBlUXB.webp",
-   "lang": "en",
-   "hl": "Kalawang Ghaderi: A Serene Village Retreat Near Pokhara",
-   "en": "Kalawang Ghaderi: A Serene Village Retreat Near Pokhara",
-   "ne": "Kalawang Ghaderi: A Serene Village Retreat Near Pokhara",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "VillageRetreat",
-    "Tourism"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "विदेश पठाउने भन्दै लाखौँ ठगी, तीनजना पक्राउ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508734",
-   "source": "Baahrakhari",
-   "ts": 1796104480,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "विदेश पठाउने भन्दै लाखौँ ठगी, तीनजना पक्राउ",
-   "en": "विदेश पठाउने भन्दै लाखौँ ठगी, तीनजना पक्राउ",
-   "ne": "विदेश पठाउने भन्दै लाखौँ ठगी, तीनजना पक्राउ",
-   "imp": 3,
-   "tags": [
-    "Fraud",
-    "Arrest",
-    "ठगी"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "२६ वर्षकाे उमेरमा आईपीएलबाट सन्न्यास",
-   "summary": "पन्जाब किङ्ग्सले २ हप्ताअघि यानसनलाई सन् २०२७ को सिजनका लागि रिटेन गरेको थियो ।",
-   "link": "https://www.ujyaaloonline.com/detail/134032",
-   "source": "Ujyaalo",
-   "ts": 1796104433,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/marco-jansen-1796104330.JPG",
-   "lang": "ne",
-   "hl": "२६ वर्षकाे उमेरमा आईपीएलबाट सन्न्यास",
-   "en": "२६ वर्षकाे उमेरमा आईपीएलबाट सन्न्यास",
-   "ne": "२६ वर्षकाे उमेरमा आईपीएलबाट सन्न्यास",
-   "imp": 2,
-   "tags": [
-    "IPL",
-    "Cricket",
-    "सन्न्यास"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पिकअपले ठक्कर दिँदा चालकको मृत्यु",
-   "summary": "जानु पाण्डेकपिलवस्तु, मङ्सिर १५ गते। कपिलवस्तुको बुद्धभूमि नगरपालिका -९ इमिलियामा पिकअपले ठक्कर दिँदा मोटरसाइकल चालकको मृत्यु भएको छ । मृत्यु हुनेमा जुम्ला निवासी ४० वर्षीय राजु भट...",
-   "link": "https://gorkhapatraonline.com/news/231087",
-   "source": "Gorkhapatra",
-   "ts": 1796104369,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394271/conversions/accident-bus-original.jpg",
-   "lang": "ne",
-   "hl": "पिकअपले ठक्कर दिँदा चालकको मृत्यु",
-   "en": "पिकअपले ठक्कर दिँदा चालकको मृत्यु",
-   "ne": "पिकअपले ठक्कर दिँदा चालकको मृत्यु",
-   "imp": 3,
-   "tags": [
-    "Accident",
-    "Pickup",
-    "मृत्यु"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
-  },
-  {
-   "title": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
-   "summary": "Kathmandu, December 1 Contacts that begin with casual conversations and romantic relationships on social media are increasingly becoming a means of blackmail and gender-based violence, police have said. Police Inspector...",
-   "link": "https://english.onlinekhabar.com/ai-generated-fake-photos-and-videos-fuel-blackmail-of-teenagers-in-nepal.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796104751,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/hinsa-2-1024x768-1.png",
-   "lang": "en",
-   "hl": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
-   "en": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
-   "ne": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
-   "imp": 3,
-   "tags": [
-    "Blackmail",
-    "CyberCrime"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Canada suspects AI-assisted cyberattack, may temporarily shut down some government websites",
-   "summary": "Kathmandu, December 1 The Canadian government suspects that its websites have been targeted in a cyberattack involving artificial intelligence (AI), and an investigation is underway. Meanwhile, the Office of the Chief...",
-   "link": "https://english.onlinekhabar.com/canada-suspects-ai-assisted-cyberattack-may-temporarily-shut-down-some-government-websites.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796104343,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/canada-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "Canada suspects AI-assisted cyberattack, may temporarily shut down some government websites",
-   "en": "Canada suspects AI-assisted cyberattack, may temporarily shut down some government websites",
-   "ne": "Canada suspects AI-assisted cyberattack, may temporarily shut down some government websites",
-   "imp": 1,
-   "tags": [
-    "Canada",
-    "Cyberattack"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
-   "summary": "Key Takeaways: RSP lawmaker Amresh Singh predicted strong electoral gains for his party He cited public participation in the Mechi-Mahakali foot march as evidence of growing sup...",
-   "link": "https://thehimalayantimes.com/nepal/rsp-will-win-upcoming-local-and-provincial-elections-claims-amresh-singh",
-   "source": "Himalayan Times",
-   "ts": 1796104873,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/01/52093.jpg",
-   "lang": "en",
-   "hl": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
-   "en": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
-   "ne": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
-   "imp": 2,
-   "tags": [
-    "RSP",
-    "LocalElections"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Electricity extension to Nischeldhor planned with Rs 40 million investment",
    "summary": "Baglung, December 1 Efforts have begun to extend electricity from the national grid to Nischeldhor in Nisi Khola Rural Municipality-5 of Baglung district. Residents of the remote settlement have renewed hopes of getting...",
@@ -2159,29 +2005,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Nepal and Thailand 65 years of diplomatic relations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaS1YN285WHZiNnk5WUludFVpR0kwYUFXUFVSVkN3UEtIYi1PRlFhWmQwSzBvRlFwQXRNWWtYMHl6VjVmV0lLc0tOT1B4ejFYb3Y4WjZXV1E5ZF83aC10SG5aZi1Xa0JkcUFkdHQ5eXo1MnVYNFJkdkRSbVJTQkJJUw?oc=5",
-   "source": "Nepali Times",
-   "ts": 1796104825,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal and Thailand 65 years of diplomatic relations",
-   "en": "Nepal and Thailand 65 years of diplomatic relations",
-   "ne": "Nepal and Thailand 65 years of diplomatic relations",
-   "imp": 2,
-   "tags": [
-    "Nepal",
-    "Thailand",
-    "Diplomacy"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "सीमा व्यवस्थापन सम्बन्धी पाठ्यक्रम तयार गर्नुपर्नेमा जोड",
@@ -3489,29 +3312,6 @@
    "hits": 1
   },
   {
-   "title": "Nepali Teacher: Connecting with Nepal's Gen Z Through \"Speaking the Same Language\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lNVdKWlZjcEs5SmdYempiZ2p0X1ZPVXRGN296aUc4OUN0Z3RMSnlneFEwRFNvaDZqcnJ2cldTSTZ6d2pELXdwQ0I5TQ?oc=5",
-   "source": "Jana Aastha",
-   "ts": 1796104424,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepali Teacher: Connecting with Nepal's Gen Z Through \"Speaking the Same Language\"",
-   "en": "Nepali Teacher: Connecting with Nepal's Gen Z Through \"Speaking the Same Language\"",
-   "ne": "Nepali Teacher: Connecting with Nepal's Gen Z Through \"Speaking the Same Language\"",
-   "imp": 2,
-   "tags": [
-    "GenZ",
-    "Education",
-    "NepaliTeacher"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "मुस्ताङमा फल्यो एक अर्बभन्दा बढीको स्याउ",
    "summary": "",
    "link": "https://baahrakhari.com/detail/508752",
@@ -4752,7 +4552,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "सेजन इकोनोमिक समिट-२०८३ का तस्बिर",
@@ -4868,29 +4668,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "INTERVIEW: Nepal Seeks Japan's Help in Building Flood Evacuation Towers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yUy1EbG40ZzNleUpWYnpZdEs0cnJ5cm1aZF85RU55WThRYTROY0JRd01KWHZCMUUtMUtVN2JhanQ5YmtxQkljWnZJZmRHUGZ1UUR4cg?oc=5",
-   "source": "Nippon.com",
-   "ts": 1796118316,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "INTERVIEW: Nepal Seeks Japan's Help in Building Flood Evacuation Towers",
-   "en": "INTERVIEW: Nepal Seeks Japan's Help in Building Flood Evacuation Towers",
-   "ne": "INTERVIEW: Nepal Seeks Japan's Help in Building Flood Evacuation Towers",
-   "imp": 3,
-   "tags": [
-    "Japan",
-    "FloodEvacuation",
-    "DisasterManagement"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "प्रधानमन्त्रीको विशेष सुरक्षा सल्लाहकार भनेको चानचुने मान्छेले पाउने पद होइन- गृहमन्त्री",
@@ -6250,29 +6027,6 @@
    "hits": 2
   },
   {
-   "title": "माधव नेपालको भ्रष्टाचार मुद्दा फैसलाको चरणमा, निरन्तर सुनुवाइ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508783",
-   "source": "Baahrakhari",
-   "ts": 1796124015,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "माधव नेपालको भ्रष्टाचार मुद्दा फैसलाको चरणमा, निरन्तर सुनुवाइ",
-   "en": "माधव नेपालको भ्रष्टाचार मुद्दा फैसलाको चरणमा, निरन्तर सुनुवाइ",
-   "ne": "माधव नेपालको भ्रष्टाचार मुद्दा फैसलाको चरणमा, निरन्तर सुनुवाइ",
-   "imp": 4,
-   "tags": [
-    "MadhavKumarNepal",
-    "Corruption",
-    "SupremeCourt"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "म्यानमारमा अहिले के भइरहेको छ? ८० वर्षदेखि जारी राजनीतिक द्वन्द्वको नालीबेली",
    "summary": "म्यानमारको अहिलेको संकट सैनिक जनरललाई सत्ताबाट हटाउने वा सूकीलाई नजरबन्दबाट मुक्त गर्ने प्रश्नमा मात्र सीमित छैन।",
    "link": "https://www.setopati.com/special-stories/international-feature/403764",
@@ -6891,29 +6645,6 @@
    "hits": 2
   },
   {
-   "title": "राष्ट्रपतिसँग संविधानविदहरूले राखे दुईथरी धारणा",
-   "summary": "सरकारले सिफारिस गरेको अध्यादेश रोक्ने अधिकार राष्ट्रपतिलाई छ कि छैन?",
-   "link": "https://www.setopati.com/politics/403805",
-   "source": "Setopati",
-   "ts": 1796129257,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "राष्ट्रपतिसँग संविधानविदहरूले राखे दुईथरी धारणा",
-   "en": "राष्ट्रपतिसँग संविधानविदहरूले राखे दुईथरी धारणा",
-   "ne": "राष्ट्रपतिसँग संविधानविदहरूले राखे दुईथरी धारणा",
-   "imp": 4,
-   "tags": [
-    "President",
-    "Constitution",
-    "संविधान"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Supreme Court Allows Businessman Rajesh Bothra to Travel to Singapore and Nepal for Family Functions",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1VNN2RhNXZ5ZDNOUUVxWkxHb0dONXpKbWhpNWk5ZGlpZFItbzRfWGhJRm1SS1Q4VG9valRGN0lvMDdYb2VwX1JBYTdFVld2dW85SkpaeXRIQnRUdXEtZmV3bTBJZVhndFNVRDFtMUJjSkJURXpaZHAzc1JNNDBCdmlXRDkyaVpxeXdGRUhDNTliQQ?oc=5",
@@ -7371,7 +7102,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Former Chief Secretary Aryal's remand extended by four days",
@@ -7420,29 +7151,6 @@
    "hits": 1
   },
   {
-   "title": "Hearing in the corruption case against Madhav Nepal to begin Monday",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkdfU0FxM3FzTzgwaUNmUmR5SUpLY1VuQTJfV1VCM2s4VVBHdXRBRHlRTXZyZ3poWXlyUzlSUDRRbmRFcEJOTUFYV29qNWtJTHNJdmpwN3JvaWZFd1RmaE5oekhEU3lBZmpSdjVIbW1kWmRwZDA1MW1FTUVDWXRuVjZ2aktfWHoxeGZLVDFTQ1NxUFJ0QTdkRk50akw5YWRncFdkZVNEbkVxelZNb2xUQW41N2IwREk?oc=5",
-   "source": "Ekantipur",
-   "ts": 1796128358,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Hearing in the corruption case against Madhav Nepal to begin Monday",
-   "en": "Hearing in the corruption case against Madhav Nepal to begin Monday",
-   "ne": "Hearing in the corruption case against Madhav Nepal to begin Monday",
-   "imp": 4,
-   "tags": [
-    "MadhavKumarNepal",
-    "Corruption",
-    "SupremeCourt"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Old banknotes found scattered inside cave in Taplejung; police begin investigation",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQR0o0ZW01Mm9pN0V2dmV5S1VpSGg0NGVVaERibEVMYjY0MGNiaVh5dlBZaXRTR2ZxSWpzYUpFLU92S1YxRnlVdnZKOUVxQzBDWjZSR0NaX0k3ZFlWbUItQmFxY0hlOUd0STJjMmwwaG1OTDJwS0pTNGE2YjdqUEgta0UxWFFWRk0zMU1ETXNyc3BhUkNlTENDVUFORlNEU2lwWHVYcXpGWkJkVEw2RlY4X1h0S1lPVmNMWFJFUnYyRUI1Y204QWc2ZWpCek00cVU?oc=5",
@@ -7486,7 +7194,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सांसदहरूलाई गृहमन्त्री गुरूङको झारा टार्ने जबाफ",
@@ -7601,7 +7309,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "थारू समुदायले सामूहिक लवाङ्गी पूजा गर्ने",
@@ -7624,7 +7332,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -10795,9 +10503,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1796133698.738677,
+   "en": "INTERVIEW: Nepal Seeks Japan's Help in Building Flood Evacuation Towers",
+   "ne": "INTERVIEW: Nepal Seeks Japan's Help in Building Flood Evacuation Towers",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4yUy1EbG40ZzNleUpWYnpZdEs0cnJ5cm1aZF85RU55WThRYTROY0JRd01KWHZCMUUtMUtVN2JhanQ5YmtxQkljWnZJZmRHUGZ1UUR4cg?oc=5",
+   "source": "Nippon.com",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796133063,
+ "updated": 1796133711,
  "pending_since": 1796133059.9169269,
  "fb_blocks": [
   1790350880.4125228,
