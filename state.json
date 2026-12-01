@@ -1803,55 +1803,12 @@
   "https://gorkhapatraonline.com/news/231039": 1796085655.9896924,
   "https://baahrakhari.com/detail/508709": 1796085655.9896924,
   "https://gorkhapatraonline.com/news/231038": 1796085655.9896924,
-  "https://english.khabarhub.com/2026/01/577556/": 1796086895.0179172
+  "https://english.khabarhub.com/2026/01/577556/": 1796086895.0179172,
+  "https://english.khabarhub.com/2026/01/577560/": 1796087455.9017189,
+  "https://www.setopati.com/kinmel/economy/403744": 1796087455.9017189,
+  "https://www.ujyaaloonline.com/detail/134015": 1796087455.9017189
  },
  "queue": [
-  {
-   "title": "65-year-old fugitive who fled Nepal jail held in drugs cases",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRS1IbHpEelJ1OEFLTE43TkdPS2UteTl2UHA4MFRHRXdvTXFqTTRoVFBMUE9xUjVxMlZ1UlZPVEFtV3o0bnllU3lWdmFHQkd1YVF0bW1wUFRKSkxoalJ1VDRSdjZmTVdTV1hrbUZBWUV5SGxHQUlDZXNMdDFOU28xMlRIcHBpVjFWYUdGS0NxeWx6OUpKcjQtZERHY1hxQ3lLOTZtSm1UcVhHYjFkQUlZT0FCN05taDZ4SHVkQ052Y2dRdEJQYml3YmNSZGlkYUI5dWlN0gHTAUFVX3lxTE1FLUhsekR6UnU4QUtMTjdOR09LZS15OXZQcDgwVEdFd29NcWpNNGhUUExQT3FSNXEyVnVSVk9UQW1XejRueWVTeVZ2YUdCR3VhUXRtbXBQVEpKTGhqUnVUNFJ2NmZNV1NXWGttRkFZRXlIbEdBSUNlc0x0MU5TbzEyVEhwcGlWMVZhR0ZLQ3F5bHo5SkpyNC1kREdjWHFDeUs5Nm1KbVRxWEdiMWRBSVlPQUI3Tm1oNnhIdWRDTnZjZ1F0QlBiaXdiY1JkaWRhQjl1aU0?oc=5",
-   "source": "The Times of India",
-   "ts": 1796058189,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "65-year-old fugitive who fled Nepal jail held in drugs cases",
-   "en": "65-year-old fugitive who fled Nepal jail held in drugs cases",
-   "ne": "65-year-old fugitive who fled Nepal jail held in drugs cases",
-   "imp": 2,
-   "tags": [
-    "Fugitive",
-    "NepalJail",
-    "Drugs"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
-   "title": "महिला किसानलाई सहुलियतपूर्ण ऋण दिन माग",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508707",
-   "source": "Baahrakhari",
-   "ts": 1796058167,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "महिला किसानलाई सहुलियतपूर्ण ऋण दिन माग",
-   "en": "महिला किसानलाई सहुलियतपूर्ण ऋण दिन माग",
-   "ne": "महिला किसानलाई सहुलियतपूर्ण ऋण दिन माग",
-   "imp": 3,
-   "tags": [
-    "Agriculture",
-    "Loan",
-    "महिला"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "मन्त्री र सचिव झाडु बोकेर सडकमा",
    "summary": "प्रेमराज सिम्खडाकालीकोट, मङ्सिर १४ गते । दशौँ राष्ट्रिय खेलकुद प्रतियोगितालाई लक्षित गर्दै सामाजिक विकास मन्त्रालयको अगुवाइमा आयोजित बृहत् सरसफाइ अभियानमा माननीय मन्त्री जितबहादुर...",
@@ -2266,7 +2223,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एचआइभी उन्मूलनको लक्ष्यतर्फ नेपाल",
@@ -2403,6 +2360,54 @@
     "Landslide",
     "Chumnubri",
     "Relocation"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
+   "summary": "कार्यक्रममा ऋणीको कर्जा तथा ब्याजको निश्चित अंश मिनाहा गर्न ९० दिनभित्र व्यवस्था गरिने उल्लेख छ।",
+   "link": "https://www.setopati.com/kinmel/economy/403744",
+   "source": "Setopati",
+   "ts": 1796087340,
+   "weight": 3,
+   "img": "https://www.setopati.com/uploads/posts/Rasuwa-Bhotekoshi-Trishuli-Flood_NPL-(3)-1787736824.jpeg",
+   "lang": "ne",
+   "hl": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
+   "en": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
+   "ne": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
+   "imp": 3,
+   "tags": [
+    "Rasuwa",
+    "Flood",
+    "LoanWaiver",
+    "बाढी"
+   ],
+   "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "मेक्सिकोमा ६.८ म्याग्निच्युडको भूकम्प, ग्वाटेमाला र होन्डुरससम्म धक्का महसुस",
+   "summary": "मेक्सिकोको दक्षिणी राज्य चियापासलाई केन्द्रविन्दु बनाएर ६.८ म्याग्निच्युडको भूकम्प गएको छ ।",
+   "link": "https://www.ujyaaloonline.com/detail/134015",
+   "source": "Ujyaalo",
+   "ts": 1796087100,
+   "weight": 2,
+   "img": "https://www.ujyaaloonline.com/uploads/posts/earthquake_china_final_9P97vspDFm.jpg",
+   "lang": "ne",
+   "hl": "मेक्सिकोमा ६.८ म्याग्निच्युडको भूकम्प, ग्वाटेमाला र होन्डुरससम्म धक्का महसुस",
+   "en": "मेक्सिकोमा ६.८ म्याग्निच्युडको भूकम्प, ग्वाटेमाला र होन्डुरससम्म धक्का महसुस",
+   "ne": "मेक्सिकोमा ६.८ म्याग्निच्युडको भूकम्प, ग्वाटेमाला र होन्डुरससम्म धक्का महसुस",
+   "imp": 1,
+   "tags": [
+    "Mexico",
+    "Earthquake",
+    "Guatemala",
+    "भूकम्प"
    ],
    "cat": "disaster",
    "val": 3,
@@ -5591,7 +5596,7 @@
    "cat": "education"
   }
  ],
- "updated": 1796086899,
+ "updated": 1796087460,
  "pending_since": 1796086259.8112154,
  "fb_blocks": [
   1790350880.4125228,
