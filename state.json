@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZTFfLVpBbV95RmRRaDlmelN2TVBvbHMwdjhrai1vcjI4NGlNNmZfaG5zb2Q5WXRCUDVXSnBVWlBrbHNaWUpNYTRGclg4NTh6cUsxVmJaUktnVDF3MS1qemRzY2xlRi1Ud3N0U1BTQXB4ektYNWp4bHROS2xmUklmUHVOZDUwcWJuZ2xQSmpNVUlyejg?oc=5": 1795936250.400045,
-  "https://english.onlinekhabar.com/muriuki-wins-nepalgunj-marathon.html": 1795936250.400045,
-  "http://english.ratopati.com/story/88788/fao-joins-hands-in-treatment-and-management-of-flood-affected-livestock-organizes-free-animal-health-camp-in-bidur": 1795936250.400045,
-  "http://english.ratopati.com/story/88790/10th-national-games-army-defeats-sudur-in-womens-cricket-final": 1795936409.8951972,
   "https://english.onlinekhabar.com/minister-shrestha-inspects-flood-hit-areas-in-myagdi-and-parbat.html": 1795936850.905041,
   "https://english.khabarhub.com/2026/29/577468/": 1795936850.905041,
   "https://english.onlinekhabar.com/five-fake-inspectors-arrested.html": 1795936850.905041,
@@ -1820,7 +1816,10 @@
   "https://www.setopati.com/kinmel/business/403762": 1796109049.6952236,
   "https://baahrakhari.com/detail/508740": 1796109049.6952236,
   "http://english.ratopati.com/story/89037/president-prepares-to-send-3-ordinances-back-to-government-for-reconsideration": 1796109049.6952236,
-  "http://english.ratopati.com/story/89036/10th-national-games-complaints-of-chaotic-management-of-judo-games": 1796109049.6952236
+  "http://english.ratopati.com/story/89036/10th-national-games-complaints-of-chaotic-management-of-judo-games": 1796109049.6952236,
+  "https://english.khabarhub.com/2026/01/577618/": 1796109291.698563,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb29mMXV5eDhkUXVkbFJmSjdxcFc0ZENPQjUzaDdTZFpZY05mX3FzeGxkMl9hR1NqWWt0U2xvem95SjEtbnk1cFhvTXFPMjNmRlJjZy1lUXVMRXdrMXVHLUhPVGpEeEFDUlRVS1UtdldvVDYxU2VRR2dneUZBUGl4ODJqeDFoMWpDMHhUdndJc1hnQUQxSG15aF9xMlNfTTMtS3pFSVJRQjY?oc=5": 1796109291.698563,
+  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQl9oZDgxcUpRUDFtS1FKTlJUbjdtQkt0Z0YzUW9tMUVOSXVCWUgzNkJ6ZnNpQllEM0NjVHFiT1pTM2VZN1dWbm9RWFVkekg4V0Q0WFBBSkxmX0RzeGd4VkYzYUhhVHBZMURleGI2NVhtZFllNDF2N2F1TU1xWnZKRHAtclZXbjM2LVlV0gFcQVVfeXFMUFEzSFFyQXlxcG14ajFXZTFJd3I4SXZxckd3bVJHZzVHbTBrT0tkTFJYXzFMb1ZlTkJZSEJVbTQzNzNFOG9GRzVrTXE1WVktRXVTNGlmbVBLOGRoX1I?oc=5": 1796109291.698563
  },
  "queue": [
   {
@@ -6252,7 +6251,7 @@
    "cat": "science",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
@@ -6344,7 +6343,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "गोल्ड कोस्ट नेप्लिज प्रिमियर लिगमा दिलीप नाथदेखि एनपिएल खेलेका खेलाडीसम्म, अक्सनमा ७० खेलाडी",
@@ -6712,7 +6711,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दाङमा रक्तसञ्चार सेवा डिजिटलाइज, मोबाइल एपबाटै जानकारी",
@@ -10027,8 +10026,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1796109057,
- "pending_since": null,
+ "updated": 1796109297,
+ "pending_since": 1796109291.698563,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
