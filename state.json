@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/508553": 1795932651.331722,
-  "https://baahrakhari.com/detail/508555": 1795932651.331722,
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQjRFYzNRNWlfUlRyakZ6eDUzVGl1OERCV1NkMVl6YjdEbGUwLUFpVWhVU1NGekZvMWlYcExBd01nck9MdVNZcWIyd3kyaG9PZHZVMUtRcTNqVGs2cy12NXBHYW8xRnFyRlUtRklCbUtMZVJXZ0laRnh3ZVppbTdxOVZrejVpdw?oc=5": 1795932651.331722,
-  "https://theannapurnaexpress.com/story/69148": 1795932651.331722,
   "https://english.onlinekhabar.com/nepali-population-australia.html": 1795933254.5496233,
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE81cDBQTXFkWThEOE1XNzF6ZlhXQ1JDc1hLeTFRWnd2N0ZPQWU5aUc0Wkw0WlM5VDVGdlhsUVE1ampHaGRVYV9sYzBMRG9jRks2UmdWNXVSNVBpVG8yT3c2cm5rTWNQS2Q4OUlPZVYtbDRyUG8?oc=5": 1795933254.5496233,
   "https://www.ujyaaloonline.com/detail/133964": 1795933254.5496233,
@@ -1797,7 +1793,12 @@
   "https://theannapurnaexpress.com/story/69211": 1796104885.0793774,
   "https://english.onlinekhabar.com/displaced-students-at-bhaktapur-holding-centres-return-to-school.html": 1796104885.0793774,
   "https://theannapurnaexpress.com/story/69210": 1796104885.0793774,
-  "https://english.onlinekhabar.com/aaditya-subedi-forbes-30-under-30.html": 1796104885.0793774
+  "https://english.onlinekhabar.com/aaditya-subedi-forbes-30-under-30.html": 1796104885.0793774,
+  "https://risingnepaldaily.com/news/89231": 1796105452.1985862,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11alNJSERFMnlabjRybDRyVnVYTmpKRFJLZ3k4UlpERy0tQ3FoU0VIX0J1TmlJcnI3b2xnRHVaSXJvYkVkcFlvN203Y1BwTEZuUDl1UXNpOA?oc=5": 1796105452.1985862,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVE1Skd0ZmJvMjNMSjFPYjgxMloybWZsYmxTXzRiWTMzMmFaak15bDBuSjZFQTBsR2JMM182Sm9HdGRWQWIyQ1c2eTl1LXUxNFh4NzVVZDNORnBrMHRGYjBrTU5GbXdNN0NpV05jM0lfQlk5SS1ZTmdMeDlRZ0gtQk03OVQxYllZTGNIZHg2SlZ1WElvZmJBeFBpdUtiS2FfcHcxNlpuNGpzeTZfMHJV?oc=5": 1796105452.1985862,
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMzdHY1d1X3pxbjRpUGFFb0x1VWg2R1lPaHFxMzJyYnNSUkhpNUpwbHlCSlltaTgxbmExQ1VFM3IwTTRmb3U3eGpnZGY3RWkzSkZ0TVBGdkM3d3lqaTB2WGwwVGhkQmJHQ29NUWpBbm40aUxJRmRWejF2S3RDTU1sb1Y5VkVodlBwaTRFN2t1LWpuXzVsUmJPNy1LTDFlUkNQMHE0NnI3VmtEb0xv?oc=5": 1796105452.1985862,
+  "https://thehimalayantimes.com/nepal/rsp-will-win-upcoming-local-and-provincial-elections-claims-amresh-singh": 1796105452.1985862
  },
  "queue": [
   {
@@ -4671,7 +4672,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आर्सनलसँगको खेलका पाँच निर्णयबारे म्यानचेस्टर सिटीले माग्यो स्पष्टीकरण",
@@ -5155,7 +5156,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दुर्घटना भएको झन्डै २ घन्टापछि कारमा लाग्यो आगो, जलेर नष्ट",
@@ -5564,7 +5565,7 @@
    "cat": "tech",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "AI-generated fake photos and videos fuel blackmail of teenagers in Nepal",
@@ -5586,7 +5587,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "संविधानको मर्यादा कि सत्ताको प्रतिष्ठा ?",
@@ -5882,6 +5883,28 @@
     "Nepal"
    ],
    "cat": "society",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
+   "summary": "Key Takeaways: RSP lawmaker Amresh Singh predicted strong electoral gains for his party He cited public participation in the Mechi-Mahakali foot march as evidence of growing sup...",
+   "link": "https://thehimalayantimes.com/nepal/rsp-will-win-upcoming-local-and-provincial-elections-claims-amresh-singh",
+   "source": "Himalayan Times",
+   "ts": 1796104873,
+   "weight": 3,
+   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/01/52093.jpg",
+   "lang": "en",
+   "hl": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
+   "en": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
+   "ne": "RSP will win upcoming local and provincial elections, claims Amresh Singh",
+   "imp": 2,
+   "tags": [
+    "RSP",
+    "LocalElections"
+   ],
+   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -9046,7 +9069,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796104895,
+ "updated": 1796105457,
  "pending_since": 1796104885.0793774,
  "fb_blocks": [
   1790350880.4125228,
