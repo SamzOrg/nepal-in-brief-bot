@@ -1808,7 +1808,9 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc1AzVzd4OExyekk1aUFDZjlvUVdTZ0Q5RnkzOVJiTU8xNWF6NUZWSVdFLWYtNXZuVTNqZENiczhabFJvMlBJX3QzZExROU5LLUZsSTItR1hxNnczdVFxN0FaejZnQzg4azN0QnRDRV85dzVyNGVkWmZvVS1VdEE1WmlZSTA1R1dPd1JYSFh6bHBDQW4xUG8tYzV1eDdfdC1FZFFUNnVPd0hhU1F0cUdN?oc=5": 1796097682.4356518,
   "https://gorkhapatraonline.com/news/231078": 1796097682.4356518,
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeVBqYnhOWXVvOHpJckhBTGlVdmpZb0hfSHZwUUd6Y2VVX2tVUzIxZ2JtR0dySkhyUkNpamV6aGZPb2lQME83OGtRSUtVTHlHc1Q4ZUJlVnFnY000TlZfcEtHbC1iMkJTMm95dkRWMlN2Q0ZpdkF4UVdfdFZqZnN3WTU2NVFweVplWHhYN3p0X0V3WHkwRDlJZWpubWdHUTJ4R1NadExGM0xleXdDQnoyNGJScTVBc0c3c2xhOXhtZFFOY0RtY0hrYVlNVDh2Wk0?oc=5": 1796097682.4356518,
-  "https://gorkhapatraonline.com/news/231077": 1796097682.4356518
+  "https://gorkhapatraonline.com/news/231077": 1796097682.4356518,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPek9TRi1RYngtVmltamZ1UjFyZXNJdkYwTWN3ZUpFZm5BNVNKQUJVMjNWMFMwMmxKeEktdlFaS0NyRFBJTmFHWjl2bVY3Ym5IMVV2VGVzZlRNZ2luNVFyLTBGMmlsZEZIYXpKVVdWWVoxV2VSZFZOUTk4ek5Yckw2MHdORU1lNzRNTVlONmQ0V01pcDl5cmEwaFRsVnJ0ZEJrY0NJNF95QS1BOVU?oc=5": 1796099474.3574293,
+  "https://kathmandupost.com/world/2026/12/01/sheikh-hasina-says-ready-to-risk-death-cross-into-bangladesh-by-land-if-needed": 1796099474.3574293
  },
  "queue": [
   {
@@ -2086,7 +2088,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Nepal Rastra Bank announces today's foreign exchange rates for major currencies",
@@ -4708,20 +4710,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed",
+   "summary": "The former prime minister says she is determined to return on December 16, even if it means crossing the border without travel documents, as Dhaka presses India to extradite her following her death sentence.",
+   "link": "https://kathmandupost.com/world/2026/12/01/sheikh-hasina-says-ready-to-risk-death-cross-into-bangladesh-by-land-if-needed",
+   "source": "Kathmandu Post",
+   "ts": 1796085075.1059508,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed",
+   "en": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed",
+   "ne": "Sheikh Hasina says ready to risk death, cross into Bangladesh by land if needed",
+   "imp": 1,
+   "tags": [
+    "SheikhHasina",
+    "Bangladesh",
+    "Politics"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795494060.803996,
-   "en": "Government plans more ordinances before convening Parliament for infrastructure summit",
-   "ne": "Government plans more ordinances before convening Parliament for infrastructure summit",
-   "link": "https://kathmandupost.com/politics/2026/11/24/government-plans-more-ordinances-before-convening-parliament",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795495268.253147,
    "en": "Earthquake jolts Nepal; tremors felt in Bangladesh",
@@ -7891,7 +7905,7 @@
    "cat": "world"
   }
  ],
- "updated": 1796098875,
+ "updated": 1796099478,
  "pending_since": 1796098261.74913,
  "fb_blocks": [
   1790350880.4125228,
