@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/230901": 1795972853.974485,
-  "https://baahrakhari.com/detail/508607": 1795972853.974485,
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3pZSE9PaERlQ1IzVmFHUWtIVHVvT0x2Zy1fOXBvdDFLNEVZR0JGeTVtaGNmQkhEV3pEeS1EZ2taZW5UZ2YxZXJsUUR2WFhrRTl1SmpRY0RUcE9JZ2FiaE5BYVZBNWRqcXBCZHF5Njh5OUh1YWRrQlYwU2xQekNkNWU5UHZmcDA4aFdXUjlIcmE?oc=5": 1795972853.974485,
-  "https://www.gorkhapatraonline.com/news/230899": 1795972853.974485,
-  "https://baahrakhari.com/detail/508606": 1795972853.974485,
-  "https://gorkhapatraonline.com/news/230901": 1795973467.0877597,
-  "https://gorkhapatraonline.com/news/230899": 1795973467.0877597,
-  "https://gorkhapatraonline.com/news/230898": 1795973467.0877597,
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2V3OElhX1lhM2hPWHlEMnpQWGNnb3lhUDY1a3lNYVhrUFk0SjZKN09qclpxYWZvdkJrQ1VhSFVJNzFFb1hucmRoQnhXZUZTcXpGOTlMRWNWeG9jbVhCTUdpS21fcVE2NWxVRWZLbFBibkNpQVlRZDBaVEFsa0RodDd3Q0Nka2oxdEJvYnp4ZlhPTjN5Z29lMzEzSjZzSzd1N1lYd3c1bWtoOXA5aXdGckk0Q2d4TjRhckHSAb8BQVVfeXFMTlB6LXZiX1czXzdLMmVUNEp0WnZMV0F5cGVLMVhfT2YtcXJfNlF4Zm1JUzBYWmswVUItdm5wS0UyODdXOW42eFNwWVpjT2NBTnVXSWE0SV80Yk9nZ0tKLVFOZHZua0NWbk9yNHdoN29mYUYyaW40OFBySElVM3JBN0phaU5DdWhJNXpockxXX2Y2ekljYUVuMUpaR0dYUWtVdzRydzI0cG82NHQxaEdWREZYWnFheXJXVElNX2JCM1U?oc=5": 1795974651.4344952,
   "https://news.google.com/rss/articles/CBMiogJBVV95cUxNSDE2bzBQeHg2WHEzbzJhQW9aU0ZHVHV6d1hXNDNBS3l1TW1xWF9CbjFIY0NWZnhGQ1gyQlNTM3Z4eHVkendMX2NXaThvOHJVb3d2VFpMNTJ3QTVRejBfcDktT0dJb0xuRDVuVmJoVy1LUjRtZDJrNkhteDlrd1I2ZFVCdWRqcjhvaUFvNF9fbkN2RWFvQmN4MFVfS2piMkJibkFoX29jVjVzZVZYTUtQaktXX1UyWFNjdm1ZdDNpZXBVTlZlalQ3WnRxSEpIMTRUa1htQWtiUXYzaW4wM0paYVRLWGdVTUVPQWhDSXZYODlHMU1sUmtaNHNPRDRoOW81YmFhNFhqaVZlRWpSQ1kyOWdTdUE0MklLZ2lKRkFqOEZnUQ?oc=5": 1795975281.531051,
   "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kc0lwZHJ1QTRiSnRfaDFtcG44RTJuYlQxU1dYSmdtbFA4dUxTQWI0UlBLSGs2NUo5Vzdnci1ZWHlJMFlkSGhZMUw5NFhKN05QODFKajhjSWlBbERLeVE?oc=5": 1795975281.531051,
@@ -1930,122 +1922,11 @@
   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmQWo1U3J4R3Z0UEpsQURwZ3FkNFFpTEtuVThIT2NFSzFyWldPTFZSb21udDlDR2kyUXFPaEJQZnZWSy16V2FZWEVNbVdyVEdRbVJNVTA3Zklkb3BQREg3XzRvUndZVjJZQ3Y3c0dUTEZDLVBXRDlDTDBXV3Rmdw?oc=5": 1796145651.45577,
   "https://baahrakhari.com/detail/508812": 1796145651.45577,
   "https://gorkhapatraonline.com/news/231167": 1796145651.45577,
-  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMVBiZC1KRjNmLUtUd2g0TThXcTFHbnRVa0JvZHU5c0xXSUszcDNmc2FQUUM3ZWlDa2JwV3BNZklVdFZ4bzk4bVNrSDkxblp5V2x4UmRyRE5UQ0tuSkNUamhBdTBTZmhXUUtoMmE5UGItS3p0Wk0xRDFlbnJjYUx3Y3FiYnBMclM2cEVYLXNLQVdTbkdZLUhwbUtZVl9VRjYwRU56cFJWc21ZTWZpX2lXY01UZ0lNel9LVzNrUlp0MTFRMWVxNE56R3JfSjRBTkNJWEZSc250NFpEeGozTHRjZ0JsS3NlS0RndTBiXw?oc=5": 1796145651.45577
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMVBiZC1KRjNmLUtUd2g0TThXcTFHbnRVa0JvZHU5c0xXSUszcDNmc2FQUUM3ZWlDa2JwV3BNZklVdFZ4bzk4bVNrSDkxblp5V2x4UmRyRE5UQ0tuSkNUamhBdTBTZmhXUUtoMmE5UGItS3p0Wk0xRDFlbnJjYUx3Y3FiYnBMclM2cEVYLXNLQVdTbkdZLUhwbUtZVl9VRjYwRU56cFJWc21ZTWZpX2lXY01UZ0lNel9LVzNrUlp0MTFRMWVxNE56R3JfSjRBTkNJWEZSc250NFpEeGozTHRjZ0JsS3NlS0RndTBiXw?oc=5": 1796145651.45577,
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeW11OFY2dzZfMEhraFpFTU5DWGFJQS1sOGRmWDBERHJLcFJwMkU3ZHVLaUJfTGRFcXcwRFVxUGVFeUV5V094MklQYWxhS0tJNUlxX2dnX3ZYVnpLdVBjWnRlLTdlcDFabzZIalJFdHpfNXUxZ2V6b1QzMldRSHpNN0VoR3k2Uld1RHM4bmliRjRpUGpXOEs0RTZINDh1aWxkcTRtME9RdW9fNExRb2gtMXhhUTB2dGdPMnpVTlZWSl9fdE03ZjYtaDdEYmp6R1Zq?oc=5": 1796146284.8103235,
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjl6MjhMak9qaElJMnBvOGJDLV9wanc2LW9GY0NMTGw4eTZfUnlxTGtwdGlnbDRmeV82eVhLMkg5TW55eHRTd05iUU1BdERRV1ZaT2NTeEQzWGU0ZU9aZ1k3R2dQRWt5Vl91MGdJLTgwNGYtLWxvTzN2WWd0QUFYV2hsXzJkWGdSeF9FM2JVQWY0TVgyQ2hCNFJnQWR3ZkVMLXlBSVpzMlVTamtLd1NMNmhVS01fN1FzQWNBWUl0aEtVOXVxVVJfTUJhZG1HQ3VNRkhHQmE1Y01GZw?oc=5": 1796146284.8103235
  },
  "queue": [
-  {
-   "title": "Anthropic says AI-discovered cryptographic weaknesses pose no immediate security threat",
-   "summary": "Kathmandu, December 1 Anthropic said its AI models had uncovered a new algorithmic approach to solving mathematical problems underpinning certain encryption systems, but stressed that the findings do not pose an...",
-   "link": "https://english.onlinekhabar.com/anthropic-says-ai-discovered-cryptographic-weaknesses-pose-no-immediate-security-threat.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796117394,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/10/Anthropic.png",
-   "lang": "en",
-   "hl": "Anthropic says AI-discovered cryptographic weaknesses pose no immediate security threat",
-   "en": "Anthropic says AI-discovered cryptographic weaknesses pose no immediate security threat",
-   "ne": "Anthropic says AI-discovered cryptographic weaknesses pose no immediate security threat",
-   "imp": 1,
-   "tags": [
-    "Anthropic",
-    "CyberSecurity"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Yemeni Soldiers Killed in Houthi Missile Attack on Saudi Border",
-   "summary": "Kathmandu. Yemeni army sources said that 60 Yemeni soldiers were killed and more than 150 were injured in a missile...",
-   "link": "http://english.ratopati.com/story/89068/60-yemeni-soldiers-killed-in-houthi-attack-across-saudi-border",
-   "source": "Ratopati EN",
-   "ts": 1796117286,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/saudi-arabia-2560x1248_uclhhbcdax_c3lQSKIg55.jpg",
-   "lang": "en",
-   "hl": "Yemeni Soldiers Killed in Houthi Missile Attack on Saudi Border",
-   "en": "Yemeni Soldiers Killed in Houthi Missile Attack on Saudi Border",
-   "ne": "Yemeni Soldiers Killed in Houthi Missile Attack on Saudi Border",
-   "imp": 1,
-   "tags": [
-    "Yemen",
-    "Houthi",
-    "SaudiBorder"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
-   "title": "प्रजिअ र वडाध्यक्षहरुबिच चर्काचर्की",
-   "summary": "बोमलाल गिरी नवलपुर, मंसिर १५ गते । भूमिहिन सुकुम्वासी तथा अव्यवस्थित बसोबासीलाई जग्गाधनी पुर्जा वितरण प्रक्रिया अघि बढाउन माग गर्दै जिल्ला प्रशासन कार्यालयमा ज्ञापनपत्र बुझाउन गएका...",
-   "link": "https://gorkhapatraonline.com/news/231111",
-   "source": "Gorkhapatra",
-   "ts": 1796117165,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394302/conversions/Gyapan-1-original.jpg",
-   "lang": "ne",
-   "hl": "प्रजिअ र वडाध्यक्षहरुबिच चर्काचर्की",
-   "en": "प्रजिअ र वडाध्यक्षहरुबिच चर्काचर्की",
-   "ne": "प्रजिअ र वडाध्यक्षहरुबिच चर्काचर्की",
-   "imp": 2,
-   "tags": [
-    "LocalGov",
-    "CDO",
-    "विवाद"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "सरकार फेर्ने भनेर कांग्रेस पाँच वर्ष सडकमा आउँदैन- गगन थापा",
-   "summary": "",
-   "link": "https://www.setopati.com/politics/403786",
-   "source": "Setopati",
-   "ts": 1796117164,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सरकार फेर्ने भनेर कांग्रेस पाँच वर्ष सडकमा आउँदैन- गगन थापा",
-   "en": "सरकार फेर्ने भनेर कांग्रेस पाँच वर्ष सडकमा आउँदैन- गगन थापा",
-   "ne": "सरकार फेर्ने भनेर कांग्रेस पाँच वर्ष सडकमा आउँदैन- गगन थापा",
-   "imp": 3,
-   "tags": [
-    "GaganThapa",
-    "NepaliCongress",
-    "Government"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
-  },
-  {
-   "title": "Nepali Congress Faces Crucial Test as Opposition Party",
-   "summary": "'The extent to which the opposition is given space itself shows how democratic the system of governance is' - as...",
-   "link": "http://english.ratopati.com/story/89067/congresss-questions-are-not-weak-on-the-governments-intentions",
-   "source": "Ratopati EN",
-   "ts": 1796117224,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/g_XMnyqtjZi0.webp",
-   "lang": "en",
-   "hl": "Nepali Congress Faces Crucial Test as Opposition Party",
-   "en": "Nepali Congress Faces Crucial Test as Opposition Party",
-   "ne": "Nepali Congress Faces Crucial Test as Opposition Party",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Opposition"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
   {
    "title": "SAARC Secretary General Topge pays courtesy call on Foreign Minister Khanal",
    "summary": "Kathmandu, December 1 Dasho Sonam Tobgay, the 16th Secretary General of the South Asian Association for Regional Cooperation (SAARC), has paid a courtesy call on Foreign Minister Shishir Khanal. During the meeting at...",
@@ -5429,7 +5310,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "क्रिकेट रंगशालाको जग्गा माछा पाल्न भाडामा दिँदा माटो भर्नै करोड खर्च",
@@ -9023,8 +8904,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1796145658,
- "pending_since": null,
+ "updated": 1796146289,
+ "pending_since": 1796146284.8103235,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
