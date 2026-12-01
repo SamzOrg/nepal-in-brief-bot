@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYTZhVXR4Umx3V0JFTTBfRTB6TDJsZG5DdEtCYUZ4NmgyVElNeVFoVWN0cElQT1p0TGZXMjdTa2dRc1hJMW5UbUI1aHJfc3dqSHRIU3R1VEFkUmFKcExWdmQ3LTY2eXpQNjRCYWNfU0lKdGNQeXljM2ZSMWx0NC0yak9mZW1lR1VhX2IwaGkxSVZjVkk?oc=5": 1795969251.7792387,
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSGhvNThGSV9PQU42Tmw0OVJ0VzMwQ0ZwLS1URGdWT2dJVkFKVlFWc091X3FaZUtqR1EwUWk0bWlvcEFmZWoteTd0RER5NmttWmhMV2hVNk0tbDFSc1Q0U1B5MnNrUFlZSUlLVlVsUnFod2F4b1JRS2dlbEZqeW5vSGNYZGNtSGNrcGY2TEhTMDJSb3Z4ZEtyd1hpTzFfU2gzbEttb3JBR1Z6em00MWgtd2FCVzRUOGVWU0FGRDJEQWhSendNT0VaZWY4Z1hzRHhyZlHSAdIBQVVfeXFMTkhobzU4RklfT0FONk5sNDlSdFczMENGcC0tVERnVk9nSVZBSlZRVnNPdV9xWmVLakdRMFFpNG1pb3BBZmVqLXk3dEREeTZrbVpoTFdoVTZNLWwxUnNUNFNQeTJza1BZWUlJS1ZVbFJxaHdheG9SUUtnZWxGanlub0hjWGRjbUhja3BmNkxIUzAyUm92eGRLcndYaU8xX1NoM2xLbW9yQUdWenptNDFoLXdhQlc0VDhlVlNBRkQyREFoUnp3TU9FWmVmOGdYc0R4cmZR?oc=5": 1795969762.8766022,
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVXJRVXpHX2VjX25vSG50OGNidWlGT3QwTnVnY2NBUjVEQ09help0V3dYblNtRVpfSVN3T1ZoOEo2bThiM3dzcV9GMDhKbUpwQm1YTkV5TlVyWVo2VWNZWEdTamNEblNGV2Q3MUFXbGxEVklHeFNrdGNFZjBUUFlXNlQ0MU1pc0F5ajR6eHhFZk05Qm4xTTExdVV4NHViOFBpTUx1Z2xwSEdMRWZjV3p4QkdaMGhGeUNYcGVKb0MxbE1GV2lmaVM5QTE1Z0djalozQ3RRM21JQ3RmNWM?oc=5": 1795969762.8766022,
   "http://english.ratopati.com/story/88844/tractor-accident-in-banke-driver-dies": 1795970450.854497,
@@ -1926,7 +1925,8 @@
   "https://www.gorkhapatraonline.com/news/231164": 1796140887.4359052,
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVDB1ZjF3UHFOLTAzcWFCdXlHcHlJZmMyY1JDcXpZSEM4MWs3ZnRJYkNmdEQ3T29DSWJLNTFwOHNiM0txZDhqYmMweGQ5NzQzaGw4Z3pGNGJEOVI0Tk82QV9LN1p3MHlmQmJIekp2TExCbXc5ZDdXU0FkLUZhWVhFMFYwajducnI3WFJQdVM1RHQzQ0VQTVN0M19hUlU5Rkl6VS1kR09sZzFqdHBGVFAzdzRuRG1tYWh0WU9TR0lBSm1nYmVCQW9scmRmYmdfNVEtZ0lWWjBHNA?oc=5": 1796140887.4359052,
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVUwU0xMbXpnSEx2a0tnbU94a2xCZlJqdjNoZUZYT1UtZXRlUGhZS2lfX2tlZVU1VFYtZjhMODFTNDREbjEzQjFUeUVHUGNuNkZrcS05V3dLcmZ4WHNITnVtamIxYzFVczFVM3pEQnY1UDNfN2R2LXgtekFDbUczdTFLWDFtMlJxOEs5OVhNQWNqbkJjZ0RnY3JzVQ?oc=5": 1796141458.3619413,
-  "https://www.gorkhapatraonline.com/news/231168": 1796141458.3619413
+  "https://www.gorkhapatraonline.com/news/231168": 1796141458.3619413,
+  "https://gorkhapatraonline.com/news/231168": 1796142060.1591458
  },
  "queue": [
   {
@@ -2044,29 +2044,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Rafting begins on the Sunkoshi River",
-   "summary": "Udayapur, Dec 1: Commercial rafting has commenced on the Sunkoshi River, stretching from Dhaplangghat to Kamphughat in W...",
-   "link": "https://risingnepaldaily.com/news/89236",
-   "source": "Rising Nepal",
-   "ts": 1796112881,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Rafting begins on the Sunkoshi River",
-   "en": "Rafting begins on the Sunkoshi River",
-   "ne": "Rafting begins on the Sunkoshi River",
-   "imp": 2,
-   "tags": [
-    "Rafting",
-    "SunkoshiRiver",
-    "Tourism"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "Activists Demand Social Justice for Halia Community in Karnali",
@@ -6373,7 +6350,7 @@
    "cat": "accident",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -9557,7 +9534,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796141463,
+ "updated": 1796142063,
  "pending_since": 1796140887.4359052,
  "fb_blocks": [
   1790350880.4125228,
