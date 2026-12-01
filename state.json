@@ -1815,7 +1815,9 @@
   "https://www.gorkhapatraonline.com/news/231055": 1796091053.867282,
   "https://www.gorkhapatraonline.com/news/231054": 1796091053.867282,
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMnRQZWllOHVFZ25zYjU2SFZIdjUwSjFsSzVYTmYwWTUzeDB2ejdUY3kyM0Y2MU5MQ2NMdE1vYWNycWpwU1diZF81bTRpS0djaDdGLWt2c3VqWlV2dkFocVEzSVFJNDA5ODFoZ1dIUWNKY3hkeUFhUHhjcFZqcG96VDFHV2FvV2d6Nk9iZzhaV3phRTVVTmdmNWRJVzEtZ3R0cFhz?oc=5": 1796091053.867282,
-  "http://english.ratopati.com/story/88993/singer-and-composer-sudam-thapa-passes-away": 1796091053.867282
+  "http://english.ratopati.com/story/88993/singer-and-composer-sudam-thapa-passes-away": 1796091053.867282,
+  "https://english.khabarhub.com/2026/01/577558/": 1796091646.9582922,
+  "https://news.google.com/rss/articles/CBMiywJBVV95cUxNUEluT1lXUnRjOURNdkUxa1hBNzBrRk5xQWhSOUZUSWVhbjVmbk1HTFFEdU45c2Rib0hIR1ZSNXdSSW5QbEpLMmdGUjFsc3R4V1l0d2d1RWIyNXFxRktkajNoR1EzZllaYkhsdWNsNHVuT0M3LWU4TmxNTTJyQnl6Wm9vLUF1TmQ0ZnA3XzNFc19nYm9JUEpMUjZuYkZpVExTVTAzaGxYNFppSlFWZlN5WUN6TU1pUWIyYUFiVVAzWWJLdV9iQm1OalRmSFVBb3ZpckJuTndSMnlHQ05Vek1GMUpUU3VZY1lhUUlWa2IxalZvSjZvTzljeXNDd2J5bDFfbGdWS2tNRWdhMFJIZnJYVHdxdFl3d3dGdEIzU3ItTi0zTHJrM1h5WTR1ZUFCUjdqV1JMS0RfcUJ5T1NQNXZuMHBacHJ3MzVMX2RZ?oc=5": 1796091646.9582922
  },
  "queue": [
   {
@@ -2276,30 +2278,6 @@
     "HetaudaCement",
     "Industry",
     "Cement"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
-   "summary": "कार्यक्रममा ऋणीको कर्जा तथा ब्याजको निश्चित अंश मिनाहा गर्न ९० दिनभित्र व्यवस्था गरिने उल्लेख छ।",
-   "link": "https://www.setopati.com/kinmel/economy/403744",
-   "source": "Setopati",
-   "ts": 1796087340,
-   "weight": 3,
-   "img": "https://www.setopati.com/uploads/posts/Rasuwa-Bhotekoshi-Trishuli-Flood_NPL-(3)-1787736824.jpeg",
-   "lang": "ne",
-   "hl": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
-   "en": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
-   "ne": "रसुवा बाढी प्रभावित ऋणीका निश्चित कर्जा मिनाहा गर्ने घोषणा",
-   "imp": 3,
-   "tags": [
-    "Rasuwa",
-    "Flood",
-    "LoanWaiver",
-    "बाढी"
    ],
    "cat": "economy",
    "val": 3,
@@ -2970,7 +2948,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "A novel brings Tansen's history, culture and tourism into focus",
@@ -3139,17 +3117,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795486262.009536,
-   "en": "5.3 Magnitude Earthquake Hits Eastern Nepal and Sikkim Border",
-   "ne": "5.3 Magnitude Earthquake Hits Eastern Nepal and Sikkim Border",
-   "link": "http://english.ratopati.com/story/88004/earthquake-jolts-taplejung-sikkim-border-area",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1795486858.5965488,
    "en": "10th National Games Begin in Surkhet with Six Sports Events",
@@ -6317,9 +6284,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796091653.4077575,
+   "en": "रसुवा बाढी प्रभावित ऋणीको कर्जा तथा ब्याजको निश्चित अंश मिनाहा गरिने",
+   "ne": "रसुवा बाढी प्रभावित ऋणीको कर्जा तथा ब्याजको निश्चित अंश मिनाहा गरिने",
+   "link": "https://www.setopati.com/kinmel/economy/403744",
+   "source": "Setopati",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796091061,
+ "updated": 1796091667,
  "pending_since": 1796089847.7735808,
  "fb_blocks": [
   1790350880.4125228,
