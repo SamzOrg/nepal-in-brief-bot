@@ -1956,7 +1956,9 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRGtULWZnMVVpc05qLXJDVWVoVTlpRGh0OUpiUmhna1ZiRlotT3UydE5hWlowZDhMUVpXNTZnYmZqbWZDX2hmZS1IWXpqV0poOGY0dEFlbHhhdGROSHVlQVV1TVVFd2RWNzZ6TmxudFo5VW84d3BFaXAwY1Q3MTNUbVZDNTVVN3NSM1hYVXptcEd0ZEJiZFhMU1hORHlKMFFTSEdPQnEtMzZHZ3AycF9F?oc=5": 1796185262.9171247,
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUsxSHdjWkJrZjZ6SzdrUWxpSlg0dzI4M09EZEVHd293ME9aQkNYOFNpdkNnZjBxTE15RllDWk5mTk9EeVpja3hTanM0NWYzRUh1RXNDN09UVXd3RGVlVF9EM2R2X0EwTnFva3lGdFNxaS12TFFhN296bDdKbmh4bk10TDBoVzZEWFRZdEtoQUQwRTc0Z3YwTHB3QmtnektENFFF?oc=5": 1796185262.9171247,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSFFkRVE1d0daVnhYb0xyajJvenV1WHV4QlJ2cVN3R3M5NklMTnZjVGM0RDlqbmpkVDFhZU9nZjJvaDA4Wm9KOXRITExuMHlNSlRQckhyUGJCWks3ZUNud2tVZExsdi1tUEJYUkZSS0lRRUtNS3N0SGp5bVpZeE5adkFGZXg2MERRUTJqRnQtT1dES2lRSTlnWEUyYlpnU0FPa3ZwT3RXamt3QQ?oc=5": 1796185262.9171247,
-  "https://kathmandupost.com/art-culture/2026/12/02/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93": 1796185262.9171247
+  "https://kathmandupost.com/art-culture/2026/12/02/michael-caine-the-cockney-who-conquered-hollywood-dies-at-93": 1796185262.9171247,
+  "https://gorkhapatraonline.com/news/231230": 1796185869.521513,
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWmFFZHlXZFZxV3AxSWpidWpIaE9acmdpUWVMT3hPb3p6WXlLV3l2RUVMRkJWbDV3ZWw1SkNielRxS3k5ZHNhVWZMOTFDNU1lRDljaG5FS1pmcElmbU5EMmp3ZkRqX0d4aVd0M3FzREhCUm9TankwQ21QbWRQd3hkbnpqZUJZbURmOGFhTk9VZHhMV3NCSTNyUk1IRGQ5X1BnVU5yenRqRGhhc3pELUZWRU1ZUERVZ3l5cHJYNFh3?oc=5": 1796185869.521513
  },
  "queue": [
   {
@@ -2410,7 +2412,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Vital Economic Package",
@@ -3764,7 +3766,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "बिपी कोइराला स्वास्थ्य विज्ञान प्रतिष्ठानबाट ९ जना बिचौलिया पक्राउ",
@@ -4843,17 +4845,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795580474.4409251,
-   "en": "पाल्पामा सामान्य विवादमा ढुंगा प्रहार गरी एकको हत्या, आरोपी पक्राउ",
-   "ne": "पाल्पामा सामान्य विवादमा ढुंगा प्रहार गरी एकको हत्या, आरोपी पक्राउ",
-   "link": "https://www.setopati.com/social/403327",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1795582284.930233,
    "en": "India dismisses 8-year-old EPG report on Nepal-India relations as irrelevant",
@@ -8034,7 +8025,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796185283,
+ "updated": 1796185877,
  "pending_since": 1796184651.7371655,
  "fb_blocks": [
   1790350880.4125228,
