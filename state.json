@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/508666": 1796032258.08686,
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM2NZb2hHdlcwbDZsTEdHUDBSVDFlemFfMXh3WV9CMUNpUnpGQTRyZUViUkFneWdzQkd1WEdXa1ZPSVpjVEJmN0N4X3hObnJuY0J1dldiWmFveFI2dkp2S2dmeWgyVUNFaHo3SHo1blh1bVRhRU5OOXlOaUllZXc5MFFQeXhJVEVWR1YxSkNGSklVVlU2cFczYnU2NEhuUFlmNDZvQXhfbWRNdw?oc=5": 1796032258.08686,
-  "https://www.gorkhapatraonline.com/news/230983": 1796032258.08686,
-  "https://www.gorkhapatraonline.com/news/230982": 1796032258.08686,
-  "https://www.setopati.com/sports/NationalGames/403712": 1796032258.08686,
   "https://www.setopati.com/social/403713": 1796032890.3899934,
   "https://www.gorkhapatraonline.com/news/230985": 1796032890.3899934,
   "http://english.ratopati.com/story/88943/subcommittee-formed-to-study-bhimphedi-tunnel-instructed-to-submit-report-within-a-month": 1796033457.273411,
@@ -1964,7 +1959,14 @@
   "http://english.ratopati.com/story/89224/illegal-marijuana-cultivation-destroyed-in-siraha": 1796205052.0303924,
   "https://www.gorkhapatraonline.com/news/231270": 1796205052.0303924,
   "http://english.ratopati.com/story/89223/the-need-of-the-day-is-unity-among-revolutionaries": 1796205052.0303924,
-  "https://www.gorkhapatraonline.com/news/231268": 1796205052.0303924
+  "https://www.gorkhapatraonline.com/news/231268": 1796205052.0303924,
+  "https://gorkhapatraonline.com/news/231274": 1796205687.69187,
+  "https://english.khabarhub.com/2026/02/577776/": 1796205687.69187,
+  "https://gorkhapatraonline.com/news/231273": 1796205687.69187,
+  "https://gorkhapatraonline.com/news/231272": 1796205687.69187,
+  "https://gorkhapatraonline.com/news/231271": 1796205687.69187,
+  "https://gorkhapatraonline.com/news/231270": 1796205687.69187,
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPakJMb2d0SVh3SkJzRjZNVl9vYlhmdTVHV1plbkJrTHhsN3ZheEdadUU4SWdVM2k1enp6R216Vy1XeHBZbTVrTXpaWUNUVzJacXB0bVRFd01CQkN2dzVvUUZ1V0E1U2NKTlRuVUcyTzNfYTN4VVI5SmZ2Z2dpVi1ySmdtbmR4S21ydUMxcmVhYUtPdkkySVZR?oc=5": 1796205687.69187
  },
  "queue": [
   {
@@ -2106,29 +2108,6 @@
    "hits": 1
   },
   {
-   "title": "Mother tongue language rights don't implement themselves: Lessons from Nepal's classrooms",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYzJNWXlmVjZBWVBKZHJudEZ0RTZ6RkxSak12cE43OERPRDVVMTdCeF9hMGdyOFk2QzJaQ2dpX1RxekMzWVM1Wko0dFAxaVZFRE9uSjg5eWQwTUZIMTRnc1ZqNkJnLXV4dkhJX2xVWU03aGZDTV9yS2QyREJCN2lTeWFLa3ItVHJSeXdBQXBXeXBtWXRoaGN2UzFyMFRFVU93OHpXenFaejhueXdjajRPZUc0cGNPSk02TTdXdlhlWXM0aEpIYUR5N2EtZlRHaGhza1pj?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796176695,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Mother tongue language rights don't implement themselves: Lessons from Nepal's classrooms",
-   "en": "Mother tongue language rights don't implement themselves: Lessons from Nepal's classrooms",
-   "ne": "Mother tongue language rights don't implement themselves: Lessons from Nepal's classrooms",
-   "imp": 2,
-   "tags": [
-    "MotherTongue",
-    "Education",
-    "NepalClassrooms"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पुराना लगानीकर्ताका समस्या नसुल्झाई नयाँ लगानी आउँदैन- चन्द्र ढकाल",
    "summary": "उनले लगानीकर्ताले भोगिरहेका साना प्रक्रियागत समस्याले समेत नयाँ लगानीको वातावरणमा असर पारिरहेको बताए।",
    "link": "https://www.setopati.com/kinmel/economy/403824",
@@ -2195,29 +2174,6 @@
    ],
    "cat": "crime",
    "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "आर्थिक सुधारको प्रयास",
-   "summary": "अहिले मुलुकमा युवापुस्ताको सरकार र नेतृत्व दुवै छ । राष्ट्रिय स्वतन्त्र पार्टीले करिब दुई तिहाइ मत ल्याएर एकल सरकार बनाएको छ । लामो समयदेखिको राजनीतिक अस्थिरता अन्त्य भएको छ । यस्त...",
-   "link": "https://gorkhapatraonline.com/news/231200",
-   "source": "Gorkhapatra",
-   "ts": 1796176689,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394407/conversions/sampadakiya-nnew-original.jpg",
-   "lang": "ne",
-   "hl": "आर्थिक सुधारको प्रयास",
-   "en": "आर्थिक सुधारको प्रयास",
-   "ne": "आर्थिक सुधारको प्रयास",
-   "imp": 3,
-   "tags": [
-    "EconomicReform",
-    "Nepal",
-    "आर्थिकसुधार"
-   ],
-   "cat": "economy",
-   "val": 1,
    "teaser": false,
    "hits": 2
   },
@@ -4831,29 +4787,6 @@
    "hits": 6
   },
   {
-   "title": "जेनजी अध्यादेशका 'क्षमादान' र 'मेलमिलाप'का नाममा अपराधी छुट्ने खतरा देखेपछि अप्ठ्यारोमा राष्ट्रपति",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508845",
-   "source": "Baahrakhari",
-   "ts": 1796193744,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जेनजी अध्यादेशका 'क्षमादान' र 'मेलमिलाप'का नाममा अपराधी छुट्ने खतरा देखेपछि अप्ठ्यारोमा राष्ट्रपति",
-   "en": "जेनजी अध्यादेशका 'क्षमादान' र 'मेलमिलाप'का नाममा अपराधी छुट्ने खतरा देखेपछि अप्ठ्यारोमा राष्ट्रपति",
-   "ne": "जेनजी अध्यादेशका 'क्षमादान' र 'मेलमिलाप'का नाममा अपराधी छुट्ने खतरा देखेपछि अप्ठ्यारोमा राष्ट्रपति",
-   "imp": 4,
-   "tags": [
-    "President",
-    "Ordinance",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal-born entrepreneur, 19, named in Forbes 30 Under 30",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQlFKWFVVME5nMlgtZzVJT0JjVi0wZ0FXaXNCUzRkUHVieWRZMmx0c1dGYS1JU0NydUZObVdxejBvNE9YNjdrRTZsWHctam5QemJHdTJVcnFBSGN0QUlhblhDYzE4RW1IaEFLYVdUclM3bFJScE9vVGwtYkZEaXAxUGRIOUNHVnlPakQ2Vi1R?oc=5",
@@ -5196,7 +5129,7 @@
    "cat": "tech",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "चासोक तङ्नाम : सांस्कृतिक एकताको संगम",
@@ -7223,7 +7156,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "लगानी र प्रविधिमा नेपाल-युरोप सहकार्य विस्तारबारे लक्जेम्बर्गमा छलफल",
@@ -7405,7 +7338,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सरकारले जनादेशअनुसार काम गर्न सकेन- सुशील भट्ट",
@@ -7449,7 +7382,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Pakistan Directs Netflix to Halt Indian Content Broadcast",
@@ -7518,7 +7451,7 @@
    "cat": "crime",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Police Destroy Cannabis Cultivation in Siraha",
@@ -7565,7 +7498,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Revolutionary Forces Must Unite for Change",
@@ -7611,20 +7544,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Nepal flood victims' bodies handed over to police at Sonauli border",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPakJMb2d0SVh3SkJzRjZNVl9vYlhmdTVHV1plbkJrTHhsN3ZheEdadUU4SWdVM2k1enp6R216Vy1XeHBZbTVrTXpaWUNUVzJacXB0bVRFd01CQkN2dzVvUUZ1V0E1U2NKTlRuVUcyTzNfYTN4VVI5SmZ2Z2dpVi1ySmdtbmR4S21ydUMxcmVhYUtPdkkySVZR?oc=5",
+   "source": "DD News",
+   "ts": 1796200128,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal flood victims' bodies handed over to police at Sonauli border",
+   "en": "Nepal flood victims' bodies handed over to police at Sonauli border",
+   "ne": "Nepal flood victims' bodies handed over to police at Sonauli border",
+   "imp": 3,
+   "tags": [
+    "NepalFlood",
+    "Sonauli",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795600274.539925,
-   "en": "PM Modi and PM Balendra Shah to launch Ayodhya-Janakpur train on Nov 23",
-   "ne": "PM Modi and PM Balendra Shah to launch Ayodhya-Janakpur train on Nov 23",
-   "link": "https://www.constructionworld.in/policy-updates-and-economic-news/india-nepal-train-service-to-link-ayodhya-and-janakpur-dham/100881",
-   "source": "Construction World",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "transport"
-  },
   {
    "ts": 1795600902.9129715,
    "en": "Traffic Halted for Three More Days at Ghoptebhir to Clear Slope",
@@ -10792,10 +10737,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796205700.2932909,
+   "en": "जेनजी आन्दोलनको अध्यादेशमा 'क्षमादान' र 'मेलमिलाप'को व्यवस्थाले राष्ट्रपति अप्ठ्यारोमा",
+   "ne": "जेनजी आन्दोलनको अध्यादेशमा 'क्षमादान' र 'मेलमिलाप'को व्यवस्थाले राष्ट्रपति अप्ठ्यारोमा",
+   "link": "https://baahrakhari.com/detail/508845",
+   "source": "Baahrakhari",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796205059,
- "pending_since": null,
+ "updated": 1796205715,
+ "pending_since": 1796205687.69187,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
