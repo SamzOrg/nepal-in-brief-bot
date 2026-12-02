@@ -1975,7 +1975,17 @@
   "https://gorkhapatraonline.com/news/231245": 1796189470.7693777,
   "https://gorkhapatraonline.com/news/231238": 1796189470.7693777,
   "https://gorkhapatraonline.com/news/231244": 1796189470.7693777,
-  "https://gorkhapatraonline.com/news/231243": 1796189470.7693777
+  "https://gorkhapatraonline.com/news/231243": 1796189470.7693777,
+  "https://baahrakhari.com/detail/508840": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231250": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231249": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231248": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231247": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231246": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231245": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231238": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231244": 1796190054.1933873,
+  "https://www.gorkhapatraonline.com/news/231243": 1796190054.1933873
  },
  "queue": [
   {
@@ -2615,29 +2625,6 @@
    "hits": 1
   },
   {
-   "title": "Government pledges fail to reassure private sector",
-   "summary": "Business leaders demand clear timelines and effective implementation of the 25-point economic recovery package, saying previous commitments have failed to translate into tangible improvements.",
-   "link": "https://kathmandupost.com/money/2026/12/02/government-pledges-fail-to-reassure-private-sector",
-   "source": "Kathmandu Post",
-   "ts": 1796160675.690953,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Government pledges fail to reassure private sector",
-   "en": "Government pledges fail to reassure private sector",
-   "ne": "Government pledges fail to reassure private sector",
-   "imp": 3,
-   "tags": [
-    "PrivateSector",
-    "Government",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'सारथी' हलबाट फिर्ता",
    "summary": "काठमाडौँ, मङ्सिर १६ गते । निरुता सिंह र उत्तम प्रधानको मुख्य भूमिका रहेको चलचित्र 'सारथी' प्रदर्शनमा आएको केही दिनमै निर्माण पक्षले देशभरका चलचित्र हलबाट फिर्ता लिने निर्णय गरेको छ...",
    "link": "https://gorkhapatraonline.com/news/231192",
@@ -2818,28 +2805,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Children in three flood-hit districts to get measles shots",
-   "summary": "Over 300 cases have been reported in Nepal since January.",
-   "link": "https://kathmandupost.com/health/2026/12/02/children-in-three-flood-hit-districts-to-get-measles-shots",
-   "source": "Kathmandu Post",
-   "ts": 1796161247.2023904,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Children in three flood-hit districts to get measles shots",
-   "en": "Children in three flood-hit districts to get measles shots",
-   "ne": "Children in three flood-hit districts to get measles shots",
-   "imp": 3,
-   "tags": [
-    "MeaslesVaccination",
-    "FloodDistricts"
-   ],
-   "cat": "health",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3644,7 +3609,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "After 21 days on the frontlines of Nepal's earthquake devastation, Australian-Nepali doctor calls on Australia to step up",
@@ -5635,7 +5600,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दासत्व उन्मूलनको अन्तर्राष्ट्रिय प्रतिबद्धताको शताब्दी, अझै पाँच करोड मानिस शोषणमा",
@@ -5749,7 +5714,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "हिजो घटेको सुनचाँदीको भाउ आज बढ्यो",
@@ -5772,7 +5737,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Neymar Explains PSG Departure Due to Mbappe Relationship Issues",
@@ -5864,7 +5829,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal's new envoy to India calls for faster hydropower projects, stronger transmission links",
@@ -5909,7 +5874,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ताप्लेजुङको हातेकागज विदेशसम्म",
@@ -5932,7 +5897,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "वन क्षेत्र अतिक्रमण गरी सेनिटरी उद्योग सञ्चालन",
@@ -5955,7 +5920,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "'निलो सिन्दुर' को नयाँ पोस्टर सार्वजनिक",
@@ -5977,7 +5942,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "भारतमा संसद् विस्तार र महिलालाई ३३ प्रतिशत सिट आरक्षण गर्ने विधेयक पारित",
@@ -6000,7 +5965,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -9184,8 +9149,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1796189495,
- "pending_since": null,
+ "updated": 1796190057,
+ "pending_since": 1796190054.1933873,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
