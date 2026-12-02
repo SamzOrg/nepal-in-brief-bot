@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://theannapurnaexpress.com/story/69201": 1796081469.5404985,
   "http://english.ratopati.com/story/88986/this-is-the-foreign-exchange-rate-on-tuesday": 1796082051.8268518,
   "https://english.khabarhub.com/2026/01/577543/": 1796082661.5869973,
   "https://risingnepaldaily.com/news/89211": 1796082661.5869973,
@@ -1966,7 +1965,9 @@
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVDB2TldGc1p1Yncwdjh0XzJDN2pmeVNxRUZKSEdZTkRhUDNSdlgwZ0d6a1dYWVBLaVU2QUk2TTg1eFM0OUw2Q0I2ODBwX1hCUUJlRFFxYzI3d0JCaUN6OEpHTDQ3UWVUZ3ZnMm5ZLXlKMVZDYjNhY2V3RmtXcVhFcHp6OE9zU1N0Xy1NVVdhRWpDUEhadzFzZjlQOHFzQUtkQVRJ?oc=5": 1796244650.820774,
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY195eElhSHl6bFlGb19kOEl2b0Z1MFg4eXVBMzYxTncxUVZpOWNvZDRWbmtLV2M5VnFiRm13cUd1RzI5NXk0VTVNaG5URndNcXpGRjh3Q2NxT0UyakJGWWotY0lkakdnVU9BbFB5Q3dnNDE1SWdmTXFSNzRha2M5WGMzOE9BaVhUY3Y0RjdJN1ozeWcxNkRj?oc=5": 1796248882.8536315,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE91NFgtYl9PX2hhZFBSWDF1d3I5X2ZSbVY1M01MRXNkdFdiRVlPMUlJYnBQWlctb2lBQk41dDBqN1l4MlNQVkF0YUNuZ0xrMHc4YVRSbEFOdjRxRlZQX0dNdmptLWcxZ181cXEwemNLQnhvdUhCN1FXME1MMm40cEU?oc=5": 1796251249.8432305,
-  "http://english.ratopati.com/story/89288/newcastles-thrilling-win-over-manchester-united": 1796253653.4834313
+  "http://english.ratopati.com/story/89288/newcastles-thrilling-win-over-manchester-united": 1796253653.4834313,
+  "http://english.ratopati.com/story/89290/goals-from-enzo-and-haaland-give-manchester-city-an-easy-win-over-leeds": 1796254278.193416,
+  "http://english.ratopati.com/story/89289/barcelona-wins-2-1-over-atletico-madrid": 1796254278.193416
  },
  "queue": [
   {
@@ -1987,29 +1988,6 @@
     "PoliticalClashes"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पोखराबाट करदाता प्रोत्साहन उपहार, चार सयको फलफूल किन्दा सागरले जिते १० लाख",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508896",
-   "source": "Baahrakhari",
-   "ts": 1796225280,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पोखराबाट करदाता प्रोत्साहन उपहार, चार सयको फलफूल किन्दा सागरले जिते १० लाख",
-   "en": "पोखराबाट करदाता प्रोत्साहन उपहार, चार सयको फलफूल किन्दा सागरले जिते १० लाख",
-   "ne": "पोखराबाट करदाता प्रोत्साहन उपहार, चार सयको फलफूल किन्दा सागरले जिते १० लाख",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "TaxpayerGift",
-    "पोखरा"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2451,20 +2429,33 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Barcelona Defeats Atletico Madrid 2-1 in La Liga",
+   "summary": "Kathmandu. In a thrilling match held on Thursday morning as part of Spanish La Liga football, the top-ranked Barcelona defeated...",
+   "link": "http://english.ratopati.com/story/89289/barcelona-wins-2-1-over-atletico-madrid",
+   "source": "Ratopati EN",
+   "ts": 1796253351,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/barca_H2BJ0Ulx48.webp",
+   "lang": "en",
+   "hl": "Barcelona Defeats Atletico Madrid 2-1 in La Liga",
+   "en": "Barcelona Defeats Atletico Madrid 2-1 in La Liga",
+   "ne": "Barcelona Defeats Atletico Madrid 2-1 in La Liga",
+   "imp": 1,
+   "tags": [
+    "Barcelona",
+    "AtleticoMadrid",
+    "LaLiga",
+    "Football"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795648860.0741956,
-   "en": "India, Nepal ink 8 agreements in key projects including hydropower, health and infrastructure",
-   "ne": "India, Nepal ink 8 agreements in key projects including hydropower, health and infrastructure",
-   "link": "https://newsonair.gov.in/india-nepal-ink-8-agreements-in-key-projects-including-hydropower-health-and-infrastructure/",
-   "source": "News On AIR",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795650662.3156173,
    "en": "दशौँ राष्ट्रिय खेलकुद: पौडीमा चार नयाँ कीर्तिमान, वाग्मतीलाई नौ स्वर्ण",
@@ -5634,7 +5625,7 @@
    "cat": "world"
   }
  ],
- "updated": 1796253678,
+ "updated": 1796254281,
  "pending_since": 1796253051.8188279,
  "fb_blocks": [
   1790350880.4125228,
