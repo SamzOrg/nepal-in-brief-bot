@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/508706": 1796057455.2925205,
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOHlyMFc1ZDliS2Nud2t1T1JCaGV1NDNwUTd3d2U1cUFqWm5qZmRUM244WlpuRFBuczJsV09qUXlObTk0ZERyYlkwWXMyaVdsTWJ4dzF0dUtZWEZLSWh2VVJLT2lMdnJZNVZDaExQckhTSGRTMndMQThDdE5pWVJGNDBSOVZuOEJqcWI2QkZVMDBKVUZqQ3dZN1UxTEtoZnpHUXJRQWFQSzFLc2pmREZ0Zm5DbHdWM3VxTXg4R2FyRURSUQ?oc=5": 1796057455.2925205,
   "https://www.gorkhapatraonline.com/news/231035": 1796058657.2718492,
   "https://www.gorkhapatraonline.com/news/231030": 1796058657.2718492,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS2h6eWI2V2EtNHphaG5paF85RFBhQ1FtLUMxSXo1d1ViRnd4MnNjTVNiV0ZnT2prNEJ6UjlaNnl1MER1NFFtbDVTU2t1dWxwdTNNRUJMN3VWWXVGN3BjT0VNdTA3Z0c3Q3cxZmpMM1JEejltc0thUHk5RGxSUGhSZG1OUW1DR1JaaUllWXFGOWpCY1JzU1IzWjlCbDdhYmw3dUFoLWpteWdlclBhUVAyZ1F1TjVuVDcyOWk2QzN3Qm9LeDN5eVA0eTBB?oc=5": 1796058657.2718492,
@@ -1958,7 +1956,9 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFhEOHRPdDVxaFV1UGxYY0lKbUNPelhrbFQyM2FnSUhhYWg5aThGck5ZQUc1a3RJbzZHbnZhNGJGc194VVVpeHc3OTJtMlpEajlBQTIzbHNwUjN4WW9BNDdwRUdmUDN5RjlxX204RnRkNF9iakRXN0JLRlRXQzBfZjdXbmJzTGZDYUo3RFBiTlZfcmlMQVhGQzVlVmtCUXhOU2xJbDJQVGdaUHRlSEFuZg?oc=5": 1796229083.4089794,
   "https://baahrakhari.com/detail/508897": 1796229083.4089794,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQW9rd1VwNEtlektwYnBscU9RbFlhbnE5emtoT3ZpVENXQUk5MHk0QlNzV081VndweTduMTh6RGZwRFVfS2J0WnRaa3kxdkh2NDBsRVJXQklnWjVkeVRseUxwdDlvNFFENF9mbTFpWjNuZDItbnpGS29BUk94aUhBTFEyS3JtdjRiNUlxSmlBWmtfSVBtdjU2TnZoOU5nUHVwVG85Q3RNOWNwWG1fR3ZvV0k2UTh6NHhNMmJab0RubFV5cGhZVTk2OFZ3?oc=5": 1796229083.4089794,
-  "https://risingnepaldaily.com/news/89297": 1796229665.1579192
+  "https://risingnepaldaily.com/news/89297": 1796229665.1579192,
+  "https://risingnepaldaily.com/news/89299": 1796230268.8980997,
+  "https://baahrakhari.com/detail/508900": 1796230268.8980997
  },
  "queue": [
   {
@@ -2100,29 +2100,6 @@
    "hits": 2
   },
   {
-   "title": "Nepal's private sector steps up efforts to prevent violence and harassment at work",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ196bTRlMnpNLThoS3c3WGJCdklVQWVkVW5hb29SX2ZWcm5XMVFWTUwyQUp3eEladTF3RjU5V0xhc3JUaUtheUwwTjRJdF9acUxxcWdSbjZSUlZWdU9UbURyOTZjMVhqbUhLUC0yQWFhcnBfNng5LXlQMTNGVVcyNkNvZFptRS0tMXRSQXhndTR2QjBKS09EclE3RWVVNXZIblB0YjdkRnVDRTJPc0podHAwc2VxUQ?oc=5",
-   "source": "International Labour Organization",
-   "ts": 1796201348,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's private sector steps up efforts to prevent violence and harassment at work",
-   "en": "Nepal's private sector steps up efforts to prevent violence and harassment at work",
-   "ne": "Nepal's private sector steps up efforts to prevent violence and harassment at work",
-   "imp": 2,
-   "tags": [
-    "PrivateSector",
-    "WorkplaceHarassment",
-    "Nepal"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Real Madrid Coach Mourinho Defends Bellingham After Red Card",
    "summary": "Madrid. Real Madrid coach Jose Mourinho has stood up in defense of midfielder Jude Bellingham, who was sent off with...",
    "link": "http://english.ratopati.com/story/89213/he-doesnt-lie-coach-mourinho-defends-bellingham",
@@ -2166,52 +2143,6 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Fraudster Arrested for Duping Gold Merchants with Fake Bank Statements",
-   "summary": "Kathmandu. Police have arrested one person on charges of defrauding gold and silver merchants by showing a fake bank statement...",
-   "link": "http://english.ratopati.com/story/89212/man-arrested-for-gold-fraud-using-fake-payment-statements",
-   "source": "Ratopati EN",
-   "ts": 1796201429,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/937204589_1765024894590957_7289176882483666759_n_SaVQnegvEM.webp",
-   "lang": "en",
-   "hl": "Fraudster Arrested for Duping Gold Merchants with Fake Bank Statements",
-   "en": "Fraudster Arrested for Duping Gold Merchants with Fake Bank Statements",
-   "ne": "Fraudster Arrested for Duping Gold Merchants with Fake Bank Statements",
-   "imp": 2,
-   "tags": [
-    "Fraud",
-    "GoldMerchants",
-    "Kathmandu"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "US Economic Pressure Weakens Iranian Currency, Impacts Trade",
-   "summary": "Tehran. On August 24, the United States announced a campaign to increase economic pressure on Iran. The objective of this...",
-   "link": "http://english.ratopati.com/story/89211/100-days-of-trumps-operation-economic-outcast-how-big-an-impact-has-it-had-on-irans-economy",
-   "source": "Ratopati EN",
-   "ts": 1796201376,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture1_hqPibpYXf2.webp",
-   "lang": "en",
-   "hl": "US Economic Pressure Weakens Iranian Currency, Impacts Trade",
-   "en": "US Economic Pressure Weakens Iranian Currency, Impacts Trade",
-   "ne": "US Economic Pressure Weakens Iranian Currency, Impacts Trade",
-   "imp": 1,
-   "tags": [
-    "USA",
-    "Iran",
-    "Economy"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2372,29 +2303,6 @@
    ],
    "cat": "society",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "UNESCO Country Strategy for Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43M2t4dmVIX3hYY0U3cFVHY1hnOU1YMFdQV1NGd1I0Q2p3VE16UEFzZGRKMWVPWDVHbVRaUU9DRmRZSUxiUFJGQVhJVDkxNWhtSWg2dl9GYm9MWGctWEJMRHdvSTUxV003OGpfRjI2WEZlQQ?oc=5",
-   "source": "UNESCO",
-   "ts": 1796201239,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "UNESCO Country Strategy for Nepal",
-   "en": "UNESCO Country Strategy for Nepal",
-   "ne": "UNESCO Country Strategy for Nepal",
-   "imp": 2,
-   "tags": [
-    "UNESCO",
-    "Nepal",
-    "Strategy"
-   ],
-   "cat": "society",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2694,29 +2602,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "India's lower house passes bill to expand Parliament and reserve a third of seats for women",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWktZkZtTGJVdDd0ZVgxUzIzSjdDV0pxblpvWExreHllUGE0bXoySUgwMjJlRGo0YnFHRnpSRWVPWHEtV3FDSUJIU3BzSFJHSnBrSV9rdTN4c1YxZGFwcHJXc2FjSXlFTWlrY0twQ2xSeTZxRTl6emZuOXRJcEEwOVo4bjlHLUsxM3huczBxc0V1QlNoLXI0R0M0c1J2dHhFUEt0NUdMZ2VjcEdOek00TEkwVXQ5MEtEdEZZNDR4MVE0aWJGSHM3Q0FqTUhDcU0?oc=5",
-   "source": "myRepublica",
-   "ts": 1796201188,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "India's lower house passes bill to expand Parliament and reserve a third of seats for women",
-   "en": "India's lower house passes bill to expand Parliament and reserve a third of seats for women",
-   "ne": "India's lower house passes bill to expand Parliament and reserve a third of seats for women",
-   "imp": 1,
-   "tags": [
-    "India",
-    "Parliament",
-    "WomenReservation"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "सोलुखुम्बुमा एक करोड ५५ लाख लागतमा सुविधा सम्पन्न अस्पताल निर्माण",
@@ -4853,7 +4738,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "स्थानीय निर्वाचनमा उठ्ने तयारीमा हुनुहुन्छ भने यो पढ्नुहोस्!",
@@ -5017,29 +4902,6 @@
    "hits": 1
   },
   {
-   "title": "Dehedoo: Himalayan enigma and the ocean of faith",
-   "summary": "A footstep, stride! A stride, motion! Motion is a measured pace, and restraint is mindfulness in movement. Whoever steps watchful grace champions the true momentum. Momentum is the measured march of progress; progress,...",
-   "link": "https://theannapurnaexpress.com/story/69258",
-   "source": "Annapurna Express",
-   "ts": 1796201457.4898376,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Dehedoo: Himalayan enigma and the ocean of faith",
-   "en": "Dehedoo: Himalayan enigma and the ocean of faith",
-   "ne": "Dehedoo: Himalayan enigma and the ocean of faith",
-   "imp": 1,
-   "tags": [
-    "Dehedoo",
-    "Himalayas",
-    "Culture"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Two Arrested in Kaski for Impersonating 'InDrive' Driver and Robbery",
    "summary": "Kaski. Kaski police have arrested two people on charges of defrauding passengers by impersonating 'InDrive' drivers and robbing them. Those...",
    "link": "http://english.ratopati.com/story/89262/two-arrested-in-pokhara-for-robbing-people-by-posing-as-fake-indrive-drivers",
@@ -5085,29 +4947,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "On the philosophy of running",
-   "summary": "Philosophy, as a way of seeking understanding, arguably began nearly 2,500 years ago. A cursory glance at ancient history reveals that some of the most influential minds-Socrates, Gautam Buddha, and Lao Tzu, to name a...",
-   "link": "https://theannapurnaexpress.com/story/69257",
-   "source": "Annapurna Express",
-   "ts": 1796201457.4898376,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "On the philosophy of running",
-   "en": "On the philosophy of running",
-   "ne": "On the philosophy of running",
-   "imp": 1,
-   "tags": [
-    "Running",
-    "Philosophy",
-    "Sports"
-   ],
-   "cat": "sports",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Lumbini Technical University to Host International Conference in Nepalgunj",
@@ -5974,7 +5813,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Arghakhanchi recognizes 218 farmers for their contribution to commercial agriculture",
@@ -6323,17 +6162,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795624869.758791,
-   "en": "Him Parbat Hydropower to issue IPO for public on December 4 to raise Rs 592 million",
-   "ne": "Him Parbat Hydropower to issue IPO for public on December 4 to raise Rs 592 million",
-   "link": "https://myrepublica.nagariknetwork.com/amp/news/him-parbat-hydropower-floating-ipo-for-public-on-december-4-31-65.html",
-   "source": "myRepublica",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795626669.039038,
    "en": "Two arrested in Morang after video of rape and assault of 14-year-old girl goes viral",
@@ -9503,7 +9331,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1796229686,
+ "updated": 1796230272,
  "pending_since": 1796229665.1579192,
  "fb_blocks": [
   1790350880.4125228,
