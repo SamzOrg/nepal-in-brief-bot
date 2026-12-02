@@ -1961,7 +1961,9 @@
   "http://english.ratopati.com/story/89200/collaboration-is-necessary-to-make-kathmandu-livable-by-2040-minister-shrestha": 1796200280.745256,
   "https://english.onlinekhabar.com/school-closes-for-four-days-for-executive-directors-wedding.html": 1796200280.745256,
   "http://english.ratopati.com/story/89199/supreme-court-sets-november-23-as-the-general-date-for-khadkas-petition": 1796200280.745256,
-  "https://english.onlinekhabar.com/animal-slaughterhouse-meat-inspection-parliament.html": 1796200280.745256
+  "https://english.onlinekhabar.com/animal-slaughterhouse-meat-inspection-parliament.html": 1796200280.745256,
+  "http://english.ratopati.com/story/89207/is-the-balen-government-taking-steps-towards-liberal-democracy": 1796200850.414731,
+  "https://gorkhapatraonline.com/news/231265": 1796200850.414731
  },
  "queue": [
   {
@@ -2168,29 +2170,6 @@
    "val": 2,
    "teaser": false,
    "hits": 4
-  },
-  {
-   "title": "Vital Economic Package",
-   "summary": "Nepal is long struggling with uncertain economic policies. It has posed difficulties of economic hardships, job cuts and...",
-   "link": "https://risingnepaldaily.com/news/89258",
-   "source": "Rising Nepal",
-   "ts": 1796171976,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Vital Economic Package",
-   "en": "Vital Economic Package",
-   "ne": "Vital Economic Package",
-   "imp": 3,
-   "tags": [
-    "EconomicPackage",
-    "Budget",
-    "Finance"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "त्रिविको अतिक्रमित संरचना हटाइँदै",
@@ -7236,6 +7215,29 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "बाढीपीडित बालबालिकाको लागि अक्षयकोष स्थापना",
+   "summary": "मोहसिन अलीभरतपुर, मङ्सिर १६ गते । बाढीपीडित बालबालिकाको पठनपाठनमा सहयोग पुर्‍याउने उद्देश्यले रसुवाको उत्तरगया गाउँपालिका-५ स्थित निलकण्ठ माध्यमिक विद्यालयमा दुई लाख रुपियाँको अक्ष...",
+   "link": "https://gorkhapatraonline.com/news/231265",
+   "source": "Gorkhapatra",
+   "ts": 1796200304,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394507/conversions/WhatsApp-Image-2026-11-30-at-7.46.15-PM-original.jpg",
+   "lang": "ne",
+   "hl": "बाढीपीडित बालबालिकाको लागि अक्षयकोष स्थापना",
+   "en": "बाढीपीडित बालबालिकाको लागि अक्षयकोष स्थापना",
+   "ne": "बाढीपीडित बालबालिकाको लागि अक्षयकोष स्थापना",
+   "imp": 3,
+   "tags": [
+    "FloodVictims",
+    "Nepal",
+    "बाढीपीडित"
+   ],
+   "cat": "society",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
@@ -10419,7 +10421,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1796200301,
+ "updated": 1796200854,
  "pending_since": 1796200280.745256,
  "fb_blocks": [
   1790350880.4125228,
