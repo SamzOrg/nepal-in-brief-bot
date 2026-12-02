@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/sports/cricket/403674": 1796008851.1705637,
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jSEF5NUx1SDl3NDRVbEF1NlBtSXp4dWJ6QWZXN3pzRDNnd3c5dXJYVlE1RWpvU1c0QkxHbHM5TkNfMXNkLWxJRy1TY1dJeC1aaXVwVVV0RFJuQWtFTDdvS3praXhhci1FbGNmclQ4SWdldlVQVDZr?oc=5": 1796009475.987927,
   "https://kathmandupost.com/cricket/2026/11/30/stuart-law-resigns-as-nepal-men-s-cricket-head-coach": 1796009475.987927,
   "https://baahrakhari.com/detail/508625": 1796009475.987927,
@@ -1951,7 +1950,12 @@
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVXJEd1pNMmN0bncyWjNQN0JkZFk5TUg0am1aUmVrb2pKUTh0aGJ2c3RFbWtjZlRvWHMzQWhnWlZOWnpZNDZBYnUzMEdrc2pMWl9DNS0wemRTWDVERkw0SW95NjgtUFQ2cjYwcXV0X3lXZjVyY0daSnhGblRaU0twbDF1eHFVbFM5U1NteGN0ZFhqV21nMlJWUXBkb29pbGJzaUY0?oc=5": 1796181050.0804393,
   "https://kathmandupost.com/world/2026/12/02/tributes-pour-in-for-warren-buffett-after-legendary-investor-dies": 1796181050.0804393,
   "https://gorkhapatraonline.com/news/231212": 1796181050.0804393,
-  "https://english.khabarhub.com/2026/02/577706/": 1796181050.0804393
+  "https://english.khabarhub.com/2026/02/577706/": 1796181050.0804393,
+  "https://www.gorkhapatraonline.com/news/231212": 1796181659.6816907,
+  "https://www.gorkhapatraonline.com/news/231209": 1796181659.6816907,
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHoyVjAtYUNoQS16ZGxEdVBCLXQtWDNRdWtRYjRQSmFxV2ZoOFJaRjJWOS1wU2lZWndISnhETHRReHRXWTlmMkE5Y3d2eVFOdTV5emM3bDdHNnFoRXBudmpZclJMdlNlVFJ1R1FGcFJCdHpGdXNZbkRaWnQ3SVJjN1M2R2RJZWVHdmxyR3hsaVlEVnF0QVRCU1c1MTRROEN5VDV0b2kxNnV2VEFueENzdy1fZFgxVnJX?oc=5": 1796181659.6816907,
+  "https://www.gorkhapatraonline.com/news/231205": 1796181659.6816907,
+  "http://english.ratopati.com/story/89137/flooding-after-heavy-rains-in-southern-california-rescue-efforts-underway-more-than-8-million-at-risk": 1796181659.6816907
  },
  "queue": [
   {
@@ -1996,52 +2000,6 @@
    ],
    "cat": "sports",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nvidia CFO says 'everything is intact'",
-   "summary": "Nvidia (NVDA.O), opens new tab CEO Jensen Huang told US lawmakers on Tuesday he did not believe he had shared sensitive information with a woman suspected of spying for China, while Nvidia's finance chief struck an...",
-   "link": "https://theannapurnaexpress.com/story/69233",
-   "source": "Annapurna Express",
-   "ts": 1796152256.223051,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nvidia CFO says 'everything is intact'",
-   "en": "Nvidia CFO says 'everything is intact'",
-   "ne": "Nvidia CFO says 'everything is intact'",
-   "imp": 1,
-   "tags": [
-    "Nvidia",
-    "CFO",
-    "Tech"
-   ],
-   "cat": "tech",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Xi holds talks with Kim",
-   "summary": "Xi Jinping, general secretary of the Communist Party of China (CPC) Central Committee and Chinese president, held talks in Beijing on Tuesday with Kim Jong Un, general secretary of the Workers' Party of Korea and...",
-   "link": "https://theannapurnaexpress.com/story/69232",
-   "source": "Annapurna Express",
-   "ts": 1796152256.223051,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Xi holds talks with Kim",
-   "en": "Xi holds talks with Kim",
-   "ne": "Xi holds talks with Kim",
-   "imp": 1,
-   "tags": [
-    "XiJinping",
-    "KimJongUn",
-    "China"
-   ],
-   "cat": "world",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2473,7 +2431,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Vital Economic Package",
@@ -3481,29 +3439,6 @@
    "hits": 1
   },
   {
-   "title": "Veteran artist Ragini Upadhyay dies",
-   "summary": "The former chancellor of the Nepal Academy of Fine Arts was known for works exploring women's empowerment, gender identity, social ills and political satire.",
-   "link": "https://kathmandupost.com/art-culture/2026/12/02/veteran-artist-ragini-upadhyay-dies",
-   "source": "Kathmandu Post",
-   "ts": 1796163654.911965,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Veteran artist Ragini Upadhyay dies",
-   "en": "Veteran artist Ragini Upadhyay dies",
-   "ne": "Veteran artist Ragini Upadhyay dies",
-   "imp": 3,
-   "tags": [
-    "RaginiUpadhyay",
-    "Artist",
-    "Obituary"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 5
-  },
-  {
    "title": "Arghakhanchi District Sees 20% Decrease in Paddy Production",
    "summary": "Arghakhanchi. Paddy production in the district has decreased by about 20 percent this year. According to the Agriculture Knowledge Center,...",
    "link": "http://english.ratopati.com/story/89129/rice-production-in-arghakhanchi-drops-by-20-percent",
@@ -3803,7 +3738,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Families bid farewell as Estonia closes Russia border",
@@ -4033,7 +3968,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Beekeeping business flourishes in Lamjung",
@@ -4171,7 +4106,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Two killed in motorcycle accident in Dhanusha",
@@ -4195,20 +4130,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Southern California Hit by Powerful Storm, Causing Widespread Flooding and Mudslides",
+   "summary": "California. Heavy rains accompanied by a powerful storm in Southern California have caused widespread flooding. Rescue operations for people trapped...",
+   "link": "http://english.ratopati.com/story/89137/flooding-after-heavy-rains-in-southern-california-rescue-efforts-underway-more-than-8-million-at-risk",
+   "source": "Ratopati EN",
+   "ts": 1796181302,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/cc_YBc8AsdSER.webp",
+   "lang": "en",
+   "hl": "Southern California Hit by Powerful Storm, Causing Widespread Flooding and Mudslides",
+   "en": "Southern California Hit by Powerful Storm, Causing Widespread Flooding and Mudslides",
+   "ne": "Southern California Hit by Powerful Storm, Causing Widespread Flooding and Mudslides",
+   "imp": 1,
+   "tags": [
+    "California",
+    "Storm",
+    "Flooding"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795576852.2644215,
-   "en": "NEPSE drops to 2,587 by early October amid policy uncertainty and market shifts",
-   "ne": "NEPSE drops to 2,587 by early October amid policy uncertainty and market shifts",
-   "link": "https://myrepublica.nagariknetwork.com/news/nepses-real-problem-is-uncertainty-41-34.html",
-   "source": "myRepublica",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795578651.9484007,
    "en": "India grants Nepal two-way B345 air route and port access",
@@ -7376,9 +7323,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796181665.6426353,
+   "en": "Veteran Nepali artist and former NAFA chancellor Ragini Upadhyay dies at stomach cancer",
+   "ne": "Veteran Nepali artist and former NAFA chancellor Ragini Upadhyay dies at stomach cancer",
+   "link": "https://kathmandupost.com/art-culture/2026/12/02/veteran-artist-ragini-upadhyay-dies",
+   "source": "Kathmandu Post",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1796181054,
+ "updated": 1796181678,
  "pending_since": 1796181050.0804393,
  "fb_blocks": [
   1790350880.4125228,
