@@ -1983,7 +1983,11 @@
   "http://english.ratopati.com/story/89163/army-helicopter-showers-flowers-and-displays-national-flag-at-stadium": 1796191862.4401631,
   "http://english.ratopati.com/story/89161/the-game-of-minority-and-majority-begins-in-koshi-uml": 1796191862.4401631,
   "http://english.ratopati.com/story/89160/espinosa-withdraws-candidacy-from-race-for-un-secretary-general": 1796191862.4401631,
-  "http://english.ratopati.com/story/89159/chairman-of-baitadi-district-hospital-on-hunger-strike": 1796191862.4401631
+  "http://english.ratopati.com/story/89159/chairman-of-baitadi-district-hospital-on-hunger-strike": 1796191862.4401631,
+  "http://english.ratopati.com/story/89169/prime-minister-balen-addressed-from-behind-a-glass-curtain": 1796192449.6153202,
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFNjRUJXNWt0Mlh5eW40SmNweVE2LUQ1eVhCSFJDUk5XQWljS2YzSmk0aGJsR0FqQ243OWo5Q2ppeVV5UkhJS2FCZ2p0d2VIaEExeHJGWGhsY21BcFVpbnBwaklmdDJlSUpBRjNwdkt0Q1AzeVBvX2JRWUhaMGlzc2lkb1hpYllNR0RYLTZoVUJwZS02Mk9QVnY3RG1uQQ?oc=5": 1796192449.6153202,
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EMFZRLTBSWDBZNzBrSUVBeHlJck15UUlaM2MtSDdJbGNGc3hkRnZPelNfRTJZVlFiVFZjdWg5SjdDSWpwWlcxcmZrSTY2YWRNck43SUtPdGdLR0plT212VTN3?oc=5": 1796192449.6153202,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXk1YUE3RVNfa3BUMVdHXzBHS0ZYT0NPRDlCdEU2OFdKSHZrcU5jSUdlYmZjdlh3c2gwQXJkcUgwUlk3SkVpZEZhbF9fRUJhQUgwRlliOUM4TWdmWlNpS1l5d3d0M29qdmJJV0hlOTNWeFVvc1FrcWw0U213SWRHRUZzc1BFUFpWRTlZS0Z6eGFJNXhKVFNEMmxLZG1IR2FKVFRYNGw1MXpNRERwZV9hRjJMQ1RMLS04QWMwRU9vbWRDSTZkbzlhel9R?oc=5": 1796192449.6153202
  },
  "queue": [
   {
@@ -2323,7 +2327,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 5
+   "hits": 6
   },
   {
    "title": "बैङ्क पुग्न बास बस्नैपर्ने बाध्यता",
@@ -5484,7 +5488,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "शुभकालिका गाउँपालिका-६ बालमैत्री वडा घोषणा",
@@ -6308,6 +6312,29 @@
     "Diplomacy"
    ],
    "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Bhupen Shrestha wins gold as Nepalese team clinches taekwondo championship in Australia",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUXk1YUE3RVNfa3BUMVdHXzBHS0ZYT0NPRDlCdEU2OFdKSHZrcU5jSUdlYmZjdlh3c2gwQXJkcUgwUlk3SkVpZEZhbF9fRUJhQUgwRlliOUM4TWdmWlNpS1l5d3d0M29qdmJJV0hlOTNWeFVvc1FrcWw0U213SWRHRUZzc1BFUFpWRTlZS0Z6eGFJNXhKVFNEMmxLZG1IR2FKVFRYNGw1MXpNRERwZV9hRjJMQ1RMLS04QWMwRU9vbWRDSTZkbzlhel9R?oc=5",
+   "source": "myRepublica",
+   "ts": 1796189791,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Bhupen Shrestha wins gold as Nepalese team clinches taekwondo championship in Australia",
+   "en": "Bhupen Shrestha wins gold as Nepalese team clinches taekwondo championship in Australia",
+   "ne": "Bhupen Shrestha wins gold as Nepalese team clinches taekwondo championship in Australia",
+   "imp": 3,
+   "tags": [
+    "BhupenShrestha",
+    "Taekwondo",
+    "Australia"
+   ],
+   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -9494,8 +9521,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1796191870,
- "pending_since": null,
+ "updated": 1796192486,
+ "pending_since": 1796192449.6153202,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
