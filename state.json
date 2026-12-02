@@ -1952,7 +1952,8 @@
   "https://baahrakhari.com/detail/508815": 1796170853.4270318,
   "https://risingnepaldaily.com/news/89255": 1796170853.4270318,
   "https://risingnepaldaily.com/news/89254": 1796170853.4270318,
-  "https://risingnepaldaily.com/news/89253": 1796170853.4270318
+  "https://risingnepaldaily.com/news/89253": 1796170853.4270318,
+  "https://gorkhapatraonline.com/news/231176": 1796171470.4166405
  },
  "queue": [
   {
@@ -1977,28 +1978,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "ज्यान नै गए पनि स्वदेश फर्किने शेख हसिनाको घोषणा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508811",
-   "source": "Baahrakhari",
-   "ts": 1796142577,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "ज्यान नै गए पनि स्वदेश फर्किने शेख हसिनाको घोषणा",
-   "en": "ज्यान नै गए पनि स्वदेश फर्किने शेख हसिनाको घोषणा",
-   "ne": "ज्यान नै गए पनि स्वदेश फर्किने शेख हसिनाको घोषणा",
-   "imp": 1,
-   "tags": [
-    "SheikhHasina",
-    "Bangladesh"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "पैनीमा डुबेर वृद्धको मृत्यु",
@@ -2090,29 +2069,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "BFIs' industrial loans increase 12 percent, while capacity utilization falls below 50 percent",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcjJweS1wR3dnc2hEeUZxdFowb18zd2pvQVc3UGlpeDd2NFc4WGdQcThnZ3dmTHRaWU1zSGp2cS1GdWFDeDgzMGYxcnJsNnZCanJlWnpEQlZnRUN4QUxYRkVUTFZtdW9xZ2tzM0hCaTI5bWlOV3BBc0tmUTNTWkJON1d2Zk9OQXN2ZWFFSTJ2QXFOdFJGcmJ2dHlNaUowYWN5dHBUZTJjQ1dEMmZDSXF2d2p2TnRraERqYzVIdFJPT240MmdrbWhtaHpGQ0JlR2c?oc=5",
-   "source": "myRepublica",
-   "ts": 1796142498,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "BFIs' industrial loans increase 12 percent, while capacity utilization falls below 50 percent",
-   "en": "BFIs' industrial loans increase 12 percent, while capacity utilization falls below 50 percent",
-   "ne": "BFIs' industrial loans increase 12 percent, while capacity utilization falls below 50 percent",
-   "imp": 3,
-   "tags": [
-    "BFIs",
-    "IndustrialLoans",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "खाद्यन्न ढुवानी गर्ने सवारी साधन न्यालु लेकमा फस्योे",
@@ -2475,7 +2431,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Phurke Khola bridge to open for traffic from today",
@@ -2548,17 +2504,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795566081.0198426,
-   "en": "EU, France celebrate Green Diplomacy Week in Nepal",
-   "ne": "EU, France celebrate Green Diplomacy Week in Nepal",
-   "link": "https://www.daily-sun.com/diplomacy/911188/eu-france-celebrate-green-diplomacy-week-in-nepal",
-   "source": "Daily Sun",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795567856.0657196,
    "en": "Nuwakot Flood Survivors Isolated 3 Months After Bhotekoshi Floods",
@@ -5739,8 +5684,8 @@
    "cat": "sports"
   }
  ],
- "updated": 1796170894,
- "pending_since": null,
+ "updated": 1796171491,
+ "pending_since": 1796171470.4166405,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
