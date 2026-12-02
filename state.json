@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZWdGV3U5RVhoei1nUWFsWmV1LWIwcTI3bktQVU10bmpyaHMxMTlQR0NTR2JIQzFDMFM3ek8ybEk3d3FGZlhQQ2xUZG1vWE1IenM5TEltR0YweEtTSmNkcjd6ZHkxVFRoR3ZVUTN4dEFiNEMwa1BST2tNN3h0MUZiSkZ6UkhmN3ZkX3JLWGlLcVNXck5wWUc3SE5fcnE?oc=5": 1796022655.9742343,
-  "https://english.onlinekhabar.com/11-workers-shot-dead-in-pakistans-balochistan.html": 1796022655.9742343,
   "https://gorkhapatraonline.com/news/230971": 1796023258.1233132,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjB6ZGtvZ3QzdFR1SHNIU1lVN1FILUpiaU1keFdHM1lOLXZmZ0phQ1E2NmlrVXBkMzZJWk5sUmNsb2l3Z05PUDVXWGE5NlV1UEMyR2p5NnRIQVVObmRCUE1xb3c5QmgwTHh2blNQaF95aU5KeGhfVEN0Y3B4R1VIQzhyVHJybjJ0VUpqTUVfUmtBMkNBUUNyT1hma095dkdOeFNkVDZoLVFkS1VqdjNGT3BJUG1VVDBqWFFBUUFfcTAwdlhQRzA2dFdn?oc=5": 1796023875.7586706,
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWRvSTRLQk92VGpEYUh5SGxMUU9RMzR6R1NOWHc5cnNwbmZUZFFNRldvX0x6WHg4SEVQaXNzcVJZeXRBZGpGUUVSMy1zVGxRdVA3bXQyRnhwUFFkcWI4aFBGNkhVVy14REdadGk0ZXpSOXM3VkFqSDFKWWp1SmhYeG9YWENlNVh0bEtESHJVMDB6a3hETm9HQk1zR25veG51XzRINTFBU0daZnNHd2hVX1FYUU1mNEp2TmtHV0g3T2N4T2dILU1BM3hNekdTRlpSMmVGbnF1em5MNmdGUmhWTC1qYw?oc=5": 1796023875.7586706,
@@ -1951,7 +1949,10 @@
   "http://english.ratopati.com/story/89174/grand-opening-of-the-10th-national-games-see-in-photos": 1796194254.3459206,
   "https://baahrakhari.com/detail/508847": 1796194886.4257708,
   "http://english.ratopati.com/story/89173/after-the-inauguration-of-the-national-games-prime-minister-balen-said-maythe-maythe-love-maythe-maythe-support": 1796194886.4257708,
-  "https://theannapurnaexpress.com/story/69248": 1796194886.4257708
+  "https://theannapurnaexpress.com/story/69248": 1796194886.4257708,
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxPdmp1eGFSX19sNFBaX2hka19ZSl9VdklWd0JIQk1FcHY0RmdlU2Nyd0tLbmo2LThtY0dJMDI0WlFQeE14bERETmo0ZV9JNGZXZHd2UVNhcnpvMTZGcXpPS3hxN2NURTZ4b0EzdG9ZRTVnOVBwSFRRb1IzSzVOMVRxTllCVzR1bEpYb2loMG1YWE80ejJ5UlNsXzl1LXlvdw?oc=5": 1796195463.597665,
+  "https://theannapurnaexpress.com/story/69249": 1796195463.597665,
+  "https://kathmandupost.com/politics/2026/12/02/congress-wants-prime-minister-shah-summoned-to-parliamentary-committee-over-sapkota-case": 1796195463.597665
  },
  "queue": [
   {
@@ -2271,27 +2272,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ETWk2VVhsX3RfZDlMMjJHOFYzYU0wV21IdTRLZGNoYlFYX19pVzdjY0Y3elVkSHh1Ry16QW5DTWxtX2FfUU5jX190YjVQU2N6ZXJ4TzRkRy0yN05BLW9SZVMyd2gxbTlhc1g0LWJLZ28zTENoY1hMSHVTaw?oc=5",
-   "source": "myRepublica",
-   "ts": 1796166278,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 6
   },
   {
    "title": "बैङ्क पुग्न बास बस्नैपर्ने बाध्यता",
@@ -2634,7 +2614,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "भिन्न प्रकृतिका कला प्रदर्शनी",
@@ -4763,7 +4743,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Sports Competitions From Past To Present",
@@ -6183,7 +6163,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अब नियमित रूपमा राष्ट्रिय प्रतियोगिता हुन्छ: प्रधानमन्त्री शाह",
@@ -9666,7 +9646,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1796194911,
+ "updated": 1796195467,
  "pending_since": 1796194254.3459206,
  "fb_blocks": [
   1790350880.4125228,
