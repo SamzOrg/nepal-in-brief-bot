@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/230988": 1796034056.6244376,
-  "https://www.gorkhapatraonline.com/news/230986": 1796034056.6244376,
-  "https://www.gorkhapatraonline.com/news/230984": 1796034056.6244376,
-  "https://baahrakhari.com/detail/508673": 1796034677.636242,
-  "https://www.setopati.com/social/403703": 1796034677.636242,
-  "http://english.ratopati.com/story/88945/mps-suggest-drafting-waste-management-laws-based-on-the-conditions-of-the-himalayas-hills-and-terai": 1796034677.636242,
-  "https://gorkhapatraonline.com/news/230990": 1796034677.636242,
   "https://english.onlinekhabar.com/deuba-says-no-one-can-hijack-nepali-congress.html": 1796035264.509472,
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMmN1NmZPOENmQWROcWFDRTVBcWxJbWJkRUZrd0t4a2tKVFo0ZldxRG1WOHM5MTlBeUdKYkw0VXZiNlVvc1Z2anEwUVFkNFg3S2RnWFU3eDQ5dk9CdXpvN3RzYU1oY3BvZkdUNGx3RzlENlZaWWJaa3V5c2R2Y3hQNGl4Nmt3em5aTFE?oc=5": 1796035264.509472,
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxPX2FUaU9aWlpwSTdpODNoRGJmQ0JSWHptckRQdEJTR2ZzczlzaTVBN015bVFoRlZFS09xdXBXcExKMEhIWGoyMTZpWjBudzNXTkdORnZ6OHpWb2t5bEZscnY3b2ZxbmdjUVZYZHdRMEhacTdpZzNXNDBTSVYwT0VpWWdTOTVOOVctTnVNY2NhSGhJWThtdzNUcA?oc=5": 1796035264.509472,
@@ -1958,7 +1951,11 @@
   "https://www.setopati.com/literature/403865": 1796206855.4190753,
   "https://gorkhapatraonline.com/news/231275": 1796206855.4190753,
   "https://www.setopati.com/social/403864": 1796206855.4190753,
-  "https://www.setopati.com/art/bollywood/403863": 1796206855.4190753
+  "https://www.setopati.com/art/bollywood/403863": 1796206855.4190753,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMS01alBiWmdyYWd6bGpfYXEzX0w5elQwSFNKaDNQeGlYQVVEQ2c2V0RCMGpJdUJWeExzRktIZDA3SW5zN0V5VE1MSnVMMDE1UnpkZHBWbmZaT2pLV2R4ZU84a21KejE5cmRucmtJR3ROQXBRZnNlMFlJMU15ZEtHeS1SdWUzX1RoNVFXSWJnb0c0cG0xSmZrTTg5V2hVcTJWcFdtNjI0RTBzTmp3WFl4eQ?oc=5": 1796207483.209156,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00RGYwTFlIbS1yMEt4TkZBQThGaWR0UUZvU1pYWm82ZVh2NmN1V3dUdUJTUkxDWUVOMExtQjNHUjlzU1lGYUdlNGNsYXJ4X0RBajA2YVRxZFI?oc=5": 1796207483.209156,
+  "https://gorkhapatraonline.com/news/231281": 1796207483.209156,
+  "https://kathmandupost.com/world/2026/12/02/kal-ho-naa-ho-bhaag-milkha-bhaag-musician-tubby-dies-at-63": 1796207483.209156
  },
  "queue": [
   {
@@ -2168,52 +2165,6 @@
    "hits": 1
   },
   {
-   "title": "पूर्वमन्त्री कुँवर र सहसचिव ढुंगाना हाजिरी जमानीमा रिहा",
-   "summary": "",
-   "link": "https://www.ujyaaloonline.com/detail/134053",
-   "source": "Ujyaalo",
-   "ts": 1796178240,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Rihaa-1-1796178232.jpg",
-   "lang": "ne",
-   "hl": "पूर्वमन्त्री कुँवर र सहसचिव ढुंगाना हाजिरी जमानीमा रिहा",
-   "en": "पूर्वमन्त्री कुँवर र सहसचिव ढुंगाना हाजिरी जमानीमा रिहा",
-   "ne": "पूर्वमन्त्री कुँवर र सहसचिव ढुंगाना हाजिरी जमानीमा रिहा",
-   "imp": 3,
-   "tags": [
-    "Corruption",
-    "CIB",
-    "NepalPolice"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नयाँ लगानीका लागि यी क्षेत्रमा अवसर",
-   "summary": "'कृषि भनेको खेती मात्रै होइन, उत्पादनदेखि प्रशोधन, भण्डारण र वितरणसम्मको समग्र प्रणाली हो,' उनले भने, 'खाद्य प्रशोधनमा लगानी गर्न सकियो भने आयात प्रतिस्थापनसँगै पोषणयुक्त खाद्य वस्तुको उत्पादन र बजार विस्तार गर्न...",
-   "link": "https://www.setopati.com/kinmel/economy/403825",
-   "source": "Setopati",
-   "ts": 1796178115,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नयाँ लगानीका लागि यी क्षेत्रमा अवसर",
-   "en": "नयाँ लगानीका लागि यी क्षेत्रमा अवसर",
-   "ne": "नयाँ लगानीका लागि यी क्षेत्रमा अवसर",
-   "imp": 3,
-   "tags": [
-    "Investment",
-    "Business",
-    "NepalEconomy"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "बाँझो पाखोमा कालो बेसार खेती, आम्दानीको नयाँ सम्भावना",
    "summary": "गोरखा, मङ्सिर १६ गते । वर्षौँदेखि बाँझो रहेको गोरखा नगरपालिका-८ लक्ष्मीबजारस्थित जमुने पाखामा अहिले कालो बेसारको हरियाली देखिन थालेको छ । परम्परागत कृषिबाट लाभ लिन नसकेपछि बाँझो छो...",
    "link": "https://gorkhapatraonline.com/news/231205",
@@ -2237,52 +2188,6 @@
    "hits": 2
   },
   {
-   "title": "Beekeeping business flourishes in Lamjung",
-   "summary": "By Nabin raj Kuinkel, Lamjung, Dec.2: Beekeeping has been gaining momentum in Lamjung in recent years, with an increasin...",
-   "link": "https://risingnepaldaily.com/news/89267",
-   "source": "Rising Nepal",
-   "ts": 1796178606,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Beekeeping business flourishes in Lamjung",
-   "en": "Beekeeping business flourishes in Lamjung",
-   "ne": "Beekeeping business flourishes in Lamjung",
-   "imp": 2,
-   "tags": [
-    "Beekeeping",
-    "Lamjung",
-    "Agriculture"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "एपस्टिनसम्बन्धी बाँकी दस्तावेज सार्वजनिक गराउन अमेरिकी संसद्‍बाट विधेयक पारित",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508823",
-   "source": "Baahrakhari",
-   "ts": 1796178579,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एपस्टिनसम्बन्धी बाँकी दस्तावेज सार्वजनिक गराउन अमेरिकी संसद्‍बाट विधेयक पारित",
-   "en": "एपस्टिनसम्बन्धी बाँकी दस्तावेज सार्वजनिक गराउन अमेरिकी संसद्‍बाट विधेयक पारित",
-   "ne": "एपस्टिनसम्बन्धी बाँकी दस्तावेज सार्वजनिक गराउन अमेरिकी संसद्‍बाट विधेयक पारित",
-   "imp": 1,
-   "tags": [
-    "EpsteinFiles",
-    "USCongress",
-    "Politics"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सम्भावना छ भलिबलमा",
    "summary": "भलिबल ७७ जिल्लामै फैलिएको सबैभन्दा लोकप्रिय खेल ।पर्याप्त लगानी र पूर्वाधारले ओलम्पिकमा पुग्ने सम्भावना ।सामाजिक सुरक्षा नहुँदा राष्ट्रिय खेलाडीहरू विदेश पलायन हुँदै ।अन्तर्राष्ट्र...",
    "link": "https://gorkhapatraonline.com/news/231207",
@@ -2301,52 +2206,6 @@
     "भलिबल"
    ],
    "cat": "sports",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Students learn Naumati music",
-   "summary": "By A Staff Reporter, Myagdi, Dec. 2: Students of Janakalyan Secondary School in Pulachaur, Beni Municipality-5, Myagdi,...",
-   "link": "https://risingnepaldaily.com/news/89266",
-   "source": "Rising Nepal",
-   "ts": 1796178271,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Students learn Naumati music",
-   "en": "Students learn Naumati music",
-   "ne": "Students learn Naumati music",
-   "imp": 2,
-   "tags": [
-    "NaumatiBaja",
-    "Students",
-    "TraditionalMusic"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पुरस्कारले बाँचेकी 'गोल्डेन गर्ल'",
-   "summary": "आठ वर्षको उमेरमा सन्तोषी काठमाडौँ पढ्न पस्नुभयो । धादिङ जिल्लाको ज्वालामुखी गाउँपालिका-६, सुनखानी (साबिकको चैनपुर गाविस) की सन्तोषीको साथमा हुनुहुन्थ्यो, दाजु र भाइ । तर, धारामा पा...",
-   "link": "https://gorkhapatraonline.com/news/231204",
-   "source": "Gorkhapatra",
-   "ts": 1796178392,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394416/conversions/234-original.jpg",
-   "lang": "ne",
-   "hl": "पुरस्कारले बाँचेकी 'गोल्डेन गर्ल'",
-   "en": "पुरस्कारले बाँचेकी 'गोल्डेन गर्ल'",
-   "ne": "पुरस्कारले बाँचेकी 'गोल्डेन गर्ल'",
-   "imp": 2,
-   "tags": [
-    "GoldenGirl",
-    "Interview",
-    "Feature"
-   ],
-   "cat": "culture",
    "val": 1,
    "teaser": true,
    "hits": 1
@@ -4249,29 +4108,6 @@
    "hits": 1
   },
   {
-   "title": "११औँ राष्ट्रिय खेलकुद प्रतियोगिता मधेसमा हुने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508842",
-   "source": "Baahrakhari",
-   "ts": 1796191644,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "११औँ राष्ट्रिय खेलकुद प्रतियोगिता मधेसमा हुने",
-   "en": "११औँ राष्ट्रिय खेलकुद प्रतियोगिता मधेसमा हुने",
-   "ne": "११औँ राष्ट्रिय खेलकुद प्रतियोगिता मधेसमा हुने",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "Madhesh",
-    "राष्ट्रियखेलकुद"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
-  },
-  {
    "title": "पानीको अभावले रित्तियाे ध्ये गाउँ",
    "summary": "मुस्ताङ, मङ्सिर १६ गते । उपल्लो मुस्ताङको लोघेकर दामोदरकुण्ड गाउँपालिका-५ को ध्ये गाउँ कुनै समय मानवबस्ती, खेतीपाती र पशुपालनले भरिभराउ हुन्थ्यो ।समुन्द्री सतहदेखि करिब चार हजार मि...",
    "link": "https://gorkhapatraonline.com/news/231223",
@@ -4477,29 +4313,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "अब नियमित रूपमा राष्ट्रिय प्रतियोगिता हुन्छ: प्रधानमन्त्री शाह",
-   "summary": "ललित बसेलसुर्खेत, मङ्सिर १६ गते । प्रधानमन्त्री वालेन्द्र शाहले विगतमा नियमित हुन नसकेको राष्ट्रिय खेलकुद प्रतियोगिता अब प्रत्येक दुई-दुई वर्षमा नियमित रूपमा आयोजना हुने बताउनुभएको...",
-   "link": "https://gorkhapatraonline.com/news/231256",
-   "source": "Gorkhapatra",
-   "ts": 1796193891,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394487/conversions/balen1-original.jpg",
-   "lang": "ne",
-   "hl": "अब नियमित रूपमा राष्ट्रिय प्रतियोगिता हुन्छ: प्रधानमन्त्री शाह",
-   "en": "अब नियमित रूपमा राष्ट्रिय प्रतियोगिता हुन्छ: प्रधानमन्त्री शाह",
-   "ne": "अब नियमित रूपमा राष्ट्रिय प्रतियोगिता हुन्छ: प्रधानमन्त्री शाह",
-   "imp": 4,
-   "tags": [
-    "NationalGames",
-    "PrimeMinister",
-    "Sports"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 6
   },
   {
    "title": "Nepal-born entrepreneur, 19, named in Forbes 30 Under 30",
@@ -5607,30 +5420,6 @@
    "hits": 1
   },
   {
-   "title": "One arrested in Siraha over multiple loan-sharking complaints",
-   "summary": "Siraha, December 2 A man has been arrested in Siraha in connection with a case of fraudulent lending, commonly known as loan-sharking or 'meter interest'. Ramsewak Yadav was arrested after more than five complaints of...",
-   "link": "https://english.onlinekhabar.com/one-arrested-in-siraha-over-multiple-loan-sharking-complaints.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796199327,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/yadav-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "One arrested in Siraha over multiple loan-sharking complaints",
-   "en": "One arrested in Siraha over multiple loan-sharking complaints",
-   "ne": "One arrested in Siraha over multiple loan-sharking complaints",
-   "imp": 3,
-   "tags": [
-    "Siraha",
-    "LoanSharking",
-    "Arrest",
-    "सिरहा"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "महासचिव पदको दौडबाट एस्पिनोसाको उम्मेदवारी फिर्ता",
    "summary": "संयुक्त राष्ट्रसङ्घ, मङ्सिर १६ गते । इक्वेडरकी पूर्वमन्त्री मारिया फर्नान्डा एस्पिनोसाले संयुक्त राष्ट्रसङ्घको महासचिव बन्ने प्रतिस्पर्धाबाट पछि हट्ने घोषणा गर्नुभएको छ ।संयुक्त रा...",
    "link": "https://gorkhapatraonline.com/news/231263",
@@ -6318,7 +6107,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Kathmandu Valley should be a city of people and culture, not just infrastructure: Sunita Dangol",
@@ -6365,28 +6154,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "10th National Games set new benchmark for Nepali sports: Minister Pokharel",
-   "summary": "KARNALI: Minister for Education and Sports Sasmit Pokharel has said that the 10th National Games has established a new benchmark in Nepal's sports sector. Speaking at the closing session of the inauguration ceremony in...",
-   "link": "https://english.khabarhub.com/2026/02/577767/",
-   "source": "Khabarhub EN",
-   "ts": 1796203469,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Sasmit-Pokharel-400x220.jpg",
-   "lang": "en",
-   "hl": "10th National Games set new benchmark for Nepali sports: Minister Pokharel",
-   "en": "10th National Games set new benchmark for Nepali sports: Minister Pokharel",
-   "ne": "10th National Games set new benchmark for Nepali sports: Minister Pokharel",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "NepaliSports"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 5
   },
   {
    "title": "अस्ट्रेलियाका चार सहरमा गुञ्जिँदै नेपथ्य",
@@ -7647,20 +7414,55 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "ट्रकको ठक्करबाट मोटरसाइकल चालकको मृत्यु",
+   "summary": "दाङ, मङ्सिर १६ गते । दाङको बिजौरीमा सवारी दुर्घटनामा परी एक जनाको मृत्यु भएको छ ।जिल्ला प्रहरी कार्यालय दाङका अनुसार मङ्सिर १६ गते बिहान करिब साढे ११ बजे पूर्व-पश्चिम राजमार्गअन्तर...",
+   "link": "https://gorkhapatraonline.com/news/231281",
+   "source": "Gorkhapatra",
+   "ts": 1796207059,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/394528/conversions/death-original.jpg",
+   "lang": "ne",
+   "hl": "ट्रकको ठक्करबाट मोटरसाइकल चालकको मृत्यु",
+   "en": "ट्रकको ठक्करबाट मोटरसाइकल चालकको मृत्यु",
+   "ne": "ट्रकको ठक्करबाट मोटरसाइकल चालकको मृत्यु",
+   "imp": 4,
+   "tags": [
+    "TruckAccident",
+    "Motorcycle",
+    "दुर्घटना"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "'Kal Ho Naa Ho', 'Bhaag Milkha Bhaag' musician Tubby dies at 63",
+   "summary": "Indrajit Sharma, a longtime collaborator of Shankar-Ehsaan-Loy, was also known for his work as a keyboard player, arranger and conductor.",
+   "link": "https://kathmandupost.com/world/2026/12/02/kal-ho-naa-ho-bhaag-milkha-bhaag-musician-tubby-dies-at-63",
+   "source": "Kathmandu Post",
+   "ts": 1796193083.9942234,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "'Kal Ho Naa Ho', 'Bhaag Milkha Bhaag' musician Tubby dies at 63",
+   "en": "'Kal Ho Naa Ho', 'Bhaag Milkha Bhaag' musician Tubby dies at 63",
+   "ne": "'Kal Ho Naa Ho', 'Bhaag Milkha Bhaag' musician Tubby dies at 63",
+   "imp": 1,
+   "tags": [
+    "Tubby",
+    "Bollywood",
+    "Music"
+   ],
+   "cat": "culture",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795602069.599495,
-   "en": "कात्तिकमा आयात डेढ खर्बमा झर्‍यो, चैतयता पहिलो पटक २ खर्बभन्दा कम",
-   "ne": "कात्तिकमा आयात डेढ खर्बमा झर्‍यो, चैतयता पहिलो पटक २ खर्बभन्दा कम",
-   "link": "https://www.setopati.com/kinmel/economy/403343",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795602692.5497952,
    "en": "Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say",
@@ -10817,10 +10619,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796207504.504295,
+   "en": "One arrested in Siraha over multiple loan-sharking complaints",
+   "ne": "One arrested in Siraha over multiple loan-sharking complaints",
+   "link": "https://english.onlinekhabar.com/one-arrested-in-siraha-over-multiple-loan-sharking-complaints.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796206881,
- "pending_since": null,
+ "updated": 1796207522,
+ "pending_since": 1796207483.209156,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
