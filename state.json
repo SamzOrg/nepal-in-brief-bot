@@ -2015,29 +2015,6 @@
    "hits": 1
   },
   {
-   "title": "National Dalit Commission Recommends Suspension of Dalit Surname List Amidst Controversy",
-   "summary": "Kathmandu. On the recommendation of the National Dalit Commission, a notice titled 'Definition and Surname List of Dalit Community' was...",
-   "link": "http://english.ratopati.com/story/89274/our-aim-is-not-to-erase-the-identity-of-the-newar-community",
-   "source": "Ratopati EN",
-   "ts": 1796222700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/devraj-bishwakarma_t2TVjBBHmE.webp",
-   "lang": "en",
-   "hl": "National Dalit Commission Recommends Suspension of Dalit Surname List Amidst Controversy",
-   "en": "National Dalit Commission Recommends Suspension of Dalit Surname List Amidst Controversy",
-   "ne": "National Dalit Commission Recommends Suspension of Dalit Surname List Amidst Controversy",
-   "imp": 3,
-   "tags": [
-    "DalitCommission",
-    "Inclusion",
-    "दलित"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "At Least 17 Dead in Bangladesh Political Clashes in November",
    "summary": "Kathmandu. At least 17 people have died in clashes between supporters of political parties in Bangladesh in November. According to...",
    "link": "http://english.ratopati.com/story/89282/political-violence-escalates-in-bangladesh-17-people-killed-in-a-month",
@@ -2242,29 +2219,6 @@
    "hits": 1
   },
   {
-   "title": "NEA opens tender to sell 400 MW of electricity during monsoon; minimum rate is fixed at INR 5.45 per unit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdkJiaVJDRnQzdFUzY20taXc4UVZ3cHh0TzNzZWxWeXZzWmlNMEh0TER5SDNOYlVCN25zNW5EOEdrdFdlb1B0d2VET0dBNmdKUnk0eWhrMTcyVUF4TnhCSThmX3V4X21iSE5yeGhrT0E2U0MxV2NRazVKSHF6VEJJSmRKc0xyZFJ3NG9vNENheUFUWGFqa1JodlZtMFcycjRsUUx5SkRCZXdxeWwwdlZfM1prcnRpWWRzcmRQNWZod1NmWEpGZUNmd3hB?oc=5",
-   "source": "myRepublica",
-   "ts": 1796224440,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "NEA opens tender to sell 400 MW of electricity during monsoon; minimum rate is fixed at INR 5.45 per unit",
-   "en": "NEA opens tender to sell 400 MW of electricity during monsoon; minimum rate is fixed at INR 5.45 per unit",
-   "ne": "NEA opens tender to sell 400 MW of electricity during monsoon; minimum rate is fixed at INR 5.45 per unit",
-   "imp": 3,
-   "tags": [
-    "NEA",
-    "Electricity",
-    "Monsoon"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "साउदीमा नेपालीका लागि न्यायोचित रोजगारी सुनिश्चित गर्न सरकारको आग्रह",
    "summary": "",
    "link": "https://baahrakhari.com/detail/508898",
@@ -2286,29 +2240,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Economy of Flowers in Nepal: Beyond Garlands and Bouquets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSFhEOHRPdDVxaFV1UGxYY0lKbUNPelhrbFQyM2FnSUhhYWg5aThGck5ZQUc1a3RJbzZHbnZhNGJGc194VVVpeHc3OTJtMlpEajlBQTIzbHNwUjN4WW9BNDdwRUdmUDN5RjlxX204RnRkNF9iakRXN0JLRlRXQzBfZjdXbmJzTGZDYUo3RFBiTlZfcmlMQVhGQzVlVmtCUXhOU2xJbDJQVGdaUHRlSEFuZg?oc=5",
-   "source": "myRepublica",
-   "ts": 1796222981,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Economy of Flowers in Nepal: Beyond Garlands and Bouquets",
-   "en": "Economy of Flowers in Nepal: Beyond Garlands and Bouquets",
-   "ne": "Economy of Flowers in Nepal: Beyond Garlands and Bouquets",
-   "imp": 2,
-   "tags": [
-    "Flowers",
-    "Economy",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "चक्रपथबाहिरका बस्तीमा पनि मेलम्चीको पानी पुग्ने",
@@ -5804,9 +5735,20 @@
    "n_ig": 1,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796251853.195022,
+   "en": "NEA opens tender to sell 400 MW of monsoon electricity to India",
+   "ne": "NEA opens tender to sell 400 MW of monsoon electricity to India",
+   "link": "https://myrepublica.nagariknetwork.com/news/nea-opens-tender-to-sell-400-mw-of-electricity-during-monsoon-minimum-rate--48-44.html",
+   "source": "myRepublica",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796251254,
+ "updated": 1796251864,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
