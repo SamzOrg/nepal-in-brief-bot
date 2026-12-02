@@ -1948,54 +1948,11 @@
   "https://risingnepaldaily.com/news/89257": 1796173291.0106864,
   "https://gorkhapatraonline.com/news/231180": 1796173291.0106864,
   "https://gorkhapatraonline.com/news/231179": 1796173291.0106864,
-  "https://gorkhapatraonline.com/news/231178": 1796173291.0106864
+  "https://gorkhapatraonline.com/news/231178": 1796173291.0106864,
+  "https://english.khabarhub.com/2026/02/577692/": 1796173848.3938918,
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQmJ5QWtRbkRkNWZ2ZzhVZ21fZ1FMLVdNZzBMYnFsX2dqdEh0QXRKT3VPWS1NZlFpU2RLeW9ubFZ4VzNGczJ1QlNBWFFLaEEzbURUU044emc4VFMzQ0lBZ3V2MWVRTUs4UHVjT3Z6MGZjSzQxVDVGc0NQd3JYQm5Gd09SeUt6SS05b3BMMFRVQzc5Y2tkYktxcA?oc=5": 1796173848.3938918
  },
  "queue": [
-  {
-   "title": "पैनीमा डुबेर वृद्धको मृत्यु",
-   "summary": "झापा, मङ्सिर १५ गते । झापाको दमकमा पैनीको (सिँचाइका लागि बनाइएको कुलो) पानीमा डुबेर एक वृद्धको मृत्यु भएको छ । दमक नगरपालिका-४ सङ्गम टोलका ६५ वर्षीय भिमबहादुर भुजेलको आज साँझ पैनीम...",
-   "link": "https://gorkhapatraonline.com/news/231172",
-   "source": "Gorkhapatra",
-   "ts": 1796144523,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394378/conversions/death-1-original.jpg",
-   "lang": "ne",
-   "hl": "पैनीमा डुबेर वृद्धको मृत्यु",
-   "en": "पैनीमा डुबेर वृद्धको मृत्यु",
-   "ne": "पैनीमा डुबेर वृद्धको मृत्यु",
-   "imp": 2,
-   "tags": [
-    "Paini",
-    "Drowning"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "कृषि उद्यमशीलताको 'बुटक्याम्प', ५० युवा सहभागी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508813",
-   "source": "Baahrakhari",
-   "ts": 1796144967,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कृषि उद्यमशीलताको 'बुटक्याम्प', ५० युवा सहभागी",
-   "en": "कृषि उद्यमशीलताको 'बुटक्याम्प', ५० युवा सहभागी",
-   "ne": "कृषि उद्यमशीलताको 'बुटक्याम्प', ५० युवा सहभागी",
-   "imp": 2,
-   "tags": [
-    "Agriculture",
-    "Entrepreneurship",
-    "Bootcamp"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "विद्यार्थी मूल्याङ्कन अभ्याससम्बन्धी संवाद : व्यावहारिक शिक्षामा चुनौती",
    "summary": "काठमाडौँ, मङ्सिर १५ गते । विद्यार्थी मूल्याङ्कन अभ्याससम्बन्धी सरोकारवालाबिच संवाद कार्यक्रमको आयोजना गरिएको छ । शिक्षा अधिकार अनुगमन समूह नेपाल र लू निभाः बाल सरोकार समूहद्वारा रा...",
@@ -2244,7 +2201,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अमेरिकी डलरको मूल्य १४७ रुपैयाँमा झर्दा युरोपियन युरोको कति छ ?",
@@ -2585,7 +2542,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "बैङ्क पुग्न बास बस्नैपर्ने बाध्यता",
@@ -5952,7 +5909,7 @@
    "cat": "society"
   }
  ],
- "updated": 1796173315,
+ "updated": 1796173869,
  "pending_since": 1796173291.0106864,
  "fb_blocks": [
   1790350880.4125228,
