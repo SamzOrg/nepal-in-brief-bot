@@ -1975,7 +1975,9 @@
   "https://theannapurnaexpress.com/story/69262": 1796221258.252394,
   "https://baahrakhari.com/detail/508894": 1796221258.252394,
   "http://english.ratopati.com/story/89275/el-nino-risk-increasing-worldwide-study": 1796221258.252394,
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEp1NXZON1VQU1ExUEo4OEVRcG1UN1JsT3c0bVdZOUhDRmR3aW40R21LUEt4bWRkUGJXaXp6aFhUT3NYZXkyZkhiUWtwMzUyQ3lvejU1MkxSOWh3QjBubURWTTJXQ0ZOaWxVUnRzT2lFeTh6ZnQ3eGVvTHBtQmFzekF0WXpWXzFYT2hybWFqQW1MSDNSd3FxNnl5bkthb0x5N2U3YzZ6S2ctdWg1V3hWUw?oc=5": 1796221258.252394
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaEp1NXZON1VQU1ExUEo4OEVRcG1UN1JsT3c0bVdZOUhDRmR3aW40R21LUEt4bWRkUGJXaXp6aFhUT3NYZXkyZkhiUWtwMzUyQ3lvejU1MkxSOWh3QjBubURWTTJXQ0ZOaWxVUnRzT2lFeTh6ZnQ3eGVvTHBtQmFzekF0WXpWXzFYT2hybWFqQW1MSDNSd3FxNnl5bkthb0x5N2U3YzZ6S2ctdWg1V3hWUw?oc=5": 1796221258.252394,
+  "https://risingnepaldaily.com/news/89294": 1796221874.289457,
+  "http://english.ratopati.com/story/89276/there-used-to-be-palaces-now-there-are-only-flags-in-mourning": 1796221874.289457
  },
  "queue": [
   {
@@ -2390,29 +2392,6 @@
    ],
    "cat": "politics",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Hunkar Madhesh Completes First Phase of 'Hunkar Hulaki Yatra' in Saptari",
-   "summary": "Kathmandu. The first phase of 'Hunkar Hulaki Yatra' organized by 'Hunkar Madhesh', formed by rebelling from Madheshवादी parties, has been...",
-   "link": "http://english.ratopati.com/story/89172/the-first-phase-of-hunkar-madheshs-journey-has-been-completed",
-   "source": "Ratopati EN",
-   "ts": 1796192612,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hunkar-madhesh_UlxquMkAgd.webp",
-   "lang": "en",
-   "hl": "Hunkar Madhesh Completes First Phase of 'Hunkar Hulaki Yatra' in Saptari",
-   "en": "Hunkar Madhesh Completes First Phase of 'Hunkar Hulaki Yatra' in Saptari",
-   "ne": "Hunkar Madhesh Completes First Phase of 'Hunkar Hulaki Yatra' in Saptari",
-   "imp": 2,
-   "tags": [
-    "Saptari",
-    "Madhesh",
-    "HulakiYatra"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -6761,7 +6740,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अपाङ्गता दिवसको अवसरमा दीप प्रज्ज्वलन",
@@ -7516,20 +7495,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
+   "summary": "Rasauwa. As one ascends from Dhunge Bazaar in Bidur, Nuwakot, a scene unfolds before the eyes with the rustling of...",
+   "link": "http://english.ratopati.com/story/89276/there-used-to-be-palaces-now-there-are-only-flags-in-mourning",
+   "source": "Ratopati EN",
+   "ts": 1796221653,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/rasuwa-jhanda_uNX0k3lFaG.webp",
+   "lang": "en",
+   "hl": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
+   "en": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
+   "ne": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
+   "imp": 4,
+   "tags": [
+    "Floods",
+    "TrishuliRiver",
+    "पहिरो"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795616494.2438264,
-   "en": "Nepal's public debt falls to Rs 2.975 trillion, 45.08% of GDP by end of Kartik 2083",
-   "ne": "Nepal's public debt falls to Rs 2.975 trillion, 45.08% of GDP by end of Kartik 2083",
-   "link": "https://risingnepaldaily.com/news/89018",
-   "source": "Rising Nepal",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795618260.4275718,
    "en": "Nepal calls for urgent action to end gender-based violence and ensure survivor justice",
@@ -10699,8 +10690,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1796221356,
- "pending_since": null,
+ "updated": 1796221880,
+ "pending_since": 1796221874.289457,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
