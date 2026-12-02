@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zV0luTVFuRFJBZ3FGUTlJbTdoODVLNW9aYUEyNlZveTNSRW5WdU1PTnRRMnM3aVlzTE9pZmZWM1ZhZ0FpN1lCYXFzaFo2QncxRkdWWk1udEYwN3ZtQWc?oc=5": 1796077253.9904678,
   "https://theannapurnaexpress.com/story/69201": 1796081469.5404985,
   "http://english.ratopati.com/story/88986/this-is-the-foreign-exchange-rate-on-tuesday": 1796082051.8268518,
   "https://english.khabarhub.com/2026/01/577543/": 1796082661.5869973,
@@ -1969,29 +1968,6 @@
  },
  "queue": [
   {
-   "title": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
-   "summary": "Rasauwa. As one ascends from Dhunge Bazaar in Bidur, Nuwakot, a scene unfolds before the eyes with the rustling of...",
-   "link": "http://english.ratopati.com/story/89276/there-used-to-be-palaces-now-there-are-only-flags-in-mourning",
-   "source": "Ratopati EN",
-   "ts": 1796221653,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rasuwa-jhanda_uNX0k3lFaG.webp",
-   "lang": "en",
-   "hl": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
-   "en": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
-   "ne": "Floods Devastate Trishuli River Corridor, Leaving Behind Grief and Memorial Flags",
-   "imp": 4,
-   "tags": [
-    "Floods",
-    "TrishuliRiver",
-    "पहिरो"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pakistan's Annual Inflation Rate Rises to 9.7% in November",
    "summary": "Kathmandu. Pakistan's annual inflation rate rose to 9.7 percent in November. According to statistics released by the Pakistan Bureau of...",
    "link": "http://english.ratopati.com/story/89279/inflation-hits-104-percent-in-rural-pakistan",
@@ -2082,29 +2058,6 @@
    "val": 3,
    "teaser": false,
    "hits": 5
-  },
-  {
-   "title": "ऊर्जा क्षेत्रका प्रशासनिक झन्झट हटाउन सरकार प्रतिबद्ध : मन्त्री श्रेष्ठ",
-   "summary": "काठमाडौँ, मंसिर १६ गते । ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराज भक्त श्रेष्ठले ऊर्जामा आधारित अर्थतन्त्र निर्माणका लागि ऊर्जा क्षेत्रका प्रशासनिक झन्झट, कानुनी जटिलता र नीतिगत अवरो...",
-   "link": "https://gorkhapatraonline.com/news/231313",
-   "source": "Gorkhapatra",
-   "ts": 1796221708,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394582/conversions/29a59bdf-e2ac-4cd5-b2cf-5c5b665ac6a1-original.jpg",
-   "lang": "ne",
-   "hl": "ऊर्जा क्षेत्रका प्रशासनिक झन्झट हटाउन सरकार प्रतिबद्ध : मन्त्री श्रेष्ठ",
-   "en": "ऊर्जा क्षेत्रका प्रशासनिक झन्झट हटाउन सरकार प्रतिबद्ध : मन्त्री श्रेष्ठ",
-   "ne": "ऊर्जा क्षेत्रका प्रशासनिक झन्झट हटाउन सरकार प्रतिबद्ध : मन्त्री श्रेष्ठ",
-   "imp": 3,
-   "tags": [
-    "EnergySector",
-    "Government",
-    "ऊर्जा"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "National Dalit Commission Recommends Suspension of Dalit Surname List Amidst Controversy",
@@ -2751,17 +2704,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795645274.57545,
-   "en": "Replay: United Arab Emirates vs Nepal | ACC Men's Asia Cup Rising Stars 2026",
-   "ne": "Replay: United Arab Emirates vs Nepal | ACC Men's Asia Cup Rising Stars 2026",
-   "link": "https://www.cricbuzz.com/cricket-videos/220828/live-united-arab-emirates-vs-nepal-acc-mens-asia-cup-rising-stars-2026",
-   "source": "Cricbuzz",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795647062.4742994,
    "en": "जेनजी आन्दोलनमा घाइते पोखराका लक्ष्मण नेपाली डेढ वर्षदेखि आइसियूमा, दुबईमा छन् बुबा",
@@ -5931,7 +5873,7 @@
    "cat": "crime"
   }
  ],
- "updated": 1796250072,
+ "updated": 1796250673,
  "pending_since": 1796248882.8536315,
  "fb_blocks": [
   1790350880.4125228,
