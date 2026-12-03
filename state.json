@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/01/577523/": 1796084457.5704916,
   "https://gorkhapatraonline.com/news/231042": 1796085655.9896924,
   "https://baahrakhari.com/detail/508712": 1796085655.9896924,
   "https://risingnepaldaily.com/news/89215": 1796085655.9896924,
@@ -1978,32 +1977,12 @@
   "https://baahrakhari.com/detail/508904": 1796257250.7729874,
   "https://risingnepaldaily.com/news/89302": 1796257250.7729874,
   "http://english.ratopati.com/story/89291/kicho-lake-ice-lake-is-becoming-an-alternative-destination-for-tourists-who-cannot-reach-tilicho": 1796257250.7729874,
-  "https://risingnepaldaily.com/news/89301": 1796257250.7729874
+  "https://risingnepaldaily.com/news/89301": 1796257250.7729874,
+  "https://risingnepaldaily.com/news/89304": 1796257866.9750392,
+  "https://gorkhapatraonline.com/news/231321": 1796257866.9750392,
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaE9xRk1TLTZLVEd0bURMZXNibGV2V184OHExV2owZ3EwMDJINVctdHZHWWNHOG5BRmxpRlFGRWpMdkdWMW1ZalFYSVdnTzh1d0dxVlhxVnd4Z0V5QmhnMFEtTGN1MzdtVm5EeDVFeG5BN0RuNElPUXJ3Z2JTemNjT0lhdUFvQUkxMlNXWTRBcWg5VDdVem1mLTd6WXFKaG5EcWUyYUdvR1lJdGx5Mi1rem9PWdIBswFBVV95cUxQaE9xRk1TLTZLVEd0bURMZXNibGV2V184OHExV2owZ3EwMDJINVctdHZHWWNHOG5BRmxpRlFGRWpMdkdWMW1ZalFYSVdnTzh1d0dxVlhxVnd4Z0V5QmhnMFEtTGN1MzdtVm5EeDVFeG5BN0RuNElPUXJ3Z2JTemNjT0lhdUFvQUkxMlNXWTRBcWg5VDdVem1mLTd6WXFKaG5EcWUyYUdvR1lJdGx5Mi1rem9PWQ?oc=5": 1796257866.9750392
  },
  "queue": [
-  {
-   "title": "युगान्डा राष्ट्रिय क्रिकेटको कन्सल्टेन्टमा भेषावकर नियुक्त",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508899",
-   "source": "Baahrakhari",
-   "ts": 1796228880,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "युगान्डा राष्ट्रिय क्रिकेटको कन्सल्टेन्टमा भेषावकर नियुक्त",
-   "en": "युगान्डा राष्ट्रिय क्रिकेटको कन्सल्टेन्टमा भेषावकर नियुक्त",
-   "ne": "युगान्डा राष्ट्रिय क्रिकेटको कन्सल्टेन्टमा भेषावकर नियुक्त",
-   "imp": 2,
-   "tags": [
-    "Cricket",
-    "Uganda",
-    "Consultant"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "टोखा नगरपालिकाको १३ औँ स्थापना दिवस",
    "summary": "काठमाडौँ, मङ्सिर १६ गते । टोखा नगरपालिकाले आफ्नो तेहौँ नगर स्थापना दिवस मनाएको छ । बुुधबार विहान प्रभातफेरी, रक्त दान, सचेतना अभियान लगायतका विभिन्न सामाजिक कार्य गरी नगरपालिकाले त...",
@@ -2353,7 +2332,7 @@
    "cat": "sports",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "'Kathmandu Vision 2040' unveiled to make capital valley safe, organised",
@@ -2521,17 +2500,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795652467.3712175,
-   "en": "Nepal flood victims' families receive RM10,000 each",
-   "ne": "Nepal flood victims' families receive RM10,000 each",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTJYUWxJc2YzVV9TS3AyeVQxenB0MmhtRC13d1BQUlJpY0pkdXFHcVhaUGZhd05YZm80eUZCLUVLb0hyeWFOSnNnQ1B3QTZyaHdiSUVHdHNQSXp1ZkdwUjljcjdITWs4TFFNSkw2UjcyZVVORUYwRmZfQnR0UHFEU1RBRWxFU0tlOEdvUXBkQnhwSmg5RS0xcEpveTZlNHR2?oc=5",
-   "source": "The Star",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1795654266.4209902,
    "en": "PMs Modi and Shah announced IIT offshore campus in Nepal on Nov 23, 2026",
@@ -5701,8 +5669,8 @@
    "cat": "society"
   }
  ],
- "updated": 1796257269,
- "pending_since": null,
+ "updated": 1796257870,
+ "pending_since": 1796257866.9750392,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
