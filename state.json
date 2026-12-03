@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/01/577556/": 1796086895.0179172,
   "https://english.khabarhub.com/2026/01/577560/": 1796087455.9017189,
   "https://www.setopati.com/kinmel/economy/403744": 1796087455.9017189,
   "https://www.ujyaaloonline.com/detail/134015": 1796087455.9017189,
@@ -1988,7 +1987,12 @@
   "https://www.gorkhapatraonline.com/news/231326": 1796259683.7511835,
   "https://www.gorkhapatraonline.com/news/231324": 1796259683.7511835,
   "https://www.gorkhapatraonline.com/news/231323": 1796259683.7511835,
-  "https://www.gorkhapatraonline.com/news/231322": 1796259683.7511835
+  "https://www.gorkhapatraonline.com/news/231322": 1796259683.7511835,
+  "https://english.khabarhub.com/2026/03/577826/": 1796260249.6832397,
+  "https://gorkhapatraonline.com/news/231331": 1796260249.6832397,
+  "https://gorkhapatraonline.com/news/231326": 1796260249.6832397,
+  "https://gorkhapatraonline.com/news/231324": 1796260249.6832397,
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkM1TDcxM2l4cEJwd1pLRWpkOHVCWVdIX1gzUlB1UXVseEMxZDd4SDFnRDg2ZUVIVGZNUlVhOXA4X2hXa3NKRHVfaXN0SE5iNldCS2VZdmp4by1rc0lvM0dUSGE1dTB3RWN3bkJoMEVIRXJDNEZDY183MUNITEFrSlExcWhwT0VCQnMxekxfRU9iTUFWMU1Bc2xtOA?oc=5": 1796260249.6832397
  },
  "queue": [
   {
@@ -2013,29 +2017,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "साधारण जीवन बिताएर असाधारण साम्राज्य बनाउने वारेनका यस्ता थिए जीवनमन्त्र",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508901",
-   "source": "Baahrakhari",
-   "ts": 1796231279,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "साधारण जीवन बिताएर असाधारण साम्राज्य बनाउने वारेनका यस्ता थिए जीवनमन्त्र",
-   "en": "साधारण जीवन बिताएर असाधारण साम्राज्य बनाउने वारेनका यस्ता थिए जीवनमन्त्र",
-   "ne": "साधारण जीवन बिताएर असाधारण साम्राज्य बनाउने वारेनका यस्ता थिए जीवनमन्त्र",
-   "imp": 1,
-   "tags": [
-    "WarrenBuffett",
-    "Inspiration",
-    "LifeLessons"
-   ],
-   "cat": "world",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "प्रहरी अधिकृतले जिम्मेवारीप्रति जवाफदेही हुनुपर्छः प्रहरी महानिरीक्षक",
@@ -2246,7 +2227,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "German embassy damaged as Russia pounds Ukraine, killing at least 21",
@@ -2340,7 +2321,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Panel passes Bill to reinstate provisions of repealed laws",
@@ -2433,7 +2414,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "मुस्ताङ पुगे तीन लाख पर्यटक",
@@ -2638,7 +2619,7 @@
    "cat": "education",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "चिकित्सकको ओपिडी परामर्श शुल्क बढ्यो",
@@ -2662,7 +2643,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कृषि औद्योगिक पार्क स्थापनाको तयारी",
@@ -5858,8 +5839,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1796259708,
- "pending_since": null,
+ "updated": 1796260253,
+ "pending_since": 1796260249.6832397,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
