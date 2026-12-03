@@ -2227,76 +2227,6 @@
    "hits": 2
   },
   {
-   "title": "ब्याडमिन्टनमा पुरुषतर्फ एपीएफ र महिलातर्फ आर्मी च्याम्पियन",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508981",
-   "source": "Baahrakhari",
-   "ts": 1796308810,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "ब्याडमिन्टनमा पुरुषतर्फ एपीएफ र महिलातर्फ आर्मी च्याम्पियन",
-   "en": "ब्याडमिन्टनमा पुरुषतर्फ एपीएफ र महिलातर्फ आर्मी च्याम्पियन",
-   "ne": "ब्याडमिन्टनमा पुरुषतर्फ एपीएफ र महिलातर्फ आर्मी च्याम्पियन",
-   "imp": 3,
-   "tags": [
-    "Badminton",
-    "APF",
-    "Army",
-    "ब्याडमिन्टन"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "10th National Games: Army clinches gold medal in men's cricket tournament",
-   "summary": "Surkhet, Dec 3: Tribhuvan Army Club has won the men's cricket title in the 10th National Games. In today's final match a...",
-   "link": "https://risingnepaldaily.com/news/89342",
-   "source": "Rising Nepal",
-   "ts": 1796308757,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "10th National Games: Army clinches gold medal in men's cricket tournament",
-   "en": "10th National Games: Army clinches gold medal in men's cricket tournament",
-   "ne": "10th National Games: Army clinches gold medal in men's cricket tournament",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "Cricket",
-    "Army"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "President issues ordinance related to culture, tourism and civil aviation",
-   "summary": "Kathmandu, Dec 3: President Ramchandra Paudel has issued an ordinance to amend some Nepal Acts related to culture, touri...",
-   "link": "https://risingnepaldaily.com/news/89340",
-   "source": "Rising Nepal",
-   "ts": 1796308311,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "President issues ordinance related to culture, tourism and civil aviation",
-   "en": "President issues ordinance related to culture, tourism and civil aviation",
-   "ne": "President issues ordinance related to culture, tourism and civil aviation",
-   "imp": 3,
-   "tags": [
-    "President",
-    "Ordinance",
-    "Tourism"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "UK Home Office Increases Scrutiny on Universities for International Student Recruitment and Visa Compliance",
    "summary": "Kathmandu. The UK Home Office's Visa and Immigration Department has increased monitoring on universities that do not comply with rules...",
    "link": "http://english.ratopati.com/story/89433/7-uk-universities-under-surveillance-bpp-where-nepali-students-go-is-also-on-the-list",
@@ -2519,29 +2449,6 @@
     "विश्वविद्यालय"
    ],
    "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPS25XanpncXo2bW9aMG03Y25CSVpNVDl4THFHT3NDU002QnljZDlyeDZtLXhsWGhKWkpfLXoxa2RReENHSkpRekZIaFNCdzVWei11c3FZb1Q4RkdNelNpM3BLM0xVOURObkFNRl9mcEJmSHUtVFNrZnRtRVpWN1ZsMFZpbUNxLVlhc1IydEdJRV9iUFVYNVpUN1ZGd2ZXZ3Eza0ljZG9tSTc5Z2xOdjZFVnFDbUNoLXZTR0MwOG9pQW42c0xlUVRCNVZB?oc=5",
-   "source": "myRepublica",
-   "ts": 1796314440,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
-   "en": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
-   "ne": "Govt asks civil servants to control fuel consumption and regulate foreign visits",
-   "imp": 3,
-   "tags": [
-    "CivilServants",
-    "FuelConsumption",
-    "Govt"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 2
@@ -6181,10 +6088,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796337679.1270595,
+   "en": "Govt issues circular on Dec 3 to curb fuel use in official vehicles and limit employee foreign trips to once yearly",
+   "ne": "Govt issues circular on Dec 3 to curb fuel use in official vehicles and limit employee foreign trips to once yearly",
+   "link": "https://myrepublica.nagariknetwork.com/news/govt-asks-civil-servants-to-control-fuel-consumption-and-regulate-foreign-v-59-44.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796337088,
- "pending_since": null,
+ "updated": 1796337679,
+ "pending_since": 1796337647.875339,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
