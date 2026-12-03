@@ -2013,7 +2013,9 @@
   "http://english.ratopati.com/story/89319/kapilvastu-municipality-cancels-contract-after-road-construction-fails-to-meet-deadline-recommends-blacklisting": 1796272850.2195992,
   "https://gorkhapatraonline.com/news/231363": 1796272850.2195992,
   "https://gorkhapatraonline.com/news/231362": 1796272850.2195992,
-  "https://gorkhapatraonline.com/news/231361": 1796272850.2195992
+  "https://gorkhapatraonline.com/news/231361": 1796272850.2195992,
+  "https://www.ujyaaloonline.com/detail/134087": 1796273450.618452,
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZmoydkY2VW05aWUtRDF1NGFfRFVTRWNTeWVhaDhHZHdCWVhwazNtR2FhMkFuNDdfVGxwMVZvdkV0a2c1elB6ejJ3c1NFX25yZUtnRE8wMi1SRkd3Nzg2Z0FsR2VfUHJ5T0FMYldKU1RQZklZSmk4MWFQUk96akhLTEhhYmlHOXV3LTZ5U1ZlMUlsdTBDY1ZYZ1RYOGJPQVNjV09WZjVSMVY5ZzM3Tl9uNFBwdkJNWGJyQ3h1X18tOVJVRHdmaFJya1FIN1hwT19PYTFTcTVoTDd2akowc0ZMeXdWTWh1TkVablJweQ?oc=5": 1796273450.618452
  },
  "queue": [
   {
@@ -3114,7 +3116,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अपाङ्गता भएका व्यक्तिको अधिकार सुनिश्चित गर्न सरकार प्रतिबद्ध : मुख्यमन्त्री आचार्य",
@@ -5152,29 +5154,6 @@
    "hits": 2
   },
   {
-   "title": "19-year-old found murdered, buried in irrigation canal in Bara",
-   "summary": "Key Takeaways: A 19-year-old man was found buried in an irrigation canal in Bara The deceased has been identified as Nitesh Chaudhary Police suspect the victim was killed befor...",
-   "link": "https://thehimalayantimes.com/nepal/19-year-old-found-murdered-buried-in-irrigation-canal-in-bara",
-   "source": "Himalayan Times",
-   "ts": 1796272766,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/03/52118.jpg",
-   "lang": "en",
-   "hl": "19-year-old found murdered, buried in irrigation canal in Bara",
-   "en": "19-year-old found murdered, buried in irrigation canal in Bara",
-   "ne": "19-year-old found murdered, buried in irrigation canal in Bara",
-   "imp": 4,
-   "tags": [
-    "Bara",
-    "Murder",
-    "Crime"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal Rastra Bank Seeks Management Team Member for Nepal Share Markets and Finance Ltd.",
    "summary": "Kathmandu. Nepal Rastra Bank has called for applications for the post of Management Team Member for the management and operation...",
    "link": "http://english.ratopati.com/story/89325/nepal-rastra-bank-invites-applications-for-management-of-troubled-nepal-stock-markets-monthly-salary-over-rs-100000",
@@ -5195,7 +5174,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विवाहपञ्चमी महोत्सवको तयारी",
@@ -8711,10 +8690,21 @@
    "n_ig": 1,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796273455.4947624,
+   "en": "19-Year-Old Nitesh Chaudhary Found Murdered and Buried in Bara Irrigation Canal",
+   "ne": "19-Year-Old Nitesh Chaudhary Found Murdered and Buried in Bara Irrigation Canal",
+   "link": "https://thehimalayantimes.com/nepal/19-year-old-found-murdered-buried-in-irrigation-canal-in-bara",
+   "source": "Himalayan Times",
+   "n_fb": 1,
+   "n_ig": 1,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796272858,
- "pending_since": null,
+ "updated": 1796273472,
+ "pending_since": 1796273450.618452,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
