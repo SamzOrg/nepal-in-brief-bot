@@ -1955,7 +1955,8 @@
   "https://gorkhapatraonline.com/news/231333": 1796262651.8290405,
   "https://gorkhapatraonline.com/news/231332": 1796262651.8290405,
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSDdVdUdHQTBlRk01N0xQTmlCdmc2UGUxUTZKUEhqOHVtNzd5YkVmcXoxWGcyaWhJdmd1U3hJbVNfSDJ6SVFIZVFkMjFUcVdFdDltdEtVcXJxTFZGeDZ1VjJ6ZkM4bkYyY05nX1RYQ05aazl1MHl6QkNUNUd4MHdmdWdfNTM3aTVpV0cyeERFQllEc3JlQ1NQQWpGWVBIbVV6TVRYQlA1alBwYUVTYy0wcm1R?oc=5": 1796262651.8290405,
-  "https://www.setopati.com/social/403900": 1796262651.8290405
+  "https://www.setopati.com/social/403900": 1796262651.8290405,
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnE2cVNkblYtZzRzenoweWp3ek9wVDFfWG03d0JHRlpTaWg3eVpVcGlZMWw5cWE4QVJQT3NuU1Z3S2NGaC1QeG1iQWtMaXl3Z29sRTFDcEYza3ptUGFCel9iM0toX3NyeVc1dDZXcy1fa09JWWJWeURiRFI4N0NnR1lfM0cxZEY4OEdUTDZ6azI2S2hzNk5ZeWtWNTd6MXdCbUxjYk5tR1BwdGhjSVJneGVfTW1wUUpGU0psZkZ2NGFLZmNsSGJqdA?oc=5": 1796263284.1551607
  },
  "queue": [
   {
@@ -1978,28 +1979,6 @@
    ],
    "cat": "politics",
    "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "रुस- युक्रेन युद्ध अन्यत्र पनि फैलिनसक्ने अमेरिकी विदेशमन्त्री रूबियोको चेतावनी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508903",
-   "source": "Baahrakhari",
-   "ts": 1796234454,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "रुस- युक्रेन युद्ध अन्यत्र पनि फैलिनसक्ने अमेरिकी विदेशमन्त्री रूबियोको चेतावनी",
-   "en": "रुस- युक्रेन युद्ध अन्यत्र पनि फैलिनसक्ने अमेरिकी विदेशमन्त्री रूबियोको चेतावनी",
-   "ne": "रुस- युक्रेन युद्ध अन्यत्र पनि फैलिनसक्ने अमेरिकी विदेशमन्त्री रूबियोको चेतावनी",
-   "imp": 1,
-   "tags": [
-    "RussiaUkraineWar",
-    "MarcoRubio"
-   ],
-   "cat": "world",
-   "val": 3,
    "teaser": false,
    "hits": 2
   },
@@ -2968,20 +2947,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Jackson man dies after summiting mountain in Nepal",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnE2cVNkblYtZzRzenoweWp3ek9wVDFfWG03d0JHRlpTaWg3eVpVcGlZMWw5cWE4QVJQT3NuU1Z3S2NGaC1QeG1iQWtMaXl3Z29sRTFDcEYza3ptUGFCel9iM0toX3NyeVc1dDZXcy1fa09JWWJWeURiRFI4N0NnR1lfM0cxZEY4OEdUTDZ6azI2S2hzNk5ZeWtWNTd6MXdCbUxjYk5tR1BwdGhjSVJneGVfTW1wUUpGU0psZkZ2NGFLZmNsSGJqdA?oc=5",
+   "source": "Ledger Dispatch",
+   "ts": 1796247060,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Jackson man dies after summiting mountain in Nepal",
+   "en": "Jackson man dies after summiting mountain in Nepal",
+   "ne": "Jackson man dies after summiting mountain in Nepal",
+   "imp": 2,
+   "tags": [
+    "Nepal",
+    "Mountaineering",
+    "Jackson"
+   ],
+   "cat": "society",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795657854.8902948,
-   "en": "देशका विभिन्न स्थानबाट लागुऔषधसहित २७ जना पक्राउ",
-   "ne": "देशका विभिन्न स्थानबाट लागुऔषधसहित २७ जना पक्राउ",
-   "link": "https://baahrakhari.com/detail/508312",
-   "source": "Baahrakhari",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1795659688.371175,
    "en": "Nepal and India agree on two-way Kathmandu-Bhairahawa-Lucknow air route",
@@ -6151,7 +6142,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1796262674,
+ "updated": 1796263290,
  "pending_since": 1796262651.8290405,
  "fb_blocks": [
   1790350880.4125228,
