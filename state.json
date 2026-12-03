@@ -2092,7 +2092,10 @@
   "https://theannapurnaexpress.com/story/69287": 1796295059.0759745,
   "https://gorkhapatraonline.com/news/231416": 1796295059.0759745,
   "https://baahrakhari.com/detail/508957": 1796295059.0759745,
-  "https://gorkhapatraonline.com/news/231414": 1796295059.0759745
+  "https://gorkhapatraonline.com/news/231414": 1796295059.0759745,
+  "https://english.khabarhub.com/2026/03/577875/": 1796295688.0008843,
+  "https://gorkhapatraonline.com/news/231419": 1796295688.0008843,
+  "https://baahrakhari.com/detail/508960": 1796295688.0008843
  },
  "queue": [
   {
@@ -2228,29 +2231,6 @@
     "Ambassador"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Kataho's digital address system lands $504K on Shark Tank Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOXlvNVl2b1h6T0ltVFJnN0JETjJZRF96TXFqal9WeTFIdmFHTTNDMG5GUHJ6dEp5aEF2NlZsaEM3cGY5Y29oT2s0OXFkYzRialRqTkt3ekp1Uy1OTmh4cG5uRWU1dHhkTzNKWXJQRnZDVnJjdEw1NWJ2em1xeWZUYnp0VzJYemwxSEFoX0piaF9BTDlDXy1hSWd4ZFY?oc=5",
-   "source": "Dealroom",
-   "ts": 1796266652,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Kataho's digital address system lands $504K on Shark Tank Nepal",
-   "en": "Kataho's digital address system lands $504K on Shark Tank Nepal",
-   "ne": "Kataho's digital address system lands $504K on Shark Tank Nepal",
-   "imp": 2,
-   "tags": [
-    "SharkTankNepal",
-    "Kataho",
-    "Startup"
-   ],
-   "cat": "tech",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2608,30 +2588,6 @@
    "hits": 1
   },
   {
-   "title": "Mechinagar declared beggar-free municipality in Jhapa",
-   "summary": "By Lila Raj Khadka, Jhapa, Dec. 3: Mechinagar Municipality has been declared the first municipality in Jhapa and the sec...",
-   "link": "https://risingnepaldaily.com/news/89316",
-   "source": "Rising Nepal",
-   "ts": 1796266508,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Mechinagar declared beggar-free municipality in Jhapa",
-   "en": "Mechinagar declared beggar-free municipality in Jhapa",
-   "ne": "Mechinagar declared beggar-free municipality in Jhapa",
-   "imp": 2,
-   "tags": [
-    "Mechinagar",
-    "Jhapa",
-    "BeggarFree",
-    "मेचीनगर"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Minister Sita Badi Emphasizes Government Priority on Rights and Access for Persons with Disabilities",
    "summary": "Kathmandu. Minister for Women, Children, Gender and Social Security Sita Badi has stated that protecting the rights, empowering, and ensuring...",
    "link": "http://english.ratopati.com/story/89311/rights-of-persons-with-disabilities-and-inclusive-development-are-governments-priorities-minister-sita-badi",
@@ -2749,7 +2705,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आर्सनलले ब्रेन्टफोर्डसँग अंक बाँड्यो",
@@ -7538,7 +7494,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "रक्षामन्त्री हेगसेथको विकल्प खोज्दै ट्रम्प, ३ जनाको नाम चर्चामा",
@@ -8210,20 +8166,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "मृत्यु भइसकेका व्यक्तिको 'लाइसेन्स' नवीकरण, दुई अधिकृतमाथि भ्रष्टाचार मुद्दा",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/508960",
+   "source": "Baahrakhari",
+   "ts": 1796295180,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "मृत्यु भइसकेका व्यक्तिको 'लाइसेन्स' नवीकरण, दुई अधिकृतमाथि भ्रष्टाचार मुद्दा",
+   "en": "मृत्यु भइसकेका व्यक्तिको 'लाइसेन्स' नवीकरण, दुई अधिकृतमाथि भ्रष्टाचार मुद्दा",
+   "ne": "मृत्यु भइसकेका व्यक्तिको 'लाइसेन्स' नवीकरण, दुई अधिकृतमाथि भ्रष्टाचार मुद्दा",
+   "imp": 3,
+   "tags": [
+    "Corruption",
+    "DrivingLicense",
+    "भ्रष्टाचार"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795690269.8931868,
-   "en": "India Extends NPR 24,000 Crore Development Package to Nepal",
-   "ne": "India Extends NPR 24,000 Crore Development Package to Nepal",
-   "link": "https://propnewstime.com/latestnewsstories/NDEwMDA=/prime-minister-shri-narendra-modi-unveils-npr-24-000-crore-nepal-package-shah-says-ties-as-firm-as-himalayas-",
-   "source": "Prop News Time",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": true,
-   "cat": "politics"
-  },
   {
    "ts": 1795690907.6926112,
    "en": "Nepal's Economic Growth Slows to 3.85 Per Cent in 2025-26",
@@ -11382,8 +11350,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1796295091,
- "pending_since": null,
+ "updated": 1796295701,
+ "pending_since": 1796295688.0008843,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
