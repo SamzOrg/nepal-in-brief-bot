@@ -2205,28 +2205,6 @@
  },
  "queue": [
   {
-   "title": "Tech Giants Urge 'Urgent' Security Updates Amid AI Encryption Concerns",
-   "summary": "Kathmandu. Major technology companies worldwide have urged various organizations to update their security systems 'as soon as possible'.Eight major technology...",
-   "link": "http://english.ratopati.com/story/89431/technology-world-in-turmoil-after-warning-that-ai-could-break-banking-and-private-information-encryption-systems",
-   "source": "Ratopati EN",
-   "ts": 1796309016,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cover_BexGkLoqoL.webp",
-   "lang": "en",
-   "hl": "Tech Giants Urge 'Urgent' Security Updates Amid AI Encryption Concerns",
-   "en": "Tech Giants Urge 'Urgent' Security Updates Amid AI Encryption Concerns",
-   "ne": "Tech Giants Urge 'Urgent' Security Updates Amid AI Encryption Concerns",
-   "imp": 1,
-   "tags": [
-    "TechGiants",
-    "CyberSecurity"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "UK Home Office Increases Scrutiny on Universities for International Student Recruitment and Visa Compliance",
    "summary": "Kathmandu. The UK Home Office's Visa and Immigration Department has increased monitoring on universities that do not comply with rules...",
    "link": "http://english.ratopati.com/story/89433/7-uk-universities-under-surveillance-bpp-where-nepali-students-go-is-also-on-the-list",
@@ -2290,29 +2268,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "अफ्रिकाका तीन देशमा भोकमरीको जोखिम",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/508987",
-   "source": "Baahrakhari",
-   "ts": 1796309100,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अफ्रिकाका तीन देशमा भोकमरीको जोखिम",
-   "en": "अफ्रिकाका तीन देशमा भोकमरीको जोखिम",
-   "ne": "अफ्रिकाका तीन देशमा भोकमरीको जोखिम",
-   "imp": 1,
-   "tags": [
-    "Africa",
-    "Famine",
-    "भोकमरी"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "Nepal International Trade Fair Begins in Kathmandu",
@@ -2404,30 +2359,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Bagmati Province Secures Two Gold Medals in Judo at Tenth National Sports Competition",
-   "summary": "Salyan. On the first day of the Judo competition held today as part of the Tenth National Sports Competition, Bagmati...",
-   "link": "http://english.ratopati.com/story/89436/10th-national-games-bagmati-wins-two-gold-medals-in-judo",
-   "source": "Ratopati EN",
-   "ts": 1796315721,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/reastra-khelkud-7_DGzOISCjpH.webp",
-   "lang": "en",
-   "hl": "Bagmati Province Secures Two Gold Medals in Judo at Tenth National Sports Competition",
-   "en": "Bagmati Province Secures Two Gold Medals in Judo at Tenth National Sports Competition",
-   "ne": "Bagmati Province Secures Two Gold Medals in Judo at Tenth National Sports Competition",
-   "imp": 3,
-   "tags": [
-    "BagmatiProvince",
-    "Judo",
-    "NationalGames",
-    "स्वर्ण"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्दै",
@@ -6099,9 +6030,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796338283.0192177,
+   "en": "Bagmati Province Wins Two Judo Golds at Tenth National Sports in Salyan",
+   "ne": "Bagmati Province Wins Two Judo Golds at Tenth National Sports in Salyan",
+   "link": "http://english.ratopati.com/story/89436/10th-national-games-bagmati-wins-two-gold-medals-in-judo",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796337679,
+ "updated": 1796338283,
  "pending_since": 1796337647.875339,
  "fb_blocks": [
   1790350880.4125228,
