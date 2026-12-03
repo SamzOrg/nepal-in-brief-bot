@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89226": 1796093450.674116,
   "http://english.ratopati.com/story/89000/the-first-asian-world-fair-in-nepal-will-be-held-in-pokhara": 1796094091.2716153,
   "https://gorkhapatraonline.com/news/231070": 1796094091.2716153,
   "https://www.ujyaaloonline.com/detail/134023": 1796094091.2716153,
@@ -1978,7 +1977,8 @@
   "https://risingnepaldaily.com/news/89312": 1796265647.3986485,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aN1FVVFJuUFJJRTkwdV8yTDczWDgyWndRT3NUQ0NuS0luVGZjeXh3eW93eGFOMU1kWFYtLVJpYmpKMFBmTUt2LWdHVUVHY1BJUGwtOXl6OHc?oc=5": 1796266247.510293,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOejNROXBFSTZUYmVkYndkM0g3RG85dzROQ0ZjOG5lSklMV3FraHJqZTB3MDhPbTJpNEdmUUVUTWFOZ0tNNGNQSmRwQTdGRlR0OWUxMDZvdGhhd0xQb1haQlN4REtPZ0lId1hUenBXNEcwY3pmN1hOWmVZQ1ZPYUN0QVFhSzV5V2E5cW10VGZjZmJEUlEyU3BmdVRTdGdrQ2lhZUlOR0h3?oc=5": 1796266247.510293,
-  "https://theannapurnaexpress.com/story/69269": 1796266247.510293
+  "https://theannapurnaexpress.com/story/69269": 1796266247.510293,
+  "https://kathmandupost.com/sports/2026/12/03/nepali-cricket-s-interim-head-coach-rajib-datta-races-againt-the-clock": 1796266884.0969188
  },
  "queue": [
   {
@@ -3744,17 +3744,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795661459.1128883,
-   "en": "Supreme Court Constitutional Bench resumes hearings after six-week deadlock",
-   "ne": "Supreme Court Constitutional Bench resumes hearings after six-week deadlock",
-   "link": "https://kathmandupost.com/national/2026/11/26/constitutional-bench-resumes-hearings-after-weeks-of-deadlock",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795662096.665433,
    "en": "नवलपरासीमा बोलेरो र ट्याक्टर ठोक्किँदा १ जनाको मृत्यु, १३ घाइते",
@@ -6924,7 +6913,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1796266267,
+ "updated": 1796266888,
  "pending_since": 1796266247.510293,
  "fb_blocks": [
   1790350880.4125228,
