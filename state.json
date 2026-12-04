@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/508893": 1796218285.4529645,
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQUNOLVJiZ3lRM2FzdFh3eVRYRHAxdkh1QWxsMUVrVzhEaFlTWXVzQ0R1cTBCZTc4bTVGelNBbUxtenlLbzc0X1c3RUY1WWI0LWJsUUQtRGtfS2J2ZFFRbndSZGQ1d3p6dGV5R2VXa0RkZGkzOHh5WGlYTlNydUItZ3BJNGUyUnRnbFlEbjdNcnBqQ0hOb0dKZ00xdVFxY3NhSE1ya0R0RkItVWNXVGJ5OHJkN3ctX055WUg3blNKV2YzaUVISW5Baw?oc=5": 1796218860.8193867,
   "https://theannapurnaexpress.com/story/69261": 1796218860.8193867,
   "http://english.ratopati.com/story/89271/vat-on-electricity-removed-direct-relief-for-47-million-families": 1796218860.8193867,
@@ -2213,7 +2212,8 @@
   "https://baahrakhari.com/detail/509078": 1796391070.3957036,
   "http://english.ratopati.com/story/89567/narayan-gopal-memorial-award-to-be-presented-to-musician-bulu-mukarung": 1796391070.3957036,
   "https://www.setopati.com/art/interview/403991": 1796391070.3957036,
-  "https://baahrakhari.com/detail/509077": 1796391070.3957036
+  "https://baahrakhari.com/detail/509077": 1796391070.3957036,
+  "https://www.setopati.com/politics/404028": 1796391653.0830393
  },
  "queue": [
   {
@@ -2379,29 +2379,6 @@
    "hits": 1
   },
   {
-   "title": "आज अन्तरराष्ट्रिय बैंक दिवस, नेपालमा पनि मनाइँदै",
-   "summary": "बहुपक्षीय विकास बैंक तथा अन्य अन्तरराष्ट्रिय विकास बैंकले दिगो विकासका लागि वित्तीय स्रोत परिचालन र प्राविधिक ज्ञान उपलब्ध गराउन सक्ने महत्वपूर्ण भूमिकाको सम्मानमा यो दिवस मनाउन थालिएको हो ।",
-   "link": "https://www.ujyaaloonline.com/detail/134120",
-   "source": "Ujyaalo",
-   "ts": 1796362803,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/nrb_nepal_rastra_bank_97fp95ko03.jpg",
-   "lang": "ne",
-   "hl": "आज अन्तरराष्ट्रिय बैंक दिवस, नेपालमा पनि मनाइँदै",
-   "en": "आज अन्तरराष्ट्रिय बैंक दिवस, नेपालमा पनि मनाइँदै",
-   "ne": "आज अन्तरराष्ट्रिय बैंक दिवस, नेपालमा पनि मनाइँदै",
-   "imp": 1,
-   "tags": [
-    "InternationalBankDay",
-    "Banking",
-    "बैंक"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Nepali Films Pulled From Theaters Amidst Show Disputes",
    "summary": "The film 'Sarathi' was withdrawn from theaters on its fifth day of release, Wednesday. The film, starring well-known actors Uttam...",
    "link": "http://english.ratopati.com/story/89483/the-trend-of-postponing-the-release-of-films-within-a-few-days-of-their-release",
@@ -2420,53 +2397,6 @@
     "MovieDisputes"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Edmundo González Returns to Venezuela After Two Years in Exile",
-   "summary": "Venezuela. Former Ambassador Edmundo González, who won the latest presidential election in Venezuela and has international recognition, has returned to...",
-   "link": "http://english.ratopati.com/story/89480/gonzalez-returns-to-venezuela-after-exile",
-   "source": "Ratopati EN",
-   "ts": 1796362743,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
-   "lang": "en",
-   "hl": "Edmundo González Returns to Venezuela After Two Years in Exile",
-   "en": "Edmundo González Returns to Venezuela After Two Years in Exile",
-   "ne": "Edmundo González Returns to Venezuela After Two Years in Exile",
-   "imp": 1,
-   "tags": [
-    "EdmundoGonzalez",
-    "Venezuela",
-    "Exile"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Congress Leader Bhishma Raj Angdembe States Support for Government Bills if Ordinances are Withdrawn",
-   "summary": "Kathmandu. Nepali Congress Parliamentary Party leader Bhishma Raj Angdembe has stated that Congress will support the government if it withdraws...",
-   "link": "http://english.ratopati.com/story/89479/congresss-message-to-the-government-lets-govern-through-parliament-not-through-ordinances",
-   "source": "Ratopati EN",
-   "ts": 1796362471,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bhismaraj-angdmbe_XUcrK37HJc.jpg",
-   "lang": "en",
-   "hl": "Congress Leader Bhishma Raj Angdembe States Support for Government Bills if Ordinances are Withdrawn",
-   "en": "Congress Leader Bhishma Raj Angdembe States Support for Government Bills if Ordinances are Withdrawn",
-   "ne": "Congress Leader Bhishma Raj Angdembe States Support for Government Bills if Ordinances are Withdrawn",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "BhishmaRajAngdembe",
-    "Parliament",
-    "Ordinance"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6938,29 +6868,6 @@
    "hits": 1
   },
   {
-   "title": "सर्वोच्चको आदेश- मृगौला रोगी बंगलादेशी नागरिक बेगमको निष्कासन कारबाही रोक्नू",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509074",
-   "source": "Baahrakhari",
-   "ts": 1796388051,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सर्वोच्चको आदेश- मृगौला रोगी बंगलादेशी नागरिक बेगमको निष्कासन कारबाही रोक्नू",
-   "en": "सर्वोच्चको आदेश- मृगौला रोगी बंगलादेशी नागरिक बेगमको निष्कासन कारबाही रोक्नू",
-   "ne": "सर्वोच्चको आदेश- मृगौला रोगी बंगलादेशी नागरिक बेगमको निष्कासन कारबाही रोक्नू",
-   "imp": 3,
-   "tags": [
-    "SupremeCourt",
-    "Bangladesh",
-    "Medical"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Nepali Congress Leader Shankar Bhandari Advocates for Constitutional Monarchy for National Unity",
    "summary": "Kathmandu. Nepali Congress leader Shankar Bhandari has stated that a constitutional monarchy is necessary to establish national unity in the...",
    "link": "http://english.ratopati.com/story/89566/constitutional-monarchy-is-necessary-to-maintain-national-unity-in-the-country-shankar-bhandari",
@@ -7453,6 +7360,29 @@
    ],
    "cat": "economy",
    "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "बाढीले लेखापाल बेपत्ता पारेको डेढ महिनापछि गोसाईंकुण्डमा अर्को कर्मचारी खटाउने निर्णय",
+   "summary": "भोटेकोशीमा आएको विनाशकारी बाढीले रसुवाको गोसाईंकुण्ड गाउँपालिकाका लेखापाल बेपत्ता भएपछि रिक्त भएको पदमा बल्ल अर्को कर्मचारीलाई खटाउने निर्णय भएको छ।",
+   "link": "https://www.setopati.com/politics/404028",
+   "source": "Setopati",
+   "ts": 1796391634,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "बाढीले लेखापाल बेपत्ता पारेको डेढ महिनापछि गोसाईंकुण्डमा अर्को कर्मचारी खटाउने निर्णय",
+   "en": "बाढीले लेखापाल बेपत्ता पारेको डेढ महिनापछि गोसाईंकुण्डमा अर्को कर्मचारी खटाउने निर्णय",
+   "ne": "बाढीले लेखापाल बेपत्ता पारेको डेढ महिनापछि गोसाईंकुण्डमा अर्को कर्मचारी खटाउने निर्णय",
+   "imp": 2,
+   "tags": [
+    "Gosainkunda",
+    "Rasuwa",
+    "बाढी"
+   ],
+   "cat": "society",
+   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -11362,10 +11292,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796391662.5167387,
+   "en": "सर्वोच्च अदालतद्वारा मृगौला रोगी बंगलादेशी नागरिक बेगमको निष्कासन कारबाही रोक्न अन्तरिम आदेश",
+   "ne": "सर्वोच्च अदालतद्वारा मृगौला रोगी बंगलादेशी नागरिक बेगमको निष्कासन कारबाही रोक्न अन्तरिम आदेश",
+   "link": "https://baahrakhari.com/detail/509074",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796391079,
- "pending_since": null,
+ "updated": 1796391663,
+ "pending_since": 1796391653.0830393,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
