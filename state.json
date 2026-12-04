@@ -2180,7 +2180,10 @@
   "https://gorkhapatraonline.com/news/231492": 1796359256.8300827,
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZU4xdDVGRGY4RGtYdjl1QTBzd1JyVE1LS1lKSlNqdFRnS210Mjh6V2NEUllPc2hWWEszUUk4M0hNVXdpZzhmaXkyc0IxaW9kaHkxSTJGX1BNOVJQcXdhamFjVVp1cmhaS25VLV9lQVVBZTBDTmphUVcwQkhmRUJyaEJ1Qjd4WTlkSTlTaV9GMVRiclcxMmNWUFQwblJKTlVOSHQxU0d1VlNqNVN2?oc=5": 1796359256.8300827,
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtX054LS1oTjFUZ1ozTS1OVGU1X2hiQllFVnZJdWYyc0M4UnlpZ1JzQjRPc3FDT2o5aUJFdUozRkpYTnpDLS0wNlItYkJXRXJ4SjhkZ21mSkFkbXQ1cUR1YUZ3WV9ucUxKMDZV?oc=5": 1796359256.8300827,
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVMmdhS3JYUWJZb0RRcUFiemRaaUU0eUZNdG1RYzZMem0wa3EwOXVpWF9pYUZSdzVOa19sNERNMmZUU3pHQUJSa1VpcDJla1lyb2Y3SGVtcTB0SEZlbHVHV19QWk82dw?oc=5": 1796359256.8300827
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVMmdhS3JYUWJZb0RRcUFiemRaaUU0eUZNdG1RYzZMem0wa3EwOXVpWF9pYUZSdzVOa19sNERNMmZUU3pHQUJSa1VpcDJla1lyb2Y3SGVtcTB0SEZlbHVHV19QWk82dw?oc=5": 1796359256.8300827,
+  "http://english.ratopati.com/story/89472/will-the-gautam-buddha-international-airport-be-operational-due-to-the-air-route-agreement-with-india": 1796359850.5356302,
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdDRUZFJTUkRoWjJUN1hXaC1jZlhYdVZRMmJDaExsRk1QRkVfZHNWbmhxcDhsc3FUVElDQ3RqVnI2YUhhUzdTalJDaFdKUjFCQmNncFhYNUdQYWFEallxeVRtSERqR0x3Vm9jZURjd0FtWm5DRWRmemYycDRUVWU3VWxEMFB6bGwzNVNCMlZfZ3dZMVdpRWNJcmhFUG5ROWdkN0hDUUdEc3o1Uk1LTzNicWRTNThHSzBJ?oc=5": 1796359850.5356302,
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpVzJlZlBFODJtNDlhNUllTEpVUUJZMXptS05kTGswdk94YlMyYVdaQWQtVTZ3S0hVQmxQeTNrWTBLb1B0MmpUNzBhdlFyeGJBcUFQSmszSjJxZlJTaWtKd0k4WHNGWnA0cmRr?oc=5": 1796359850.5356302
  },
  "queue": [
   {
@@ -2319,7 +2322,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 6
+   "hits": 7
   },
   {
    "title": "Barpak, Laprak hope high-profile wedding will boost tourism",
@@ -4139,30 +4142,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Consumer Forum Protests Illegal OPD Fee Hike by Private Hospitals and Doctors' Association",
-   "summary": "Kathmandu. The Consumer Welfare Protection Forum-Nepal has strongly protested the illegal and arbitrary determination of OPD consultation fees by the...",
-   "link": "http://english.ratopati.com/story/89470/consumer-protection-forum-opposes-increase-in-opd-consultation-fees-warns-of-legal-action-if-not-withdrawn",
-   "source": "Ratopati EN",
-   "ts": 1796358484,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/upabhokta-hit_NACqwXHMyC.webp",
-   "lang": "en",
-   "hl": "Consumer Forum Protests Illegal OPD Fee Hike by Private Hospitals and Doctors' Association",
-   "en": "Consumer Forum Protests Illegal OPD Fee Hike by Private Hospitals and Doctors' Association",
-   "ne": "Consumer Forum Protests Illegal OPD Fee Hike by Private Hospitals and Doctors' Association",
-   "imp": 3,
-   "tags": [
-    "ConsumerForum",
-    "OPDFee",
-    "Hospitals"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "इरानी बन्दरगाहतर्फ गइरहेका १६३ व्यावसायिक जहाज फिर्ता",
@@ -8059,9 +8039,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796359855.7355208,
+   "en": "Consumer Welfare Protection Forum protests illegal OPD fee hike by private hospitals and Nepal Medical Association in Kathmandu",
+   "ne": "Consumer Welfare Protection Forum protests illegal OPD fee hike by private hospitals and Nepal Medical Association in Kathmandu",
+   "link": "http://english.ratopati.com/story/89470/consumer-protection-forum-opposes-increase-in-opd-consultation-fees-warns-of-legal-action-if-not-withdrawn",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796359260,
+ "updated": 1796359856,
  "pending_since": 1796358672.9832854,
  "fb_blocks": [
   1790350880.4125228,
