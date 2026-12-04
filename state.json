@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89274": 1796184083.9464307,
   "http://english.ratopati.com/story/89147/council-demands-inclusion-of-school-employees-in-social-security-fund": 1796184651.7371655,
   "https://www.setopati.com/art/art-activity/403833": 1796184651.7371655,
   "https://english.khabarhub.com/2026/02/577712/": 1796184651.7371655,
@@ -2191,33 +2190,13 @@
   "http://english.ratopati.com/story/89462/job-opportunities-in-the-nepali-army": 1796356251.7641537,
   "https://gorkhapatraonline.com/news/231480": 1796356251.7641537,
   "http://english.ratopati.com/story/89461/construction-of-khandbari-kimathanka-road-in-full-swing": 1796356251.7641537,
-  "http://english.ratopati.com/story/89460/the-timeline-for-implementing-the-air-route-agreement-should-also-be-clear": 1796356251.7641537
+  "http://english.ratopati.com/story/89460/the-timeline-for-implementing-the-air-route-agreement-should-also-be-clear": 1796356251.7641537,
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxORW41eV9sa3Bvb21PdjcwNUc1Qjk2b2taUmxDWlFlMV9aQ1NZWHFONVNEWTR1bDZWajBjTkY4bE9lMThXUklONzkxdEdab19tQkhMd3FWdW44Vi1ONFpLQzdyLVE5MFpwSDdvRGgtZmt0T1ZHRFN4WGFTQ2QwM0JTMEhiNk5GS0czNzhwbHEtRjU2TlNHQmUzNFEzS05wT2s?oc=5": 1796356884.3671994,
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1mSFY5MDdXc0pqcmluMl9iVkNpc1lHUFZrSDhrZGFRUzBobmMxS2E4VWJlc2JrTTh3VmtJ?oc=5": 1796356884.3671994,
+  "http://english.ratopati.com/story/89466/assistance-to-flood-victims-in-nuwakot": 1796356884.3671994,
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOGlzYTY2RzVCaDVrdTBueDRsUXo2aDhmNlNyX3B5UU9OQm9tYUFNdmt1OHRfMzgyamNDN09leWp0cnJVSXpJYldKcEY5bWZDUDZENW9qdktMelZOcm5BZEJRMFRPYkJfUGJraG9GdElLeElQZVFoWVdIY2F0THRnQTN3NVpONkdZdkF2ZldiaUl0LUVodXNwVGU2UQ?oc=5": 1796356884.3671994
  },
  "queue": [
-  {
-   "title": "Maersk revises peak season surcharge to Visakhapatnam, Kattupalli and Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRW5oTzN1bEwwcGI4Y3FySlBVakhXOEhGNDZSclh2dUFxbUJ0bVJrek52bE1oUGV2dU1qU1k2YTZHNDViWFFsa2lILXVIQmczQnlmNEJFOHhVODJFMzBFQTByNXRFOGdlZnRCMFBKU2dkV2VvakZyN1pKOVYyNURWYzBmdEJyZFRycWpCLVVZekotTzEtUzloUURBQVVVRTRSNk90Wg?oc=5",
-   "source": "Container News",
-   "ts": 1796328032,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Maersk revises peak season surcharge to Visakhapatnam, Kattupalli and Nepal",
-   "en": "Maersk revises peak season surcharge to Visakhapatnam, Kattupalli and Nepal",
-   "ne": "Maersk revises peak season surcharge to Visakhapatnam, Kattupalli and Nepal",
-   "imp": 2,
-   "tags": [
-    "Maersk",
-    "Shipping",
-    "Visakhapatnam",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Vermicompost and gibberellic acid boost tomato seedling growth in Nepal nursery trial",
    "summary": "",
@@ -4224,17 +4203,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795751456.8060408,
-   "en": "म्याग्दीमा निर्माण भएको ४० मेगावाटको राहुघाट जलविद्युत् आयोजना व्यावसायिक उत्पादनको चरणमा",
-   "ne": "म्याग्दीमा निर्माण भएको ४० मेगावाटको राहुघाट जलविद्युत् आयोजना व्यावसायिक उत्पादनको चरणमा",
-   "link": "https://www.setopati.com/kinmel/medical/403478",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1795752090.252313,
    "en": "Nepali worker killed and three injured in Saudi Arabia airstrike",
@@ -7721,10 +7689,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796356896.956788,
+   "en": "Nuwakot DAO Allocates NPR 12 Crore for Trishuli River Flood Victims",
+   "ne": "Nuwakot DAO Allocates NPR 12 Crore for Trishuli River Flood Victims",
+   "link": "http://english.ratopati.com/story/89466/assistance-to-flood-victims-in-nuwakot",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796356263,
- "pending_since": null,
+ "updated": 1796356898,
+ "pending_since": 1796356884.3671994,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
