@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hTl9FNlN0RkdiLURyTFJtcmRScGVmRDlrRG5TV3MxSmRrY3BEMUJGMU9yX21Fd3lBZC1JX2l3WTlPcEJ1d3FLZE9sc05OSWQ5R1RRUmkzckpXRWcwSlJlZjhUTkdzRkJ5OTBZcHdB?oc=5": 1796172062.536253,
   "https://gorkhapatraonline.com/news/231184": 1796173291.0106864,
   "https://english.khabarhub.com/2026/02/577688/": 1796173291.0106864,
   "https://risingnepaldaily.com/news/89260": 1796173291.0106864,
@@ -2204,7 +2203,11 @@
   "https://risingnepaldaily.com/news/89345": 1796343653.623029,
   "http://english.ratopati.com/story/89441/world-cup-qualifier-playoffs-nepal-in-search-of-victory-against-italy": 1796344858.3734794,
   "http://english.ratopati.com/story/89440/this-is-the-exchange-rate-of-the-dollar-euro-and-pound-today": 1796344858.3734794,
-  "https://english.khabarhub.com/2026/04/577915/": 1796344858.3734794
+  "https://english.khabarhub.com/2026/04/577915/": 1796344858.3734794,
+  "http://english.ratopati.com/story/89442/partial-influence-of-westerly-winds-light-rain-and-snowfall-likely-in-these-five-provinces-today": 1796345466.060344,
+  "https://english.khabarhub.com/2026/04/577919/": 1796345466.060344,
+  "https://gorkhapatraonline.com/news/231458": 1796345466.060344,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczlFR3FXbnViQ0Qyek9UOUpwSVhQLWlfRXRzQnZHOTRqSHRIR01XdHZHNzUyLUdJNVY4d3M5MFpmUnp4UnhRQTExYlZYaVEta3lWc1FFZW9UUWVkajZVazdrc0hyeHNNZ3hWQTFncFJjaURmc2Ztd0RiYURodkxtQXdReWhMb2Q4eU5WTjVHbnQzU2hFeEQ3YnNIemxlTTdEMy0ydEhvdkNMN1BHQU5N?oc=5": 1796345466.060344
  },
  "queue": [
   {
@@ -2530,29 +2533,6 @@
    "hits": 1
   },
   {
-   "title": "Govt incorporating climate change in school education",
-   "summary": "Kathmandu, Dec. 4: Over the past decade, whenever a natural disaster or environmental change occurred, the most common r...",
-   "link": "https://risingnepaldaily.com/news/89346",
-   "source": "Rising Nepal",
-   "ts": 1796342233,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt incorporating climate change in school education",
-   "en": "Govt incorporating climate change in school education",
-   "ne": "Govt incorporating climate change in school education",
-   "imp": 3,
-   "tags": [
-    "ClimateChange",
-    "Education",
-    "Government"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Barpak, Laprak hope high-profile wedding will boost tourism",
    "summary": "By Asmita Simkhada, Gorkha, Dec. 4; Barpak and Laprak, two picturesque villages in Gorkha known for their cultural herit...",
    "link": "https://risingnepaldaily.com/news/89345",
@@ -2578,17 +2558,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795740655.1052034,
-   "en": "RSP-led government relies on ordinances to amend laws despite majority",
-   "ne": "RSP-led government relies on ordinances to amend laws despite majority",
-   "link": "https://english.onlinekhabar.com/rsp-ordinance-rule.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795742453.6423547,
    "en": "Nepal Embassy highlights strengthening economic ties with Bangladesh",
@@ -5956,7 +5925,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1796344887,
+ "updated": 1796345481,
  "pending_since": 1796344345.9654264,
  "fb_blocks": [
   1790350880.4125228,
