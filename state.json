@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89130/warren-buffetts-legacy-is-being-discussed-around-the-world-how-are-other-rich-people-remembering-him": 1796177451.93333,
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VWGpQR1Rvd3ZfY3JGbUtMcTF1cjcyM01SZEdJeS1rS1g2Nl85ejMwNkJpZlpVTVhKc0RzTzdUTC1xSmFwYWFBaTBnR3Z3SlZPTmQ1YVUtbHY4a1lIOEF6ZWEtVThSM1V2WG45dFp2YnhFY1VRRFN1d1ZNLVI?oc=5": 1796177451.93333,
-  "https://theannapurnaexpress.com/story/69234": 1796177451.93333,
   "https://english.khabarhub.com/2026/02/577658/": 1796178054.1833937,
   "https://risingnepaldaily.com/news/89265": 1796178054.1833937,
   "http://english.ratopati.com/story/89131/from-porters-son-to-hollywoods-pinnacle-sir-michael-caines-seven-decade-acting-journey": 1796178054.1833937,
@@ -2199,7 +2196,9 @@
   "https://theannapurnaexpress.com/story/69300": 1796350248.5781212,
   "https://gorkhapatraonline.com/news/231467": 1796350248.5781212,
   "https://theannapurnaexpress.com/story/69299": 1796350248.5781212,
-  "https://gorkhapatraonline.com/news/231466": 1796350248.5781212
+  "https://gorkhapatraonline.com/news/231466": 1796350248.5781212,
+  "https://english.khabarhub.com/2026/04/577902/": 1796350849.7486665,
+  "http://english.ratopati.com/story/89449/floods-and-landslides-cause-damage-worth-rs-80-million": 1796350849.7486665
  },
  "queue": [
   {
@@ -6766,10 +6765,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796350854.266454,
+   "en": "Parbat Suffers Over 80M Rupees in Flood and Landslide Damage",
+   "ne": "Parbat Suffers Over 80M Rupees in Flood and Landslide Damage",
+   "link": "http://english.ratopati.com/story/89449/floods-and-landslides-cause-damage-worth-rs-80-million",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796350261,
- "pending_since": null,
+ "updated": 1796350854,
+ "pending_since": 1796350849.7486665,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
