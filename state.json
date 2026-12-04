@@ -2208,30 +2208,6 @@
  },
  "queue": [
   {
-   "title": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्दै",
-   "summary": "सिराज खानबाँके, मङ्सिर १७ गते । लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन आयोजना गर्ने जनाएको छ । विश्वविद्यालयको इन्जिनियरिङ तथा सूचना प्रविधि संस्थान...",
-   "link": "https://gorkhapatraonline.com/news/231447",
-   "source": "Gorkhapatra",
-   "ts": 1796315496,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394759/conversions/lumbini-bisswabidhalay-nepalgunj-original.jpg",
-   "lang": "ne",
-   "hl": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्दै",
-   "en": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्दै",
-   "ne": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्दै",
-   "imp": 3,
-   "tags": [
-    "Lumbini",
-    "Nepalgunj",
-    "Conference",
-    "विश्वविद्यालय"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Malaysian Police Investigate Leaked Exam Papers Affecting Over 400,000 Students",
    "summary": "Malaysia. Malaysian police on Thursday advanced the investigation into the leakage of final examination papers affecting more than 400,000 students.Due...",
    "link": "http://english.ratopati.com/story/89435/investigation-into-leaked-exam-question-papers-affecting-400000-students-in-malaysia",
@@ -2508,17 +2484,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795737060.28551,
-   "en": "20th edition of India-Nepal joint military exercise 'Surya Kiran' begins in Nepal",
-   "ne": "20th edition of India-Nepal joint military exercise 'Surya Kiran' begins in Nepal",
-   "link": "https://newsonair.gov.in/20th-edition-of-india-nepal-joint-military-exercise-surya-kiran-begins-in-nepal/",
-   "source": "News On AIR",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1795738857.7515213,
    "en": "भोटेकोशी बाढीमा बेपत्ता ३,९१५ जनालाई मृत्यु घोषणा गर्न सिफारिस",
@@ -5862,9 +5827,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796342497.8647938,
+   "en": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्ने",
+   "ne": "लुम्बिनी प्राविधिक विश्वविद्यालयले नेपालगन्जमा अन्तर्राष्ट्रिय सम्मेलन गर्ने",
+   "link": "https://gorkhapatraonline.com/news/231447",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1796341864,
+ "updated": 1796342500,
  "pending_since": 1796341849.8848152,
  "fb_blocks": [
   1790350880.4125228,
