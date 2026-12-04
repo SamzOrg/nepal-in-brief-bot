@@ -2205,30 +2205,6 @@
    "hits": 1
   },
   {
-   "title": "एपीएफ र वाग्मती महिला रग्बीको सेमिफाइनलमा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509085",
-   "source": "Baahrakhari",
-   "ts": 1796396815,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एपीएफ र वाग्मती महिला रग्बीको सेमिफाइनलमा",
-   "en": "एपीएफ र वाग्मती महिला रग्बीको सेमिफाइनलमा",
-   "ne": "एपीएफ र वाग्मती महिला रग्बीको सेमिफाइनलमा",
-   "imp": 2,
-   "tags": [
-    "Rugby",
-    "APF",
-    "Bagmati",
-    "रग्बी"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Venezuela Interim Leader Urges Criteria for Pardoning Political Prisoners",
    "summary": "Kathmandu. Venezuela's interim leader Delsy Rodriguez has said she has urged the country's attorney general and other bodies to set...",
    "link": "http://english.ratopati.com/story/89571/criteria-to-be-set-for-pardoning-political-prisoners-in-venezuela",
@@ -2408,28 +2384,6 @@
    "hits": 1
   },
   {
-   "title": "Ministers seek updates about progress in rehabilitation efforts",
-   "summary": "Kathmandu, Dec 4: Three members in the Council of Ministers on Friday took updates about progress in the rehabilitation...",
-   "link": "https://risingnepaldaily.com/news/89383",
-   "source": "Rising Nepal",
-   "ts": 1796403586,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Ministers seek updates about progress in rehabilitation efforts",
-   "en": "Ministers seek updates about progress in rehabilitation efforts",
-   "ne": "Ministers seek updates about progress in rehabilitation efforts",
-   "imp": 3,
-   "tags": [
-    "Ministers",
-    "Rehabilitation"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "One Electric Crematorium Operational in Pashupati Area, Causing Public Inconvenience",
    "summary": "Kathmandu. Only one of the three electric crematoriums located in the Pashupati area is operational, and it too frequently breaks...",
    "link": "http://english.ratopati.com/story/89578/only-one-of-the-three-electric-crematoriums-in-pashupati-area-is-operational-service-recipients-face-problems",
@@ -2452,29 +2406,6 @@
    "hits": 1
   },
   {
-   "title": "Stress on promotion of Nepal-China economic and trade relations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zcklCN0Joa2VDdk85WmVMYldTNHVOSzlFeFFVVlV0aFMwWVpob0p4anhiV3JLN1ZkbGFaMjZlQXhWYnRXR2pzMXJCYS1IX0l6cUNrNjhn?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1796403538,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Stress on promotion of Nepal-China economic and trade relations",
-   "en": "Stress on promotion of Nepal-China economic and trade relations",
-   "ne": "Stress on promotion of Nepal-China economic and trade relations",
-   "imp": 3,
-   "tags": [
-    "NepalChina",
-    "Trade",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "खराब कर्जा असुलीबारे भारतीय बैंकको अनुभवबारे सम्मेलन हुँदै",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509089",
@@ -2493,29 +2424,6 @@
     "India"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Education must contribute to national prosperity: Former PM Prachanda",
-   "summary": "Banepa (Kavrepalanchok), Dec 4: Coordinator of the Nepali Communist Party (NCP) and former Prime Minister, Pushpa Kamal...",
-   "link": "https://risingnepaldaily.com/news/89382",
-   "source": "Rising Nepal",
-   "ts": 1796403460,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Education must contribute to national prosperity: Former PM Prachanda",
-   "en": "Education must contribute to national prosperity: Former PM Prachanda",
-   "ne": "Education must contribute to national prosperity: Former PM Prachanda",
-   "imp": 3,
-   "tags": [
-    "Prachanda",
-    "Education",
-    "Prosperity"
-   ],
-   "cat": "education",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6862,10 +6770,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796425876.4085245,
+   "en": "Education must drive national prosperity, says former PM Prachanda",
+   "ne": "Education must drive national prosperity, says former PM Prachanda",
+   "link": "https://risingnepaldaily.com/news/89382",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1796425288,
- "pending_since": null,
+ "updated": 1796425879,
+ "pending_since": 1796425854.24073,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
