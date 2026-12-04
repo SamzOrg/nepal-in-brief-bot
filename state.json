@@ -2271,28 +2271,6 @@
    "hits": 2
   },
   {
-   "title": "Government Criticized for Directionless Dynamism and Governance Issues",
-   "summary": "Kathmandu. A high-ranking official from the Office of the Prime Minister and Council of Ministers had made serious comments regarding...",
-   "link": "http://english.ratopati.com/story/89530/the-directionless-dynamics-of-the-balen-government",
-   "source": "Ratopati EN",
-   "ts": 1796393700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bb_T12fXCVQ06.webp",
-   "lang": "en",
-   "hl": "Government Criticized for Directionless Dynamism and Governance Issues",
-   "en": "Government Criticized for Directionless Dynamism and Governance Issues",
-   "ne": "Government Criticized for Directionless Dynamism and Governance Issues",
-   "imp": 2,
-   "tags": [
-    "Governance",
-    "Criticism"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "South African Hindu Maha Sabha raises R630,000 for Nepal flood relief",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXNJd3JQT2s3ZDViUXRpdDhtdGJuNTVkdElaNTJ6VzV1U2Vzb25TekotclVYdUFoZ1RtT2pSbFIyOVJkcWRMV1ZTckdJVDk5dWUwZXpGLWUycWFsUWNQdEVzVGNqdGtsamJBYkFpUDEtLS1wdHJHWXAwN2pUcFZZWGdsSjN2VmNoRnFZYWRielhMNThwUVh3ZUtISW5LanFQejVoMGx2UG1yaXdxT0NBbA?oc=5",
@@ -2953,29 +2931,6 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Foreign Ministry: Ukraine Considers Citizens Who Were Caught in the Floods in Nepal This Summer to Be Missing",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdVJwdmdaY1BkQ0x2WVEzNmtkZGhDNzdTYTdTR0lLZFg5TnZEUXlwYkJ2Q2RJbm5fUUloenZuRVYzMk1henFNdmJHZ215NmhoWWEyb2pYc200QzN4aTNuN3BFWnVBUlRUNXdfQzllYWJvWVBHSkVVMHZSRVZUQ1d2b3Z3VEpBY3MzN01ZXzVQOWp3Vkt6WDFSNDQyRnNjOXVxYzNuZmI4eGY5MUpoTHpEUjRXZVB0WXJVQk9XSmU2dWU4d3JlSUIzUWI3akg4cVc0aFHSAdIBQVVfeXFMT3VScHZnWmNQZENMdllRMzZrZGRoQzc3U2E3U0dJS2RYOU52RFF5cGJCdkNkSW5uX1FJaHp2bkVWMzJNYXpxTXZiR2dteTZoaFlhMm9qWHNtNEMzeGkzbjdwRVp1QVJUVDV3X0M5ZWFib1lQR0pFVTB2UkVWVENXdm92d1RKQWNzMzdNWV81UDlqd1ZLelgxUjQ0MkZzYzl1cWMzbmZiOHhmOTFKaEx6RFI0V2VQdFlyVUJPV0plNnVlOHdyZUlCM1FiN2pIOHFXNGhR?oc=5",
-   "source": "LIGA.net",
-   "ts": 1796411040,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Foreign Ministry: Ukraine Considers Citizens Who Were Caught in the Floods in Nepal This Summer to Be Missing",
-   "en": "Foreign Ministry: Ukraine Considers Citizens Who Were Caught in the Floods in Nepal This Summer to Be Missing",
-   "ne": "Foreign Ministry: Ukraine Considers Citizens Who Were Caught in the Floods in Nepal This Summer to Be Missing",
-   "imp": 3,
-   "tags": [
-    "ForeignMinistry",
-    "Ukraine",
-    "NepalFloods"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -7142,10 +7097,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1796422851.103449,
+   "en": "Foreign Ministry: Ukraine Considers Citizens Who Were Caught in the Floods in Nepal This Summer to Be Missing",
+   "ne": "Foreign Ministry: Ukraine Considers Citizens Who Were Caught in the Floods in Nepal This Summer to Be Missing",
+   "link": "https://news.liga.net/en/amp/society/news/mid-ukraina-schitaet-propavshimi-bez-vesti-grazhdan-kotorye-letom-popali-v-navodnenie-v-nepale",
+   "source": "LIGA.net",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1796422249,
- "pending_since": 1796421679.651814,
+ "updated": 1796422851,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
