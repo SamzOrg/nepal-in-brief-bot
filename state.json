@@ -2203,7 +2203,14 @@
   "https://english.onlinekhabar.com/koshi-chief-minister-karki-rules-out-resignation-says-no-change-in-government-is-imminent.html": 1796365869.7131524,
   "https://gorkhapatraonline.com/news/231505": 1796365869.7131524,
   "https://gorkhapatraonline.com/news/231504": 1796365869.7131524,
-  "https://kathmandupost.com/cricket/2026/12/04/nepal-need-to-defend-158-against-italy": 1796365869.7131524
+  "https://kathmandupost.com/cricket/2026/12/04/nepal-need-to-defend-158-against-italy": 1796365869.7131524,
+  "http://english.ratopati.com/story/89494/truck-driver-arrested-with-over-1400-kg-of-marijuana": 1796366451.1917186,
+  "http://english.ratopati.com/story/89493/bank": 1796366451.1917186,
+  "http://english.ratopati.com/story/89491/gelefu-t20-series-nepal-a-sets-bhutan-a-target-of-184-runs": 1796366451.1917186,
+  "https://english.onlinekhabar.com/nrb-issues-rs-30-billion-bond-to-absorb-excess-liquidity-from-banking-system.html": 1796366451.1917186,
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZjk1Q1RkTFUydkpCNW02UDhQdDlVQndYUHoyZjcxdGZZTkgxbHRxTUZnM09qYy1YdXBHVHRveTBuZ0JoUFZMTEZRaWdLQVp3YUdTclFzUU5zSUZQMG03OGF5ZUxCZEdxaG9tN0hwTGpDa21tVGd2QW1TM3lhcFkxSEZDbVRBaUFtQzRFSWFUTlBNcS1kamJZMVptNFdXUWh5Rmc?oc=5": 1796366451.1917186,
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkVjTzNMX0tFWGM0ZXFTVFRpcENOT3BROWJiT2pVUGEzRWJBeF8wRTdZMk9VRWhDZDZPazIzdnhRY19lbzctUTF3TWdsamkwLUVpOU50VjZpTE43bmVyVDJLSnUzUlhtbW8ya0ZpQndweklDdXFnRTY1U2NTQWJQa0RUX3FvZ0lyZjlKT0hEbVJjajZaejVPXzJtMWllcmdTb1E3TXJJd2pXVDQtSWVzb0NzR3RUM25TYW9lLUxR?oc=5": 1796366451.1917186,
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDdlV1JZdFQyR2VzSGZoN09NN0w3R3M0TDZSVjdJeXd0ZjhPbEtJVm1KeVFtaHJBQ21lbXBEOEpUN0J6b0k0RTNQNFFaVm9WTU42VjhsVnYwcFAzZDRPUk9XS1p1VXdKSzJmRFloaERsTFcyUVUyUC1sOTM4dWtyek9qM3FqSDZmbnd5Y191MVd2dEV2QUtz?oc=5": 1796366451.1917186
  },
  "queue": [
   {
@@ -5203,7 +5210,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गोरखामा बारीको कुनामा भेटियो नवजात बालक, हकदाबी गर्न आउन प्रहरीको आग्रह",
@@ -5293,29 +5300,6 @@
     "राष्ट्रबैंक"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "1,438 kg of marijuana seized in Khotang, one arrested",
-   "summary": "Khotang, December 4 Police have seized a large quantity of marijuana in Khotang. A total of 1,438 kg and 850 grams of marijuana was found hidden in a false bottom of a truck bearing registration number Pra 1-01-001 Kha...",
-   "link": "https://english.onlinekhabar.com/1438-kg-of-marijuana-seized.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796365029,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2021/07/arrested.jpg",
-   "lang": "en",
-   "hl": "1,438 kg of marijuana seized in Khotang, one arrested",
-   "en": "1,438 kg of marijuana seized in Khotang, one arrested",
-   "ne": "1,438 kg of marijuana seized in Khotang, one arrested",
-   "imp": 3,
-   "tags": [
-    "Khotang",
-    "Marijuana",
-    "DrugSeizure"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5436,17 +5420,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795761113.8061347,
-   "en": "Shashank Koirala and Bimalendra Nidhi gear up for Nepali Congress presidency",
-   "ne": "Shashank Koirala and Bimalendra Nidhi gear up for Nepali Congress presidency",
-   "link": "https://english.onlinekhabar.com/shashank-bimalendra-deuba-camp.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795762888.1903713,
    "en": "Bhotekoshi flood hits 782 people and 409 vehicles in public transport sector",
@@ -9043,9 +9016,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796366457.176145,
+   "en": "1,438 kg of marijuana seized from truck in Khotang, driver arrested",
+   "ne": "1,438 kg of marijuana seized from truck in Khotang, driver arrested",
+   "link": "https://english.onlinekhabar.com/1438-kg-of-marijuana-seized.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796365875,
+ "updated": 1796366457,
  "pending_since": 1796365869.7131524,
  "fb_blocks": [
   1790350880.4125228,
