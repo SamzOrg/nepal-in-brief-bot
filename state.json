@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaWplR2dSeHYwSWhZR2dVLVVUUkZtcW56amxHS2ljM09QY1c1bTd2bDktOUhNRVU4a3dVeTU1YU5yaW5iNW1YMmNfR3lmUXRILUp0UkdvYlBjQ0tXemtxYmxWbDl3WnZPaWZTOTVzV09FRF9BdUJ4TzJuaVkyV3JZYjNVTkJpZWdGQ0JyYTE1NnVQQ3ZqN0RWWUFlRlJmRTdLTzhZaUpKaF9LODNqcUdXSnFjbGk3c3ZMN0lmR2pySFJEZw?oc=5": 1796175646.0546956,
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HV0tlNlBtVm9ESWlyODExUWRuemd1NEsxZUh1VmJNT2twOG15ZVJ6dV9VQi1BU1NNYml5M0dqSU56cWRGdXpNQlZ6bkNNMkhnSTRrbFRFRWxOZDY5bkJPZWNJd0ZnZ0tkN2JxazNYUlFsMEU?oc=5": 1796175646.0546956,
-  "https://kathmandupost.com/columns/2026/12/01/make-india-nepal-deals-deliver": 1796175646.0546956,
-  "https://kathmandupost.com/health/2026/12/02/children-in-three-flood-hit-districts-to-get-measles-shots": 1796175646.0546956,
   "https://kathmandupost.com/politics/2026/12/02/can-nepal-hold-local-and-provincial-elections-on-the-same-day-parties-and-experts-differ": 1796176251.1679885,
   "https://www.setopati.com/kinmel/economy/403822": 1796176251.1679885,
   "https://gorkhapatraonline.com/news/231198": 1796176251.1679885,
@@ -2854,28 +2850,6 @@
     "BadhaiyaTal"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-   "summary": "Kathmandu, December 4 Nepal is preparing to showcase 23 major infrastructure projects to domestic and international investors at the Nepal Infrastructure Summit 2026, scheduled to take place in Kathmandu on December 9...",
-   "link": "https://english.onlinekhabar.com/investment-summit-next-projects.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796346900,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/investment-summit.png",
-   "lang": "en",
-   "hl": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-   "en": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-   "ne": "Nepal to showcase 23 major infrastructure projects at investment summit next week",
-   "imp": 4,
-   "tags": [
-    "InvestmentSummit",
-    "Infrastructure"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6447,10 +6421,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796348463.4543831,
+   "en": "Nepal to Showcase 23 Infrastructure Projects at Kathmandu Summit",
+   "ne": "Nepal to Showcase 23 Infrastructure Projects at Kathmandu Summit",
+   "link": "https://english.onlinekhabar.com/investment-summit-next-projects.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796347877,
- "pending_since": null,
+ "updated": 1796348463,
+ "pending_since": 1796348451.7883606,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
