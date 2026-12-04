@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89290/goals-from-enzo-and-haaland-give-manchester-city-an-easy-win-over-leeds": 1796254278.193416,
-  "http://english.ratopati.com/story/89289/barcelona-wins-2-1-over-atletico-madrid": 1796254278.193416,
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTDNUMzVIT2JyVVJSUTJ3aU5Ic19NTXRQM0VZT3BfUjBjSTM0dEJPZjlQeEtIeklJbU1URU94ZWstcW5CLWZwWlJUNFdxS2hxQ0VERjZPQmRZX0FNLURGOXVMaU1ObkI2UGRqdk5mYnRKa21oN0JNa29sUkRjWHZ3MUpHUXhHNUtzT1RkRVRJQUpyNVhBY3FwODF6YTNPY245Y3lBN0NTQVJEUXA3M0dN0gGzAUFVX3lxTFBoT3FGTVMtNktUR3RtRExlc2JsZXZXXzg4cTFXajBncTAwMkg1Vy10dkdZY0c4bkFGbGlGUUZFakx2R1YxbVlqUVhJV2dPOHV3R3FWWHFWd3hnRXlCaGcwUS1MY3UzN21WbkR4NUV4bkE3RG40SU9RcndnYlN6Y2NPSWF1QW9BSTEyU1dZNEFxaDlUN1V6bWYtN3pZcUpobkRxZTJhR29HWUl0bHkyLWt6b09Z?oc=5": 1796254855.2793198,
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWTVscC04VDdTVkd3dkExYlJUWTBSNkY4SG1Ecl9QZFJMNXNBVXFERW9EYWIwbUJnbktPTTJ6ZGI5RURqeF9SZmFRYmNDMy1WZHRoVTM3cHpoS1JBRHA1YmljZmcyTmVZRzlManBFLURjeDhTWGNHNmdXdVg5Q3NzbzZsaFhmTm42VFQ5UlN5U1lEZnJVcTRMSXRvb3FYNl82dzUyMHlRRGtqcjhVbnc?oc=5": 1796254855.2793198,
   "https://www.ujyaaloonline.com/detail/134074": 1796256090.8462136,
@@ -2199,29 +2197,6 @@
    ],
    "cat": "politics",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "वीरगञ्ज महानगरले युवा स्वरोजगारका लागि ब्याजमा अनुदानसहितको ऋण दिने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509088",
-   "source": "Baahrakhari",
-   "ts": 1796400440,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "वीरगञ्ज महानगरले युवा स्वरोजगारका लागि ब्याजमा अनुदानसहितको ऋण दिने",
-   "en": "वीरगञ्ज महानगरले युवा स्वरोजगारका लागि ब्याजमा अनुदानसहितको ऋण दिने",
-   "ne": "वीरगञ्ज महानगरले युवा स्वरोजगारका लागि ब्याजमा अनुदानसहितको ऋण दिने",
-   "imp": 3,
-   "tags": [
-    "Birgunj",
-    "YouthEmployment",
-    "वीरगञ्ज"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -6677,9 +6652,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796427649.2264946,
+   "en": "वीरगञ्ज महानगरले युवालाई दुई लाखसम्म ब्याज अनुदानको सहुलियतपूर्ण ऋण दिने",
+   "ne": "वीरगञ्ज महानगरले युवालाई दुई लाखसम्म ब्याज अनुदानको सहुलियतपूर्ण ऋण दिने",
+   "link": "https://baahrakhari.com/detail/509088",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796427074,
+ "updated": 1796427651,
  "pending_since": 1796425854.24073,
  "fb_blocks": [
   1790350880.4125228,
