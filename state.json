@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231306": 1796216490.22046,
-  "https://gorkhapatraonline.com/news/231305": 1796216490.22046,
-  "https://gorkhapatraonline.com/news/231303": 1796216490.22046,
-  "https://gorkhapatraonline.com/news/231297": 1796216490.22046,
   "http://english.ratopati.com/story/89268/nepal-malaysia-talks-to-resolve-fwcms-dispute-in-limbo-again": 1796217651.363273,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX2pNMUIxQndwd3ZVdGhwMTNKaFNwLXBaMVRQZVFid3d5U0dxb29razlxcDRSV3Q2TUJkc3J3MU5PNlozbGc0SUExVlZyYjhiQlJmTDVablBVWnAxV1I3YWt5dzVNMlloaHoyVTJjV2RGT1dLb2ZrMmhhSGtWNHBSV290OW5DMDJYSktzMVA5R2xrNTRhU3Z1dVNiSTZzNlk3RC0wQ2VUb2Q1UVFzdDFTa2pPQzAyTnZSUDB3VEx3?oc=5": 1796217651.363273,
   "https://baahrakhari.com/detail/508893": 1796218285.4529645,
@@ -2315,29 +2311,6 @@
    ],
    "cat": "economy",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Deputy Speaker's Defamation Case Against Editor Sent to Record",
-   "summary": "Kathmandu. Deputy Speaker Ruby Kumari Thakur's complaint against Janastha editor Kishor Shrestha has been decided to be kept in record...",
-   "link": "http://english.ratopati.com/story/89474/decision-to-keep-electronic-crime-case-against-journalist-shrestha-pending",
-   "source": "Ratopati EN",
-   "ts": 1796360589,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kishor-rubi_ZJstAQtfld.webp",
-   "lang": "en",
-   "hl": "Deputy Speaker's Defamation Case Against Editor Sent to Record",
-   "en": "Deputy Speaker's Defamation Case Against Editor Sent to Record",
-   "ne": "Deputy Speaker's Defamation Case Against Editor Sent to Record",
-   "imp": 3,
-   "tags": [
-    "DeputySpeaker",
-    "Court",
-    "Defamation"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -7153,28 +7126,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
-   "summary": "Kathmandu, December 4 Nepal Telecom has rejected an Onlinekhabar report alleging that its billing system has caused network disruptions and financial losses of more than Rs 10 billion over five years, describing the...",
-   "link": "https://english.onlinekhabar.com/nepal-telecom-rejects-report-billing-system.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796387733,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/08/Nepal-telecom.jpg",
-   "lang": "en",
-   "hl": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
-   "en": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
-   "ne": "Nepal Telecom rejects report on billing system, denies Rs 10 billion loss",
-   "imp": 3,
-   "tags": [
-    "NepalTelecom",
-    "BillingSystem"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepali Congress Leader Shankar Bhandari Advocates for Constitutional Monarchy for National Unity",
    "summary": "Kathmandu. Nepali Congress leader Shankar Bhandari has stated that a constitutional monarchy is necessary to establish national unity in the...",
    "link": "http://english.ratopati.com/story/89566/constitutional-monarchy-is-necessary-to-maintain-national-unity-in-the-country-shankar-bhandari",
@@ -11333,9 +11284,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796389853.7633162,
+   "en": "Nepal Telecom rejects Onlinekhabar report, denies Rs 10 billion loss over five years, says claim baseless",
+   "ne": "Nepal Telecom rejects Onlinekhabar report, denies Rs 10 billion loss over five years, says claim baseless",
+   "link": "https://english.onlinekhabar.com/nepal-telecom-rejects-report-billing-system.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1796389291,
+ "updated": 1796389854,
  "pending_since": 1796388649.707289,
  "fb_blocks": [
   1790350880.4125228,
