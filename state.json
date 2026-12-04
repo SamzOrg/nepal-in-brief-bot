@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89283": 1796197860.561093,
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaHVVanduLUFwMXhaSzdHeXkyaTBZWkFpNC1BXzRIYTZOMlY2UWZOOFlmNmRqVUdNRDJKVzh5dHhXcWJpTjhkLTVIUlllS05ueXNRYVdkdmV6NDhFY1RXSV9zc1J1bDZlRWduaFdEWElUSlRwb0RHWUVFeFFtejd5VEhCZjB2cTN5NUFIVnBHakMwWGpiWG5FTExFcjhYSjM5LWYwQXVoSXJ6ZEJyMHc?oc=5": 1796197860.561093,
-  "https://www.setopati.com/social/403850": 1796197860.561093,
-  "https://english.khabarhub.com/2026/02/577748/": 1796197860.561093,
   "http://english.ratopati.com/story/89197/investment-potential-is-high-but-the-environment-is-lacking-industrialists-and-businessmen": 1796198485.0030797,
   "https://risingnepaldaily.com/news/89284": 1796198485.0030797,
   "https://www.setopati.com/art/ranga-manch/403839": 1796198485.0030797,
@@ -2245,33 +2241,13 @@
   "https://www.gorkhapatraonline.com/news/231511": 1796370648.0295773,
   "http://english.ratopati.com/story/89502/international-cricket-still-the-first-choice-while-test-crickets-priority-has-declined-t20-and-odi-popularity-has-increased": 1796370648.0295773,
   "http://english.ratopati.com/story/89501/body-cremated-after-tiger-hunt-in-india": 1796370648.0295773,
-  "http://english.ratopati.com/story/89500/the-increase-in-complaints-is-not-only-an-increase-in-violence-but-also-evidence-that-womens-silence-has-been-broken": 1796370648.0295773
+  "http://english.ratopati.com/story/89500/the-increase-in-complaints-is-not-only-an-increase-in-violence-but-also-evidence-that-womens-silence-has-been-broken": 1796370648.0295773,
+  "http://english.ratopati.com/story/89509/four-points-of-the-tourism-and-civil-aviation-ordinance-the-manipulation-of-self-centered-appointments": 1796371281.8505642,
+  "https://gorkhapatraonline.com/news/231516": 1796371281.8505642,
+  "https://gorkhapatraonline.com/news/231515": 1796371281.8505642,
+  "https://theannapurnaexpress.com/story/69312": 1796371281.8505642
  },
  "queue": [
-  {
-   "title": "ABC News Breakfast: \"They Are Not Coping' - Melbourne's Dr. Sambridhi brings Nepal's unfiltered earthquake reality to the screen tomorrow night",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOOXVWNmFwVkd5MlFYbXkxSHJlWXpVQTB4c2NJNjRzUEhJZlhsRkZBTkhORjQ5Rlc3aVFQbkNXNVBaRklGWGlPTkRfTTZ0RVhuY2Rqbk5vQm5sVENQS2VILWg3WWdqZFpGV2tFVDhSOXMyNVBTVkQ5UUFBQTZkSUhkMHU5NFd3SndkNkdIaTBMOUVOcU5Ra1lxemFrd0VURG1TVFlBQkp6RFpJYTVucWg2TVBlLU44SzI2cXozVl9QbkFXYXpLQjBhVC1SM1NHR19wQkdGTjhBYUxaS1BYVWd0QUpXS3BEX2Q5bTg2X0ZURVhTUjFtX2F0aDVTYlp0MWYwSWhkRDlEb3FsUU5BT0FkeQ?oc=5",
-   "source": "Medianet News Hub",
-   "ts": 1796342332,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "ABC News Breakfast: \"They Are Not Coping' - Melbourne's Dr. Sambridhi brings Nepal's unfiltered earthquake reality to the screen tomorrow night",
-   "en": "ABC News Breakfast: \"They Are Not Coping' - Melbourne's Dr. Sambridhi brings Nepal's unfiltered earthquake reality to the screen tomorrow night",
-   "ne": "ABC News Breakfast: \"They Are Not Coping' - Melbourne's Dr. Sambridhi brings Nepal's unfiltered earthquake reality to the screen tomorrow night",
-   "imp": 1,
-   "tags": [
-    "Earthquake",
-    "Nepal",
-    "Melbourne",
-    "भूकम्प"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "डिसेम्बर ३१ मा स्वदेश फर्किने हसिनाको योजना",
    "summary": "",
@@ -6024,7 +6000,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Another bomb threat at Amitabh Bachchan's bungalow, Jalsa",
@@ -6184,7 +6160,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "PM Shah in Pokhara after Home Minister's wedding, stays at resort on Phewa shore",
@@ -10010,10 +9986,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796371287.3721588,
+   "en": "18 dead and 166 injured in 24-hour road accidents across Nepal",
+   "ne": "18 dead and 166 injured in 24-hour road accidents across Nepal",
+   "link": "https://theannapurnaexpress.com/story/69312",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796370661,
- "pending_since": null,
+ "updated": 1796371288,
+ "pending_since": 1796371281.8505642,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
