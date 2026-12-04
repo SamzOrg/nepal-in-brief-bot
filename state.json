@@ -2185,7 +2185,8 @@
   "https://gorkhapatraonline.com/news/231463": 1796347867.3797317,
   "https://gorkhapatraonline.com/news/231462": 1796347867.3797317,
   "https://gorkhapatraonline.com/news/231456": 1796347867.3797317,
-  "http://english.ratopati.com/story/89448/diplomatic-and-legal-initiatives-to-remove-nepal-from-eu-air-safety-list-intensified-minister-poudel": 1796349052.9088814
+  "http://english.ratopati.com/story/89448/diplomatic-and-legal-initiatives-to-remove-nepal-from-eu-air-safety-list-intensified-minister-poudel": 1796349052.9088814,
+  "https://english.khabarhub.com/2026/04/577931/": 1796349683.2322826
  },
  "queue": [
   {
@@ -2877,29 +2878,6 @@
    "hits": 1
   },
   {
-   "title": "पृथ्वीको तापक्रममा कीर्तिमानी वृद्धि, पेरिस सम्झौताको सीमा पार",
-   "summary": "युरोपेली जलवायु सेवा 'कोपर्निकस' ले हालै सार्वजनिक गरेको तथ्याङ्कअनुसार नोभेम्बर महिनामा विश्वको औसत तापक्रम पूर्व-औद्योगिक कालको तुलनामा २.०५ डिग्री सेल्सियसभन्दा धेरै मापन गरिएको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134110",
-   "source": "Ujyaalo",
-   "ts": 1796346781,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/hot-world-1796346739.JPG",
-   "lang": "ne",
-   "hl": "पृथ्वीको तापक्रममा कीर्तिमानी वृद्धि, पेरिस सम्झौताको सीमा पार",
-   "en": "पृथ्वीको तापक्रममा कीर्तिमानी वृद्धि, पेरिस सम्झौताको सीमा पार",
-   "ne": "पृथ्वीको तापक्रममा कीर्तिमानी वृद्धि, पेरिस सम्झौताको सीमा पार",
-   "imp": 3,
-   "tags": [
-    "ClimateChange",
-    "ParisAgreement",
-    "तापक्रम"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "महको माग बढ्यो, उत्पादन घट्ने चिन्ता",
    "summary": "दाङ, मङ्सिर १८ गते । जाडो बढेसँगै दाङमा महको माग बढ्न थालेको छ । चिसो मौसममा महको खपत बढ्ने भए पनि यस वर्ष दाङमा मह उत्पादन भने घट्ने अवस्था देखिएको छ ।मह उत्पादनका लागि राम्रो सम्...",
    "link": "https://gorkhapatraonline.com/news/231464",
@@ -2990,17 +2968,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795744273.6982315,
-   "en": "CIB receives missing file from Labour Ministry for Malaysia worker scam probe",
-   "ne": "CIB receives missing file from Labour Ministry for Malaysia worker scam probe",
-   "link": "https://english.onlinekhabar.com/cib-get-missing-file-malaysia-scam.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1795746055.4347637,
    "en": "Nepal PM Balendra Shah arrives in New Delhi on two-day visit to India",
@@ -6399,9 +6366,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796349690.3495386,
+   "en": "नोभेम्बरमा पृथ्वीको औसत तापक्रममा कीर्तिमानी वृद्धि, पेरिस सम्झौताको सीमा पार",
+   "ne": "नोभेम्बरमा पृथ्वीको औसत तापक्रममा कीर्तिमानी वृद्धि, पेरिस सम्झौताको सीमा पार",
+   "link": "https://www.ujyaaloonline.com/detail/134110",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1796349064,
+ "updated": 1796349691,
  "pending_since": 1796348451.7883606,
  "fb_blocks": [
   1790350880.4125228,
