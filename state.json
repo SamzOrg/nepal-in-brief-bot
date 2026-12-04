@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89279": 1796188250.4663098,
   "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZEM3N0ItSkt4aVBxaXFWeS1jdGpRb2tnUlNIMWQ3bndvUXhTdXpHcGd5U0k0a1lEcklhMTZJMlZIWnk5N1kyOEtNSVhNek5iOEcwRWM0WVU0WE1Tb09BZDJJVVdjRUVfMi0wb3RwWmtCNVpyV3V3NmpsZ3NLWkRvei1NR01MWVVPZ3ItZzNLVl9GbDh4anJIN0d2Y3NhcVZDSHZWUDE3N1ZWWTE1ck5DdE5mV3dZSmNvQy1EajhhTGR4RUo0US1PVlktNWswdU9DbEFwa3pvVmZiYVhWd3dOOXhIWdIB6gFBVV95cUxPZlZSNkwtaWtMNG5zRXBsWGd4NnNfZ0xtaUlnNm9tNUVtY3UtbnN1bUtHa0Z2LWF0dnZhdzJaUjRsTW40NGplODhFRzNGM3RSbzhndUFiY3Qxb0JWc2pQMlk4bEJyZFpVb2RWeFVFcjN3NjViQU5FM3AzOGVkamtsMlBBcmRyX2hzbVdtZWtTMjBLMXM0ZWtqaEo0X3cyb1RUMGNFM082U1J0SXR4WE9aRi1aUkowbkMxRHdVZFZLNGFabTZ3djBZZi1IZUVjbWJ1V2VHNllEMlczOHo4V2tjTXVFSlNoNkhEdWc?oc=5": 1796188851.9360619,
   "https://english.onlinekhabar.com/excitement-of-10th-national-games.html": 1796188851.9360619,
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2dhcGlVaG9UYUl6b0M1UnFQZkhaRjVHQ254VGk0M3hZNElXZklwRTJLSlU1Z1NLajZBM2VmZHlwU1MwSlRjMGMwanhjdUNhU3E2QU1mV1NtSUtTNThNOVp4eU5ZRUdyVDFmUzdwcWxpdksxaXpMQmZVT1FmVFI0VGVHdGV5OFhxNlV0LXdaR3B1TnZ2VUVhS2NxSUdsdw?oc=5": 1796188851.9360619,
@@ -2177,7 +2176,9 @@
   "https://english.onlinekhabar.com/uk-university-loses-sponsorship-licence-affecting-over-1500-international-students-including-300-nepalis.html": 1796360490.8792436,
   "https://gorkhapatraonline.com/news/231494": 1796360490.8792436,
   "https://baahrakhari.com/detail/509009": 1796360490.8792436,
-  "https://gorkhapatraonline.com/news/231493": 1796360490.8792436
+  "https://gorkhapatraonline.com/news/231493": 1796360490.8792436,
+  "https://risingnepaldaily.com/news/89361": 1796361061.3799438,
+  "https://gorkhapatraonline.com/news/231497": 1796361061.3799438
  },
  "queue": [
   {
@@ -3547,7 +3548,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दैलेखका तीन स्थानीय तहमा कृषि प्रविधि प्रदर्शन मेला",
@@ -4114,29 +4115,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Gautam Buddha International Airport Regular Operation Hopeful After India Route Agreement",
-   "summary": "The private sector has been drawing the government's attention to the regular operation of Gautam Buddha International Airport for a...",
-   "link": "http://english.ratopati.com/story/89460/the-timeline-for-implementing-the-air-route-agreement-should-also-be-clear",
-   "source": "Ratopati EN",
-   "ts": 1796354572,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/v_ZLekhDXVgg.webp",
-   "lang": "en",
-   "hl": "Gautam Buddha International Airport Regular Operation Hopeful After India Route Agreement",
-   "en": "Gautam Buddha International Airport Regular Operation Hopeful After India Route Agreement",
-   "ne": "Gautam Buddha International Airport Regular Operation Hopeful After India Route Agreement",
-   "imp": 3,
-   "tags": [
-    "GautamBuddhaAirport",
-    "Aviation",
-    "India"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "इरानी बन्दरगाहतर्फ गइरहेका १६३ व्यावसायिक जहाज फिर्ता",
@@ -8260,10 +8238,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796361074.7080967,
+   "en": "Nepal and India Reach Air Route Agreement for Gautam Buddha Airport",
+   "ne": "Nepal and India Reach Air Route Agreement for Gautam Buddha Airport",
+   "link": "http://english.ratopati.com/story/89460/the-timeline-for-implementing-the-air-route-agreement-should-also-be-clear",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796360500,
- "pending_since": null,
+ "updated": 1796361075,
+ "pending_since": 1796361061.3799438,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
