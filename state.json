@@ -2175,7 +2175,9 @@
   "https://www.gorkhapatraonline.com/news/231481": 1796357454.817489,
   "https://www.gorkhapatraonline.com/news/231480": 1796357454.817489,
   "https://www.gorkhapatraonline.com/news/231479": 1796357454.817489,
-  "https://www.gorkhapatraonline.com/news/231478": 1796357454.817489
+  "https://www.gorkhapatraonline.com/news/231478": 1796357454.817489,
+  "https://english.onlinekhabar.com/10-construction-companies-blacklisted.html": 1796358049.883032,
+  "http://english.ratopati.com/story/89467/after-the-flood-people-are-trying-to-find-shelter-by-using-a-suspension-bridge-to-cross-the-rocks-and-tridents-photos": 1796358049.883032
  },
  "queue": [
   {
@@ -3842,29 +3844,6 @@
    ],
    "cat": "health",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "दुई साताको नेप्से कारोबारमा जलविद्युतको हिस्सा ४२ प्रतिशत, झन्डै १९ अर्बको किनबेच",
-   "summary": "पछिल्लो दुई सातामा सेयर बजारमा जलविद्युत (हाइड्रोपावर) कम्पनीका सेयर सबभन्दा धेरै किनबेच भएका छन्। मंसिर ७ देखि १७ गतेसम्मका नौ कारोबार दिनमा नेप्सेमा भएको कुल कारोबारमध्ये ४२ प्रतिशतभन्दा बढी हिस्सा जलविद्युत समूहको छ।",
-   "link": "https://www.setopati.com/kinmel/banking/403958",
-   "source": "Setopati",
-   "ts": 1796356087,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "दुई साताको नेप्से कारोबारमा जलविद्युतको हिस्सा ४२ प्रतिशत, झन्डै १९ अर्बको किनबेच",
-   "en": "दुई साताको नेप्से कारोबारमा जलविद्युतको हिस्सा ४२ प्रतिशत, झन्डै १९ अर्बको किनबेच",
-   "ne": "दुई साताको नेप्से कारोबारमा जलविद्युतको हिस्सा ४२ प्रतिशत, झन्डै १९ अर्बको किनबेच",
-   "imp": 3,
-   "tags": [
-    "Nepse",
-    "Hydropower",
-    "नेप्से"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -7658,9 +7637,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796358056.6188166,
+   "en": "दुई सातामा १८.७७ अर्बको जलविद्युत सेयर किनबेच, कुल कारोबारमा हिस्सा ४२ प्रतिशत",
+   "ne": "दुई सातामा १८.७७ अर्बको जलविद्युत सेयर किनबेच, कुल कारोबारमा हिस्सा ४२ प्रतिशत",
+   "link": "https://www.setopati.com/kinmel/banking/403958",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796357463,
+ "updated": 1796358058,
  "pending_since": 1796356884.3671994,
  "fb_blocks": [
   1790350880.4125228,
