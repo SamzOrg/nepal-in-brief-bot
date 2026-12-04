@@ -2181,29 +2181,6 @@
  },
  "queue": [
   {
-   "title": "South African Hindu Maha Sabha raises R630,000 for Nepal flood relief",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMXNJd3JQT2s3ZDViUXRpdDhtdGJuNTVkdElaNTJ6VzV1U2Vzb25TekotclVYdUFoZ1RtT2pSbFIyOVJkcWRMV1ZTckdJVDk5dWUwZXpGLWUycWFsUWNQdEVzVGNqdGtsamJBYkFpUDEtLS1wdHJHWXAwN2pUcFZZWGdsSjN2VmNoRnFZYWRielhMNThwUVh3ZUtISW5LanFQejVoMGx2UG1yaXdxT0NBbA?oc=5",
-   "source": "IOL",
-   "ts": 1796395834,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "South African Hindu Maha Sabha raises R630,000 for Nepal flood relief",
-   "en": "South African Hindu Maha Sabha raises R630,000 for Nepal flood relief",
-   "ne": "South African Hindu Maha Sabha raises R630,000 for Nepal flood relief",
-   "imp": 2,
-   "tags": [
-    "FloodRelief",
-    "SouthAfricanHinduMahaSabha",
-    "R630000"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bhutan, Nepal players join Hornbill badminton championship",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ3dnVXlyRmNRcWtvU19FVDFmVzBmN2FVaDJDVXVYRkRJcmMzXzBSa3djUkRRQ0hlWEF6Q2NPNTBUbmJfcHBsQVVFZXRQRkM1QjNUQi1mS3ZzU3A1azVDREZpSTc3SEpCd0x5T3NuNTFDZXF6SFh6dFRhVF9YV0tnUmhXaHdrdGp5MWNES3p0QjJ3SjJ3SndWMWptZw?oc=5",
@@ -2271,30 +2248,6 @@
    ],
    "cat": "world",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "दशौं राष्ट्रिय खेलकुद : तेक्वान्दोमा पुलिसका वीरबहादुर महरालाई स्वर्ण",
-   "summary": "दसौं राष्ट्रिय खेलकुदअन्तर्गत तेक्वान्दोमा पुलिसकाद्वय वीरबहादुर महरा र अभिषेक बरालले शुक्रबार स्वर्ण जितेका छन्।",
-   "link": "https://www.setopati.com/sports/NationalGames/404032",
-   "source": "Setopati",
-   "ts": 1796401440,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "दशौं राष्ट्रिय खेलकुद : तेक्वान्दोमा पुलिसका वीरबहादुर महरालाई स्वर्ण",
-   "en": "दशौं राष्ट्रिय खेलकुद : तेक्वान्दोमा पुलिसका वीरबहादुर महरालाई स्वर्ण",
-   "ne": "दशौं राष्ट्रिय खेलकुद : तेक्वान्दोमा पुलिसका वीरबहादुर महरालाई स्वर्ण",
-   "imp": 3,
-   "tags": [
-    "10thNationalGames",
-    "Taekwondo",
-    "BirBahadurMahara",
-    "तेक्वान्दो"
-   ],
-   "cat": "sports",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2839,30 +2792,6 @@
    ],
    "cat": "tech",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "ANAPURNA BASE CAMP TREK Nepal ep-1",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1jUk5laDBpZnhwX3JyTlZEamVsLVFXc1dybnd2NWxtSGthY2lOQ2pvRTVMTVRCY3BfRE5qVXJOY1FtQQ?oc=5",
-   "source": "YouTube",
-   "ts": 1796395514,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "ANAPURNA BASE CAMP TREK Nepal ep-1",
-   "en": "ANAPURNA BASE CAMP TREK Nepal ep-1",
-   "ne": "ANAPURNA BASE CAMP TREK Nepal ep-1",
-   "imp": 2,
-   "tags": [
-    "AnnapurnaBaseCamp",
-    "Trek",
-    "Nepal",
-    "ट्रेकिङ"
-   ],
-   "cat": "culture",
-   "val": 1,
    "teaser": false,
    "hits": 1
   }
@@ -6970,10 +6899,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796424654.2216418,
+   "en": "दशौं राष्ट्रिय खेलकुदको तेक्वान्दोमा पुलिसका वीरबहादुर र अभिषेकसहितले जिते स्वर्ण",
+   "ne": "दशौं राष्ट्रिय खेलकुदको तेक्वान्दोमा पुलिसका वीरबहादुर र अभिषेकसहितले जिते स्वर्ण",
+   "link": "https://www.setopati.com/sports/NationalGames/404032",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796424055,
- "pending_since": null,
+ "updated": 1796424655,
+ "pending_since": 1796424648.4567614,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
