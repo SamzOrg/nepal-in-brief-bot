@@ -2218,7 +2218,18 @@
   "https://www.gorkhapatraonline.com/news/231545": 1796382087.1254256,
   "https://www.gorkhapatraonline.com/news/231544": 1796382087.1254256,
   "https://www.gorkhapatraonline.com/news/231543": 1796382087.1254256,
-  "https://www.gorkhapatraonline.com/news/231542": 1796382087.1254256
+  "https://www.gorkhapatraonline.com/news/231542": 1796382087.1254256,
+  "https://gorkhapatraonline.com/news/231552": 1796382648.8710635,
+  "https://gorkhapatraonline.com/news/231549": 1796382648.8710635,
+  "https://gorkhapatraonline.com/news/231548": 1796382648.8710635,
+  "https://gorkhapatraonline.com/news/231547": 1796382648.8710635,
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQREJnSE8yeHpTMHEzWXo4MUcwaGtCOGg0WGV1dUlnVFE0OU9MQjRPaVJGbmNnWFZHYUxLck1HTjhObWRfUWhQUnhsQll6dTR2V180VnN1OHdyQlpEM3JBNFhMcGFGeFp0ZWxFVzA0eFozeTV2bGgtQWx1MHF4UTFiV2NfYmNDSXE0c01Gd0VwTW9uY2dP?oc=5": 1796382648.8710635,
+  "https://gorkhapatraonline.com/news/231546": 1796382648.8710635,
+  "https://gorkhapatraonline.com/news/231545": 1796382648.8710635,
+  "https://gorkhapatraonline.com/news/231543": 1796382648.8710635,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVWt1ZlpPQUZDLXJ5c2RpOTlDal85eGl2bklnUFRuVTJZcWc0M0ZKVDRVbEJuSlhVTU5HQkZzWld4eDN6ZVp2eGRDV2xNcjYzVjNNU3NiMW1ObWZ4Qkh3bzFOT2NySTc1NHRsUTRPXzlCT3k4M3RrRm45S3Q1ODl2ZmtjMEVRTi1STnBHOTljYzJjZHpHTEprWERPeldqNi1ldDRhREtrSE81MkNjUmtYZVlaZU83TGg1NFc5ZURMVUE5RHhWclZSdy13?oc=5": 1796382648.8710635,
+  "https://kathmandupost.com/politics/2026/12/04/deuba-faction-to-begin-convention-delegate-registration-on-december-6": 1796382648.8710635,
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93SklaOHdFRjZLWS0tc1F1amFHMi1hYzZrUEtNSjlaUnVLd0NEWl9WZ1VyTjVDOUJ4aWxN?oc=5": 1796382648.8710635
  },
  "queue": [
   {
@@ -2267,29 +2278,6 @@
    "hits": 2
   },
   {
-   "title": "CCTVs installed in Phaplu market for enhanced security",
-   "summary": "By Our Correspondent,Solukhumbu, Dec. 4: Closed-circuit television (CCTV) cameras have been installed at several sensiti...",
-   "link": "https://risingnepaldaily.com/news/89357",
-   "source": "Rising Nepal",
-   "ts": 1796353813,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "CCTVs installed in Phaplu market for enhanced security",
-   "en": "CCTVs installed in Phaplu market for enhanced security",
-   "ne": "CCTVs installed in Phaplu market for enhanced security",
-   "imp": 2,
-   "tags": [
-    "Phaplu",
-    "CCTV",
-    "Security"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "निर्वाचित भए प्यालेस्टिनी राज्यको मान्यता उल्ट्याउने ले पेनको घोषणा",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509003",
@@ -2334,52 +2322,6 @@
    "val": 2,
    "teaser": true,
    "hits": 3
-  },
-  {
-   "title": "कक्षा बढ्दै, दलित विद्यार्थी घट्दै",
-   "summary": "गोकर्ण दयाल बैतडी, मङ्सिर १८ गते । साक्षर प्रदेश घोषणा भइसकेको सुदूरपश्चिम प्रदेशमा दलित बालबालिकाको विद्यालय तहको शिक्षा पूरा गर्ने दर कमजोर देखिएको छ । आधारभूत तह (कक्षा १-५) मा...",
-   "link": "https://gorkhapatraonline.com/news/231477",
-   "source": "Gorkhapatra",
-   "ts": 1796353805,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394793/conversions/444522-original.jpg",
-   "lang": "ne",
-   "hl": "कक्षा बढ्दै, दलित विद्यार्थी घट्दै",
-   "en": "कक्षा बढ्दै, दलित विद्यार्थी घट्दै",
-   "ne": "कक्षा बढ्दै, दलित विद्यार्थी घट्दै",
-   "imp": 3,
-   "tags": [
-    "Education",
-    "DalitStudents",
-    "School"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अपाङ्गता भएका व्यक्तिको दन्त उपचारमा विशेष सेवा दिँदै केडीसी",
-   "summary": "काठमाडौं, मङ्सिर १८ गते । अपाङ्गता भएका व्यक्तिले सहज रूपमा मुख तथा दन्त स्वास्थ्य सेवा प्राप्त गर्न सकून् भन्ने उद्देश्यले कान्तिपुर डेन्टल कलेज टिचिङ हस्पिटल एन्ड रिसर्च सेन्टर (...",
-   "link": "https://gorkhapatraonline.com/news/231476",
-   "source": "Gorkhapatra",
-   "ts": 1796353469,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394792/conversions/IMG-20261203-WA0069-original.jpg",
-   "lang": "ne",
-   "hl": "अपाङ्गता भएका व्यक्तिको दन्त उपचारमा विशेष सेवा दिँदै केडीसी",
-   "en": "अपाङ्गता भएका व्यक्तिको दन्त उपचारमा विशेष सेवा दिँदै केडीसी",
-   "ne": "अपाङ्गता भएका व्यक्तिको दन्त उपचारमा विशेष सेवा दिँदै केडीसी",
-   "imp": 2,
-   "tags": [
-    "DentalCare",
-    "Disability",
-    "HealthService"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Road Project Office Doti Demands Over NPR 63 Million from Contractor",
@@ -2810,7 +2752,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "चासोक तङ्नाम पाँच दिन मनाइने",
@@ -6448,7 +6390,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अलपत्र केशलिया सडक प्रदेश सरकारले निर्माण गर्ने",
@@ -7085,7 +7027,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Superstar Rajinikanth Expresses Desire to Play a Full Villain Role",
@@ -7218,7 +7160,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Prachanda Warns Against Foreign Interference in Education, Calls for National Unity",
@@ -7333,7 +7275,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "प्रदीप र सहारा आर शाहको पहिलो सटसँगै सुरू भयो '२६ करोड'को छायांकन",
@@ -7379,7 +7321,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "इटालीसँगको हारपछि सन्दीपले भने- ब्याटिङ नसुधारी सुखै छैन",
@@ -7425,30 +7367,7 @@
    "cat": "tech",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "खोटाङकी सुत्केरी महिला र शिशुको हवाई उद्धार गरी काठमाडौँ ल्याइयो",
-   "summary": "काठमाडौँ, मङ्सिर १८ गते । खोटाङको मझुवागढी नगरपालिका-८ निवासी एक सुत्केरी महिला र शिशुहरूमा स्वास्थ्य समस्या देखिएपछि नेपाली सेनाको हवाई साधनमार्फत उद्धार गरी काठमाडौँ ल्याइएको छ।म...",
-   "link": "https://www.gorkhapatraonline.com/news/231543",
-   "source": "Gorkhapatra",
-   "ts": 1796380933,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394884/conversions/WhatsApp-Image-2026-12-04-at-16.21.27-original.jpg",
-   "lang": "ne",
-   "hl": "खोटाङकी सुत्केरी महिला र शिशुको हवाई उद्धार गरी काठमाडौँ ल्याइयो",
-   "en": "खोटाङकी सुत्केरी महिला र शिशुको हवाई उद्धार गरी काठमाडौँ ल्याइयो",
-   "ne": "खोटाङकी सुत्केरी महिला र शिशुको हवाई उद्धार गरी काठमाडौँ ल्याइयो",
-   "imp": 4,
-   "tags": [
-    "AirRescue",
-    "Khotang",
-    "Infant"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पैयूँमा अपाङ्गता भएका व्यक्तिको जीवन सहजताका लागि सहयोग",
@@ -7474,17 +7393,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795777303.3750317,
-   "en": "Lumbini and Madhesh win in U-19 Cricket Tournament",
-   "ne": "Lumbini and Madhesh win in U-19 Cricket Tournament",
-   "link": "http://english.ratopati.com/story/88550/lumbinis-second-consecutive-win-madhes-also-won-the-first-match",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795779082.3143919,
    "en": "India sends eighth IAF flight with relief supplies to flood-hit Nepal",
@@ -11279,10 +11187,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796382654.0921495,
+   "en": "खोटाङकी सुत्केरी महिला र शिशुको नेपाली सेनाको हेलिकप्टरबाट उद्धार गरी काठमाडौँ ल्याइयो",
+   "ne": "खोटाङकी सुत्केरी महिला र शिशुको नेपाली सेनाको हेलिकप्टरबाट उद्धार गरी काठमाडौँ ल्याइयो",
+   "link": "https://www.gorkhapatraonline.com/news/231543",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796382112,
- "pending_since": null,
+ "updated": 1796382656,
+ "pending_since": 1796382648.8710635,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
