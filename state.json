@@ -1,12 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89299/russias-deadly-drone-attack-in-ukraine-25-dead-damage-to-german-embassy-and-historic-opera-house": 1796260861.3655732,
-  "https://english.khabarhub.com/2026/03/577830/": 1796260861.3655732,
-  "https://www.setopati.com/social/403898": 1796260861.3655732,
-  "https://risingnepaldaily.com/news/89307": 1796260861.3655732,
-  "https://english.khabarhub.com/2026/03/577835/": 1796261466.584086,
-  "http://english.ratopati.com/story/89298/international-day-of-persons-with-disabilities-being-celebrated-today-with-awareness-raising-programs": 1796261466.584086,
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWTBqUms0c094UDFiTENMUzE3NkZsckFtWDl6Z3p5VTJJZlpiSjRFT2o2czFUTDBHbjNkZHNGOTVMWUFsaHQ2SEpMd2hSMHVSMmtoMnRkOUZCY2lSTXRVenJXek9MSXVCV0otOTNubzE2eUNMZzhua1MtS3NOZXRnQi1OZWhyNDFqTGZYVF9TMExpdkJxZWJYR25pVQ?oc=5": 1796261466.584086,
   "https://risingnepaldaily.com/news/89310": 1796262051.9715059,
   "https://www.gorkhapatraonline.com/news/231335": 1796262051.9715059,
   "https://english.khabarhub.com/2026/03/577839/": 1796262051.9715059,
@@ -2663,28 +2656,6 @@
    "hits": 1
   },
   {
-   "title": "Palpa's Rani Mahal Replica Becomes Main Attraction at Lumbini National Festival",
-   "summary": "Rupandehi. The artistic secretariat built with a glimpse of Palpa's historic Rani Mahal has become the main center of attraction...",
-   "link": "http://english.ratopati.com/story/89583/the-artistic-appearance-of-the-queens-palace-attracted-festival-visitors",
-   "source": "Ratopati EN",
-   "ts": 1796432989,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ranimahal_kLehmScYDD.webp",
-   "lang": "en",
-   "hl": "Palpa's Rani Mahal Replica Becomes Main Attraction at Lumbini National Festival",
-   "en": "Palpa's Rani Mahal Replica Becomes Main Attraction at Lumbini National Festival",
-   "ne": "Palpa's Rani Mahal Replica Becomes Main Attraction at Lumbini National Festival",
-   "imp": 3,
-   "tags": [
-    "RaniMahal",
-    "LumbiniFestival"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "आज जर्सी र यूएई तथा क्यानडा र कुवेत खेल्दै",
    "summary": "बिहान ९ बजेदेखि शुरु हुने खेलमा आज जर्सी र यूएई तथा क्यानडा र कुवेतबीच प्रतिस्पर्धा हुँदैछ ।",
    "link": "https://www.ujyaaloonline.com/detail/134140",
@@ -2751,29 +2722,6 @@
    ],
    "cat": "disaster",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Olympian Manita claims judo gold",
-   "summary": "By Our Correspondent, Surkhet, Dec. 5: Olympian Manita Shrestha Pradhan of Nepal Police Club and Ranjita Kumal of Lumbin...",
-   "link": "https://risingnepaldaily.com/news/89390",
-   "source": "Rising Nepal",
-   "ts": 1796431256,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Olympian Manita claims judo gold",
-   "en": "Olympian Manita claims judo gold",
-   "ne": "Olympian Manita claims judo gold",
-   "imp": 4,
-   "tags": [
-    "Manita",
-    "Judo",
-    "Gold"
-   ],
-   "cat": "sports",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2935,17 +2883,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795828875.4657733,
-   "en": "Bajura Tractor Accident Death Toll Reaches Three After One More Dies",
-   "ne": "Bajura Tractor Accident Death Toll Reaches Three After One More Dies",
-   "link": "http://english.ratopati.com/story/88601/tractor-accident-in-bajura-one-more-injured-dies-death-toll-reaches-three",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1795830663.1645095,
    "en": "Nepal seeks grants, not loans, for flood recovery after deadly glacier disaster",
@@ -7092,10 +7029,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1796434283.72741,
+   "en": "Palpa's Rani Mahal Replica Draws Crowds at Lumbini National Festival",
+   "ne": "Palpa's Rani Mahal Replica Draws Crowds at Lumbini National Festival",
+   "link": "http://english.ratopati.com/story/89583/the-artistic-appearance-of-the-queens-palace-attracted-festival-visitors",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1796433678,
- "pending_since": null,
+ "updated": 1796434284,
+ "pending_since": 1796434267.6104422,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
