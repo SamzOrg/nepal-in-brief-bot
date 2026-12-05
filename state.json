@@ -2127,7 +2127,8 @@
   "https://www.ujyaaloonline.com/detail/134147": 1796442502.7374375,
   "https://www.gorkhapatraonline.com/news/231585": 1796442502.7374375,
   "https://www.gorkhapatraonline.com/news/231584": 1796442502.7374375,
-  "https://www.gorkhapatraonline.com/news/231583": 1796442502.7374375
+  "https://www.gorkhapatraonline.com/news/231583": 1796442502.7374375,
+  "http://english.ratopati.com/story/89595/truck-fire-in-china-tunnel-kills-26": 1796442645.917831
  },
  "queue": [
   {
@@ -3259,29 +3260,6 @@
    "hits": 1
   },
   {
-   "title": "Once Deuba's trusted lieutenant, Purna Bahadur Khadka now stands alone",
-   "summary": "Kathmandu, December 5 Nepali Congress leader Purna Bahadur Khadka was never particularly forthcoming with the press, but his political influence often kept him in the news. As long as Sher Bahadur Deuba led the party,...",
-   "link": "https://english.onlinekhabar.com/purna-bahadur-khadka-stands-alone.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796440500,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Purna-bahadur-khadka-gagan-sher-1024x487-1.png",
-   "lang": "en",
-   "hl": "Once Deuba's trusted lieutenant, Purna Bahadur Khadka now stands alone",
-   "en": "Once Deuba's trusted lieutenant, Purna Bahadur Khadka now stands alone",
-   "ne": "Once Deuba's trusted lieutenant, Purna Bahadur Khadka now stands alone",
-   "imp": 3,
-   "tags": [
-    "PurnaBahadurKhadka",
-    "NepaliCongress",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "दुराडाँडाको शिरमा साझा धरोहर",
    "summary": "नेपालको इतिहास केवल ठुला दरबार, राजगद्दी र युद्धका कथामा मात्र सीमित छैन । गाउँका डाँडाकाँडा, मन्दिरका घण्टी, पुराना गढी, चौतारी र पुस्तौँदेखि सुनिँदै आएका जनश्रुतिभित्र पनि हाम्रो...",
    "link": "https://gorkhapatraonline.com/news/231585",
@@ -3461,6 +3439,29 @@
    "val": 1,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "26 Dead in Fujian Tunnel Truck Fire",
+   "summary": "Fujian. In a tunnel in Ningde city, Fujian province, southeastern China, a truck caught fire, killing 26 people. Four other...",
+   "link": "http://english.ratopati.com/story/89595/truck-fire-in-china-tunnel-kills-26",
+   "source": "Ratopati EN",
+   "ts": 1796442559,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/truck_w3OicHf0XG.webp",
+   "lang": "en",
+   "hl": "26 Dead in Fujian Tunnel Truck Fire",
+   "en": "26 Dead in Fujian Tunnel Truck Fire",
+   "ne": "26 Dead in Fujian Tunnel Truck Fire",
+   "imp": 1,
+   "tags": [
+    "Fujian",
+    "China",
+    "Accident"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
@@ -7731,9 +7732,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1796442677.0874965,
+   "en": "Nepali Congress leader Purna Bahadur Khadka stands alone amid party transition",
+   "ne": "Nepali Congress leader Purna Bahadur Khadka stands alone amid party transition",
+   "link": "https://english.onlinekhabar.com/purna-bahadur-khadka-stands-alone.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796442531,
+ "updated": 1796442677,
  "pending_since": 1796441462.5470755,
  "fb_blocks": [
   1790350880.4125228,
