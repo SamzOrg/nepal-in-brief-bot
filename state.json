@@ -1688,7 +1688,8 @@
   "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoLUNjMmluUzdyTG54VFRIY2JCbF9FeHV1WjhKV1hBbnpMNEtHWDJLcFVpXzJadnNhbUxOR2lRVGlRNXJ3cDhybUF5NmJ6RHYzcDB5M0RNUDhwVE0wdVdlTDFWWk92bngtaUx0SHpWY1BtQjVKcWc?oc=5": 1796503844.2068808,
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFRoY1JTODJ1YXRDaXhnWTgtOXh4X2hvOVFnY2xOcFhHS3ZmSDVEUVJUQ0xzM0pxYzM0U1NRdFdWVTd3Tkp4Um44M3JxakdRRFZlVy1aVEtyZW9KcnBXcHFqd0k5QUxqbjNfYVRnWU4zeDg5aVZzZ0hQdTIxSlJCWTJIV3pmRUtvWW14ZWRtTQ?oc=5": 1796503844.2068808,
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNY2lFZFlXZVJuX00tYlo3amRhblZON2ktS2pVekFiVGQ3N2g5T3JGRTAwVzBoVGRTd0RrVVhaTXJZalVXWWFnTTk1blQ3Z21DeExiMjcxSEkyc0liSlJMbENpLUs2RllPNEFJRENGUFNhSUlKQVl4Y2JkNW1EVl9MSnlQZw?oc=5": 1796505652.5236855,
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WTXcyRDRmMDI0X2cxZ2dQNF9MWm1JNUZZLTAtVjVLRjQ2b1dxdHRyYnZnTVNHZHcyaWRzVUtKVEgzemZHaG9SYlAzak9ELWx6ZGlUUXN2ZTRiWFFsNFhnTHVkXzVmUU5JMldtZ1Q4NHRqbTBE?oc=5": 1796505652.5236855
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WTXcyRDRmMDI0X2cxZ2dQNF9MWm1JNUZZLTAtVjVLRjQ2b1dxdHRyYnZnTVNHZHcyaWRzVUtKVEgzemZHaG9SYlAzak9ELWx6ZGlUUXN2ZTRiWFFsNFhnTHVkXzVmUU5JMldtZ1Q4NHRqbTBE?oc=5": 1796505652.5236855,
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV3QtQmN4cHlMZHFVaUR3WVJNLVJHNWRaSVg4UGphTE9EWl9MOVFTbWN5VGFrclV1eG5zdDV4WVBIdHNWelczRTBubEpveVFXeGVtOFMzcFF2Z21lYW04dEZBUHhYQTUzZXFfYllQTG1tcEhENTZLOU40VmRkQ2dhSTRCa2VLeUg3WFlqYTBWa3huQXRBZTNTREdzbzdqS0k3VmpUd3JGTndZNUpBZHJKdldvRTlLMDc2dUpITQ?oc=5": 1796508650.226335
  },
  "queue": [
   {
@@ -1712,7 +1713,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "राष्ट्रिय खेलुकदमा भद्रगोल : पीडित बने ब्याडमिन्टन खेलाडी",
@@ -2451,28 +2452,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Latest News",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxObXZJMmJUeWVQbV8yQm5VSjNWbmJ0NXMxV0k2Qlh2bzYxUWxkNEp1d1JnUllqYUkzY0tmU0VjNkIyajlTNW1fWUZMTnZEdjdKSERFNTlNcDk5T29ERmFhb19EVWpZWUdjTk9QMVdmeFRMTGt6YWlTclQyOUJFb1JXM0Z2YVRob19wWHlGUjZBeDhDcnFTc3F4QmczMzZSMlEtbi10c2J2S3NhSFNpWjRQbG9qd3B3Uk5NN19YWThfTkU2azJzMlNFYlV3TkdDMnprRDRKLWJIMVBwUDJnMmE3WU1CcWlIMTN1SVhFQ2lqc0pQQ0hHVExkbzdBUmJ4dnBlOXJtZWhVMmgwbVFoNElPRVpSUVd1aWhTeU1sVTQtZU5XXzU1c0E0OVJVRHdLXzZKOURzOVdRdUMtNUtYQkg3SnNNU1ZKT3R0aVpsSTVkSW0?oc=5",
-   "source": "myRepublica",
-   "ts": 1796479583,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Latest News",
-   "en": "Latest News",
-   "ne": "Latest News",
-   "imp": 1,
-   "tags": [
-    "LatestNews",
-    "Headline"
-   ],
-   "cat": "other",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -7388,7 +7367,7 @@
    "cat": "crime"
   }
  ],
- "updated": 1796508084,
+ "updated": 1796508652,
  "pending_since": 1796507445.1358144,
  "fb_blocks": [
   1790350880.4125228,
