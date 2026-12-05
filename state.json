@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5oSFJyaVI2VTBJZFRKMzlKZEJ3cUl1Yk54eW5hUXprWkpjckJtZ0NFWXlQRGJjWXJpbFhqb3p1WF9LMWdLTjMxQWZWS0RwdXplXzgtOEhHRzBoeTlLYmpFUmtzX2huSmtYbFJ3R2FrZVpndkV1ejh2TU1XTnQ?oc=5": 1796264447.2809093,
-  "http://english.ratopati.com/story/89280/is-the-number-of-fully-vaccinated-children-decreasing-or-is-there-a-glitch-in-the-data": 1796264447.2809093,
-  "https://kathmandupost.com/money/2026/12/03/nepalis-could-make-digital-payments-in-india-within-weeks": 1796264447.2809093,
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU1daa3FvaktNLUw2dEc5aVVtSDVVQW1XU0w1TkNfLUl5ZnBNVTJ1QmlTc2JBTE92WVhWek5ndF9jV05ZUWREM0NHZ3JuU2U5b0xIT3plSC1vcDl6Q19yOHMxNEF3X2ZQNERBM2YwaW5oT3RzU0x1cEVrTklNVENMX2s4RXVCWXkybS1jY0VCaGlWN2pZblNPenFmcWRYMG9QUUlNMTJKVjlDTDBU?oc=5": 1796264447.2809093,
   "https://www.gorkhapatraonline.com/news/231341": 1796265647.3986485,
   "https://www.gorkhapatraonline.com/news/231338": 1796265647.3986485,
   "https://www.gorkhapatraonline.com/news/231337": 1796265647.3986485,
@@ -2125,7 +2121,17 @@
   "https://baahrakhari.com/detail/509101": 1796436079.8075411,
   "https://gorkhapatraonline.com/news/231575": 1796436079.8075411,
   "https://gorkhapatraonline.com/news/231574": 1796436079.8075411,
-  "https://risingnepaldaily.com/news/89394": 1796437247.0051303
+  "https://risingnepaldaily.com/news/89394": 1796437247.0051303,
+  "https://risingnepaldaily.com/news/89395": 1796437865.9557612,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zQVB4VkFxQW1pc2phdHh2bDhEYlRObjhhS1JfcnRGSnU5R3NvT2tqN3ROQzRBMEFXZlV6QWhTZE9Ca2MtWWFiMEZELVl2aFFz?oc=5": 1796437865.9557612,
+  "https://english.khabarhub.com/2026/05/578020/": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231577": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231576": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231575": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231574": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231572": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231571": 1796437865.9557612,
+  "https://www.gorkhapatraonline.com/news/231570": 1796437865.9557612
  },
  "queue": [
   {
@@ -2466,7 +2472,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दाउ",
@@ -2556,7 +2562,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "वाग्मतीसहित यी प्रदेश र स्थानमा हुनेछ आज वर्षा र हिमपात",
@@ -2649,28 +2655,6 @@
    "hits": 1
   },
   {
-   "title": "निगरानी गर्न अब एकीकृत डिजिटल प्लेटफर्म",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, मङ्सिर १९ गते । सरकारले राष्ट्रिय गौरवका आयोजनाको प्रत्यक्ष अनुगमन, लगानी सहजीकरण, सार्वजनिक सेवा प्रवाह र प्रशासनिक कार्यसम्पादनलाई प्रभावकारी बनाउन...",
-   "link": "https://gorkhapatraonline.com/news/231567",
-   "source": "Gorkhapatra",
-   "ts": 1796431903,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394918/conversions/Hydroelectric-Dam-in-a-Mountain-Valley-original.jpg",
-   "lang": "ne",
-   "hl": "निगरानी गर्न अब एकीकृत डिजिटल प्लेटफर्म",
-   "en": "निगरानी गर्न अब एकीकृत डिजिटल प्लेटफर्म",
-   "ne": "निगरानी गर्न अब एकीकृत डिजिटल प्लेटफर्म",
-   "imp": 3,
-   "tags": [
-    "DigitalPlatform",
-    "Monitoring"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विद्यार्थीलाई दैनिक पन्ध्र सय रुपियाँसम्म पारिश्रमिक",
    "summary": "काठमाडौँ, मङ्सिर १९ गते । त्रिभुवन विश्वविद्यालय (त्रिवि) मा अध्ययनरत विद्यार्थीलाई पढाइसँगै क्याम्पसमै काम गरेर दैनिक एक हजार पाँच सय रुपियाँसम्म आम्दानी गर्ने बाटो खुलेको छ । विद...",
    "link": "https://gorkhapatraonline.com/news/231566",
@@ -2736,7 +2720,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "World Soil Day 2026: Improving Soil Hardness for Increased Production",
@@ -2827,7 +2811,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विवाह गर्न स्वदेश आउने प्रचलन बढ्दै, होटेल र पार्टी प्यालेसको 'बुकिङ' उच्च",
@@ -2873,7 +2857,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कर्म अनुसारको फल",
@@ -2896,21 +2880,10 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1795832478.450435,
-   "en": "दशौँ राष्ट्रिय खेलकुदको पौडीमा १६ स्वर्णसहित बागमती च्याम्पियन",
-   "ne": "दशौँ राष्ट्रिय खेलकुदको पौडीमा १६ स्वर्णसहित बागमती च्याम्पियन",
-   "link": "https://www.ujyaaloonline.com/detail/133918",
-   "source": "Ujyaalo",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795834263.3241222,
    "en": "UML Chair Oli pressures Koshi and Lumbini Chief Ministers to resign",
@@ -7101,9 +7074,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796437877.2460067,
+   "en": "राष्ट्रिय गौरवका आयोजनाको अनुगमन गर्न एकीकृत डिजिटल प्लेटफर्म निर्माण हुँदै",
+   "ne": "राष्ट्रिय गौरवका आयोजनाको अनुगमन गर्न एकीकृत डिजिटल प्लेटफर्म निर्माण हुँदै",
+   "link": "https://gorkhapatraonline.com/news/231567",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1796437256,
+ "updated": 1796437879,
  "pending_since": 1796436649.1719725,
  "fb_blocks": [
   1790350880.4125228,
