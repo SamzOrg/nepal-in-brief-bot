@@ -3100,29 +3100,6 @@
    "hits": 1
   },
   {
-   "title": "Italy are writing their cricket story in Kirtipur",
-   "summary": "After beating Nepal again, captain Harry Manenti says cricket's growing support in Italy could gain further momentum if the team secures ODI status in Kathmandu.",
-   "link": "https://kathmandupost.com/sports/2026/12/05/italy-are-writing-their-cricket-story-in-kirtipur",
-   "source": "Kathmandu Post",
-   "ts": 1796424045.8371615,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Italy are writing their cricket story in Kirtipur",
-   "en": "Italy are writing their cricket story in Kirtipur",
-   "ne": "Italy are writing their cricket story in Kirtipur",
-   "imp": 3,
-   "tags": [
-    "Italy",
-    "Cricket",
-    "Kirtipur"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "हर्मुज क्षेत्रमा अमेरिकी एफ-१६ लडाकु विमान खस्यो, पाइलटको उद्धार",
    "summary": "इरानसँगको युद्धमा यस्तो ड्रोन प्रयोग गरेर अमेरिकी सैनिकको उद्धार गरिएको यो दोस्रो घटना हो।",
    "link": "https://www.setopati.com/social/404034",
@@ -3625,29 +3602,6 @@
    "hits": 1
   },
   {
-   "title": "NRNA meet seeks to shift from 'brain drain' to 'brain gain'",
-   "summary": "By A Staff Reporter,Kathmandu, Dec. 5: The sixth Non-Resident Nepali Association (NRNA) Global Health Conference 2026 ha...",
-   "link": "https://risingnepaldaily.com/news/89400",
-   "source": "Rising Nepal",
-   "ts": 1796441686,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "NRNA meet seeks to shift from 'brain drain' to 'brain gain'",
-   "en": "NRNA meet seeks to shift from 'brain drain' to 'brain gain'",
-   "ne": "NRNA meet seeks to shift from 'brain drain' to 'brain gain'",
-   "imp": 3,
-   "tags": [
-    "NRNA",
-    "BrainDrain",
-    "BrainGain"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "अनुभूतिको काव्यिक महक",
    "summary": "हाम्रो जीवन आफैँमा एउटा विशाल कविता हो । यसलाई अभिव्यक्त गर्ने तौरतरिकाहरू मात्र फरक फरक र आआफ्ना हुन्छन् । यिनै जीवन भोगाइका यावत् विषयवस्तु उनेर सुन्दर माला बनाउँदै कवि तारा सुवे...",
    "link": "https://gorkhapatraonline.com/news/231590",
@@ -3764,17 +3718,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795839668.1120408,
-   "en": "Chitwan Park records no rhino poaching in three years amid other threats",
-   "ne": "Chitwan Park records no rhino poaching in three years amid other threats",
-   "link": "https://kathmandupost.com/national/2026/11/28/chitwan-s-rhinos-escape-poachers-but-face-other-deadly-threats",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1795841461.471796,
    "en": "Nepal Football League adds Dharan, Birgunj and Surkhet for inaugural season starting Feb 13",
@@ -8064,9 +8007,20 @@
    "n_ig": 0,
    "brk": true,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796445075.7178912,
+   "en": "Italy defeat Nepal by seven wickets in first-ever ODI in Kirtipur",
+   "ne": "Italy defeat Nepal by seven wickets in first-ever ODI in Kirtipur",
+   "link": "https://kathmandupost.com/sports/2026/12/05/italy-are-writing-their-cricket-story-in-kirtipur",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796444464,
+ "updated": 1796445077,
  "pending_since": 1796443866.247334,
  "fb_blocks": [
   1790350880.4125228,
