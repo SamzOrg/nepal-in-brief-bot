@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnRoSDdnUm5uS2RiNU1hdkh3czFWRFg5alE5UGhLalk1STB2MDRTWU5MMUlEb25YSnZHeTlsSkpJbzRwRldJenNMNk1ZS1FWMWFYQXBCR0tVMVBieWlqVWpvdmVXc2ZjYlVwNUJtRGtobkdKRFVDX0RWOV9jUXVIX3YzbGtXRnFlOFBfZlV4NXRuSTFHaU5DdVlUQXVuMU1UZUh4bklnZllxdlB6MjQzbw?oc=5": 1796340669.1246884,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBiVUxyUlVCZW9PTW5tM0ZINnU3N2lWTm1SSnMyYU5OQjlHMTgwcEgxMWpvS19qUFVyT0E0N1pYeWpqanFlNEJfdF9RYlIxSVBhcGpQZTV5el9YemtRdFg2bXBzSG1KbEFKTWxHVkFjOHNGaHM0OFpYTURBM1BSZw?oc=5": 1796341257.5332687,
   "https://risingnepaldaily.com/news/89344": 1796341849.8848152,
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83cXpJRlh1ZVRTWW5Zb1lkOFFWb1hlU0JRUE5MaXRYSV90QWxmdzNMYzdibGt2SnNxemZReVBHV28xVHJWOGJydFgzTk4zR0d0Q2pv?oc=5": 1796343064.2758472,
@@ -1687,29 +1686,6 @@
  },
  "queue": [
   {
-   "title": "राष्ट्रिय खेलुकदमा भद्रगोल : पीडित बने ब्याडमिन्टन खेलाडी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509140",
-   "source": "Baahrakhari",
-   "ts": 1796485020,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "राष्ट्रिय खेलुकदमा भद्रगोल : पीडित बने ब्याडमिन्टन खेलाडी",
-   "en": "राष्ट्रिय खेलुकदमा भद्रगोल : पीडित बने ब्याडमिन्टन खेलाडी",
-   "ne": "राष्ट्रिय खेलुकदमा भद्रगोल : पीडित बने ब्याडमिन्टन खेलाडी",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "Badminton",
-    "राष्ट्रियखेलकुद"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Today's News in a Nutshell",
    "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Cabinet recommends ordinances on investment, infrastructure and...",
    "link": "https://english.khabarhub.com/2026/05/578107/",
@@ -1729,30 +1705,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "एपीएफको विजयी यात्रा कायमै, कर्णाली नौ विकेटले पराजित",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509147",
-   "source": "Baahrakhari",
-   "ts": 1796490397,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एपीएफको विजयी यात्रा कायमै, कर्णाली नौ विकेटले पराजित",
-   "en": "एपीएफको विजयी यात्रा कायमै, कर्णाली नौ विकेटले पराजित",
-   "ne": "एपीएफको विजयी यात्रा कायमै, कर्णाली नौ विकेटले पराजित",
-   "imp": 3,
-   "tags": [
-    "APF",
-    "Karnali",
-    "Cricket",
-    "राष्ट्रियखेलकुद"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2146,29 +2098,6 @@
    ],
    "cat": "world",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "'Shared plan and coordination a must for integrated development of Kathmandu Valley'",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91UEYtZXZ4b25BOC1tQnBuX0QtWG1jWkFYMWJSQy12MFJnNnUxWGpXTE5kUkdOZ0VodEszSVFzaDVFWk9HQjJCVXNxMTlCc3U5?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1796501385,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "'Shared plan and coordination a must for integrated development of Kathmandu Valley'",
-   "en": "'Shared plan and coordination a must for integrated development of Kathmandu Valley'",
-   "ne": "'Shared plan and coordination a must for integrated development of Kathmandu Valley'",
-   "imp": 3,
-   "tags": [
-    "KathmanduValley",
-    "Development",
-    "काठमाडौं"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -7090,9 +7019,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796514052.2884195,
+   "en": "प्रधानमन्त्री कप क्रिकेट: कर्णालीलाई ९ विकेटले हराउँदै एपीएफ शीर्ष स्थानमा",
+   "ne": "प्रधानमन्त्री कप क्रिकेट: कर्णालीलाई ९ विकेटले हराउँदै एपीएफ शीर्ष स्थानमा",
+   "link": "https://baahrakhari.com/detail/509147",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796513470,
+ "updated": 1796514053,
  "pending_since": 1796512247.465962,
  "fb_blocks": [
   1790350880.4125228,
