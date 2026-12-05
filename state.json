@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aN1FVVFJuUFJJRTkwdV8yTDczWDgyWndRT3NUQ0NuS0luVGZjeXh3eW93eGFOMU1kWFYtLVJpYmpKMFBmTUt2LWdHVUVHY1BJUGwtOXl6OHc?oc=5": 1796266247.510293,
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOejNROXBFSTZUYmVkYndkM0g3RG85dzROQ0ZjOG5lSklMV3FraHJqZTB3MDhPbTJpNEdmUUVUTWFOZ0tNNGNQSmRwQTdGRlR0OWUxMDZvdGhhd0xQb1haQlN4REtPZ0lId1hUenBXNEcwY3pmN1hOWmVZQ1ZPYUN0QVFhSzV5V2E5cW10VGZjZmJEUlEyU3BmdVRTdGdrQ2lhZUlOR0h3?oc=5": 1796266247.510293,
-  "https://theannapurnaexpress.com/story/69269": 1796266247.510293,
-  "https://kathmandupost.com/sports/2026/12/03/nepali-cricket-s-interim-head-coach-rajib-datta-races-againt-the-clock": 1796266884.0969188,
   "http://english.ratopati.com/story/89308/the-government-is-committed-to-protecting-the-rights-of-people-with-disabilities": 1796267452.0496435,
   "https://risingnepaldaily.com/news/89317": 1796267452.0496435,
   "https://gorkhapatraonline.com/news/231341": 1796267452.0496435,
@@ -2132,7 +2128,13 @@
   "https://kathmandupost.com/sports/2026/12/05/italy-are-writing-their-cricket-story-in-kirtipur": 1796438445.3852196,
   "https://www.setopati.com/social/404034": 1796438445.3852196,
   "http://english.ratopati.com/story/89586/orange-farming-is-changing-the-lives-of-farmers-in-bangalachuli": 1796438445.3852196,
-  "https://risingnepaldaily.com/news/89398": 1796439045.7565098
+  "https://risingnepaldaily.com/news/89398": 1796439045.7565098,
+  "https://english.khabarhub.com/2026/05/578048/": 1796439688.5971014,
+  "http://english.ratopati.com/story/89591/15-games-being-held-today-at-dashain-national-games": 1796439688.5971014,
+  "http://english.ratopati.com/story/89590/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued-safely": 1796439688.5971014,
+  "https://www.gorkhapatraonline.com/news/231580": 1796439688.5971014,
+  "https://www.gorkhapatraonline.com/news/231579": 1796439688.5971014,
+  "https://www.setopati.com/social/404039": 1796439688.5971014
  },
  "queue": [
   {
@@ -2948,7 +2950,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Jiudo Manchhe to tour all 7 provinces",
@@ -2969,29 +2971,6 @@
    ],
    "cat": "culture",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Himalayan permafrost is permanent no longer",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03R1NaVjZ3clo2eEVsSDVnbTFHOGdYUTAxWk1ZWU96eHU0d2VSQWp1ZDM2YUgwSkVkR2tialVGMDBDVjZ6UDRRTi1QMVpOTVl5dnlSMk1haGt5RXlZeFl6YkUxTEtkaWZoalp2R21tQVZMX21aaHc?oc=5",
-   "source": "Nepali Times",
-   "ts": 1796436474,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Himalayan permafrost is permanent no longer",
-   "en": "Himalayan permafrost is permanent no longer",
-   "ne": "Himalayan permafrost is permanent no longer",
-   "imp": 3,
-   "tags": [
-    "Himalayas",
-    "Permafrost",
-    "ClimateChange"
-   ],
-   "cat": "disaster",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3103,7 +3082,7 @@
    "cat": "opinion",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Free Entry to Musical Program in Dhangadhi for Trophy Tour Finale",
@@ -3287,20 +3266,31 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "रूसको आणविक हतियार अनुसन्धान केन्द्रमा विस्फोट हुँदा पाँच जनाको मृत्यु",
+   "summary": "अन्तर्राष्ट्रिय आणविक ऊर्जा एजेन्सी (आइएइए) ले घटनाबारे जानकारी प्राप्त भएको र रूसी समकक्षीसँग थप विवरण मागिरहेको जनाएको छ।",
+   "link": "https://www.setopati.com/social/404039",
+   "source": "Setopati",
+   "ts": 1796439480,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "रूसको आणविक हतियार अनुसन्धान केन्द्रमा विस्फोट हुँदा पाँच जनाको मृत्यु",
+   "en": "रूसको आणविक हतियार अनुसन्धान केन्द्रमा विस्फोट हुँदा पाँच जनाको मृत्यु",
+   "ne": "रूसको आणविक हतियार अनुसन्धान केन्द्रमा विस्फोट हुँदा पाँच जनाको मृत्यु",
+   "imp": 1,
+   "tags": [
+    "Russia",
+    "NuclearExplosion"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795834263.3241222,
-   "en": "UML Chair Oli pressures Koshi and Lumbini Chief Ministers to resign",
-   "ne": "UML Chair Oli pressures Koshi and Lumbini Chief Ministers to resign",
-   "link": "https://kathmandupost.com/national/2026/11/28/oli-wants-some-chief-ministers-to-go-provincial-partner-against-removal-so-close-to-elections",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795836056.9921114,
    "en": "201 HIV patients receiving regular treatment in Saptari district",
@@ -7513,9 +7503,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796439705.2229583,
+   "en": "Warming permafrost in Himalayas causes catastrophic avalanches and floods",
+   "ne": "Warming permafrost in Himalayas causes catastrophic avalanches and floods",
+   "link": "https://nepalitimes.com/himalayan-permafrost-is-permanent-no-longer",
+   "source": "Nepali Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796439068,
+ "updated": 1796439706,
  "pending_since": 1796439045.7565098,
  "fb_blocks": [
   1790350880.4125228,
