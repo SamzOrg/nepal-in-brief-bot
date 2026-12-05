@@ -1684,32 +1684,12 @@
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeWZ6cGlFVnMwQ0UweUU2RVNnZmFuZ3Bvc0l6QTBfY1k4Y3gwbE5OVEk1cnNaYzM1V0I2ODhsTUFPQl9TN1Vyc2Z3RTkyWmZWZWh0c29xLXVrTnlZVzFtcTZ2V0RlYzVMLU5naXNKZ0ZYcHQ5NkR1bzB6UTV2amZTMGpoeFBmeU10aHFfOGsyVW1YQkxKRllkdE81emZGTWNlbGNHcVh3cExQRFgw?oc=5": 1796493054.4482918,
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFE1cEl1dUltOVFDcGxzQUY1Nkx0cDEwdmtOcHBfWExDREVOMUphN1BqeFRCYTFYRFBKaENoYmFHUjBFRklzU0tfMEJZT0l0NE9BVDBfQS1FREVtemNVVmdCXzRRckVSc1BjQk5ENlR3d2pTdEFCZ0lKekhCUFRmSWdMMl8wSUk3dU00Z2k5b19EY1dkMk1RUm5FcWdNeGM1RkpWZnVJdUxCUEZIc09GY1VwYWNxcDBzMVBNSENGNjRWeVRQOTJtSA?oc=5": 1796493054.4482918,
   "https://gorkhapatraonline.com/news/231636": 1796493054.4482918,
-  "https://gorkhapatraonline.com/news/231637": 1796493054.4482918
+  "https://gorkhapatraonline.com/news/231637": 1796493054.4482918,
+  "https://gorkhapatraonline.com/news/231638": 1796493679.527418,
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUHNrV0sxZFNoLVNVYmVOWW9QQU5DWWo0djBSNzhVeWZ6bUdzMUt5bXI5a3lQVlR3NlhjSDRueUpzX2ZJX011LVdYYWtUOVUwNHgxSVVJZjRWVVBKNHhvQmdVcjhrbFAyX3VMUnk5bTFJLW5xUFRyNnZWSVNZNlMxa0QxdzNGMHF6WDRTeUFqMC1xSFRNNm1YbVUtVkkzRlZ2dTVJeXVIVW82bkdNWFA2OEJCZnFpNVFSRjR6cmw2bw?oc=5": 1796493679.527418,
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE56bEJ2U2lzZXJVTXZqbzVGQ1F0VXREYkdwWGVBY3ZQQS1yWHlfZ1lVRW9yRGtDRkdRYWd6dGx5NElxXzF1aGZRRTFkcnJzcm5ZUXBXTXFDenZpOHQ4ZEFLbjUxcml5ZkhmSlE?oc=5": 1796493679.527418
  },
  "queue": [
-  {
-   "title": "हेटौँडामा अन्तर्राष्ट्रिय साहित्य महोत्सव सुरु",
-   "summary": "सरिता दाहाल हेटौँडा, मङ्सिर १९ गते । हेटौँडामा आयोजित अन्तर्राष्ट्रिय साहित्य महोत्सवमा 'बर्डस् अफ हेटौँडा' पुस्तक सार्वजनिक गरिएको छ । हेटौँडा उपमहानगरपालिकाका प्रमुख मीनाकुमारी...",
-   "link": "https://gorkhapatraonline.com/news/231602",
-   "source": "Gorkhapatra",
-   "ts": 1796464680,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394969/conversions/1000148187-original.jpg",
-   "lang": "ne",
-   "hl": "हेटौँडामा अन्तर्राष्ट्रिय साहित्य महोत्सव सुरु",
-   "en": "हेटौँडामा अन्तर्राष्ट्रिय साहित्य महोत्सव सुरु",
-   "ne": "हेटौँडामा अन्तर्राष्ट्रिय साहित्य महोत्सव सुरु",
-   "imp": 2,
-   "tags": [
-    "Hetauda",
-    "LiteratureFestival",
-    "साहित्य"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "CPN-UML General Secretary Shankar Pokharel Suggests Law to Strengthen Federalism",
    "summary": "Kathmandu. CPN-UML General Secretary Shankar Pokharel has suggested the government bring laws to strengthen federalism. Speaking at a dialogue program...",
@@ -1971,7 +1951,7 @@
    "cat": "sports",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "जिप दुर्घटना हुँदा छ जना घाइते",
@@ -8442,8 +8422,8 @@
    "cat": "crime"
   }
  ],
- "updated": 1796493057,
- "pending_since": null,
+ "updated": 1796493683,
+ "pending_since": 1796493679.527418,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
