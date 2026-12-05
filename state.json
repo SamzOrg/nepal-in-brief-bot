@@ -2065,7 +2065,8 @@
   "https://www.gorkhapatraonline.com/news/231590": 1796446896.9848192,
   "https://www.gorkhapatraonline.com/news/231589": 1796446896.9848192,
   "https://www.gorkhapatraonline.com/news/231588": 1796446896.9848192,
-  "https://www.gorkhapatraonline.com/news/231587": 1796446896.9848192
+  "https://www.gorkhapatraonline.com/news/231587": 1796446896.9848192,
+  "https://english.khabarhub.com/2026/05/578055/": 1796447448.0733695
  },
  "queue": [
   {
@@ -3696,29 +3697,6 @@
     "इतिहास"
    ],
    "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Health Ministry Secretary Dr. Devkota Highlights Government Priority on Elderly Healthcare Expansion",
-   "summary": "Kathmandu. Secretary of the Ministry of Health and Population, Dr. Bhawana Devkota, stated that the expansion of health services and...",
-   "link": "http://english.ratopati.com/story/89599/treatment-services-for-senior-citizens-expanded-to-65-hospitals-dementia-action-plan-being-prepared",
-   "source": "Ratopati EN",
-   "ts": 1796445747,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/1796442958-jyz3n_gjM50Qe5Po.webp",
-   "lang": "en",
-   "hl": "Health Ministry Secretary Dr. Devkota Highlights Government Priority on Elderly Healthcare Expansion",
-   "en": "Health Ministry Secretary Dr. Devkota Highlights Government Priority on Elderly Healthcare Expansion",
-   "ne": "Health Ministry Secretary Dr. Devkota Highlights Government Priority on Elderly Healthcare Expansion",
-   "imp": 3,
-   "tags": [
-    "HealthMinistry",
-    "ElderlyCare",
-    "Devkota"
-   ],
-   "cat": "health",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -8094,9 +8072,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796447452.3351305,
+   "en": "Health Secretary Dr. Devkota Highlights Elderly Healthcare Expansion in Kathmandu",
+   "ne": "Health Secretary Dr. Devkota Highlights Elderly Healthcare Expansion in Kathmandu",
+   "link": "http://english.ratopati.com/story/89599/treatment-services-for-senior-citizens-expanded-to-65-hospitals-dementia-action-plan-being-prepared",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796446902,
+ "updated": 1796447452,
  "pending_since": 1796446896.9848192,
  "fb_blocks": [
   1790350880.4125228,
