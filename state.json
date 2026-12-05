@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231325": 1796258450.466671,
   "https://english.khabarhub.com/2026/03/577816/": 1796259060.5208945,
   "https://baahrakhari.com/detail/508906": 1796259060.5208945,
   "http://english.ratopati.com/story/89296/xtreme-free-fire-nepal-series-begins-great-battle-for-a-prize-of-15-million-61-thousand": 1796259683.7511835,
@@ -2174,7 +2173,8 @@
   "https://gorkhapatraonline.com/news/231564": 1796431246.828009,
   "https://www.ujyaaloonline.com/detail/134137": 1796431246.828009,
   "https://risingnepaldaily.com/news/89387": 1796431246.828009,
-  "https://baahrakhari.com/detail/509094": 1796431246.828009
+  "https://baahrakhari.com/detail/509094": 1796431246.828009,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3Wi11Z2VCRzNaOHc5SlFZWWVwVkZIUGV1bFE0bVE1RFJxUF9WTkpUd3psbDF1RWVidEoxYUdkc2duMUptcm5TUHZTd0xIVndjRm9ZM1llOUE?oc=5": 1796431846.783908
  },
  "queue": [
   {
@@ -2217,29 +2217,6 @@
     "TradingHours"
    ],
    "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Three Held with Brown Heroin in Sunsari",
-   "summary": "Sunsari. Police have arrested three people with brown heroin from near the municipality office located in Inaruwa Municipality-3, Sunsari. A...",
-   "link": "http://english.ratopati.com/story/89576/three-arrested-with-brown-heroin",
-   "source": "Ratopati EN",
-   "ts": 1796403011,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture_ZrRl9Z3gWh.webp",
-   "lang": "en",
-   "hl": "Three Held with Brown Heroin in Sunsari",
-   "en": "Three Held with Brown Heroin in Sunsari",
-   "ne": "Three Held with Brown Heroin in Sunsari",
-   "imp": 2,
-   "tags": [
-    "Sunsari",
-    "BrownHeroin",
-    "Drugs"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2448,30 +2425,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मेरिङ्देनमा ७१ घरधुरीलाई स्वच्छ खानेपानी उपलब्ध गराइने",
-   "summary": "साहारा लिम्बू ताप्लेजुङ, मङ्सिर १९ गते । ताप्लेजुङको मेरिङ्देन गाउँपालिका र गोरखा वेलफेयर ट्रस्ट पोखराबीच खानेपानी, सरसफाइ तथा स्वच्छता (वास) आयोजना सञ्चालन तथा कार्यान्वयनका लागि...",
-   "link": "https://gorkhapatraonline.com/news/231565",
-   "source": "Gorkhapatra",
-   "ts": 1796430810,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/394916/conversions/Khanepani-original.jpg",
-   "lang": "ne",
-   "hl": "मेरिङ्देनमा ७१ घरधुरीलाई स्वच्छ खानेपानी उपलब्ध गराइने",
-   "en": "मेरिङ्देनमा ७१ घरधुरीलाई स्वच्छ खानेपानी उपलब्ध गराइने",
-   "ne": "मेरिङ्देनमा ७१ घरधुरीलाई स्वच्छ खानेपानी उपलब्ध गराइने",
-   "imp": 3,
-   "tags": [
-    "Meringden",
-    "DrinkingWater",
-    "मेरिङ्देन"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "डेढ अर्बमा बनेको रंगशाला- अविश्वासबाट आत्मविश्वाससम्मको यात्रा!",
@@ -6757,10 +6711,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796431852.8752296,
+   "en": "मेरिङ्देनमा खानेपानी आयोजना सञ्चालन हुँदै, ७१ घरधुरी लाभान्वित हुने",
+   "ne": "मेरिङ्देनमा खानेपानी आयोजना सञ्चालन हुँदै, ७१ घरधुरी लाभान्वित हुने",
+   "link": "https://gorkhapatraonline.com/news/231565",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796431266,
- "pending_since": null,
+ "updated": 1796431855,
+ "pending_since": 1796431846.783908,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
