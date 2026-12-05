@@ -2051,7 +2051,8 @@
   "http://english.ratopati.com/story/89603/local-governments-should-be-strengthened-coordinator-prachanda": 1796449249.022253,
   "http://english.ratopati.com/story/89602/international-volunteer-day-is-being-celebrated-today": 1796449249.022253,
   "http://english.ratopati.com/story/89601/how-was-tribhuvan-universitys-land-seized": 1796449249.022253,
-  "http://english.ratopati.com/story/89600/soil-erosion-poses-a-challenge-to-food-security": 1796449249.022253
+  "http://english.ratopati.com/story/89600/soil-erosion-poses-a-challenge-to-food-security": 1796449249.022253,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTR2THNzbXpYYjljOWphenIwWElRdGNlbVFXMDhjWV9RTm9tWjN1Z2JwX084dUU2dDNHcmJSMXEtaHh3WV9icExXTVdGV2V3ZXFMY0Mxc1k2Mk9ZdGFPQWNoT3lwc3ZhTFZ3T1NJNjk0elJnWVNncExYYzdFRF9RQUxPRnVwZGNfYnZqV2k5cGo5TlNKZWRNa0lhSE45WUgxZ0RJVnktSjJtSXhUVmVGX09R?oc=5": 1796449845.2225797
  },
  "queue": [
   {
@@ -3684,29 +3685,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Nepal Transport Independent Workers Union Holds Rally in Kathmandu",
-   "summary": "Kathmandu. A rally has been organized in Kathmandu before the inauguration of the 12th National General Convention of the Nepal...",
-   "link": "http://english.ratopati.com/story/89607/rally-in-kathmandu-ahead-of-transport-workers-unions-general-convention",
-   "source": "Ratopati EN",
-   "ts": 1796449201,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/yatayat-majdoor-rally_8hkFeHLRCs.webp",
-   "lang": "en",
-   "hl": "Nepal Transport Independent Workers Union Holds Rally in Kathmandu",
-   "en": "Nepal Transport Independent Workers Union Holds Rally in Kathmandu",
-   "ne": "Nepal Transport Independent Workers Union Holds Rally in Kathmandu",
-   "imp": 3,
-   "tags": [
-    "TransportWorkers",
-    "Kathmandu",
-    "Rally"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "इरानमाथि रासायनिक हतियार विकासको आरोप, के हो तथ्य ?",
@@ -8335,10 +8313,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796449852.2944577,
+   "en": "Nepal Transport Independent Workers Union Holds Rally in Kathmandu",
+   "ne": "Nepal Transport Independent Workers Union Holds Rally in Kathmandu",
+   "link": "http://english.ratopati.com/story/89607/rally-in-kathmandu-ahead-of-transport-workers-unions-general-convention",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796449255,
- "pending_since": null,
+ "updated": 1796449852,
+ "pending_since": 1796449845.2225797,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
