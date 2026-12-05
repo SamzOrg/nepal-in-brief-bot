@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231349": 1796269246.8049667,
   "http://english.ratopati.com/story/89313/state-bodies-should-look-at-people-through-the-lens-of-their-abilities-not-through-the-lens-of-disability": 1796269848.901227,
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHRXTW1mVXpzREpZS1hsSC1nS0VsbGJrS1JZYUwtZ0g3Z1cxV2ZPa19DU0ZCZ2tiMkhTZHY4a1lwdGVmRjRfZ1F1cWFud3A1THBRQVNoQS01T296UW04UWNtRUR1X1lTNTZkNXk3UUtGN2ZhX0RHN21uQkdMc0NHVE51UmdtV0dOSndySDBORVdsSzQ5RElVTXVGTdIBowFBVV95cUxQdWlncXgwdDdhTUNEQ3h3VHA5aVRPX0FBMEtoNGN4MEU5WUZXQ2lKTENxd0RCUWFNNWlGWGNnSFB4Y3hYNGw4aGpBSGIwVC1BbTBNR2tjZnBFcmtWVjJad29yRkNwdlc2OHNkTk9KTDZtZ1BEdzdJTUcwOUpVT21lWmhpdnNYZWpOQlNKU3h6T3RWMjUyRGJMcVR3SkZmYzZsQVRB?oc=5": 1796269848.901227,
   "https://www.ujyaaloonline.com/detail/134084": 1796269848.901227,
@@ -2124,7 +2123,11 @@
   "https://gorkhapatraonline.com/news/231581": 1796440847.2008405,
   "https://www.setopati.com/social/404040": 1796441462.5470755,
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWmVxb0o0V0p0OG9IUDRJRW1IcFo1NjZteXJTb1NoU004TEl3bU44SHpjcXplOHhfSkJySVJBT1kwUV9SMzJDZWtiVDcxaVMxNkJFSmRWN2ZlTmFqUExIS0Q5aC1nX3BPQi1hWHQyejlLR1NNdU1oZDRuQTJVN09uSjBYWXR2SjFIajdqb1NHTU9ld0E5NmM4bExXRFY0RExGc0VtWGtqdmxQMVppa0ZJQS0zUGJ3MnRjRVE?oc=5": 1796441462.5470755,
-  "https://www.ujyaaloonline.com/detail/134145": 1796441462.5470755
+  "https://www.ujyaaloonline.com/detail/134145": 1796441462.5470755,
+  "https://www.ujyaaloonline.com/detail/134147": 1796442502.7374375,
+  "https://www.gorkhapatraonline.com/news/231585": 1796442502.7374375,
+  "https://www.gorkhapatraonline.com/news/231584": 1796442502.7374375,
+  "https://www.gorkhapatraonline.com/news/231583": 1796442502.7374375
  },
  "queue": [
   {
@@ -3185,7 +3188,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Commercial Orange Farming Increases in Dang's Banglachuli",
@@ -3299,30 +3302,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "जनस्वास्थ्यविद् डा. मरासिनीको ६९ वर्षको उमेरमा निधन",
-   "summary": "नेपालको स्वास्थ्य प्रणाली सुधार, मातृ तथा शिशु मृत्युदर न्यूनीकरण, बालस्वास्थ्य र समग्र स्वास्थ्य क्षेत्रको संस्थागत विकासमा डा.मरासिनीले महत्वपूर्ण योगदान पुर्‍याउनुभएको थियो ।",
-   "link": "https://www.ujyaaloonline.com/detail/134144",
-   "source": "Ujyaalo",
-   "ts": 1796439720,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Baburam-1796439931.JPG",
-   "lang": "ne",
-   "hl": "जनस्वास्थ्यविद् डा. मरासिनीको ६९ वर्षको उमेरमा निधन",
-   "en": "जनस्वास्थ्यविद् डा. मरासिनीको ६९ वर्षको उमेरमा निधन",
-   "ne": "जनस्वास्थ्यविद् डा. मरासिनीको ६९ वर्षको उमेरमा निधन",
-   "imp": 3,
-   "tags": [
-    "DrMarasini",
-    "PublicHealth",
-    "निधन"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Overcoming The Fallacies Of Economy",
@@ -3434,7 +3414,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पूर्वाधार सम्मेलनको तयारी पूरा, २३ परियोजना पेश गरिँदै",
@@ -3480,7 +3460,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -7740,9 +7720,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796442531.3864834,
+   "en": "जनस्वास्थ्यविद् डा. बाबुराम मरासिनीको ६९ वर्षको उमेरमा निधन",
+   "ne": "जनस्वास्थ्यविद् डा. बाबुराम मरासिनीको ६९ वर्षको उमेरमा निधन",
+   "link": "https://www.ujyaaloonline.com/detail/134144",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796442075,
+ "updated": 1796442531,
  "pending_since": 1796441462.5470755,
  "fb_blocks": [
   1790350880.4125228,
