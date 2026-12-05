@@ -1772,32 +1772,16 @@
   "http://english.ratopati.com/story/89682/court-order-will-not-affect-the-scheduled-general-convention-rajendra-lingden": 1796471464.6478984,
   "https://gorkhapatraonline.com/news/231611": 1796471464.6478984,
   "http://english.ratopati.com/story/89681/court-orders-removal-of-madirapan-song-from-salman-khans-film-matribhumi": 1796471464.6478984,
-  "http://english.ratopati.com/story/89680/another-attack-threat-at-amitabh-bachchans-jalsa-police-launch-investigation": 1796471464.6478984
+  "http://english.ratopati.com/story/89680/another-attack-threat-at-amitabh-bachchans-jalsa-police-launch-investigation": 1796471464.6478984,
+  "https://www.gorkhapatraonline.com/news/231614": 1796472081.4530246,
+  "https://www.gorkhapatraonline.com/news/231613": 1796472081.4530246,
+  "https://www.gorkhapatraonline.com/news/231612": 1796472081.4530246,
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVQ2SnNHUVp3SzFWaG1PanAyZHJKZXZMOU5NbmJhSHo5N284X3FpTUQ4bHVuengzRWUxVXE4dkdISVJYN2FESzhTRXZXQWtXOG1hc1BESldBLTh0YW5jUlAtRFlkbFI5VWo0a0pfTkxNVmNsUTc5ZGwwN1kwNEJiVXdGWUxUeVloNGpOanIweEk0cWJobVlNQUFCX3ZOTkRD?oc=5": 1796472081.4530246,
+  "https://www.gorkhapatraonline.com/news/231611": 1796472081.4530246,
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXMzaURVV3huZjY4emJQUDB2OHdUcVczcU55MUJtbW5TTENadnczbUxCX2dWdlY3d1FYdFFVd1ZlVVhuNW81dDVUOXhNUThUY0EtUWtCQ1NTbXh4a3dpNDNTcTh2WkhOUG5aZTV4Y1Nqc2FOQkFMMnJtQ2FUSDk3RDh0eU9QZ3lOakRVc1IzQzFVZXlEenV1ZVZpaUdwWTlLM0xBbTFBZzlBdHNpaVBtazRxNmNZZHQ1Tm4zOWdn?oc=5": 1796472081.4530246,
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWl2WFRpbkFHRmJlbzdjbU9PeW54S0J4QjY5dUNZV3RhOHhjbnNTSmtpaS1TbXBtS3QzQms3NVdTRThPekJwTHUwc29RQzlHOFVYcUhfTEtZN0xvN2kxemVsaHltN0NxVF9SaXJvQWJCWlYxUG5XbS16VHp6aDRXZ3N3UHNRRDNaNmhadGNIWmVoa3pxNWt3SGV0cjg1UklfcWxOUkVXWURXd2FueVRjd1czNkJGb2FRNEJF?oc=5": 1796472081.4530246
  },
  "queue": [
-  {
-   "title": "Farmland converted into residential plots",
-   "summary": "By Bashudev Sharma,Jajarkot, Dec. 5: The rapid conversion of agricultural land into residential plots and the constructi...",
-   "link": "https://risingnepaldaily.com/news/89403",
-   "source": "Rising Nepal",
-   "ts": 1796443266,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Farmland converted into residential plots",
-   "en": "Farmland converted into residential plots",
-   "ne": "Farmland converted into residential plots",
-   "imp": 2,
-   "tags": [
-    "Agriculture",
-    "Urbanization",
-    "Farmland"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "'गोर्खा संसार' को एक शताब्दी र ठाकुर चन्दनको योगदान",
    "summary": "",
@@ -2482,7 +2466,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Central Land Problem Resolution Committee Aims to Distribute Land Ownership Certificates Within Two Years",
@@ -4472,7 +4456,7 @@
    "cat": "education",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "क्रिकेट विश्वकप छनोट प्लेअफमा यूएईको विजयी सुरुआत",
@@ -4518,7 +4502,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेताहरूले अडान नछाडेपछि नेतृत्व नछानी स्थगित भयो देउवा पक्षको कोशी अधिवेशन",
@@ -4588,7 +4572,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एकदिवसीय अन्तर्राष्ट्रियमा कुवेतको डेब्यु जित, क्यानडा तीन विकेटले निराश",
@@ -4615,30 +4599,6 @@
    "hits": 1
   },
   {
-   "title": "Government Recommends Ordinance for Investment Facilitation",
-   "summary": "Kathmandu. The government has decided to recommend to the President to issue an ordinance related to investment facilitation. The cabinet...",
-   "link": "http://english.ratopati.com/story/89683/decision-to-recommend-to-the-president-to-issue-an-ordinance-on-investment-facilitation",
-   "source": "Ratopati EN",
-   "ts": 1796470565,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cabinet_xoJJEld3a9.webp",
-   "lang": "en",
-   "hl": "Government Recommends Ordinance for Investment Facilitation",
-   "en": "Government Recommends Ordinance for Investment Facilitation",
-   "ne": "Government Recommends Ordinance for Investment Facilitation",
-   "imp": 4,
-   "tags": [
-    "Government",
-    "Ordinance",
-    "Investment",
-    "Facilitation"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "स्थानीय तहको निर्वाचनबाट एमालेको पुनर्विजयको यात्रा सुरु हुन्छ : अध्यक्ष ओली",
    "summary": "सुजन काफ्ले दोलखा, मङ्सिर १९ गते । पूर्वप्रधानमन्त्री एवम् नेकपा (एमाले) का अध्यक्ष केपी शर्मा ओलीले विगतको एउटा चुनावमा पराजय भोग्दैमा एमाले नसकिने बताउनुभएको छ । अध्यक्ष ओलीले आ...",
    "link": "https://gorkhapatraonline.com/news/231612",
@@ -4660,7 +4620,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Rastriya Prajatantra Party Chairman Lingden States Convention Unaffected by Court Order",
@@ -4707,7 +4667,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Court Orders Removal of 'Madirapan' Song from Salman Khan's Film 'Matrubhumi'",
@@ -9378,10 +9338,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796472086.5314648,
+   "en": "Nepal Government Recommends Ordinance to Facilitate Investment",
+   "ne": "Nepal Government Recommends Ordinance to Facilitate Investment",
+   "link": "http://english.ratopati.com/story/89683/decision-to-recommend-to-the-president-to-issue-an-ordinance-on-investment-facilitation",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796471479,
- "pending_since": null,
+ "updated": 1796472087,
+ "pending_since": 1796472081.4530246,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
