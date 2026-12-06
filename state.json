@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/231513": 1796368850.0990555,
-  "https://www.gorkhapatraonline.com/news/231512": 1796368850.0990555,
-  "https://www.gorkhapatraonline.com/news/231510": 1796368850.0990555,
-  "https://www.gorkhapatraonline.com/news/231509": 1796368850.0990555,
-  "https://www.gorkhapatraonline.com/news/231508": 1796368850.0990555,
-  "https://www.gorkhapatraonline.com/news/231507": 1796368850.0990555,
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcDIzajdRcW40Q0JxaWM3TEdtR3BYQnc5QWx5Ykc2RDFjbktkZEQ0bmJfYUhYZ2oyRUllMUw1QXRiTFpRNWN2MXhGakZkRHY0Rkc2bVc1NndCd0Y5T2NOQXZyX1l1VDVtNlBFQnNzMXVjR3c4R1JtaFktaVJXcE1CU2M1T2tIamdaUmZpMjk5anNfOWxxdmJKd1BydXo2QlhJaXB6UTZMamRxUTRFVWpsZnhoV21iVTd0eTJrV0NCd3Q0RVNlTjBlVVljdw?oc=5": 1796368850.0990555,
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcFJOWXdwMk5Jb0d2dlYxeTMyVTllcmtvOEV1MEVuemxNa1VOSzE3VkM5NFZGcGZ2b29MeFRSNlM3U3NQa25PVWZIZGNsaVUtOVIxbGtZRm5Nd3FXUlFRbDVVWk9KMHczaEFzdkRFaXdubGJ0NGNxM2xDTHFKMmNaODVCNnk2cUpFR2NxRXppVmM2UkpDWHRfN21hUWFVaWFlQnBoQ1JiQVZSWklkR3duMDZzRDFPUUh2TmdXN0ZCeE5QSGtQVG04?oc=5": 1796368850.0990555,
-  "https://www.gorkhapatraonline.com/news/231514": 1796368850.0990555,
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxONWpxdC1jTk5oVEVDT3BaVGRhTGI2UV9hRWxGNmRWRDA3Ynl5WFhwZzZPclpYOWtSYVJHMVhHRklMaGs5WDlMemNlSWRvUVFQU21mS3FmQ2pQSEltSThzZXhMMUNJYTZoQS03c00xT3MzMXhZYmRfLU5qOTdiZGNydDFXaVNnTmdFeHdRTDdwSHViSDFVNE5oYjRDMHc4NFE?oc=5": 1796368850.0990555,
   "https://gorkhapatraonline.com/news/231514": 1796369468.8759081,
   "https://gorkhapatraonline.com/news/231513": 1796369468.8759081,
   "https://gorkhapatraonline.com/news/231512": 1796369468.8759081,
@@ -1600,7 +1590,14 @@
   "http://english.ratopati.com/story/89742/colonel-ujirsingh-palpa-gold-cup-underway-winner-to-receive-rs-500000": 1796541057.7270303,
   "https://english.onlinekhabar.com/anthropic-openai-cryptography.html": 1796541057.7270303,
   "https://baahrakhari.com/detail/509176": 1796541057.7270303,
-  "https://english.onlinekhabar.com/karnali-and-gandaki-share-points.html": 1796541057.7270303
+  "https://english.onlinekhabar.com/karnali-and-gandaki-share-points.html": 1796541057.7270303,
+  "https://english.onlinekhabar.com/nepal-police-crowned-karate-champions.html": 1796541656.9192686,
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0xLV19mMjJ3aTdzYlN5QUhLZ0tDVl9pbFhyVW9UV2M0SEpIWTEzY0NBZWo4ekduQmhVWl9tYm5MN25TUDdrLVM3UnVxTDdtSVVUT0taME1qUWk4Z2NTcFRLTnhSbWFZMERXZ3hKZ3ZHVk1EVkx0YjdlY0RxRW01aA?oc=5": 1796541656.9192686,
+  "http://english.ratopati.com/story/89749/nepal-police-champion-in-karate": 1796541656.9192686,
+  "https://risingnepaldaily.com/news/89441": 1796541656.9192686,
+  "https://risingnepaldaily.com/news/89440": 1796541656.9192686,
+  "https://risingnepaldaily.com/news/89439": 1796541656.9192686,
+  "https://theannapurnaexpress.com/story/69354": 1796541656.9192686
  },
  "queue": [
   {
@@ -2874,7 +2871,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "बसको ठक्करबाट मोटरसाइकलमा सवार तीन जना घाइते",
@@ -10657,10 +10654,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796541672.4877765,
+   "en": "Rasuwa records 1,538 missing in Bhotekoshi flood",
+   "ne": "Rasuwa records 1,538 missing in Bhotekoshi flood",
+   "link": "https://theannapurnaexpress.com/story/69354",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796541065,
- "pending_since": null,
+ "updated": 1796541673,
+ "pending_since": 1796541656.9192686,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
