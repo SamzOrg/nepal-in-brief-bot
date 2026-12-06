@@ -1,9 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89442/partial-influence-of-westerly-winds-light-rain-and-snowfall-likely-in-these-five-provinces-today": 1796345466.060344,
-  "https://english.khabarhub.com/2026/04/577919/": 1796345466.060344,
-  "https://gorkhapatraonline.com/news/231458": 1796345466.060344,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOczlFR3FXbnViQ0Qyek9UOUpwSVhQLWlfRXRzQnZHOTRqSHRIR01XdHZHNzUyLUdJNVY4d3M5MFpmUnp4UnhRQTExYlZYaVEta3lWc1FFZW9UUWVkajZVazdrc0hyeHNNZ3hWQTFncFJjaURmc2Ztd0RiYURodkxtQXdReWhMb2Q4eU5WTjVHbnQzU2hFeEQ3YnNIemxlTTdEMy0ydEhvdkNMN1BHQU5N?oc=5": 1796345466.060344,
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS21aZVFBYkVDS1FweG9ZODRjZG5GRDEzQUNPYVdXdE5FeWY3bGptUzBEeVlNcFk0bUlyNjd4UUVYblV3YlEtR3N5MnFXUjVQcUUwR1pWbXFRenJwT2ZnN0pwYV9xVmpaTjNMY19TNzh5VWtZb1RhUFNrN2RjSUdHUWNOaVBYekJxN2FESC0xMTdIR2NWQnNN?oc=5": 1796346124.29228,
   "http://english.ratopati.com/story/89443/nepal-has-a-chance-to-take-revenge-on-italy-at-home": 1796346124.29228,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZS3lITG5BTlZtS3RJWTNQZFcwdXZvczFpS193djhlZ3JzZzVSMEU0ODB5QkdnQXJwU3lUY1FOZ1B4LTFLTUxTWUI1SzZKRm1wX2dpdmN5Rnc?oc=5": 1796346124.29228,
@@ -1700,7 +1696,9 @@
   "https://www.ujyaaloonline.com/detail/134167": 1796517646.9916975,
   "https://risingnepaldaily.com/news/89416": 1796517646.9916975,
   "https://gorkhapatraonline.com/news/231641": 1796517646.9916975,
-  "https://english.khabarhub.com/2026/06/578133/": 1796518248.0450275
+  "https://english.khabarhub.com/2026/06/578133/": 1796518248.0450275,
+  "https://english.khabarhub.com/2026/06/578138/": 1796518876.916575,
+  "https://www.setopati.com/politics/404082": 1796518876.916575
  },
  "queue": [
   {
@@ -2409,17 +2407,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795913461.2726095,
-   "en": "Bagmati Leads 10th National Games Medal Tally with 45 Medals",
-   "ne": "Bagmati Leads 10th National Games Medal Tally with 45 Medals",
-   "link": "http://english.ratopati.com/story/88739/bagmati-tops-the-list-at-the-10th-national-games-karnali-remains-medalless",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795915264.4735749,
    "en": "पोखराको लेकसाइडस्थित होटल ल्याण्डमार्कमा आगलागी, ३५ लाख क्षति",
@@ -7369,9 +7356,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1796518882.1778164,
+   "en": "वर्तमान सरकार बाढी र आँधीहुरी जस्तै हो, यसको आयु लामो छैनः प्रचण्ड",
+   "ne": "वर्तमान सरकार बाढी र आँधीहुरी जस्तै हो, यसको आयु लामो छैनः प्रचण्ड",
+   "link": "https://www.setopati.com/politics/404082",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796518260,
+ "updated": 1796518883,
  "pending_since": 1796518248.0450275,
  "fb_blocks": [
   1790350880.4125228,
