@@ -1670,7 +1670,9 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkFLaXZVc180cFBBMklPSC12MFUzeTNIRkxvWjlFb1JhNlJKOGtVX2VnMi03OS1xZ0pncnRFS3c5bHpUR2c4MDg4bWtkVGwtaWZxYTVvYmpzNkkyaHVCLWpBU0VCeFYzX0lnV0dLc3JYY3NGMlZrQkhaWmRHeUtLd0VtVmJIMnBxcXBnNU1uRWdxeHJIS0JZS1ZiNjVtRmtBcldzQTFnV1NUWWpPWTRJ?oc=5": 1796520662.8310308,
   "https://kathmandupost.com/sports/2026/12/06/gold-remains-the-sole-target-for-apf-women-s-football-in-10th-national-games": 1796520662.8310308,
   "https://risingnepaldaily.com/news/89424": 1796520662.8310308,
-  "https://gorkhapatraonline.com/news/231656": 1796521245.3315048
+  "https://gorkhapatraonline.com/news/231656": 1796521245.3315048,
+  "https://english.khabarhub.com/2026/06/578145/": 1796521844.5898592,
+  "https://baahrakhari.com/detail/509155": 1796521844.5898592
  },
  "queue": [
   {
@@ -2538,29 +2540,6 @@
    "hits": 1
   },
   {
-   "title": "ब्याटिङ सुधार्नुपर्ने कडा परीक्षामा नेपाली टोली",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509148",
-   "source": "Baahrakhari",
-   "ts": 1796518544,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "ब्याटिङ सुधार्नुपर्ने कडा परीक्षामा नेपाली टोली",
-   "en": "ब्याटिङ सुधार्नुपर्ने कडा परीक्षामा नेपाली टोली",
-   "ne": "ब्याटिङ सुधार्नुपर्ने कडा परीक्षामा नेपाली टोली",
-   "imp": 3,
-   "tags": [
-    "NepalCricket",
-    "Batting",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "१२५ वर्ष अघिको गोर्खापत्र",
    "summary": "",
    "link": "https://gorkhapatraonline.com/news/231649",
@@ -2694,6 +2673,52 @@
     "गुम्बा"
    ],
    "cat": "culture",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Eight killed in militant attack on Pakistan's Reko Diq mining project",
+   "summary": "ISLAMABAD: Eight people, including three foreign nationals and five Pakistanis, have been killed in a militant attack targeting the Reko Diq copper mining project in Pakistan's Balochistan region, according to the...",
+   "link": "https://english.khabarhub.com/2026/06/578145/",
+   "source": "Khabarhub EN",
+   "ts": 1796521517,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Reko-Diq-project-0-Pakistan-400x220.webp",
+   "lang": "en",
+   "hl": "Eight killed in militant attack on Pakistan's Reko Diq mining project",
+   "en": "Eight killed in militant attack on Pakistan's Reko Diq mining project",
+   "ne": "Eight killed in militant attack on Pakistan's Reko Diq mining project",
+   "imp": 1,
+   "tags": [
+    "Pakistan",
+    "RekoDiq",
+    "Attack"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "होर्मुजमा फेरि तनाव, पाँच तेल ट्यांकरमा विस्फोट र आगलागी",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/509155",
+   "source": "Baahrakhari",
+   "ts": 1796521476,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "होर्मुजमा फेरि तनाव, पाँच तेल ट्यांकरमा विस्फोट र आगलागी",
+   "en": "होर्मुजमा फेरि तनाव, पाँच तेल ट्यांकरमा विस्फोट र आगलागी",
+   "ne": "होर्मुजमा फेरि तनाव, पाँच तेल ट्यांकरमा विस्फोट र आगलागी",
+   "imp": 2,
+   "tags": [
+    "StraitOfHormuz",
+    "OilTanker",
+    "होर्मुज"
+   ],
+   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -7693,9 +7718,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796521849.8374352,
+   "en": "आईसीसी क्रिकेट विश्वकप छनोट प्लेअफमा आज नेपाल र युगान्डा भिड्दै",
+   "ne": "आईसीसी क्रिकेट विश्वकप छनोट प्लेअफमा आज नेपाल र युगान्डा भिड्दै",
+   "link": "https://baahrakhari.com/detail/509148",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796521251,
+ "updated": 1796521851,
  "pending_since": 1796520662.8310308,
  "fb_blocks": [
   1790350880.4125228,
