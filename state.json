@@ -1702,28 +1702,6 @@
    "hits": 1
   },
   {
-   "title": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509229",
-   "source": "Baahrakhari",
-   "ts": 1796570509,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
-   "en": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
-   "ne": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
-   "imp": 3,
-   "tags": [
-    "Handball",
-    "ArmyClub"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "दाहसंस्कार गरिसकेका आफन्तले पाए तीन महिनापछि शव",
    "summary": "काठमाडौं, मंसिर २० गते । आफन्त फर्किने आशा मरिसकेको थियो । घरमा शोक मनाइसकिएको थियो । हिन्दु परम्पराअनुसार कुशको शव बनाएर दाहसंस्कार पनि भइसकेको थियो । मनको एउटा कुनामा भने आफ्नै आ...",
    "link": "https://gorkhapatraonline.com/news/231750",
@@ -2174,28 +2152,6 @@
    "hits": 2
   },
   {
-   "title": "Real estate transactions rebound in first quarter of FY 2026/27",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWkpWMHNoODM1aXF0cXluNFFObGJaWVVydzNuN0xSMmxlUkd6NkhfZXhyRzZ4aVlPRldLNWxUNFQyOGVtbjBOTTdpOXVnVXRpalk5MkYxblFrYlN2a0lzVTF1U29WZzJ3T2h1MHpnVUpLaVA1RlY0TjdXbHdBX1J3bTkwNVRRQk5wZXhaWmxuZFN2QU1zS3haS1ZsVDZIOGlON0Uxc09GLU1IS3ZTbnAyMVVnd2k2TFV4b2xuZTdn?oc=5",
-   "source": "myRepublica",
-   "ts": 1796571900,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Real estate transactions rebound in first quarter of FY 2026/27",
-   "en": "Real estate transactions rebound in first quarter of FY 2026/27",
-   "ne": "Real estate transactions rebound in first quarter of FY 2026/27",
-   "imp": 3,
-   "tags": [
-    "RealEstate",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Tottenham and Arsenal Draw 1-1 in Premier League",
    "summary": "Kathmandu. In the English Premier League football match held on Sunday, Tottenham and Arsenal shared points by playing a 1-1...",
    "link": "http://english.ratopati.com/story/89800/arsenal-come-back-from-a-goal-down-to-draw-level-with-spurs",
@@ -2311,17 +2267,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795994457.250838,
-   "en": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-   "ne": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
-   "link": "https://www.gorkhapatraonline.com/news/230901",
-   "source": "Gorkhapatra",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1795996266.1186438,
    "en": "Fears of child trafficking rise in Nepal three months after deadly floods",
@@ -8041,9 +7986,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796599870.081524,
+   "en": "Nepal real estate transactions surge by 38.37 percent in Q1 of FY 2026/27",
+   "ne": "Nepal real estate transactions surge by 38.37 percent in Q1 of FY 2026/27",
+   "link": "https://myrepublica.nagariknetwork.com/news/real-estate-transaction-improves-in-the-first-quarter-of-fy-202627-86-96.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796599263,
+ "updated": 1796599871,
  "pending_since": 1796598648.8785396,
  "fb_blocks": [
   1790350880.4125228,
