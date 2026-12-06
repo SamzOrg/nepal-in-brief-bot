@@ -1693,7 +1693,9 @@
   "https://risingnepaldaily.com/news/89425": 1796522487.497837,
   "https://gorkhapatraonline.com/news/231655": 1796522487.497837,
   "http://english.ratopati.com/story/89705/national-assembly-members-emphasize-prioritizing-coordination-and-partnership-with-provincial-and-local-levels": 1796522487.497837,
-  "https://gorkhapatraonline.com/news/231654": 1796522487.497837
+  "https://gorkhapatraonline.com/news/231654": 1796522487.497837,
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RSjBvekFIVDFHZ2NuOTgzSUFTZ0trUjB1LWpNSnNvVjhQV09od3p4VmhmanR4LThGQVZvN1hTdXBMeUZweWFhcUwxNVlHVmJ5MFpyUnJWdVc2c1habzVJNkFMZjRzU0hxZGRtRXE5NjBLZl83ZmhN?oc=5": 1796523043.913634,
+  "https://risingnepaldaily.com/news/89429": 1796523043.913634
  },
  "queue": [
   {
@@ -2379,29 +2381,6 @@
    "hits": 1
   },
   {
-   "title": "स्टार्टअप कर्जाका लागि आवेदन खुल्यो, ३ प्रतिशत ब्याजदरमा २० लाख रुपैयाँसम्म कर्जा पाउने",
-   "summary": "सरकारले परियोजना धितो राखेर ३ प्रतिशत ब्याजदरमा २० लाख रुपैयाँसम्म स्टार्टअप कर्जाका लागि आवेदन खुलाएको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134172",
-   "source": "Ujyaalo",
-   "ts": 1796518920,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/indristrul--1796518732.jpg",
-   "lang": "ne",
-   "hl": "स्टार्टअप कर्जाका लागि आवेदन खुल्यो, ३ प्रतिशत ब्याजदरमा २० लाख रुपैयाँसम्म कर्जा पाउने",
-   "en": "स्टार्टअप कर्जाका लागि आवेदन खुल्यो, ३ प्रतिशत ब्याजदरमा २० लाख रुपैयाँसम्म कर्जा पाउने",
-   "ne": "स्टार्टअप कर्जाका लागि आवेदन खुल्यो, ३ प्रतिशत ब्याजदरमा २० लाख रुपैयाँसम्म कर्जा पाउने",
-   "imp": 3,
-   "tags": [
-    "StartupLoan",
-    "स्टार्टअप",
-    "NepalEconomy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "End Women's Digital Abuse",
    "summary": "With growing misuse of social media, the digital violence against women, children and third gender people has increased...",
    "link": "https://risingnepaldaily.com/news/89422",
@@ -2809,7 +2788,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Hetauda International Literature Festival celebrates birds, biodiversity and conservation",
@@ -2989,6 +2968,29 @@
     "दुध"
    ],
    "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "600,000 Russian troops killed in Ukraine: UK",
+   "summary": "London, Dec. 6: More than 600,000 Russian troops have been killed in Ukraine since Moscow launched its full-scale invasi...",
+   "link": "https://risingnepaldaily.com/news/89429",
+   "source": "Rising Nepal",
+   "ts": 1796522616,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "600,000 Russian troops killed in Ukraine: UK",
+   "en": "600,000 Russian troops killed in Ukraine: UK",
+   "ne": "600,000 Russian troops killed in Ukraine: UK",
+   "imp": 1,
+   "tags": [
+    "Russia",
+    "Ukraine",
+    "War"
+   ],
+   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -7999,10 +8001,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796523048.440411,
+   "en": "स्टार्टअप कर्जाका लागि आवेदन खुला, ३ प्रतिशत ब्याजदरमा २० लाखसम्म पाइने",
+   "ne": "स्टार्टअप कर्जाका लागि आवेदन खुला, ३ प्रतिशत ब्याजदरमा २० लाखसम्म पाइने",
+   "link": "https://www.ujyaaloonline.com/detail/134172",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796522495,
- "pending_since": null,
+ "updated": 1796523048,
+ "pending_since": 1796523043.913634,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
