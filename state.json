@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGY0cGM3WmFkZ3lkNzdkTTRkNEdXNGt0QXp0X0lPdm5lZjlWMk14WUkyUFFWTGtXaUkwbXY1c19BLU9DMmczQXl6dWExSW9XempGLURhMmVjRUhCQ19BWXRoZFFBVkhQckZ6SDlQdzZjRHFnVUdIN3ZuaFJxSnR3WkZVdGhFNDBiQ3JlMmdiWWEwTWo1Z2NwMGdiZzVLRi11SWhZNmVqYlFoUQ?oc=5": 1796399459.093452,
-  "http://english.ratopati.com/story/89573/10-news-at-10-from-turmoil-in-rpp-to-genji-fronts-warning-to-the-president": 1796400081.2600837,
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQODB5Uko5MmVKLW5FeEpCT29jcUhHaDZ6Z1h0NjV1dngtMnBBWExPVGNUVmpTdTczVTRNVXh6Nl9RMENNemY0Um1zUDVhbHI2aFA0WFJrdzFIWUhieXQ4NTJFa0w3M3FvQzY1dHBfQ3hwdVEtVm92Z2VTX014Zm1wWG5LQmZRQklNMUkzVTdLNWl6dWNYZFpfTkg5Zm0xeXpCTlhkQVloTDRiNnl5ajFON1dBdDhtdjU2U3BpSmpIeGlGM0poWDUzM2NKMy1BSVZxczZBVGFqb9IB3AFBVV95cUxOMS1vYWRLQWlKV2FvdDEya2t2Vll5clMxdTIxWUpXOVpHYUFJY3U5UVpnMVFhWFB1a2tfV0tjV2c0anQ3Z1czTHhuZGd5NVdQR3h0MlhvdnY5ZGxNSTVZdmJlSkhDWG9zZ0ZPbFUwU0pVeUlhbXVDS3RRcXBiZS1PT3psYUNtQTVDZWY0cXhjSHNRdl9yRG5YWDRJM0lLbWlzNGNsTGN4MGdYYU9LS3pFcVQyVUV3RUROb0Z6SGJPYm9rUEFLZjJyMXNqRFlJT2R3cV91QmFWMWZOQnVs?oc=5": 1796400081.2600837,
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFRDdWhjVldDUzB6VUF1THItSHBfWGQ4TlIwTEZUQ0tVRWpPWk95QnlXYjVsLXhrbWZ2Wkp4X202SVlaOTFVbmJUcE5uTWxCTW1OYWdGNVJicXpkZVFxV29XYkJhbS1WZHN1QjVJWkJZdDYzeElNZWRnX3dWbDNaX1cyY01PZm93WThtRl9aQW1WN0tpYVdkVFVxX3VWaUVPNnd6ODV1anM5WDVRLXJZQ2l0RzIzX1NxYUVtbFJlOVJUOFJsYjFSZ1hzcDQ2UUk?oc=5": 1796400081.2600837,
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQzRmSjVoSF9rS2R3ZTl0NDZXWEVEVjN0Z3UzUlhUUWRuVkpPcmF4T0VHVTVJVWRkeTZzTXZMQkxBLWFWS3RDR1A4SlpNR2ZNS0RnSjVrVWRub0U0NGNJ?oc=5": 1796400649.9328434,
   "https://risingnepaldaily.com/news/89378": 1796401253.5661173,
   "https://www.setopati.com/sports/NationalGames/404032": 1796401873.4755576,
@@ -1604,7 +1600,15 @@
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVA3QmY3Z3ZkNFdDSGJoZUdYcjdvT1lCNlhELWpwd0E1TUN3UmlmTDZ5UkNlUWlEeVhCQU01cGVnOUgzNWxrN183c3g0Z3IwU0Y2YzdoTzRmcXhkNldwVm1iTE1KdWREdlBuRnNDN0d5MHpRME55dFNISGZUeHRGMTVhT0dPRWZRd0FFYzJBNzIxd2FLeHo4RkE2LVhGNHFUX2dzX2R1RmlYUHVwb0owTGxwbUFfdFZtZGVZbU1SNzl2QndTNnAtUg?oc=5": 1796571647.7194905,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bb3lhcHhJUW5oUFY3NUZjX09KbVRzczcxT0xreVpib0J5enZhUlp6V1o5a29paW9MVVRIM0JTek11UHhXbm84QXVDQkZYTmFCSktPcjJnRGxwdjA0N0pJdk93RmRzRk41OGliSlZJQ2hSaFBRMzZ1S0RpVFVPYlU?oc=5": 1796572249.717576,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XR3pPY2Q0VFJFemd0azFqNHdYTTlqczNKcGd3c3pMT1U3VjlCZ2xHcUNSQVZCV19MQXhVZWZxT2EwbkhTYlZYTEE2QnYzZlNTN1hlZ3ZnSEgyYlZBQW1wME5tZkRuLWV2bWFHanhScUp3NmlOWGFWdg?oc=5": 1796572249.717576,
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY09lTEt0cjMxSmlJMF9TRkZlS1ZjSVJ1ZGVDZlZ0eU93bVE2cXR4MHptaWhIbWVwNE5BTnNHQUd4QmlWbWpVMXlTS2JUdHBaSjMtUnlnRkFybDJWV2VybF9lajJYLURMLWUya0NwYklOUGxfR1M1Wk42R1pSNU1hZ3Nob1g1dWMxTldLRHpsclFxQ0N1N2Y3V21vOU5ZV3BxaW40UUpOTHhPVVljRklscjNESUQzN3VIRmFKbFQxcw?oc=5": 1796572249.717576
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY09lTEt0cjMxSmlJMF9TRkZlS1ZjSVJ1ZGVDZlZ0eU93bVE2cXR4MHptaWhIbWVwNE5BTnNHQUd4QmlWbWpVMXlTS2JUdHBaSjMtUnlnRkFybDJWV2VybF9lajJYLURMLWUya0NwYklOUGxfR1M1Wk42R1pSNU1hZ3Nob1g1dWMxTldLRHpsclFxQ0N1N2Y3V21vOU5ZV3BxaW40UUpOTHhPVVljRklscjNESUQzN3VIRmFKbFQxcw?oc=5": 1796572249.717576,
+  "https://baahrakhari.com/detail/509232": 1796572882.6450782,
+  "https://gorkhapatraonline.com/news/231744": 1796572882.6450782,
+  "http://english.ratopati.com/story/89792/10-news-at-10-ordinance-creates-conflict-between-government-and-president-balen-rejoices-in-selective-decision": 1796572882.6450782,
+  "https://baahrakhari.com/detail/509231": 1796572882.6450782,
+  "https://english.khabarhub.com/2026/06/578174/": 1796572882.6450782,
+  "https://www.setopati.com/sports/NationalGames/404149": 1796572882.6450782,
+  "https://baahrakhari.com/detail/509230": 1796572882.6450782,
+  "https://baahrakhari.com/detail/509229": 1796572882.6450782
  },
  "queue": [
   {
@@ -1783,29 +1787,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "जुवातास खेलिरहेको अवस्थामा सात जना पक्राउ",
-   "summary": "यज्ञप्रसाद सापकोटाबर्दिया, मङ्सिर २० गते । बर्दियाको मधुवनमा जुवातास खेलिरहेको अवस्थामा सात जनालाई प्रहरीले पक्राउ गरेको छ ।मधुवन नगरपालिका-३, ओराली बजारस्थित श्री कटेज होटलमा जुवा...",
-   "link": "https://gorkhapatraonline.com/news/231694",
-   "source": "Gorkhapatra",
-   "ts": 1796543805,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395093/conversions/arrest_new-original.jpg",
-   "lang": "ne",
-   "hl": "जुवातास खेलिरहेको अवस्थामा सात जना पक्राउ",
-   "en": "जुवातास खेलिरहेको अवस्थामा सात जना पक्राउ",
-   "ne": "जुवातास खेलिरहेको अवस्थामा सात जना पक्राउ",
-   "imp": 2,
-   "tags": [
-    "Gambling",
-    "Police",
-    "जुवा"
-   ],
-   "cat": "crime",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2389,28 +2370,6 @@
    ],
    "cat": "economy",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Motorcyclist killed, passenger seriously injured in tractor collision in Kapilvastu",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTl9BdVpkOUc1RWFDeXJkUnpueWdfaWxVeF9fWGlCZXZ2bklqUHU2NjQ4eGhYblROM1R4N2lKUXNWeTV0R19uYXhWaDZlbGQyd1pvR3pEU2V6MHUyOFM2ZFpIZnAzUlR3cTFoYVZuUjhFbUs1dmF6aGI5WndMOEJOOTNtMWVnRTRWMjVKUU04V0tob043VE9LekRnREM5bExSUHlValNJRko5SXNOdHE4eDk0dnNfdU9SamFSU3AtZTUta29Ya0lac2wyWjlVQ2s?oc=5",
-   "source": "myRepublica",
-   "ts": 1796543460,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Motorcyclist killed, passenger seriously injured in tractor collision in Kapilvastu",
-   "en": "Motorcyclist killed, passenger seriously injured in tractor collision in Kapilvastu",
-   "ne": "Motorcyclist killed, passenger seriously injured in tractor collision in Kapilvastu",
-   "imp": 2,
-   "tags": [
-    "Kapilvastu",
-    "TrafficAccident"
-   ],
-   "cat": "disaster",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3965,28 +3924,6 @@
    "hits": 2
   },
   {
-   "title": "Bhrikutimandap Project Halted Amidst Opposition",
-   "summary": "Kathmandu. The ambitious 50 billion rupee project to construct a commercial complex including a five-star hotel by encroaching on the...",
-   "link": "http://english.ratopati.com/story/89791/why-was-the-bhrikuti-mandap-project-removed-from-the-infrastructure-conferences-case-list-of-rs-50-billion",
-   "source": "Ratopati EN",
-   "ts": 1796566503,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/nepal-infrastructure-summit_fZB0fpapRD.webp",
-   "lang": "en",
-   "hl": "Bhrikutimandap Project Halted Amidst Opposition",
-   "en": "Bhrikutimandap Project Halted Amidst Opposition",
-   "ne": "Bhrikutimandap Project Halted Amidst Opposition",
-   "imp": 3,
-   "tags": [
-    "Bhrikutimandap",
-    "Development"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Startup Summit Nepal Chair Gyawali and industrialist Chaudhary discuss promoting youth entrepreneurship",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMWZMUUxKcm94R1dYZHI0eDZFV3ltUmUzMXJycjNSRmdWNFBsczJEbW5QeXktbWVWZFpBX3g4RmxkSWtkUG82R0FnR2NKX0tpZ1VGeWZ1eUtiNFcyM1Z6R1JqQjFucUhHQ01mMndIa2lwQVdKcG9wQlhGcDNyd0cyUHRQbVl5OFJ5ZEdyUlJhazVBNkZIQXNFMG1iaXlES3NwUldSd2k3d2pheGtaQWpOd09OQ05qdGI3Z1ZIUG5VZkM2LVdPWHZsY3lB?oc=5",
@@ -4167,6 +4104,159 @@
     "MotorcycleLicensing"
    ],
    "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "नारायणी नदीमा बालकको शव फेला",
+   "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर २० गते । तनहुँको आँबुखैरेनी गाउँपालिका-४ डम्पिङस्थित पृथ्वीराजमार्गबाट भिरमा खसेर बेपत्ता भएका १५ वर्षीय बालकको शव आठ दिनपछि चितवनस्थित नारायणी नदीको टाप...",
+   "link": "https://gorkhapatraonline.com/news/231744",
+   "source": "Gorkhapatra",
+   "ts": 1796572495,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/395156/conversions/Balak-original.jpg",
+   "lang": "ne",
+   "hl": "नारायणी नदीमा बालकको शव फेला",
+   "en": "नारायणी नदीमा बालकको शव फेला",
+   "ne": "नारायणी नदीमा बालकको शव फेला",
+   "imp": 3,
+   "tags": [
+    "NarayaniRiver",
+    "Child"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
+   "summary": "Today is Sunday, 20th Mansir, 2083 BS. We have presented the top 10 main events of the day on Ratopati.com's...",
+   "link": "http://english.ratopati.com/story/89792/10-news-at-10-ordinance-creates-conflict-between-government-and-president-balen-rejoices-in-selective-decision",
+   "source": "Ratopati EN",
+   "ts": 1796572443,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
+   "lang": "en",
+   "hl": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
+   "en": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
+   "ne": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
+   "imp": 2,
+   "tags": [
+    "Government",
+    "FloodVictims"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "सेपाकताक्रोमा आर्मीको क्लिनस्वीप, सबै ६ स्वर्ण कब्जा",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/509231",
+   "source": "Baahrakhari",
+   "ts": 1796572188,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "सेपाकताक्रोमा आर्मीको क्लिनस्वीप, सबै ६ स्वर्ण कब्जा",
+   "en": "सेपाकताक्रोमा आर्मीको क्लिनस्वीप, सबै ६ स्वर्ण कब्जा",
+   "ne": "सेपाकताक्रोमा आर्मीको क्लिनस्वीप, सबै ६ स्वर्ण कब्जा",
+   "imp": 3,
+   "tags": [
+    "Sepaktakraw",
+    "ArmyClub"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Today's News in a Nutshell",
+   "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. No tolerance for corruption, warns RSP Chair Lamichhane...",
+   "link": "https://english.khabarhub.com/2026/06/578174/",
+   "source": "Khabarhub EN",
+   "ts": 1796571942,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
+   "lang": "en",
+   "hl": "Today's News in a Nutshell",
+   "en": "Today's News in a Nutshell",
+   "ne": "Today's News in a Nutshell",
+   "imp": 1,
+   "tags": [
+    "NewsSummary"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "दशौं राष्ट्रिय खेलकुद : पुरुषमा क्षितिज, महिलामा रशिलालाई ब्याडमिन्टनको स्वर्ण",
+   "summary": "दशौं राष्ट्रिय खेलकुद प्रतियोगिताअन्तर्गत ब्याडमिन्टनको पुरुष सिंगल्समा एपीएफका क्षितिज खनाल र महिला सिंगल्समा नेपाली सेनाकी रशिला महर्जनले स्वर्ण पदक जितेका छन्।",
+   "link": "https://www.setopati.com/sports/NationalGames/404149",
+   "source": "Setopati",
+   "ts": 1796571180,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "दशौं राष्ट्रिय खेलकुद : पुरुषमा क्षितिज, महिलामा रशिलालाई ब्याडमिन्टनको स्वर्ण",
+   "en": "दशौं राष्ट्रिय खेलकुद : पुरुषमा क्षितिज, महिलामा रशिलालाई ब्याडमिन्टनको स्वर्ण",
+   "ne": "दशौं राष्ट्रिय खेलकुद : पुरुषमा क्षितिज, महिलामा रशिलालाई ब्याडमिन्टनको स्वर्ण",
+   "imp": 3,
+   "tags": [
+    "Badminton",
+    "Rashila"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "जुडोमा आर्मीको वर्चस्व, १७ पदकसहित शीर्ष स्थानमा",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/509230",
+   "source": "Baahrakhari",
+   "ts": 1796571367,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "जुडोमा आर्मीको वर्चस्व, १७ पदकसहित शीर्ष स्थानमा",
+   "en": "जुडोमा आर्मीको वर्चस्व, १७ पदकसहित शीर्ष स्थानमा",
+   "ne": "जुडोमा आर्मीको वर्चस्व, १७ पदकसहित शीर्ष स्थानमा",
+   "imp": 3,
+   "tags": [
+    "Judo",
+    "ArmyClub"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/509229",
+   "source": "Baahrakhari",
+   "ts": 1796570509,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
+   "en": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
+   "ne": "ह्यान्डबलमा महिला र पुरुष दुवैतर्फ आर्मी फाइनलमा",
+   "imp": 3,
+   "tags": [
+    "Handball",
+    "ArmyClub"
+   ],
+   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -9793,10 +9883,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796572889.6751237,
+   "en": "Rs 50B Bhrikutimandap Project Halted in Kathmandu Amid Protests",
+   "ne": "Rs 50B Bhrikutimandap Project Halted in Kathmandu Amid Protests",
+   "link": "http://english.ratopati.com/story/89791/why-was-the-bhrikuti-mandap-project-removed-from-the-infrastructure-conferences-case-list-of-rs-50-billion",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796572257,
- "pending_since": 1796571069.0369563,
+ "updated": 1796572890,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
