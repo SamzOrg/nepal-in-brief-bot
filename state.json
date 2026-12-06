@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQzRmSjVoSF9rS2R3ZTl0NDZXWEVEVjN0Z3UzUlhUUWRuVkpPcmF4T0VHVTVJVWRkeTZzTXZMQkxBLWFWS3RDR1A4SlpNR2ZNS0RnSjVrVWRub0U0NGNJ?oc=5": 1796400649.9328434,
   "https://risingnepaldaily.com/news/89378": 1796401253.5661173,
   "https://www.setopati.com/sports/NationalGames/404032": 1796401873.4755576,
   "https://risingnepaldaily.com/news/89379": 1796401873.4755576,
@@ -1608,7 +1607,9 @@
   "https://english.khabarhub.com/2026/06/578174/": 1796572882.6450782,
   "https://www.setopati.com/sports/NationalGames/404149": 1796572882.6450782,
   "https://baahrakhari.com/detail/509230": 1796572882.6450782,
-  "https://baahrakhari.com/detail/509229": 1796572882.6450782
+  "https://baahrakhari.com/detail/509229": 1796572882.6450782,
+  "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdGY3SVlaSHM1cGJFOVFyZ0VsU2trRXVRMDBreEVGdnNSS3RyTkllMmJQbzFsTFo1R2I0YjF5RzVudUxrVzdEelBGWHRmbGhabU1pbHoxNzEyQXhIUU5ETTU5STlGUE5qdjhNd3NKM3NwS2tndlJuYk9oQjBkc2wwUUM2bDBXRjNrcUp3VTZzMDdlZzZRWXg3Yy1CV3ZVWEdUMV9GRVZ6MjBqS29kVjhIRWRYZjBheTExbjVnbFo4SGkzYkdFTEF1N1Rxd1JtckJYTzA3U0w4VEVXdXNWS3BRU3Q2MUxHZw?oc=5": 1796574049.0825334,
+  "https://gorkhapatraonline.com/news/231747": 1796574049.0825334
  },
  "queue": [
   {
@@ -1674,72 +1675,6 @@
     "Tourism"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "तीन वर्षअघि नै बिजुली काटिएको चिस्यान केन्द्रमा आगलागी",
-   "summary": "उनका अनुसार अख्तियारमा परेका उजुरी र आर्थिक विवादका विषय पनि अनुसन्धानका क्रममा बुझ्ने काम भइरहेको छ।",
-   "link": "https://www.setopati.com/social/404109",
-   "source": "Setopati",
-   "ts": 1796544967,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "तीन वर्षअघि नै बिजुली काटिएको चिस्यान केन्द्रमा आगलागी",
-   "en": "तीन वर्षअघि नै बिजुली काटिएको चिस्यान केन्द्रमा आगलागी",
-   "ne": "तीन वर्षअघि नै बिजुली काटिएको चिस्यान केन्द्रमा आगलागी",
-   "imp": 2,
-   "tags": [
-    "Fire",
-    "आगलागी"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "युक्रेन युद्धमा ६ लाखभन्दा बढी रुसी सैनिक मारिएको बेलायती गुप्तचर प्रमुखको दाबी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509193",
-   "source": "Baahrakhari",
-   "ts": 1796545153,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "युक्रेन युद्धमा ६ लाखभन्दा बढी रुसी सैनिक मारिएको बेलायती गुप्तचर प्रमुखको दाबी",
-   "en": "युक्रेन युद्धमा ६ लाखभन्दा बढी रुसी सैनिक मारिएको बेलायती गुप्तचर प्रमुखको दाबी",
-   "ne": "युक्रेन युद्धमा ६ लाखभन्दा बढी रुसी सैनिक मारिएको बेलायती गुप्तचर प्रमुखको दाबी",
-   "imp": 1,
-   "tags": [
-    "UkraineWar",
-    "Russia"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "भारतमा चिडियाखानाबाट भागेको बाघको २४ घण्टादेखि ड्रोन र बाख्राको प्रयोग गरी खोजी जारी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509192",
-   "source": "Baahrakhari",
-   "ts": 1796544780,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "भारतमा चिडियाखानाबाट भागेको बाघको २४ घण्टादेखि ड्रोन र बाख्राको प्रयोग गरी खोजी जारी",
-   "en": "भारतमा चिडियाखानाबाट भागेको बाघको २४ घण्टादेखि ड्रोन र बाख्राको प्रयोग गरी खोजी जारी",
-   "ne": "भारतमा चिडियाखानाबाट भागेको बाघको २४ घण्टादेखि ड्रोन र बाख्राको प्रयोग गरी खोजी जारी",
-   "imp": 1,
-   "tags": [
-    "Tiger",
-    "India"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2415,29 +2350,6 @@
    ],
    "cat": "world",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Home Ministry forms another task force, delaying Nepal's passenger screening system",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeEd4TnROZG9xQzBKVTlpbGVRRnhjRS1IUElhS2Rzc2hTYVlqM09VekhTMmk4NC1OQkhVeVdPNWVEQTFsWVVfN0I2TkliNDRsUldjdWNlMGhtaFRsYUFWazZtOVU5dWVObU0yUHNCSlcyaU9OSnQ5NjBYVU1qTHlHaUd6MDRsRjZNVmlwaWI0NHB6TGFZRm9iQXIzb2J1UExKU1p6OGZxNU5weW5xMzZxVmNVaHpvTkZta2p5UXl1cGdYeDZjMVY4?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796552134,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Home Ministry forms another task force, delaying Nepal's passenger screening system",
-   "en": "Home Ministry forms another task force, delaying Nepal's passenger screening system",
-   "ne": "Home Ministry forms another task force, delaying Nepal's passenger screening system",
-   "imp": 3,
-   "tags": [
-    "HomeMinistry",
-    "PassengerScreening",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -4081,7 +3993,7 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सेपाकताक्रोमा आर्मीको क्लिनस्वीप, सबै ६ स्वर्ण कब्जा",
@@ -4191,20 +4103,33 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "ट्याक्टरको ठक्करबाट स्कुटरमा सवार एकको मृत्यु",
+   "summary": "रुपन्देही समाचारदातारुपन्देही, मङ्सिर २० गते । रुपन्देहीको भैरहवास्थित सिद्धार्थनगर नगरपालिका-६ गल्लामण्डीमा ट्याक्टरको ठक्करबाट स्कुटरमा सवार एक महिलाको मृत्यु भएको छ। मृत्यु हुने...",
+   "link": "https://gorkhapatraonline.com/news/231747",
+   "source": "Gorkhapatra",
+   "ts": 1796573814,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/395159/conversions/945636745_1701507701604696_8447425119873661678_n-original.jpg",
+   "lang": "ne",
+   "hl": "ट्याक्टरको ठक्करबाट स्कुटरमा सवार एकको मृत्यु",
+   "en": "ट्याक्टरको ठक्करबाट स्कुटरमा सवार एकको मृत्यु",
+   "ne": "ट्याक्टरको ठक्करबाट स्कुटरमा सवार एकको मृत्यु",
+   "imp": 3,
+   "tags": [
+    "Accident",
+    "Scooter",
+    "Tractor",
+    "दुर्घटना"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1795968657.754415,
-   "en": "APF and Nepal Army Win Women's Basketball Titles at 10th National Games",
-   "ne": "APF and Nepal Army Win Women's Basketball Titles at 10th National Games",
-   "link": "http://english.ratopati.com/story/88824/apf-and-army-win-gold-in-two-categories-of-womens-basketball",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1795970459.775184,
    "en": "Sher Bahadur Deuba insists he remains Nepali Congress president amid leadership rift",
@@ -9836,9 +9761,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796574054.2680082,
+   "en": "Home Ministry forms new task force, delaying passenger screening system",
+   "ne": "Home Ministry forms new task force, delaying passenger screening system",
+   "link": "https://kathmandupost.com/national/2026/12/06/home-ministry-forms-another-task-force-delaying-nepal-s-passenger-screening-system",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796573451,
+ "updated": 1796574056,
  "pending_since": 1796573446.7602174,
  "fb_blocks": [
   1790350880.4125228,
