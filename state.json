@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE52WlhnT3lTQU5LMWJ0THJTa2VRdy1iMnEzU2lXUHREc2ZyalVfZmJSTk5FUlN3VkgzYW9mY2NUbld6VjcyRTNBVHN1S1gzMWlD?oc=5": 1796381446.7953973,
-  "https://risingnepaldaily.com/news/89375": 1796381446.7953973,
   "https://risingnepaldaily.com/news/89376": 1796382087.1254256,
   "https://www.gorkhapatraonline.com/news/231541": 1796382087.1254256,
   "https://www.gorkhapatraonline.com/news/231540": 1796382087.1254256,
@@ -1556,7 +1554,11 @@
   "http://english.ratopati.com/story/89762/father-son-hockey-duo-travel-to-national-tournament-at-their-own-expense": 1796553653.888485,
   "https://theannapurnaexpress.com/story/69361": 1796553653.888485,
   "http://english.ratopati.com/story/89761/tuberculosis-patient-screening-camp-335-people-tested": 1796553653.888485,
-  "https://english.onlinekhabar.com/milk-producers-in-kavrepalanchowk-demand-price-rise-for-raw-milks.html": 1796554246.6559632
+  "https://english.onlinekhabar.com/milk-producers-in-kavrepalanchowk-demand-price-rise-for-raw-milks.html": 1796554246.6559632,
+  "http://english.ratopati.com/story/89769/foreign-minister-khanal-meets-with-qatars-labor-minister": 1796554882.23305,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNG5NclREeXM4UWdCT244bTJic2Nod1JmMXZ1SHlmSDI3bGRlYno5V1RLZDF4UndOZGRKOGNkN19NdFNYZlRzNUh1NVdHUTFXWS1XZDlKaWpFS1IxZUNvQUo4TlFocU1rcFFjVFJtWWdYdkQwSi1uYzI0SjIzd1VpTlU2dFVVcUx0M3FmSjBleHZtb1BaN2NCU3FTOG52VS1ReUktSldtU1NtdlU?oc=5": 1796554882.23305,
+  "https://theannapurnaexpress.com/story/69365": 1796554882.23305,
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONW0yQzNmUFNMQlRyVHdYdDJIa0FjMHlqWHFwTkc1TWhLOXZrUUlwN1FuZnNsUFhhMktqbzZMb2N0eElnM0dYbXBaTmhXNmF2R2Z3bk1fZGI3cnJmOGRHZ2g4N2lLQTV0VEJnMTdLYWFWaDR1NTNzUUUyMHdyTTAtRVZJTnJReFgxaURGM2RYcF9zU0xUankzTllMYjU0N2ljaG1tZzdyc2VEVUFvMFBocTNteGRhQjJZNl9V?oc=5": 1796554882.23305
  },
  "queue": [
   {
@@ -1721,29 +1723,6 @@
    "hits": 2
   },
   {
-   "title": "Constitutional Commissions Face Leadership Void Amidst Legal and Political Stalemate",
-   "summary": "Kathmandu. Important constitutional commissions established to make the constitution and democratic governance system balanced, accountable, and inclusive have been in...",
-   "link": "http://english.ratopati.com/story/89712/half-a-dozen-constitutional-commissions-run-by-caretaker",
-   "source": "Ratopati EN",
-   "ts": 1796525639,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/aayog-constitutional-council_wKywtbYVxQ.jpg",
-   "lang": "en",
-   "hl": "Constitutional Commissions Face Leadership Void Amidst Legal and Political Stalemate",
-   "en": "Constitutional Commissions Face Leadership Void Amidst Legal and Political Stalemate",
-   "ne": "Constitutional Commissions Face Leadership Void Amidst Legal and Political Stalemate",
-   "imp": 3,
-   "tags": [
-    "ConstitutionalCommission",
-    "LegalStalemate",
-    "Leadership"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित खश जुम्ली भाषा",
    "summary": "",
    "link": "https://gorkhapatraonline.com/news/231671",
@@ -1790,52 +1769,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "छ वटा पुल निर्माणको ठेक्का सम्झौता",
-   "summary": "घोराही समाचारदाताघोराही, मङ्सिर २० गते । दाङमा हुलाकी सडक अन्तर्गत गङ्गदीदेखि हाटबाससम्मको २२ किलोमिटर सडकखण्डमा छ वटा पुल निर्माणका लागि ठेक्का सम्झौता भएको छ । राजपुर गाउँपालिका...",
-   "link": "https://gorkhapatraonline.com/news/231669",
-   "source": "Gorkhapatra",
-   "ts": 1796525893,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395060/conversions/1234-original.jpg",
-   "lang": "ne",
-   "hl": "छ वटा पुल निर्माणको ठेक्का सम्झौता",
-   "en": "छ वटा पुल निर्माणको ठेक्का सम्झौता",
-   "ne": "छ वटा पुल निर्माणको ठेक्का सम्झौता",
-   "imp": 2,
-   "tags": [
-    "BridgeConstruction",
-    "Infrastructure",
-    "Contract",
-    "पुल"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "खेतबारी भए पहेँलपुर",
-   "summary": "दाङ समाचारदातादाङ, मङ्सिर २० गते । दाङका खेतबारी तोरीले पहेँलपुर बनेका छन् । खेतबारीमा ढकमक्क फुलेका तोरीका फूलले जिल्लाको ग्रामीण परिवेशलाई आकर्षक बनाएको छ । तोरीको फूलले खेतबारी...",
-   "link": "https://gorkhapatraonline.com/news/231668",
-   "source": "Gorkhapatra",
-   "ts": 1796525734,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395059/conversions/Tori,-Dang-(1)-original.jpg",
-   "lang": "ne",
-   "hl": "खेतबारी भए पहेँलपुर",
-   "en": "खेतबारी भए पहेँलपुर",
-   "ne": "खेतबारी भए पहेँलपुर",
-   "imp": 1,
-   "tags": [
-    "Agriculture",
-    "Farming"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "जल, जमिन र जलवायु : जीवन, आधार र समृद्धिको त्रिवेणी",
@@ -3253,29 +3186,6 @@
    "hits": 1
   },
   {
-   "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-   "summary": "Israel says it has killed the head of Hamas's military wing in an attack on the besieged Gaza Strip, Aljazeera reported. Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said in a joint statement on...",
-   "link": "https://theannapurnaexpress.com/story/69352",
-   "source": "Annapurna Express",
-   "ts": 1796526077.1473415,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-   "en": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-   "ne": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
-   "imp": 1,
-   "tags": [
-    "Israel",
-    "Hamas",
-    "NafezSabih"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Kanchanpur farmers cultivate turmeric on 181 hectares, annual output exceeds 2,081 tonnes",
    "summary": "Kanchanpur, December 7 Farmers in Kutiyakawar, Ward 10 of Dodhara Chandani Municipality in Kanchanpur, have increasingly taken up turmeric cultivation after earning good returns from the crop. As turmeric farming has...",
    "link": "https://english.onlinekhabar.com/kanchanpur-farmers-cultivate-turmeric-on-181-hectares-annual-output-exceeds-2081-tonnes.html",
@@ -4266,28 +4176,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "डिलाको प्रश्न- 'रेड कर्नर नोटिस' जारी गर्ने प्रक्रिया कहाँ पुग्यो ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509198",
-   "source": "Baahrakhari",
-   "ts": 1796547964,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "डिलाको प्रश्न- 'रेड कर्नर नोटिस' जारी गर्ने प्रक्रिया कहाँ पुग्यो ?",
-   "en": "डिलाको प्रश्न- 'रेड कर्नर नोटिस' जारी गर्ने प्रक्रिया कहाँ पुग्यो ?",
-   "ne": "डिलाको प्रश्न- 'रेड कर्नर नोटिस' जारी गर्ने प्रक्रिया कहाँ पुग्यो ?",
-   "imp": 3,
-   "tags": [
-    "RedCornerNotice",
-    "Parliament"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 2
   },
   {
    "title": "गुणस्तरहीन खाद्यवस्तु बिक्री गर्ने व्यवसायीविरुद्ध मुद्दा",
@@ -10682,9 +10570,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796554886.747474,
+   "en": "डिला संग्रौला ले देउवा-राणा विरुद्ध रेड कर्नर नोटिस प्रक्रिया कहाँ पुगेको सोधिन्",
+   "ne": "डिला संग्रौला ले देउवा-राणा विरुद्ध रेड कर्नर नोटिस प्रक्रिया कहाँ पुगेको सोधिन्",
+   "link": "https://baahrakhari.com/detail/509198",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796554255,
+ "updated": 1796554888,
  "pending_since": 1796553653.888485,
  "fb_blocks": [
   1790350880.4125228,
