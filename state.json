@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS21aZVFBYkVDS1FweG9ZODRjZG5GRDEzQUNPYVdXdE5FeWY3bGptUzBEeVlNcFk0bUlyNjd4UUVYblV3YlEtR3N5MnFXUjVQcUUwR1pWbXFRenJwT2ZnN0pwYV9xVmpaTjNMY19TNzh5VWtZb1RhUFNrN2RjSUdHUWNOaVBYekJxN2FESC0xMTdIR2NWQnNN?oc=5": 1796346124.29228,
-  "http://english.ratopati.com/story/89443/nepal-has-a-chance-to-take-revenge-on-italy-at-home": 1796346124.29228,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZS3lITG5BTlZtS3RJWTNQZFcwdXZvczFpS193djhlZ3JzZzVSMEU0ODB5QkdnQXJwU3lUY1FOZ1B4LTFLTUxTWUI1SzZKRm1wX2dpdmN5Rnc?oc=5": 1796346124.29228,
-  "https://english.khabarhub.com/2026/04/577923/": 1796346124.29228,
   "https://www.gorkhapatraonline.com/news/231458": 1796346653.7463422,
   "https://www.gorkhapatraonline.com/news/231454": 1796346653.7463422,
   "http://english.ratopati.com/story/89444/badimalika-chhaupadi-municipality-declared-free-from-goth": 1796346653.7463422,
@@ -1698,7 +1694,9 @@
   "https://gorkhapatraonline.com/news/231641": 1796517646.9916975,
   "https://english.khabarhub.com/2026/06/578133/": 1796518248.0450275,
   "https://english.khabarhub.com/2026/06/578138/": 1796518876.916575,
-  "https://www.setopati.com/politics/404082": 1796518876.916575
+  "https://www.setopati.com/politics/404082": 1796518876.916575,
+  "https://risingnepaldaily.com/news/89423": 1796519446.5839307,
+  "https://gorkhapatraonline.com/news/231650": 1796519446.5839307
  },
  "queue": [
   {
@@ -2312,29 +2310,6 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "'गेमचेन्जर' परियोजनामा लगानी खोजिँदै",
-   "summary": "काठमाडौँ, मङ्सिर २० गते । मुलुकको पूर्वाधार विकासमा स्वदेशी तथा विदेशी पुँजी आकर्षित गर्दै निजी क्षेत्रको सहभागिता बढाउने मुख्य उद्देश्यसहित छैटौँ 'नेपाल पूर्वाधार सम्मेलन-२०२६' यह...",
-   "link": "https://gorkhapatraonline.com/news/231644",
-   "source": "Gorkhapatra",
-   "ts": 1796516881,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395032/conversions/1354ceb0-e992-4c5c-b3af-3a637fb9bc1f-original.jpg",
-   "lang": "ne",
-   "hl": "'गेमचेन्जर' परियोजनामा लगानी खोजिँदै",
-   "en": "'गेमचेन्जर' परियोजनामा लगानी खोजिँदै",
-   "ne": "'गेमचेन्जर' परियोजनामा लगानी खोजिँदै",
-   "imp": 3,
-   "tags": [
-    "Investment",
-    "Gamechanger",
-    "परियोजना"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -7367,9 +7342,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796519451.4470737,
+   "en": "छैटौँ नेपाल पूर्वाधार सम्मेलन मङ्सिर २३ र २४ गते काठमाडौँमा हुँदै",
+   "ne": "छैटौँ नेपाल पूर्वाधार सम्मेलन मङ्सिर २३ र २४ गते काठमाडौँमा हुँदै",
+   "link": "https://gorkhapatraonline.com/news/231644",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796518883,
+ "updated": 1796519453,
  "pending_since": 1796518248.0450275,
  "fb_blocks": [
   1790350880.4125228,
