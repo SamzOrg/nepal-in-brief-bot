@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231514": 1796369468.8759081,
-  "https://gorkhapatraonline.com/news/231513": 1796369468.8759081,
-  "https://gorkhapatraonline.com/news/231512": 1796369468.8759081,
   "https://risingnepaldaily.com/news/89369": 1796370049.7257833,
   "http://english.ratopati.com/story/89503/free-visa-free-ticket-will-be-abolished-labor-minister-yadav": 1796370049.7257833,
   "https://baahrakhari.com/detail/509033": 1796370049.7257833,
@@ -1597,7 +1594,8 @@
   "https://risingnepaldaily.com/news/89441": 1796541656.9192686,
   "https://risingnepaldaily.com/news/89440": 1796541656.9192686,
   "https://risingnepaldaily.com/news/89439": 1796541656.9192686,
-  "https://theannapurnaexpress.com/story/69354": 1796541656.9192686
+  "https://theannapurnaexpress.com/story/69354": 1796541656.9192686,
+  "http://english.ratopati.com/story/89750/machikhola-without-a-bridge-locals-rely-on-tuins-help-to-move-around-photo-feature": 1796542274.2810147
  },
  "queue": [
   {
@@ -10665,9 +10663,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796542285.2110636,
+   "en": "Machhikhola Flood Destroys Homes and Bridge in Gorkha",
+   "ne": "Machhikhola Flood Destroys Homes and Bridge in Gorkha",
+   "link": "http://english.ratopati.com/story/89750/machikhola-without-a-bridge-locals-rely-on-tuins-help-to-move-around-photo-feature",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796541673,
+ "updated": 1796542285,
  "pending_since": 1796541656.9192686,
  "fb_blocks": [
   1790350880.4125228,
