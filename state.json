@@ -1606,7 +1606,10 @@
   "https://english.khabarhub.com/2026/06/578176/": 1796538055.8189082,
   "https://gorkhapatraonline.com/news/231682": 1796538055.8189082,
   "http://english.ratopati.com/story/89739/technical-study-of-flood-affected-areas-of-dhaulagiri": 1796538055.8189082,
-  "http://english.ratopati.com/story/89738/houthi-rebels-claim-8-killed-10-injured-in-saudi-airstrike": 1796538055.8189082
+  "http://english.ratopati.com/story/89738/houthi-rebels-claim-8-killed-10-injured-in-saudi-airstrike": 1796538055.8189082,
+  "https://gorkhapatraonline.com/news/231684": 1796538667.2793374,
+  "http://english.ratopati.com/story/89740/despite-dna-reports-there-has-been-a-delay-in-identifying-the-bodies-with-only-13-identified": 1796538667.2793374,
+  "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html": 1796538667.2793374
  },
  "queue": [
   {
@@ -4160,30 +4163,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Nepal Batsman Kushal Bhurtel Scores Half-Century Against Uganda",
-   "summary": "Kathmandu. Nepal's batsman Kushal Bhurtel has scored a half-century in the match against Uganda on Sunday in the ICC Cricket...",
-   "link": "http://english.ratopati.com/story/89730/kusal-bhurtels-half-century",
-   "source": "Ratopati EN",
-   "ts": 1796534068,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kushal-bhurtel_Vbfo56ELI4.jpg",
-   "lang": "en",
-   "hl": "Nepal Batsman Kushal Bhurtel Scores Half-Century Against Uganda",
-   "en": "Nepal Batsman Kushal Bhurtel Scores Half-Century Against Uganda",
-   "ne": "Nepal Batsman Kushal Bhurtel Scores Half-Century Against Uganda",
-   "imp": 3,
-   "tags": [
-    "KushalBhurtel",
-    "Cricket",
-    "Uganda",
-    "NepalCricket"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "एकदिवसीय अन्तर्राष्ट्रिय क्रिकेटमा अभिषेशको डेब्यु",
@@ -9941,9 +9920,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796538672.3678615,
+   "en": "Nepal's Kushal Bhurtel Scores 51 Runs Against Uganda in ICC Playoff",
+   "ne": "Nepal's Kushal Bhurtel Scores 51 Runs Against Uganda in ICC Playoff",
+   "link": "http://english.ratopati.com/story/89730/kusal-bhurtels-half-century",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796538069,
+ "updated": 1796538673,
  "pending_since": 1796537449.945192,
  "fb_blocks": [
   1790350880.4125228,
