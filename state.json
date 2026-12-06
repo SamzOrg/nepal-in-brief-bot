@@ -1701,29 +1701,6 @@
    "hits": 1
   },
   {
-   "title": "रास्वपाले भ्रष्टाचार गर्दैन भनी नागरिकले मत दिएका हुन् : सभापति लामिछाने",
-   "summary": "रास्वपा सभापति लामिछानेले सरकारमा भ्रष्टाचारको गन्ध आए रास्वपा आफैँ त्यसविरुद्ध उभिने चेतावनी दिनुभयाे ।",
-   "link": "https://www.ujyaaloonline.com/detail/134181",
-   "source": "Ujyaalo",
-   "ts": 1796544625,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/rabi-lamichhane-1796544437.jpg",
-   "lang": "ne",
-   "hl": "रास्वपाले भ्रष्टाचार गर्दैन भनी नागरिकले मत दिएका हुन् : सभापति लामिछाने",
-   "en": "रास्वपाले भ्रष्टाचार गर्दैन भनी नागरिकले मत दिएका हुन् : सभापति लामिछाने",
-   "ne": "रास्वपाले भ्रष्टाचार गर्दैन भनी नागरिकले मत दिएका हुन् : सभापति लामिछाने",
-   "imp": 3,
-   "tags": [
-    "RabiLamichhane",
-    "RSP",
-    "Corruption"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "युक्रेन युद्धमा ६ लाखभन्दा बढी रुसी सैनिक मारिएको बेलायती गुप्तचर प्रमुखको दाबी",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509193",
@@ -1744,29 +1721,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "लिमीको ताक्चीमा हिमाली शहर स्थापनाको प्रारम्भिक अध्ययन सम्पन्न",
-   "summary": "हुम्ला समाचारदाताहुम्ला, मङ्सिर २० गते । हुम्लाको नाम्खा गाउँपालिका-६ स्थित लिमीको ताक्चीमा हिमाली शहर स्थापनाका लागि प्रारम्भिक प्राविधिक अध्ययन सम्पन्न भएको छ । नाम्खा गाउँपालिका...",
-   "link": "https://gorkhapatraonline.com/news/231696",
-   "source": "Gorkhapatra",
-   "ts": 1796544643,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395092/conversions/91-original.jpg",
-   "lang": "ne",
-   "hl": "लिमीको ताक्चीमा हिमाली शहर स्थापनाको प्रारम्भिक अध्ययन सम्पन्न",
-   "en": "लिमीको ताक्चीमा हिमाली शहर स्थापनाको प्रारम्भिक अध्ययन सम्पन्न",
-   "ne": "लिमीको ताक्चीमा हिमाली शहर स्थापनाको प्रारम्भिक अध्ययन सम्पन्न",
-   "imp": 2,
-   "tags": [
-    "Limi",
-    "Humla",
-    "HimalayanCity"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "भारतमा चिडियाखानाबाट भागेको बाघको २४ घण्टादेखि ड्रोन र बाख्राको प्रयोग गरी खोजी जारी",
@@ -3489,29 +3443,6 @@
    "val": 1,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "India, Nepal Explore Ways to Boost Trade and Investment Cooperation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQjBPX21OaHA0dGVMZHppakZESWNLVGwyR0txS1Z2TUUyT0VpZ3ZfcE1pUXozWmJqOHBIT3Z2cEVqcDkwQUZOWjM2U3B5bXB1bE5fWDJGbFpyY0FfRVVLaE9DeXNQVHZLeWd2VzJBRVJpSkZwZ2ZWOWlqV0x3eVU1ZEFPQXVSZ3B6WTFSbWNZYTR4WDhva0F3?oc=5",
-   "source": "DD News",
-   "ts": 1796554509,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India, Nepal Explore Ways to Boost Trade and Investment Cooperation",
-   "en": "India, Nepal Explore Ways to Boost Trade and Investment Cooperation",
-   "ne": "India, Nepal Explore Ways to Boost Trade and Investment Cooperation",
-   "imp": 3,
-   "tags": [
-    "IndiaNepal",
-    "TradeCooperation",
-    "Investment"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Death toll from attacks in central Nigeria rises to 80, local official says",
@@ -9894,10 +9825,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796573449.5648794,
+   "en": "India, Nepal Explore Ways to Boost Trade and Investment Cooperation",
+   "ne": "India, Nepal Explore Ways to Boost Trade and Investment Cooperation",
+   "link": "https://ddnews.gov.in/en/india-nepal-explore-ways-to-boost-trade-and-investment-cooperation/",
+   "source": "DD News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796572890,
- "pending_since": null,
+ "updated": 1796573451,
+ "pending_since": 1796573446.7602174,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
