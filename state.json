@@ -2131,28 +2131,6 @@
    "hits": 2
   },
   {
-   "title": "इभी गाडीको ठक्करबाट बालकको मृत्यु",
-   "summary": "अनिल पराजुलीमकवानपुर, मङ्सिर २० गते । विद्युतीय सवारी (इभी) को ठक्करबाट मकवानपुरको हेटौँडामा १० वर्षीय बालकको मृत्यु भएको छ । चितवनको रत्ननगर नगरपालिका-२ घर भई हाल हेटौँडा उपमहानगर...",
-   "link": "https://www.gorkhapatraonline.com/news/231749",
-   "source": "Gorkhapatra",
-   "ts": 1796574893,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395162/conversions/death-child-original.jpg",
-   "lang": "ne",
-   "hl": "इभी गाडीको ठक्करबाट बालकको मृत्यु",
-   "en": "इभी गाडीको ठक्करबाट बालकको मृत्यु",
-   "ne": "इभी गाडीको ठक्करबाट बालकको मृत्यु",
-   "imp": 3,
-   "tags": [
-    "Accident",
-    "बालक"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "मेची रंगशाला स्तरोन्नतिका लागि बहुवर्षीय बजेट",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509242",
@@ -8123,9 +8101,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796597454.5247746,
+   "en": "हेटौँडामा इभी गाडीको ठक्करबाट १० वर्षीय बालकको मृत्यु",
+   "ne": "हेटौँडामा इभी गाडीको ठक्करबाट १० वर्षीय बालकको मृत्यु",
+   "link": "https://www.gorkhapatraonline.com/news/231749",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796596855,
+ "updated": 1796597456,
  "pending_since": 1796596850.4828749,
  "fb_blocks": [
   1790350880.4125228,
