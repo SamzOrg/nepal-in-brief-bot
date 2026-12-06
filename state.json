@@ -1638,52 +1638,6 @@
  },
  "queue": [
   {
-   "title": "बुद्धिचालमा पुलिसका पुरुषोत्तमलाई दोहोरो स्वर्ण",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509227",
-   "source": "Baahrakhari",
-   "ts": 1796568822,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बुद्धिचालमा पुलिसका पुरुषोत्तमलाई दोहोरो स्वर्ण",
-   "en": "बुद्धिचालमा पुलिसका पुरुषोत्तमलाई दोहोरो स्वर्ण",
-   "ne": "बुद्धिचालमा पुलिसका पुरुषोत्तमलाई दोहोरो स्वर्ण",
-   "imp": 3,
-   "tags": [
-    "Chess",
-    "PoliceClub",
-    "GoldMedal",
-    "बुद्धिचाल"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नारायणी नदीमा बालकको शव फेला",
-   "summary": "अमरराज नहर्कीतनहुँ, मङ्सिर २० गते । तनहुँको आँबुखैरेनी गाउँपालिका-४ डम्पिङस्थित पृथ्वीराजमार्गबाट भिरमा खसेर बेपत्ता भएका १५ वर्षीय बालकको शव आठ दिनपछि चितवनस्थित नारायणी नदीको टाप...",
-   "link": "https://gorkhapatraonline.com/news/231744",
-   "source": "Gorkhapatra",
-   "ts": 1796572495,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395156/conversions/Balak-original.jpg",
-   "lang": "ne",
-   "hl": "नारायणी नदीमा बालकको शव फेला",
-   "en": "नारायणी नदीमा बालकको शव फेला",
-   "ne": "नारायणी नदीमा बालकको शव फेला",
-   "imp": 3,
-   "tags": [
-    "NarayaniRiver",
-    "Child"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
    "summary": "Today is Sunday, 20th Mansir, 2083 BS. We have presented the top 10 main events of the day on Ratopati.com's...",
    "link": "http://english.ratopati.com/story/89792/10-news-at-10-ordinance-creates-conflict-between-government-and-president-balen-rejoices-in-selective-decision",
@@ -2404,17 +2358,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795992656.0485163,
-   "en": "Nepal fast-tracks laws to declare dead thousands missing after the Aug 26 floods",
-   "ne": "Nepal fast-tracks laws to declare dead thousands missing after the Aug 26 floods",
-   "link": "https://www.tibetanreview.net/nepal-fast-tracks-laws-to-declare-dead-thousands-missing-after-the-aug-26-floods/",
-   "source": "Tibetan Review",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1795994457.250838,
    "en": "पहाडका सडक बसाइँसराइको माध्यम बन्नुहुँदैनः मुख्यमन्त्री कार्की",
@@ -8112,10 +8055,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796598092.1459427,
+   "en": "नारायणी नदीको टापुमा १५ वर्षीय बालकको शव ८ दिनपछि फेला",
+   "ne": "नारायणी नदीको टापुमा १५ वर्षीय बालकको शव ८ दिनपछि फेला",
+   "link": "https://gorkhapatraonline.com/news/231744",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796597456,
- "pending_since": 1796596850.4828749,
+ "updated": 1796598094,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
