@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/04/577939/": 1796352062.8790503,
   "https://gorkhapatraonline.com/news/231475": 1796352647.676305,
   "https://www.setopati.com/sports/NationalGames/403966": 1796352647.676305,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MdlBNM0Zzc29sZmgxT3JyRDdlY2tsXzltRGJDam5xMWYwejNDSlhzM25RVVF5MkRQS0hEa1ZBQlVtMUwxV0luSV9EaHV0UVhYdnlpWnFaVmhVbHlwQXFZUDNCTjRZVDZwNlA3dDhPYlNJRXpZNG9IeTFfelJpQm8?oc=5": 1796352647.676305,
@@ -1697,7 +1696,8 @@
   "https://theannapurnaexpress.com/story/69335": 1796524845.3793886,
   "https://gorkhapatraonline.com/news/231661": 1796524845.3793886,
   "https://theannapurnaexpress.com/story/69334": 1796524845.3793886,
-  "https://gorkhapatraonline.com/news/231660": 1796524845.3793886
+  "https://gorkhapatraonline.com/news/231660": 1796524845.3793886,
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1Pb2JQa2hZZm5TdlpOTkMxVmswNnF2VjNFYkMxelFYUDhHN1QxM2pRVTdNRklIZW1QZlpxZG1VVzBlRUxxM1VEYVBYNFl6aHZxZVRUTy1uTElubXhRYVBQU3JNQTZ5aEp6dFZPOVhKVWtQUQ?oc=5": 1796524970.0644157
  },
  "queue": [
   {
@@ -2652,7 +2652,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Hetauda International Literature Festival celebrates birds, biodiversity and conservation",
@@ -2905,29 +2905,6 @@
    "hits": 1
   },
   {
-   "title": "Religious leaders trained to end menstrual discrimination",
-   "summary": "By Our Correspondent, Humla, Dec. 6: A two-day workshop has been organised in Sarkegad Rural Municipality of Humla to tr...",
-   "link": "https://risingnepaldaily.com/news/89432",
-   "source": "Rising Nepal",
-   "ts": 1796523371,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Religious leaders trained to end menstrual discrimination",
-   "en": "Religious leaders trained to end menstrual discrimination",
-   "ne": "Religious leaders trained to end menstrual discrimination",
-   "imp": 3,
-   "tags": [
-    "MenstrualDiscrimination",
-    "ReligiousLeaders",
-    "Chhaupadi"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "अध्ययनसँगै आर्जन",
    "summary": "शिक्षाको उद्देश्य व्यक्तिमा अन्तर्निहित शक्तिलाई बाहिर ल्याउनु हो । ज्ञान र सिप आर्जन गर्नु हो । प्राप्त ज्ञान र सिप समाजलाई योगदान दिन उपयोग गर्नु हो । आर्जित ज्ञान र सिपलाई अनुभव...",
    "link": "https://gorkhapatraonline.com/news/231662",
@@ -2970,29 +2947,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Kathmandu Valley Traffic Police Book 543 Drivers in 24 Hours",
-   "summary": "Kathmandu. Kathmandu Valley Traffic Police Office has taken action against 543 drivers who violated traffic rules in the last 24...",
-   "link": "http://english.ratopati.com/story/89709/543-drivers-arrested-in-traffic-enforcement-in-kathmandu-valley-in-last-24-hours",
-   "source": "Ratopati EN",
-   "ts": 1796522636,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/trafic_zNxERUGQf6.png",
-   "lang": "en",
-   "hl": "Kathmandu Valley Traffic Police Book 543 Drivers in 24 Hours",
-   "en": "Kathmandu Valley Traffic Police Book 543 Drivers in 24 Hours",
-   "ne": "Kathmandu Valley Traffic Police Book 543 Drivers in 24 Hours",
-   "imp": 3,
-   "tags": [
-    "TrafficPolice",
-    "Kathmandu",
-    "Drivers"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -8219,10 +8173,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796524975.1801598,
+   "en": "Kathmandu Valley Traffic Police Book 543 Drivers in 24 Hours",
+   "ne": "Kathmandu Valley Traffic Police Book 543 Drivers in 24 Hours",
+   "link": "http://english.ratopati.com/story/89709/543-drivers-arrested-in-traffic-enforcement-in-kathmandu-valley-in-last-24-hours",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796524855,
- "pending_since": null,
+ "updated": 1796524975,
+ "pending_since": 1796524970.0644157,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
