@@ -1572,7 +1572,19 @@
   "https://www.gorkhapatraonline.com/news/231727": 1796559651.4606407,
   "https://www.gorkhapatraonline.com/news/231726": 1796559651.4606407,
   "https://www.gorkhapatraonline.com/news/231725": 1796559651.4606407,
-  "https://www.gorkhapatraonline.com/news/231724": 1796559651.4606407
+  "https://www.gorkhapatraonline.com/news/231724": 1796559651.4606407,
+  "https://gorkhapatraonline.com/news/231734": 1796560270.0963304,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdjVFZGRaZ0tzVm43cmdrZDNkR0lpaFA3Qlp3aFhuUzRfNmVNUklmcW5BT0J1OFNzTUxlblgwenhjVHFiY1N3MFRaWHpFdENQSk54SlRneVFhOWY3ZnYxd3RoRE4yZjdRTzVSZU96Nmw4OGVXZ2FYeFNvWGNuSk9HNTZJWE4yQUFPLUZ6amlCYzBfS2lxQ3ZpbUF0cHp0QVgtVFduNXd0dzg?oc=5": 1796560270.0963304,
+  "http://english.ratopati.com/story/89784/10-gold-medals-finalized-in-itf-taekwondo": 1796560270.0963304,
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU0F4SDdYOW85aXQ4U2tsaWktVExzdmR5TmpESWZWS0l6ZFVPLWlEbG1ndndsb3dLMmZjNThOeXFqNWoya3M1LVdwdUdEM2hhbDJiUndNVmJCc0ZNOHhFUlNTcVZvTHMtaGZuRi0wLUpxUmt3SDBCRzd4bFNFcURKN3NmVXNYaFJsc3Q4ZmE0WFdLYXl2b1VuUzR0MXE0YzFyQ3BqVml6U1NQeUVoN1E?oc=5": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231733": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231732": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231731": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231730": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231729": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231728": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231727": 1796560270.0963304,
+  "https://gorkhapatraonline.com/news/231725": 1796560270.0963304
  },
  "queue": [
   {
@@ -1640,50 +1652,6 @@
    "val": 1,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Asia, Nepal, Manaslu, East Ridge and Northeast Face, and Tragedy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcWh5cV9yYmRDck4tQnhVZU4wOEhKTU1zM3l3RVFQN3FOdDJHTTZVdTdvYmQ5c1Q0Vk1zNkU0NTdZUDN4enNsbUZpZG5mZVpodmtpNDl3RWtYVGtVX05CQVNtakdXSVRuZF9Zc3hmWkljUnJEUVltRi1odFpJVmFCVDlwNm16eUVxTkR2S2NnQ3k2cWd6U2xJbGttUzJNcEZxYjcxMW0xdUNwMzl2ZWc?oc=5",
-   "source": "American Alpine Club",
-   "ts": 1796531400,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Asia, Nepal, Manaslu, East Ridge and Northeast Face, and Tragedy",
-   "en": "Asia, Nepal, Manaslu, East Ridge and Northeast Face, and Tragedy",
-   "ne": "Asia, Nepal, Manaslu, East Ridge and Northeast Face, and Tragedy",
-   "imp": 1,
-   "tags": [
-    "Manaslu",
-    "Mountaineering"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Asia, Nepal, Annapurna II Attempt",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaGJCa1NEYU1jOG9hWWxkRjZxUWNlX3lIcDZBdkJSMlZpRll3VXlDNV94YUU2YktjT29pVHF1SEVtYm5HcUh6czV6cXVoRE8tUzhjbmRGNFVIZVZ2OEEtNFNuZUlRLXl6bm5wSEp4ckhwSUtLR196YXVtcmlpTnNnWmtHRXpHazJxcmc?oc=5",
-   "source": "American Alpine Club",
-   "ts": 1796531400,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Asia, Nepal, Annapurna II Attempt",
-   "en": "Asia, Nepal, Annapurna II Attempt",
-   "ne": "Asia, Nepal, Annapurna II Attempt",
-   "imp": 1,
-   "tags": [
-    "AnnapurnaII",
-    "Mountaineering"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 5
   },
   {
    "title": "अमेरिकी सेनाभित्र ६५ वर्षपछि पहिलो पटक पूर्वसैनिकलाई मृत्युदण्ड",
@@ -3112,28 +3080,6 @@
     "Corruption"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Search for missing MH370 plane resumes, families say",
-   "summary": "The renewed search comes more than 12 years after the plane vanished over the southern Indian Ocean, with families hoping to finally learn what happened to their loved ones.",
-   "link": "https://kathmandupost.com/world/2026/12/06/search-for-missing-mh370-plane-resumes-families-say",
-   "source": "Kathmandu Post",
-   "ts": 1796531469.1288779,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Search for missing MH370 plane resumes, families say",
-   "en": "Search for missing MH370 plane resumes, families say",
-   "ne": "Search for missing MH370 plane resumes, families say",
-   "imp": 1,
-   "tags": [
-    "MH370",
-    "Aviation"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4696,7 +4642,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "RSP President Lamichhane terms corruption as major issue",
@@ -4969,30 +4915,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Press Freedom Protest Held in Maitighar",
-   "summary": "Kathmandu. The Federation of Nepali Journalists has protested in Maitighar demanding the protection of press and freedom of expression and...",
-   "link": "http://english.ratopati.com/story/89783/protest-at-maitighar-demanding-to-ensure-rights-of-journalists-photos",
-   "source": "Ratopati EN",
-   "ts": 1796559287,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/journalist-protest-318_nkaKMyF9Fc.webp",
-   "lang": "en",
-   "hl": "Press Freedom Protest Held in Maitighar",
-   "en": "Press Freedom Protest Held in Maitighar",
-   "ne": "Press Freedom Protest Held in Maitighar",
-   "imp": 3,
-   "tags": [
-    "PressFreedom",
-    "Maitighar",
-    "Protest"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "हामी सरकार ढाल्ने खेलमा जाँदैनौँ : गगन थापा",
@@ -5060,7 +4983,7 @@
    "cat": "sports",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कोसीसँग पराजित हुँदै महिला फुटबलबाट बाहिरियो मधेस प्रदेश",
@@ -5130,7 +5053,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "महाकाली अस्पताललाई विशिष्टीकृत सेवा केन्द्र बनाइने",
@@ -5153,7 +5076,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गोलभेँडा खेतीले धानेको सुन्तलीको जीवन",
@@ -5176,7 +5099,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ढोरपाटन चिनाउन महोत्सवको तयारी",
@@ -5199,7 +5122,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गङ्गा सन्धिको अवधि सकिन लाग्दा बङ्गलादेश भारतसँग वार्ताका लागि आतुर",
@@ -5223,7 +5146,7 @@
    "cat": "world",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "शाश्वत आचार्य स्मृति पुरस्कार कलाकार र साहित्यकारलाई प्रदान",
@@ -10727,10 +10650,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796560274.3666937,
+   "en": "FNJ Protests in Maitighar Demanding Press Freedom and Journalist Rights",
+   "ne": "FNJ Protests in Maitighar Demanding Press Freedom and Journalist Rights",
+   "link": "http://english.ratopati.com/story/89783/protest-at-maitighar-demanding-to-ensure-rights-of-journalists-photos",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796559662,
- "pending_since": null,
+ "updated": 1796560274,
+ "pending_since": 1796560270.0963304,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
