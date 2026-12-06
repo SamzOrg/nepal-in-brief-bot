@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89344": 1796341849.8848152,
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83cXpJRlh1ZVRTWW5Zb1lkOFFWb1hlU0JRUE5MaXRYSV90QWxmdzNMYzdibGt2SnNxemZReVBHV28xVHJWOGJydFgzTk4zR0d0Q2pv?oc=5": 1796343064.2758472,
   "https://news.google.com/rss/articles/CBMikAJBVV95cUxOOXVWNmFwVkd5MlFYbXkxSHJlWXpVQTB4c2NJNjRzUEhJZlhsRkZBTkhORjQ5Rlc3aVFQbkNXNVBaRklGWGlPTkRfTTZ0RVhuY2Rqbk5vQm5sVENQS2VILWg3WWdqZFpGV2tFVDhSOXMyNVBTVkQ5UUFBQTZkSUhkMHU5NFd3SndkNkdIaTBMOUVOcU5Ra1lxemFrd0VURG1TVFlBQkp6RFpJYTVucWg2TVBlLU44SzI2cXozVl9QbkFXYXpLQjBhVC1SM1NHR19wQkdGTjhBYUxaS1BYVWd0QUpXS3BEX2Q5bTg2X0ZURVhTUjFtX2F0aDVTYlp0MWYwSWhkRDlEb3FsUU5BT0FkeQ?oc=5": 1796343064.2758472,
   "https://www.ujyaaloonline.com/detail/134106": 1796343653.623029,
@@ -1761,30 +1760,6 @@
    "hits": 1
   },
   {
-   "title": "जुडोमा आर्मीलाई तीन र पुलिसलाई दुई स्वर्ण",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509144",
-   "source": "Baahrakhari",
-   "ts": 1796488659,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जुडोमा आर्मीलाई तीन र पुलिसलाई दुई स्वर्ण",
-   "en": "जुडोमा आर्मीलाई तीन र पुलिसलाई दुई स्वर्ण",
-   "ne": "जुडोमा आर्मीलाई तीन र पुलिसलाई दुई स्वर्ण",
-   "imp": 3,
-   "tags": [
-    "Judo",
-    "Army",
-    "Police",
-    "जुडो"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Aston Villa Draws 3-3 with Crystal Palace After Dramatic Comeback",
    "summary": "Kathmandu. In an extremely exciting and dramatic match of the English Premier League, Aston Villa played a 3-3 draw with...",
    "link": "http://english.ratopati.com/story/89696/aston-villas-sensational-comeback-with-injury-time-goal-holds-crystal-palace-to-a-3-3-draw",
@@ -2130,17 +2105,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795909860.5903192,
-   "en": "जनताप्रति उत्तरदायी भएर काम गर्नुपर्छ: गृहमन्त्री गुरुङ",
-   "ne": "जनताप्रति उत्तरदायी भएर काम गर्नुपर्छ: गृहमन्त्री गुरुङ",
-   "link": "https://gorkhapatraonline.com/news/230769",
-   "source": "Gorkhapatra",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1795911662.9549692,
    "en": "Nepal begins process to declare 213 missing Indian nationals dead",
@@ -7068,10 +7032,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796515285.8089752,
+   "en": "दशौँ राष्ट्रिय खेलकुद: जुडोमा आर्मीलाई तीन र पुलिसलाई दुई स्वर्ण",
+   "ne": "दशौँ राष्ट्रिय खेलकुद: जुडोमा आर्मीलाई तीन र पुलिसलाई दुई स्वर्ण",
+   "link": "https://baahrakhari.com/detail/509144",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796514650,
- "pending_since": null,
+ "updated": 1796515287,
+ "pending_since": 1796515282.2678206,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
