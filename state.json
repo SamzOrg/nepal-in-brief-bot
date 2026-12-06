@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89441/world-cup-qualifier-playoffs-nepal-in-search-of-victory-against-italy": 1796344858.3734794,
-  "http://english.ratopati.com/story/89440/this-is-the-exchange-rate-of-the-dollar-euro-and-pound-today": 1796344858.3734794,
-  "https://english.khabarhub.com/2026/04/577915/": 1796344858.3734794,
   "http://english.ratopati.com/story/89442/partial-influence-of-westerly-winds-light-rain-and-snowfall-likely-in-these-five-provinces-today": 1796345466.060344,
   "https://english.khabarhub.com/2026/04/577919/": 1796345466.060344,
   "https://gorkhapatraonline.com/news/231458": 1796345466.060344,
@@ -1702,32 +1699,10 @@
   "https://gorkhapatraonline.com/news/231642": 1796517646.9916975,
   "https://www.ujyaaloonline.com/detail/134167": 1796517646.9916975,
   "https://risingnepaldaily.com/news/89416": 1796517646.9916975,
-  "https://gorkhapatraonline.com/news/231641": 1796517646.9916975
+  "https://gorkhapatraonline.com/news/231641": 1796517646.9916975,
+  "https://english.khabarhub.com/2026/06/578133/": 1796518248.0450275
  },
  "queue": [
-  {
-   "title": "International Cooperative Peace Conference to be Held in Lumbini",
-   "summary": "Rupandehi. An International Cooperative Peace Conference-2083 will be held in Lumbini, the birthplace of Lord Gautam Buddha. The conference is...",
-   "link": "http://english.ratopati.com/story/89695/international-cooperative-peace-conference-to-be-held-in-lumbini",
-   "source": "Ratopati EN",
-   "ts": 1796489402,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cover-lumbini_r0pzIFStgs.jpg",
-   "lang": "en",
-   "hl": "International Cooperative Peace Conference to be Held in Lumbini",
-   "en": "International Cooperative Peace Conference to be Held in Lumbini",
-   "ne": "International Cooperative Peace Conference to be Held in Lumbini",
-   "imp": 2,
-   "tags": [
-    "Lumbini",
-    "PeaceConference",
-    "Cooperative"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Aston Villa Draws 3-3 with Crystal Palace After Dramatic Comeback",
    "summary": "Kathmandu. In an extremely exciting and dramatic match of the English Premier League, Aston Villa played a 3-3 draw with...",
@@ -2141,29 +2116,6 @@
    "hits": 1
   },
   {
-   "title": "चलचित्र निर्माणमा सरकारले अनुदान दिने",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, मङ्सिर २० गते । सरकारले चलचित्र निर्माणलाई प्रोत्साहन गर्न अनुदान उपलब्ध गराउने भएको छ । मौलिक नेपाली चलचित्रको विकास तथा सांस्कृतिक र राष्ट्रिय महत्व...",
-   "link": "https://gorkhapatraonline.com/news/231646",
-   "source": "Gorkhapatra",
-   "ts": 1796517384,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395034/conversions/Information-and-communication-ministry-original.jpg",
-   "lang": "ne",
-   "hl": "चलचित्र निर्माणमा सरकारले अनुदान दिने",
-   "en": "चलचित्र निर्माणमा सरकारले अनुदान दिने",
-   "ne": "चलचित्र निर्माणमा सरकारले अनुदान दिने",
-   "imp": 3,
-   "tags": [
-    "Film",
-    "Government",
-    "चलचित्र"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nature Conservation Memorial Unveiled at Chitwan National Park",
    "summary": "Chitwan. A newly constructed nature conservation memorial has been unveiled at the premises of Kasara, the headquarters of Chitwan National...",
    "link": "http://english.ratopati.com/story/89701/souvenir-unveiling-of-nepali-armys-50-years-of-contribution-to-nature-conservation",
@@ -2295,7 +2247,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पाकिस्तानको खानीमा लडाकु आक्रमण : तीन विदेशीसहित आठ जनाको ज्यान गयो",
@@ -2452,28 +2404,6 @@
    ],
    "cat": "culture",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Women, girls unsafe even among those they trust",
-   "summary": "Kathmandu, Dec. 6: More women in Nepal are coming forward to report violence and seek justice, but their homes continue...",
-   "link": "https://risingnepaldaily.com/news/89416",
-   "source": "Rising Nepal",
-   "ts": 1796514882,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Women, girls unsafe even among those they trust",
-   "en": "Women, girls unsafe even among those they trust",
-   "ne": "Women, girls unsafe even among those they trust",
-   "imp": 3,
-   "tags": [
-    "WomenSafety",
-    "Crime"
-   ],
-   "cat": "society",
-   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -7428,10 +7358,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796518257.6679432,
+   "en": "मौलिक चलचित्र निर्माण र स्क्रिप्ट लेखनका लागि सरकारले दियो अनुदानको आह्वान",
+   "ne": "मौलिक चलचित्र निर्माण र स्क्रिप्ट लेखनका लागि सरकारले दियो अनुदानको आह्वान",
+   "link": "https://gorkhapatraonline.com/news/231646",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1796517655,
- "pending_since": null,
+ "updated": 1796518260,
+ "pending_since": 1796518248.0450275,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
