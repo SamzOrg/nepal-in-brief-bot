@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/10-construction-companies-blacklisted.html": 1796358049.883032,
-  "http://english.ratopati.com/story/89467/after-the-flood-people-are-trying-to-find-shelter-by-using-a-suspension-bridge-to-cross-the-rocks-and-tridents-photos": 1796358049.883032,
   "https://english.onlinekhabar.com/nepal-army-to-recruit-around-5500-personnel.html": 1796358672.9832854,
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPczZLSGI2OWxTeDdVSmNuc0JyZkFtOG1BRjFOVHRYX1d5MkFta2VBQVBpd3pKYU9iZlRSb1ZnYU1fZGNaWlBYRUVTQUhRNUZqVXF2QlpnSGQ3ekhZcVJoVzZQWlVBRjFweDZoM1BpTVJ6Wm5GOVBNZnhPSHZHNXNlLWhBT0lXQXdn?oc=5": 1796358672.9832854,
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnhNSHJQRVJtNDNRb2F0MmRoY25YQVZGeFBod1dYM1E0Zm9pMXdtb0dPUDJSTjNkajNFQjNRcE9DVDNoenlNN2Nwam5JdTdRRTlSdV8tUDlxYmdBMkZkSkhSbElkQ0M2bFVjaHdWSE5PVGNwRGNLaVVacjY4OUZjYVhWZzlQNDFQOVhn?oc=5": 1796358672.9832854,
@@ -1675,7 +1673,9 @@
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVVnVS16WVpkTndoYmxDNmJGX2Itd19qcVpJTTMycngwaktrUDhxcnc0dGJOZ2lfVWt5bzdhUElIRkJPNmlBNFFNQTFzdW96TjZWMm5FZU1DVmZqWWJHeWhUb2lsa3lDdEhwZko3VW53aDg3REo5eEhmNFQ2NlhRbA?oc=5": 1796530846.3050716,
   "http://english.ratopati.com/story/89720/how-much-risk-is-nepal-from-the-new-variant-of-covid-spreading-in-the-us-and-canada": 1796530846.3050716,
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NkcwYzdDcGdYYXE2b2RJTGxRQkE0eHIxd3VYT0NtMWxyNGRQWEJwWFpvMnZMZEhZR1NwanMwWjhWXzBxZ3ZvUURwRVJoUE9pV1JCUzRJdnlBTGs0M0hKV0JwRzh3TWN6OXdCenJZZHc?oc=5": 1796530846.3050716,
-  "https://kathmandupost.com/money/2026/12/06/nepal-s-road-network-is-struggling-to-keep-up-with-ev-growth": 1796530846.3050716
+  "https://kathmandupost.com/money/2026/12/06/nepal-s-road-network-is-struggling-to-keep-up-with-ev-growth": 1796530846.3050716,
+  "http://english.ratopati.com/story/89722/volleyball-at-dashain-national-games-begins-today": 1796531469.4309578,
+  "http://english.ratopati.com/story/89721/lets-fight-against-any-financial-criminals-who-rob-the-country-and-its-citizens-financially-oppressed-organization": 1796531469.4309578
  },
  "queue": [
   {
@@ -3134,29 +3134,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Revolutionary Communist Party Spokesperson Hemant Prakash Oli 'Sudarshan' Suffers Stroke",
-   "summary": "Kathmandu. Revolutionary Communist Party spokesperson Hemant Prakash Oli 'Sudarshan' has suffered a stroke. Sudarshan, who has been suffering from sugar...",
-   "link": "http://english.ratopati.com/story/89715/revolutionary-communist-party-spokesperson-oli-suffers-brain-injury",
-   "source": "Ratopati EN",
-   "ts": 1796526705,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hemanta-prakash-oli_rsyrmewWpK.jpg",
-   "lang": "en",
-   "hl": "Revolutionary Communist Party Spokesperson Hemant Prakash Oli 'Sudarshan' Suffers Stroke",
-   "en": "Revolutionary Communist Party Spokesperson Hemant Prakash Oli 'Sudarshan' Suffers Stroke",
-   "ne": "Revolutionary Communist Party Spokesperson Hemant Prakash Oli 'Sudarshan' Suffers Stroke",
-   "imp": 3,
-   "tags": [
-    "HemantPrakashOli",
-    "CommunistParty",
-    "Health"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -9037,9 +9014,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796531472.5042658,
+   "en": "Revolutionary Communist Party Spokesperson Hemant Prakash Oli Suffers Stroke in Kathmandu",
+   "ne": "Revolutionary Communist Party Spokesperson Hemant Prakash Oli Suffers Stroke in Kathmandu",
+   "link": "http://english.ratopati.com/story/89715/revolutionary-communist-party-spokesperson-oli-suffers-brain-injury",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796530850,
+ "updated": 1796531472,
  "pending_since": 1796529678.3848097,
  "fb_blocks": [
   1790350880.4125228,
