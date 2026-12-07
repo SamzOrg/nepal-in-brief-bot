@@ -1673,7 +1673,11 @@
   "https://gorkhapatraonline.com/news/231764": 1796608879.9097626,
   "https://gorkhapatraonline.com/news/231763": 1796608879.9097626,
   "https://kathmandupost.com/art-culture/2026/12/07/how-martin-chautari-is-keeping-the-culture-of-debate-alive-in-nepal": 1796608879.9097626,
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2lZUnRJa0V2Y1VIb3V3dDhHZ0NJYlVvUE1HYnMyS3hwWmNWMTJnRXJKeDhYU0Ntc0pCVFVyYXZGS3JiemQ3UVpicDE0eUJLX0g5bjduTmk5TFl5cjlaVHpVdUlxTkpfWWVSb1F3RkxpOUZKYW0xZG1vYVlrMUp0V0pBNlBBUzlKekV6YVRIbWNNN3FuOUR6M2UzX3ROX21BVTJNRXRSbjBZMndYQ1M3LUx0Y0t1b00?oc=5": 1796608987.371441
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2lZUnRJa0V2Y1VIb3V3dDhHZ0NJYlVvUE1HYnMyS3hwWmNWMTJnRXJKeDhYU0Ntc0pCVFVyYXZGS3JiemQ3UVpicDE0eUJLX0g5bjduTmk5TFl5cjlaVHpVdUlxTkpfWWVSb1F3RkxpOUZKYW0xZG1vYVlrMUp0V0pBNlBBUzlKekV6YVRIbWNNN3FuOUR6M2UzX3ROX21BVTJNRXRSbjBZMndYQ1M3LUx0Y0t1b00?oc=5": 1796608987.371441,
+  "https://risingnepaldaily.com/news/89469": 1796609448.8842177,
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUl3SWkxNkd6M1RNNUtqVDVLVGlObnZNYTVYTU5pSGtodDMwdV9tRWpvanpJZEhuMXBsOU56TmFqWnV5Y3FJNEVVSW5qOU5FdGNKQ29sYUFZSlFPRk56QUFmaEdrSFFFODFjMGZJanV6Z2dSZ200ekJ5SlhDNDB0MW5VVWdwVjF2eWdDbE9yeEhXaFR1b1NTUzdJQXQzSTJ5ZlVz?oc=5": 1796609448.8842177,
+  "https://kathmandupost.com/world/2026/12/07/israel-s-eisenkot-says-he-has-formed-government-to-oust-netanyahu": 1796609448.8842177,
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxONV9XSklaRjVzQ2QwNElxbDFoakEyYVlnSDJ4Y2ZvSVdRTmpYME84Unp3NVVjLUQwcHAwMF9WNVJsTHlPQ2hnRno3U3h1R2t2WWxSRVJHa3RvUl9XeUI5YWRER0dQSUdlTVI2LUw3MHlNOUItTllmQ1RGcnM1Y1lGN2M5a3JoRnlPd1IwUG9mUXRZbzlmdk1vNjU2ZkR3NWs5VkhYMm1FbkR1SDJ1ZEF2b0RCNXF6NkZGNkRiZWZST2NnRVVUbGlaakVRZXRfUQ?oc=5": 1796609448.8842177
  },
  "queue": [
   {
@@ -2043,7 +2047,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "An eye-opening experience in Nepal",
@@ -2178,7 +2182,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Ludhiana veterinary university, Nepalese delegation explore collaboration options",
@@ -8680,9 +8684,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796609453.5528374,
+   "en": "Kathmandu families receive DNA-identified remains of Aug 26 flood victims",
+   "ne": "Kathmandu families receive DNA-identified remains of Aug 26 flood victims",
+   "link": "https://asianews.network/nepals-aug-26-flood-they-found-their-loved-ones-remains-now-families-wonder-where-to-perform-the-last-rites/",
+   "source": "Asia News Network",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796608993,
+ "updated": 1796609454,
  "pending_since": 1796608879.9097626,
  "fb_blocks": [
   1790350880.4125228,
