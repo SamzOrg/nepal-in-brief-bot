@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89398": 1796439045.7565098,
   "https://english.khabarhub.com/2026/05/578048/": 1796439688.5971014,
   "http://english.ratopati.com/story/89591/15-games-being-held-today-at-dashain-national-games": 1796439688.5971014,
   "http://english.ratopati.com/story/89590/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued-safely": 1796439688.5971014,
@@ -1668,7 +1667,13 @@
   "https://risingnepaldaily.com/news/89467": 1796610662.3430905,
   "https://www.ujyaaloonline.com/detail/134196": 1796611247.2637677,
   "https://baahrakhari.com/detail/509249": 1796611247.2637677,
-  "https://theannapurnaexpress.com/story/69373": 1796611247.2637677
+  "https://theannapurnaexpress.com/story/69373": 1796611247.2637677,
+  "https://risingnepaldaily.com/news/89473": 1796611846.7583747,
+  "https://www.gorkhapatraonline.com/news/231770": 1796611846.7583747,
+  "https://www.gorkhapatraonline.com/news/231769": 1796611846.7583747,
+  "https://www.gorkhapatraonline.com/news/231768": 1796611846.7583747,
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEh3MGNKeTFmZUp2LS1qRkxmcElXaHlFWk1uQkk1akpOUXRma1JNZWFDNWEtUThYb1RWTE1GUG45Z1dxRlNoTm02aTg3dmZaS1JiREtZemtTVHM1a21XSThVYTVQV2VVX2pHbFJBazI0UUxLendrXzhjeWhZa0NqLUNfbnJybHhIWjNCd3dPMmpkSVBGUERMNzl0R3JRaXpCQlg3cHBveG9QM05ibVZ2Snk1RWdtSG9BWEhJVXZQY3MyN1RSR0HSAcYBQVVfeXFMT3hIdzBjSnkxZmVKdi0takZMZnBJV2h5RVpNbkJJNWpKTlF0ZmtSTWVhQzVhLVE4WG9UVkxNRlBuOWdXcUZTaE5tNmk4N3ZmWktSYkRLWXprU1RzNWttV0k4VWE1UFdlVV9qR2xSQWsyNFFMS3p3a184Y3loWWtDai1DX25ycmx4SFozQnd3TzJqZElQRlBETDc5dEdyUWl6QkJYN3Bwb3hvUDNOYm1Wdkp5NUVnbUhvQVhISVV2UGNzMjdUUkdB?oc=5": 1796611846.7583747,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLSlhhTHVUaFFxTTA4YjYxMkZXd05JV3JneEpHXzZwV05JWjhuRjhrS1l6d1VtLTdFTm1qRS1QeTQxbWNja2NVMGREM2hQUkh0?oc=5": 1796611846.7583747
  },
  "queue": [
   {
@@ -2806,7 +2811,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Haitians hope new life as gang crackdown intensifies",
@@ -2898,29 +2903,6 @@
    "hits": 1
   },
   {
-   "title": "Ordinance Terror: Constitutional Expert Warns of Risks in Government's Approach",
-   "summary": "According to the constitution, the government can recommend any ordinance, but its decision is made by the parliament. An ordinance...",
-   "link": "http://english.ratopati.com/story/89815/the-working-style-of-the-president-and-prime-minister-is-not-appropriate-in-a-democratic-system",
-   "source": "Ratopati EN",
-   "ts": 1796609700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ram-chandra-balen_RH4sxClUf5.jpg",
-   "lang": "en",
-   "hl": "Ordinance Terror: Constitutional Expert Warns of Risks in Government's Approach",
-   "en": "Ordinance Terror: Constitutional Expert Warns of Risks in Government's Approach",
-   "ne": "Ordinance Terror: Constitutional Expert Warns of Risks in Government's Approach",
-   "imp": 4,
-   "tags": [
-    "Ordinance",
-    "Constitution",
-    "Expert"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पक्राउको वैधता नाप्ने विधि",
    "summary": "कुनै आरोपमा व्यक्तिलाई थुनामा राख्नुपर्दा धेरै कुरामा विचार पुर्‍याउनु पर्छ । व्यक्तिलाई कुनै फौजदारी आरोप लगाइयो, उसलाई पक्राउ गरियो, मुद्दा हेर्ने अधिकारीको अनुमतिले थप थुनामा रा...",
    "link": "https://gorkhapatraonline.com/news/231769",
@@ -2940,7 +2922,7 @@
    "cat": "crime",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Organic trade flourishes outside stadium amid National Games",
@@ -3008,7 +2990,7 @@
    "cat": "crime",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Vashistha's 'Rediscovery of Discoveries' released",
@@ -8929,9 +8911,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796611853.1746655,
+   "en": "Constitutional Expert Warns Government Ordinance Approach Risks Legal System",
+   "ne": "Constitutional Expert Warns Government Ordinance Approach Risks Legal System",
+   "link": "http://english.ratopati.com/story/89815/the-working-style-of-the-president-and-prime-minister-is-not-appropriate-in-a-democratic-system",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796611253,
+ "updated": 1796611853,
  "pending_since": 1796611247.2637677,
  "fb_blocks": [
   1790350880.4125228,
