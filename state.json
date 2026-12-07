@@ -1994,7 +1994,8 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZFNjbjVEZTFzeV8zQVRyaHZkT0RRalRDeTY0eUlhX1ZiVVRKVzhmbF9Md1UxM2huZjJlM3pIbXJtOE9HZHBaQnBqb1FkQkl5eFJRcDcxWXVvNXhzU2pPYUhibGo4YWt4Z09NQjlqZlQyR0xRbVNhV0x2ZzZqdk5fQ1JwZk5vbFFkWlRHUTFvcWctR0dFMlpyV2J6dlRPRm1zUUZPNUFB?oc=5": 1796672060.3408976,
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tZzY1Z056S0s1eTdrbnlHeFFxMWItWnNmZk9sVzNLVlNGY24tMTZCaWFXZ0o2R3ZQQjVOSjBvd0dzMVcxZkR4NkFpdkQ4R2lUdXF1VEtLZ2lIWmFO?oc=5": 1796672060.3408976,
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE55RzAyMTUwLUFzWElRVUZSQVVWYk5NSTJvaldWVkw5cENOS1g0RGgzdzMtSDNrX1dEcEt4VVpqdV9yS2E3am9LaVo3U3UxeTBWMTNRQlU5ZmJjOEdlV3ZTaDZ6c3I?oc=5": 1796672060.3408976,
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeEVic2xfMHdZNlo1bzN1dGVaMW5peVBfLVJNeUNtSUxsYTBwQkdnR29IOUU5emJnZTF4Y0dqS3hzZHkxQTFhdzZaanU4NTBaVTZ3bmFwOGdxdExZa3pUVWxvQkljU3FrUHhpYTM2VHNGaTlMdDlNMy15WG1tUFJ6QlJyZ2EycE1u?oc=5": 1796673050.5077577
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeEVic2xfMHdZNlo1bzN1dGVaMW5peVBfLVJNeUNtSUxsYTBwQkdnR29IOUU5emJnZTF4Y0dqS3hzZHkxQTFhdzZaanU4NTBaVTZ3bmFwOGdxdExZa3pUVWxvQkljU3FrUHhpYTM2VHNGaTlMdDlNMy15WG1tUFJ6QlJyZ2EycE1u?oc=5": 1796673050.5077577,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXVOLUxmR1ZucnNibFJmYVJvZVptNmVsdnN4cHdFaWUwd21UMjRaV0hzWGVfVWVlQmtjTE4tTHlUTEQycGVtUEIzTVA5M3BIbXRtMFh1Nmd6cmNVb2hmRjUtSkxBeHB5ZVpPVk5ITXZobWZiSUJYRnd1dWFCalBEZmNsZWRqbmNJT3ExODY0N25CMl93TjdGVDdWSWg1dDBJa2VCZWpidHpCNkNOeXZnRw?oc=5": 1796673677.9442363
  },
  "queue": [
   {
@@ -2106,29 +2107,6 @@
    "val": 3,
    "teaser": false,
    "hits": 4
-  },
-  {
-   "title": "खुलामञ्चबाट देउवाले गरे शशांकलाई सभापति अनुमोदन",
-   "summary": "नेपाली कांग्रेसका निवर्तमान सभापति शेरबहादुर देउवाले आफ्नो उत्तराधिकारीका रूपमा पूर्वमहामन्त्री शशांक कोइरालालाई अघि सारेका छन्।",
-   "link": "https://www.setopati.com/politics/404229",
-   "source": "Setopati",
-   "ts": 1796644602,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "खुलामञ्चबाट देउवाले गरे शशांकलाई सभापति अनुमोदन",
-   "en": "खुलामञ्चबाट देउवाले गरे शशांकलाई सभापति अनुमोदन",
-   "ne": "खुलामञ्चबाट देउवाले गरे शशांकलाई सभापति अनुमोदन",
-   "imp": 3,
-   "tags": [
-    "SherBahadurDeuba",
-    "ShashankaKoirala",
-    "NepaliCongress"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "बालबालिकाको सवालमा संवेदनशील बन्न सञ्चारमाध्यमसँग आग्रह",
@@ -10497,8 +10475,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1796673052,
- "pending_since": null,
+ "updated": 1796673679,
+ "pending_since": 1796673677.9442363,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
