@@ -2022,51 +2022,6 @@
    "hits": 1
   },
   {
-   "title": "बुद्धिचालमा पुलिसलाई ३ स्वर्ण",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509373",
-   "source": "Baahrakhari",
-   "ts": 1796656826,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बुद्धिचालमा पुलिसलाई ३ स्वर्ण",
-   "en": "बुद्धिचालमा पुलिसलाई ३ स्वर्ण",
-   "ne": "बुद्धिचालमा पुलिसलाई ३ स्वर्ण",
-   "imp": 2,
-   "tags": [
-    "Police",
-    "Gold"
-   ],
-   "cat": "crime",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Bagmati Province Assembly Sees Impact of Nepali Congress Internal Dispute",
-   "summary": "Kathmandu. The impact of the dispute between Nepali Congress President Gagan Thapa and former President Sher Bahadur Deuba factions is...",
-   "link": "http://english.ratopati.com/story/89954/10-mps-turn-out-in-favor-of-deuba-in-bagmati-what-is-the-risk-of-action",
-   "source": "Ratopati EN",
-   "ts": 1796656472,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/deuba_qt4KWmwhvV.webp",
-   "lang": "en",
-   "hl": "Bagmati Province Assembly Sees Impact of Nepali Congress Internal Dispute",
-   "en": "Bagmati Province Assembly Sees Impact of Nepali Congress Internal Dispute",
-   "ne": "Bagmati Province Assembly Sees Impact of Nepali Congress Internal Dispute",
-   "imp": 3,
-   "tags": [
-    "BagmatiAssembly",
-    "NCDispute",
-    "Province"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "दुई थान भरुवा बन्दुकसहित एक जना पक्राउ",
    "summary": "प्रकाश नेपालइलाम, मङ्सिर २१ गते । इलामको रोङ गाउँपालिकाबाट अवैध भरुवा बन्दुकसहित एक पुरुष पक्राउ पर्नुभएको छ । प्रहरीले रोङ गाउँपालिका-२ दुधेका ५२ वर्षीय रुद्रबहादुर तामाङलाई दुई थ...",
    "link": "https://www.gorkhapatraonline.com/news/231868",
@@ -2653,29 +2608,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Nepal's Foreign Minister to QNA: Qatar Plays Critical Role in Mediation and Promoting Peace and Stability Regionally and Internationally",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSW56b0V6NWFQU2JfdE5BdHBFVXAwa1NBSDFMUDZDbkJTRHgzblhmRWJTOWxJZDZnY3JxbEp4YXRRdFlfQV9yTEpiMjZTb1l4M1I2c1dmdjNwZ1pTQ0ZJbWl1RjNrNU8wWXBTTWMxZ2Y0QXpQT3hMaTNraFBYRGdYRS1NdE9fZUQ0cHA2Ykg5cHNXSzRUQ2FRdTUwOGMtbWNMT1ZxOXZLYjBUeFp2aWw4OW5BYUEyYVBDeVB2Xzc2dkRtT1VwZE55UHB0V0hZMjZNajZIZVZ4dGFWajk5M19jb3licmN5TS1WbTVaanFWQVl3YkJTVEk0d3ZWU1ZNRXFBV3c?oc=5",
-   "source": "Fana News -",
-   "ts": 1796662048,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's Foreign Minister to QNA: Qatar Plays Critical Role in Mediation and Promoting Peace and Stability Regionally and Internationally",
-   "en": "Nepal's Foreign Minister to QNA: Qatar Plays Critical Role in Mediation and Promoting Peace and Stability Regionally and Internationally",
-   "ne": "Nepal's Foreign Minister to QNA: Qatar Plays Critical Role in Mediation and Promoting Peace and Stability Regionally and Internationally",
-   "imp": 3,
-   "tags": [
-    "ForeignMinister",
-    "Qatar",
-    "Diplomacy"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
    "hits": 1
   }
  ],
@@ -9180,9 +9112,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "tech"
+  },
+  {
+   "ts": 1796685652.039105,
+   "en": "Nepal FM tells QNA Qatar plays critical role in regional and international mediation, peace",
+   "ne": "Nepal FM tells QNA Qatar plays critical role in regional and international mediation, peace",
+   "link": "https://www.fananews.com/language/en/nepals-foreign-minister-to-qna-qatar-plays-critical-role-in-mediation-and-promoting-peace-and-stability-regionally-and-internationally/",
+   "source": "Fana News -",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1796685057,
+ "updated": 1796685653,
  "pending_since": 1796685052.6794136,
  "fb_blocks": [
   1790350880.4125228,
