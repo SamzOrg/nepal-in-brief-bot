@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89626/administration-seals-petrol-pump-and-nursery-operating-on-encroached-land-of-tu-today": 1796452852.2595973,
   "http://english.ratopati.com/story/89632/about-3000-people-obtained-work-permits-from-dhanusha-in-a-month": 1796453444.522271,
   "https://www.setopati.com/sports/NationalGames/404049": 1796453444.522271,
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMVdxNFBfVkF2R3Z6bDMtQllETlVCTVRGTnFzcVl4WDB4NndJNnZCa01VYl83amtUdzRPZzRPSkNQaC1DVzRTN0lhU0VQeUVJcTR4R1o0OE9hYS1qYldnOUVNbHRHbEFteXFxb0J2ZFVkTy1jRnNRR1R6VUxhNTdSVW1tRTF1bjN3QURRLUFwTjBIQ2xsQ2U0?oc=5": 1796453444.522271,
@@ -1771,7 +1770,10 @@
   "https://english.onlinekhabar.com/bishwaprakash-urges-deuba-faction-to-focus-on-introspection-at-convention.html": 1796625080.9406323,
   "https://english.onlinekhabar.com/energy-minister-water-conference.html": 1796625080.9406323,
   "https://english.onlinekhabar.com/clash-at-shashank-koiralas-residence.html": 1796625080.9406323,
-  "https://english.onlinekhabar.com/complete-jumlas-stalled-stadium.html": 1796625080.9406323
+  "https://english.onlinekhabar.com/complete-jumlas-stalled-stadium.html": 1796625080.9406323,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHBlSlRxcV9PUVpsbkdHZ19UaUw4cXBIX25rWkM3TTZYUmFtWnR2bTV4UENJUmpCdEZFb2c2ejhmR1dSM2JXWk4tTjJKdHM5b1NjN29CX2M0SDVLTXNJcjdkdzNMN3FoNDVYdWx3RTlmUFBQemdJeUY2b2tTUjJNaC05eUpZd1FndmkzUmNVaXJxeklBTFNCOWtaV05zLTRHaGlic3NrNjZLcjQ?oc=5": 1796625654.529199,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmR1RmRDWW5MMVR1V1NDSXREYnBqeUk5c0pwRE80YTRfYU52YThJa3JMU01ZYWcwLVpTakUtY1RZY25EUDhyRktMQUpQOFFHRl84a0huNm9WV0kxc29Ic3BlWERrczctMHRVOF9vOUdFRUFDVEx5ZkVFZXNHeC1ScFRGV1ItS3RyRHZSZE9nMUlsMXZNWUF6aFdyaldESVEzTjh3bm9Obnl3am51NUVOdll3T1Fvcl9YbFdqR2tOZVIzOG5KWXd2MldUcHZnNE0?oc=5": 1796625654.529199,
+  "https://kathmandupost.com/football/2026/12/07/apf-close-in-on-semi-finals-with-second-straight-win": 1796625654.529199
  },
  "queue": [
   {
@@ -5242,29 +5244,6 @@
    "hits": 1
   },
   {
-   "title": "12 injured in jeep accident in Gorkha",
-   "summary": "Kathmandu, December 7 A jeep has met with an accident in Baseri, Gandaki Rural Municipality-8, Gorkha. According to Gorkha Police, 12 people, including the driver, have been injured in the accident. The jeep, bearing...",
-   "link": "https://english.onlinekhabar.com/12-injured-in-jeep-accident-in-gorkha.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796623854,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Gorkha-Accident.png",
-   "lang": "en",
-   "hl": "12 injured in jeep accident in Gorkha",
-   "en": "12 injured in jeep accident in Gorkha",
-   "ne": "12 injured in jeep accident in Gorkha",
-   "imp": 3,
-   "tags": [
-    "Gorkha",
-    "Accident",
-    "Injured"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bishwa Prakash urges Deuba faction to focus on introspection at convention",
    "summary": "Kathmandu, December 7 Nepali Congress Vice-President Bishwaprakash Sharma has expressed hope that the convention being organised by the Sher Bahadur Deuba faction will not turn into a conference of condemnation. The...",
    "link": "https://english.onlinekhabar.com/bishwaprakash-urges-deuba-faction-to-focus-on-introspection-at-convention.html",
@@ -5328,6 +5307,50 @@
     "Jumla",
     "Stadium",
     "SportsMinister"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmR1RmRDWW5MMVR1V1NDSXREYnBqeUk5c0pwRE80YTRfYU52YThJa3JMU01ZYWcwLVpTakUtY1RZY25EUDhyRktMQUpQOFFHRl84a0huNm9WV0kxc29Ic3BlWERrczctMHRVOF9vOUdFRUFDVEx5ZkVFZXNHeC1ScFRGV1ItS3RyRHZSZE9nMUlsMXZNWUF6aFdyaldESVEzTjh3bm9Obnl3am51NUVOdll3T1Fvcl9YbFdqR2tOZVIzOG5KWXd2MldUcHZnNE0?oc=5",
+   "source": "myRepublica",
+   "ts": 1796620423,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+   "en": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+   "ne": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
+   "imp": 1,
+   "tags": [
+    "Ukraine",
+    "RussianTroops"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "APF close in on semi-finals with second straight win",
+   "summary": "Defending champions beat Sudurpashchim 3-0, with Rasmi Kumari Ghising scoring twice to take her tournament tally to nine goals.",
+   "link": "https://kathmandupost.com/football/2026/12/07/apf-close-in-on-semi-finals-with-second-straight-win",
+   "source": "Kathmandu Post",
+   "ts": 1796611255.2409608,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "APF close in on semi-finals with second straight win",
+   "en": "APF close in on semi-finals with second straight win",
+   "ne": "APF close in on semi-finals with second straight win",
+   "imp": 2,
+   "tags": [
+    "APF",
+    "SemiFinals"
    ],
    "cat": "sports",
    "val": 3,
@@ -11352,10 +11375,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796625660.953409,
+   "en": "12 injured in jeep accident in Baseri, Gorkha",
+   "ne": "12 injured in jeep accident in Baseri, Gorkha",
+   "link": "https://english.onlinekhabar.com/12-injured-in-jeep-accident-in-gorkha.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796625090,
- "pending_since": null,
+ "updated": 1796625661,
+ "pending_since": 1796625654.529199,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
