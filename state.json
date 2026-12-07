@@ -1959,7 +1959,13 @@
   "http://english.ratopati.com/story/89926/pakistans-comments-on-indias-internal-affairs-are-malicious-indian-external-affairs-ministry": 1796642451.4878066,
   "https://baahrakhari.com/detail/509328": 1796642451.4878066,
   "http://english.ratopati.com/story/89923/oli-said-lets-see-how-many-days-we-wont-talk": 1796642451.4878066,
-  "http://english.ratopati.com/story/89921/financial-resources-uncertain-budhigandaki-showcase-worth-rs-4-trillion": 1796642451.4878066
+  "http://english.ratopati.com/story/89921/financial-resources-uncertain-budhigandaki-showcase-worth-rs-4-trillion": 1796642451.4878066,
+  "https://gorkhapatraonline.com/news/231841": 1796642824.431205,
+  "https://gorkhapatraonline.com/news/231840": 1796642824.431205,
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MOHROb2hwU0x1Qnphb1ViVF9PelNiSGtjX1BER2hRSHFHNUVKVS1TZkdSeW1fMjJKR0M0SUt1Qm96NVJDQ3FaaXBaRmVXZVRkU2lYaE1scWxpaXN60gFcQVVfeXFMTkw4dE5vaHBTTHVCemFvVWJUX096U2JIa2NfUERHaFFIcUc1RUpVLVNmR1J5bV8yMkpHQzRJS3VCb3o1UkNDcVppcFpGZVdlVGRTaVhoTWxxbGlpc3o?oc=5": 1796642824.431205,
+  "https://kathmandupost.com/politics/2026/12/07/oli-says-democracy-has-been-hijacked-in-nepal": 1796642824.431205,
+  "https://gorkhapatraonline.com/news/231843": 1796642824.431205,
+  "https://gorkhapatraonline.com/news/231842": 1796642824.431205
  },
  "queue": [
   {
@@ -2007,52 +2013,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
-   "summary": "SUNSARI: Tourist arrivals at Raas Lake in Ramdhuni Municipality-7, Sunsari, have increased following improvements in road access and other infrastructure. Local resident Hari Rai said better road connectivity has made...",
-   "link": "https://english.khabarhub.com/2026/07/578279/",
-   "source": "Khabarhub EN",
-   "ts": 1796613961,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Rass-Lake-Sunsari-400x220.jpg",
-   "lang": "en",
-   "hl": "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
-   "en": "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
-   "ne": "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
-   "imp": 2,
-   "tags": [
-    "RaasLake",
-    "Sunsari",
-    "Tourism"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "यी भूभागमा आज वर्षा/हिमपात र हावाहुरीको पूर्वानुमान",
-   "summary": "कर्णालीको हिमाली र कोसी प्रदेशको पहाडी भूभागका एक-दुई स्थानमा पनि हल्का वर्षा/हिमपातको सम्भावना रहेको महाशाखाले जनाएको छ ।",
-   "link": "https://baahrakhari.com/detail/509253",
-   "source": "Baahrakhari",
-   "ts": 1796613660,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "यी भूभागमा आज वर्षा/हिमपात र हावाहुरीको पूर्वानुमान",
-   "en": "यी भूभागमा आज वर्षा/हिमपात र हावाहुरीको पूर्वानुमान",
-   "ne": "यी भूभागमा आज वर्षा/हिमपात र हावाहुरीको पूर्वानुमान",
-   "imp": 2,
-   "tags": [
-    "Agriculture",
-    "Mechanization",
-    "कृषि"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "मुस्ताङको फोहोर पोखरामा",
@@ -6198,28 +6158,6 @@
    "hits": 1
   },
   {
-   "title": "Democracy has been hijacked: UML Chairman Oli",
-   "summary": "KATHMANDU: CPN-UML Chairman and former Prime Minister KP Sharma Oli has said that democracy has been hijacked and is facing serious challenges. Speaking at the inauguration of the 15th General Convention organized by...",
-   "link": "https://english.khabarhub.com/2026/07/578337/",
-   "source": "Khabarhub EN",
-   "ts": 1796641059,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/KP-Oli--400x220.jpg",
-   "lang": "en",
-   "hl": "Democracy has been hijacked: UML Chairman Oli",
-   "en": "Democracy has been hijacked: UML Chairman Oli",
-   "ne": "Democracy has been hijacked: UML Chairman Oli",
-   "imp": 4,
-   "tags": [
-    "UML",
-    "Oli"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "KP Sharma Oli States Gen Z Movement Participants Should Understand Political Parties",
    "summary": "Kathmandu. CPN-UML Chairman KP Sharma Oli has said that those who came from the Gen Z movement should understand the...",
    "link": "http://english.ratopati.com/story/89920/people-should-understand-the-importance-of-political-parties-kp-oli",
@@ -6678,7 +6616,7 @@
    "cat": "world",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Private sector's role vital for national economy: President Paudel",
@@ -6843,7 +6781,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "चिकित्सकमाथि दुर्व्यवहार आरोपमा युवक पक्राउ",
@@ -6983,6 +6921,29 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "बाढी प्रभावित परिवारलाई न्यानो कपडा र राहत रकम सहयोग",
+   "summary": "काठमाडौँ, मङ्सिर २१ गते । रसुवाको आमाछोदिङ्मो गाउँपालिका-४ र ५ का गोल्जोङ र चिलिमेमा बसोबास गर्ने करिब ९०० घरपरिवार बाढी प्रभावितलाई न्यानो कपडा तथा राहत रकम सहयोग गरिएको छ । पूर्व...",
+   "link": "https://gorkhapatraonline.com/news/231843",
+   "source": "Gorkhapatra",
+   "ts": 1796642346,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/395288/conversions/tamang-dhedungko-sahayog-pic-original.jpg",
+   "lang": "ne",
+   "hl": "बाढी प्रभावित परिवारलाई न्यानो कपडा र राहत रकम सहयोग",
+   "en": "बाढी प्रभावित परिवारलाई न्यानो कपडा र राहत रकम सहयोग",
+   "ne": "बाढी प्रभावित परिवारलाई न्यानो कपडा र राहत रकम सहयोग",
+   "imp": 3,
+   "tags": [
+    "FloodRelief",
+    "Nepal",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 2
   }
  ],
  "posted": [
@@ -13189,10 +13150,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796642829.3266823,
+   "en": "UML Chairman Oli claims democracy has been hijacked at Nepali Congress faction event",
+   "ne": "UML Chairman Oli claims democracy has been hijacked at Nepali Congress faction event",
+   "link": "https://english.khabarhub.com/2026/07/578337/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796642460,
- "pending_since": null,
+ "updated": 1796642830,
+ "pending_since": 1796642824.431205,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
