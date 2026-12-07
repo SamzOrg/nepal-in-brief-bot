@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB3Wi11Z2VCRzNaOHc5SlFZWWVwVkZIUGV1bFE0bVE1RFJxUF9WTkpUd3psbDF1RWVidEoxYUdkc2duMUptcm5TUHZTd0xIVndjRm9ZM1llOUE?oc=5": 1796431846.783908,
   "http://english.ratopati.com/story/89582/power-supply-to-be-cut-in-these-areas-of-the-kathmandu-valley-today-and-tomorrow": 1796432476.6902869,
   "https://gorkhapatraonline.com/news/231572": 1796433659.4430058,
   "https://baahrakhari.com/detail/509100": 1796433659.4430058,
@@ -1635,7 +1634,10 @@
   "http://english.ratopati.com/story/89802/the-swing-bridge-was-not-built-despite-spending-30-million-now-a-new-option-is-being-sought": 1796603463.9897075,
   "https://risingnepaldaily.com/news/89458": 1796603463.9897075,
   "https://risingnepaldaily.com/news/89457": 1796603463.9897075,
-  "https://gorkhapatraonline.com/news/231757": 1796604055.2956626
+  "https://gorkhapatraonline.com/news/231757": 1796604055.2956626,
+  "https://english.khabarhub.com/2026/07/578241/": 1796604647.2701476,
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSzR5Smp3bDVNOHVkdTVFd2hkRU1vWVdIVFZEcWVEYldmNFprMGZiVzNLckNjV3hBYXVpUmFrSkxqSTF3QWVIakFoZTk3U00yRGNoQWxaRzd3Yy1BOWthbjVSQndpd2owbVpZZWtTdUJSdzM3SDRHb2psVzBtUk9lWllPcjhnSVU0OXN3MG8yQlB4S2t2QWU2Qw?oc=5": 1796604647.2701476,
+  "https://news.google.com/rss/articles/CBMihwJBVV95cUxOc21XTDBDZS1TS1MwOFZTbmxwWmFzMVoxQlZkNWdwYlpMWVh2MEVCekxETzlNek8tRWpoYU94LTlxY3NLNHdGdEZ0NUpQVkY1VnNwbjhRUHBZTzcxdVIyV0tuRUR3UlRBcEVucUpqV2FhN2hrdjBydURHTVFUNFptQjUwN0wxVVZDZXlvVE96aDJ6RlZDR2x5Smc5SnZwcFNBN29Nd0FxT2h1UlBSSjFTbTFEWUQyTXgyUTNkTldoNzRwN3ZSNGh6dGp3eThqTThGblB3SENBOU05dWpkN09rdHRUTkQzQVA3NzY0UUttV0NXSWN1VkloQUxHUTdwczFrRVBrLUJnWQ?oc=5": 1796604647.2701476
  },
  "queue": [
   {
@@ -1681,52 +1683,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Pakistani Singer Rahat Fateh Ali Khan Denies Fraud Allegations",
-   "summary": "Kathmandu. Pakistani renowned singer Rahat Fateh Ali Khan has expressed sorrow over the fraud case registered against him and has...",
-   "link": "http://english.ratopati.com/story/89798/pakistani-singer-rahat-fateh-ali-khan-faces-fraud-complaint-denies-allegations-says-i-did-not-take-money",
-   "source": "Ratopati EN",
-   "ts": 1796575796,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
-   "lang": "en",
-   "hl": "Pakistani Singer Rahat Fateh Ali Khan Denies Fraud Allegations",
-   "en": "Pakistani Singer Rahat Fateh Ali Khan Denies Fraud Allegations",
-   "ne": "Pakistani Singer Rahat Fateh Ali Khan Denies Fraud Allegations",
-   "imp": 1,
-   "tags": [
-    "RahatFatehAliKhan",
-    "Pakistan",
-    "Music"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Why Bihar Village Children Sing Nepal's National Anthem",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWHhaMjVrS1g2cmVETjlzVE42Q2R2c1d6b1JWcEtOS3VWQjZjaW5ZaHdDT2ZpS29Cdkw5R25XNlI1QXZmZzgyWm15cEYyWVF6X3VfYXFxdEV5Sl9uQ0VKMHFETklkN0hGLWZrUnVqR2VheVo5QklnOGpKZnVxcXRhTHE5bFJDeDFZTjRCbFRWOWVHY21KQ21nTmpyd2p4UlBWdWRNRkdURENoSy1JdTVwV0FkU3BjN0lVS09aLUxvYnlaNG82MkxfUHYydWRJYjDSAdQBQVVfeXFMTXRsZTFWSENRS2hpMVg4aWdOVjdldVhWYVRwS2VRYXUxSE9NSktDUE12QnFwV3pON2NCbFFSelVJel91WFMxWmNKc25NaFdGUE4xX29KRWdmRU5uUk9kbGEzTThUVWpSWUxkZFFQdlBYWHZCZDRYNTJpYVVzRWoxVExmT2ptM3VBSGxwLXF6VlUxMTBjVWF4WFRIY3JJNS1IWkgxMV83R2plc2pWR1VNZzJ3UkV3WE93SVNGMm5pYlRuRlBoNk9OQlRZcHdyZkgzS0xNeVQ?oc=5",
-   "source": "The Times of India",
-   "ts": 1796575682,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Why Bihar Village Children Sing Nepal's National Anthem",
-   "en": "Why Bihar Village Children Sing Nepal's National Anthem",
-   "ne": "Why Bihar Village Children Sing Nepal's National Anthem",
-   "imp": 1,
-   "tags": [
-    "Bihar",
-    "NepalAnthem",
-    "India"
-   ],
-   "cat": "world",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -1955,7 +1911,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Suspension bridges connecting villages in Sarlahi",
@@ -8079,9 +8035,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796604652.9348104,
+   "en": "Care International launches three-year plan for Nepal flood survivors",
+   "ne": "Care International launches three-year plan for Nepal flood survivors",
+   "link": "https://www.rediff.com/news/commentary/2026/dec/07/a-flood-without-rain-a-nepal-survivor-on-the-tsunami-that-swept-her-home-and-livelihood-away/5447fa2fd7fbb94d007fd21c3f98c63b",
+   "source": "Rediff.com",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796604060,
+ "updated": 1796604653,
  "pending_since": 1796604055.2956626,
  "fb_blocks": [
   1790350880.4125228,
