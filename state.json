@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89386": 1796428883.9133112,
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeEhuY25VTEViZkFlcUlSMnBNQjQzYUdXZFJuX1VaNXVjNXdwVi01aGNaN2pNT0VuTjNnQlF4YlNwdUNBcFZHYTZYOFE5dmdWemlfYkJjRGZ3OVJwWjNoWVFMZUxVZThOX3VmbmtZQTNHbzVoRDFvTEZzV2Y5Nm55dmlEM0JfRFU4cFZ5ZTcyQnBCS0pSYk0tSV9uUDhlT2diTHBDWWkxX0xRQW9SSnhielp0c081Z05k?oc=5": 1796429447.9199986,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4bWVsbjVfSVVmbi1TSm5PRFlVQTRxWXdQNHc2NFd5b2ppY1hyWnEtRGhfQTNQWmJ6cTRLd1hkNk03X3BDazNiN1pfZGNIUHJyQUZJRmEyLW5VSVNWVTFtTC1meC0xV0RNakgyNGluYjMtTDJHWTVLcXZOYw?oc=5": 1796430047.3056896,
   "https://risingnepaldaily.com/news/89389": 1796430663.927107,
@@ -1638,28 +1637,6 @@
  },
  "queue": [
   {
-   "title": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
-   "summary": "Today is Sunday, 20th Mansir, 2083 BS. We have presented the top 10 main events of the day on Ratopati.com's...",
-   "link": "http://english.ratopati.com/story/89792/10-news-at-10-ordinance-creates-conflict-between-government-and-president-balen-rejoices-in-selective-decision",
-   "source": "Ratopati EN",
-   "ts": 1796572443,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
-   "lang": "en",
-   "hl": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
-   "en": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
-   "ne": "Nepal News Highlights: Government-President Conflict, Balen Shah's Decisions, Congress Convention, Flood Victims, and More",
-   "imp": 2,
-   "tags": [
-    "Government",
-    "FloodVictims"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
    "title": "दाहसंस्कार गरिसकेका आफन्तले पाए तीन महिनापछि शव",
    "summary": "काठमाडौं, मंसिर २० गते । आफन्त फर्किने आशा मरिसकेको थियो । घरमा शोक मनाइसकिएको थियो । हिन्दु परम्पराअनुसार कुशको शव बनाएर दाहसंस्कार पनि भइसकेको थियो । मनको एउटा कुनामा भने आफ्नै आ...",
    "link": "https://gorkhapatraonline.com/news/231750",
@@ -1722,28 +1699,6 @@
    "cat": "world",
    "val": 2,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Bagmati Province Assembly Members Criticize Federal Government's Federalism Implementation",
-   "summary": "Hetauda. Bagmati Province Assembly members have stated that the federal government is not honest in the implementation of federalism. At...",
-   "link": "http://english.ratopati.com/story/89794/the-federal-government-was-not-honest-in-implementing-federalism",
-   "source": "Ratopati EN",
-   "ts": 1796574235,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/944349791_2352556462263807_2145754915904871172_n_HXBrnPkwwN.webp",
-   "lang": "en",
-   "hl": "Bagmati Province Assembly Members Criticize Federal Government's Federalism Implementation",
-   "en": "Bagmati Province Assembly Members Criticize Federal Government's Federalism Implementation",
-   "ne": "Bagmati Province Assembly Members Criticize Federal Government's Federalism Implementation",
-   "imp": 3,
-   "tags": [
-    "BagmatiAssembly",
-    "Federalism"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2226,17 +2181,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1795996266.1186438,
-   "en": "Fears of child trafficking rise in Nepal three months after deadly floods",
-   "ne": "Fears of child trafficking rise in Nepal three months after deadly floods",
-   "link": "https://www.abc.net.au/news/2026-11-30/nepal-floods-lead-to-child-trafficking-fears/107431930",
-   "source": "ABC News & Headlines - Australian Broadcasting Corporation",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1795998056.1975546,
    "en": "IIT Kanpur likely to set up its first offshore campus in Nepal",
@@ -7978,9 +7922,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796601688.8310397,
+   "en": "Bagmati Assembly Members Criticize Federal Government Over Federalism Implementation in Hetauda",
+   "ne": "Bagmati Assembly Members Criticize Federal Government Over Federalism Implementation in Hetauda",
+   "link": "http://english.ratopati.com/story/89794/the-federal-government-was-not-honest-in-implementing-federalism",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796601057,
+ "updated": 1796601689,
  "pending_since": 1796601053.526036,
  "fb_blocks": [
   1790350880.4125228,
