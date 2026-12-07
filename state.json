@@ -1672,7 +1672,8 @@
   "https://gorkhapatraonline.com/news/231765": 1796608879.9097626,
   "https://gorkhapatraonline.com/news/231764": 1796608879.9097626,
   "https://gorkhapatraonline.com/news/231763": 1796608879.9097626,
-  "https://kathmandupost.com/art-culture/2026/12/07/how-martin-chautari-is-keeping-the-culture-of-debate-alive-in-nepal": 1796608879.9097626
+  "https://kathmandupost.com/art-culture/2026/12/07/how-martin-chautari-is-keeping-the-culture-of-debate-alive-in-nepal": 1796608879.9097626,
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOX2lZUnRJa0V2Y1VIb3V3dDhHZ0NJYlVvUE1HYnMyS3hwWmNWMTJnRXJKeDhYU0Ntc0pCVFVyYXZGS3JiemQ3UVpicDE0eUJLX0g5bjduTmk5TFl5cjlaVHpVdUlxTkpfWWVSb1F3RkxpOUZKYW0xZG1vYVlrMUp0V0pBNlBBUzlKekV6YVRIbWNNN3FuOUR6M2UzX3ROX21BVTJNRXRSbjBZMndYQ1M3LUx0Y0t1b00?oc=5": 1796608987.371441
  },
  "queue": [
   {
@@ -2520,29 +2521,6 @@
    "hits": 1
   },
   {
-   "title": "१२ वर्षसम्म बनेन पुल, राज्यको तीन करोड खर्च",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509247",
-   "source": "Baahrakhari",
-   "ts": 1796607360,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "१२ वर्षसम्म बनेन पुल, राज्यको तीन करोड खर्च",
-   "en": "१२ वर्षसम्म बनेन पुल, राज्यको तीन करोड खर्च",
-   "ne": "१२ वर्षसम्म बनेन पुल, राज्यको तीन करोड खर्च",
-   "imp": 3,
-   "tags": [
-    "Bridge",
-    "Infrastructure",
-    "विकास"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "छ करोडका चार वटा शीतभण्डार अलपत्र",
    "summary": "बैतडी समाचारदाता बैतडी, मङ्सिर २१ गते । करिब छ करोड रुपियाँ लागतमा बैतडीमा निर्माण गरिएका चार वटा शीतभण्डार (कोल्ड स्टोर) छ वर्षदेखि अलपत्र पर्दा जिल्लाका व्यावसायिक किसान मर्कामा...",
    "link": "https://www.gorkhapatraonline.com/news/231766",
@@ -2608,7 +2586,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "US F-16 Fighter Jet Crashes Near Strait of Hormuz After Being Hit by Another US Aircraft",
@@ -8691,9 +8669,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1796608991.0008214,
+   "en": "तनहुँ र चितवन जोड्ने घुमाउने पुल १२ वर्षदेखि अलपत्र, राज्यको तीन करोड खर्च",
+   "ne": "तनहुँ र चितवन जोड्ने घुमाउने पुल १२ वर्षदेखि अलपत्र, राज्यको तीन करोड खर्च",
+   "link": "https://baahrakhari.com/detail/509247",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796608886,
+ "updated": 1796608993,
  "pending_since": 1796608879.9097626,
  "fb_blocks": [
   1790350880.4125228,
