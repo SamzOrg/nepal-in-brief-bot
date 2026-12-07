@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134147": 1796442502.7374375,
-  "https://www.gorkhapatraonline.com/news/231585": 1796442502.7374375,
-  "https://www.gorkhapatraonline.com/news/231584": 1796442502.7374375,
-  "https://www.gorkhapatraonline.com/news/231583": 1796442502.7374375,
-  "http://english.ratopati.com/story/89595/truck-fire-in-china-tunnel-kills-26": 1796442645.917831,
   "https://risingnepaldaily.com/news/89403": 1796443280.1003888,
   "https://gorkhapatraonline.com/news/231593": 1796443280.1003888,
   "http://english.ratopati.com/story/89594/see-in-pictures-ghalegaun-the-hub-of-rural-tourism": 1796443280.1003888,
@@ -1705,32 +1700,14 @@
   "https://baahrakhari.com/detail/509253": 1796614846.529861,
   "https://www.gorkhapatraonline.com/news/231772": 1796614846.529861,
   "https://baahrakhari.com/detail/509252": 1796614846.529861,
-  "https://www.gorkhapatraonline.com/news/231771": 1796614846.529861
+  "https://www.gorkhapatraonline.com/news/231771": 1796614846.529861,
+  "https://english.onlinekhabar.com/deuba-faction-convention.html": 1796615446.0091834,
+  "https://gorkhapatraonline.com/news/231780": 1796615446.0091834,
+  "https://gorkhapatraonline.com/news/231779": 1796615446.0091834,
+  "https://gorkhapatraonline.com/news/231778": 1796615446.0091834,
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWZyWU40XzB2TDBsYk9yc0tuSWtGTmtXU3JETHhkU0Y0dFEzdlR4RmRTLVZ0TlVaeUpRRW9DZ1BFYmJadUlzaEYyZGhyWHphalhLYXhDMnVKd05vb1dVTnZMRlVWakdiMmZBS1R5YjA1Y2Z5OGsxcXNJeWFyWjViUXRQMUJpS3kxLWI1bWhBVmNaUWdCc0ZGTEttVlhTX2xjYTB2MEhsUXRJbEhqT00xbEY2WWRsTFZZdHc1VzhPamVzdw?oc=5": 1796615446.0091834
  },
  "queue": [
-  {
-   "title": "Ilam's Kanyam Becomes Tourist Hotspot Amidst Infrastructure Growth",
-   "summary": "Ilam. With the expansion of infrastructure and the operation of small, medium, and large hotels, the tourist destination Kanyam in...",
-   "link": "http://english.ratopati.com/story/89801/kanyam-becomes-a-tourist-destination-with-infrastructure-expansion",
-   "source": "Ratopati EN",
-   "ts": 1796586300,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/kanyam-ilam_DSC0918_qGCH5PyKgO.jpg",
-   "lang": "en",
-   "hl": "Ilam's Kanyam Becomes Tourist Hotspot Amidst Infrastructure Growth",
-   "en": "Ilam's Kanyam Becomes Tourist Hotspot Amidst Infrastructure Growth",
-   "ne": "Ilam's Kanyam Becomes Tourist Hotspot Amidst Infrastructure Growth",
-   "imp": 2,
-   "tags": [
-    "Ilam",
-    "Kanyam",
-    "Tourism"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Suspension bridges connecting villages in Sarlahi",
    "summary": "By Janarjan Khatri,Sarlahi, Dec. 7: More than a dozen villages in Sarlahi have been connected by newly built suspension...",
@@ -3435,7 +3412,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
@@ -3550,7 +3527,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Improved road access boosts tourist arrivals at Raas Lake in Sunsari",
@@ -3645,29 +3622,6 @@
    "hits": 1
   },
   {
-   "title": "Opposition Parties to Meet on Winter Session",
-   "summary": "Kathmandu. Leader of the main opposition Nepali Congress Parliamentary Party, Bhishma Raj Angdembe, has called a meeting of opposition parties....",
-   "link": "http://english.ratopati.com/story/89823/main-opposition-leader-angdembe-calls-for-a-meeting-of-opposition-parties",
-   "source": "Ratopati EN",
-   "ts": 1796614364,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bhismaraj-angdembe_SUOowAIcmD.jpg",
-   "lang": "en",
-   "hl": "Opposition Parties to Meet on Winter Session",
-   "en": "Opposition Parties to Meet on Winter Session",
-   "ne": "Opposition Parties to Meet on Winter Session",
-   "imp": 3,
-   "tags": [
-    "Fire",
-    "PoultryFarm",
-    "आगलागी"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पोल्ट्रिफर्ममा आगलागी, तीन हजार कुखुराका चल्ला मरे",
    "summary": "यज्ञप्रसाद सापकोटाबर्दिया, मङ्सिर २१ गते । बर्दियाको गुलरिया नगरपालिका वडा ४ कोटही मन्दिरनजिक रहेको पोल्ट्रिफर्ममा आगलागी हुँदा तीन हजार कुखुरा जलेर नष्ट भएका छन् । आज विहान ४ः३० ब...",
    "link": "https://www.gorkhapatraonline.com/news/231779",
@@ -3688,7 +3642,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Bala Chaturdashi Celebrated Across Nepal",
@@ -3734,7 +3688,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "यी भूभागमा आज वर्षा/हिमपात र हावाहुरीको पूर्वानुमान",
@@ -3761,17 +3715,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796010058.3888636,
-   "en": "Stuart Law Resigns as Nepal Men's Cricket Head Coach",
-   "ne": "Stuart Law Resigns as Nepal Men's Cricket Head Coach",
-   "link": "https://kathmandupost.com/cricket/2026/11/30/stuart-law-resigns-as-nepal-men-s-cricket-head-coach",
-   "source": "The Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": true,
-   "cat": "sports"
-  },
   {
    "ts": 1796010659.0960577,
    "en": "चार महिनामा २० अर्ब ४८ करोड रुपियाँभन्दा बढीको विद्युत् निर्यात",
@@ -9667,10 +9610,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1796615449.281059,
+   "en": "Nepal Opposition Parties to Meet at Singh Durbar to Discuss Winter Session",
+   "ne": "Nepal Opposition Parties to Meet at Singh Durbar to Discuss Winter Session",
+   "link": "http://english.ratopati.com/story/89823/main-opposition-leader-angdembe-calls-for-a-meeting-of-opposition-parties",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796614854,
- "pending_since": null,
+ "updated": 1796615450,
+ "pending_since": 1796615446.0091834,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
