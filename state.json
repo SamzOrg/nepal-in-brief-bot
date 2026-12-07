@@ -2044,29 +2044,6 @@
    "hits": 1
   },
   {
-   "title": "नेपालमा पहिलोपटक व्यावसायिक सवारीसाधनमा अशोक लेलेण्डको ५ वर्षको आधिकारिक वारेन्टी",
-   "summary": "",
-   "link": "https://www.setopati.com/kinmel/automobiles/404230",
-   "source": "Setopati",
-   "ts": 1796656080,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपालमा पहिलोपटक व्यावसायिक सवारीसाधनमा अशोक लेलेण्डको ५ वर्षको आधिकारिक वारेन्टी",
-   "en": "नेपालमा पहिलोपटक व्यावसायिक सवारीसाधनमा अशोक लेलेण्डको ५ वर्षको आधिकारिक वारेन्टी",
-   "ne": "नेपालमा पहिलोपटक व्यावसायिक सवारीसाधनमा अशोक लेलेण्डको ५ वर्षको आधिकारिक वारेन्टी",
-   "imp": 2,
-   "tags": [
-    "AshokLeyland",
-    "Warranty",
-    "Vehicles"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bagmati Province Assembly Sees Impact of Nepali Congress Internal Dispute",
    "summary": "Kathmandu. The impact of the dispute between Nepali Congress President Gagan Thapa and former President Sher Bahadur Deuba factions is...",
    "link": "http://english.ratopati.com/story/89954/10-mps-turn-out-in-favor-of-deuba-in-bagmati-what-is-the-risk-of-action",
@@ -2086,29 +2063,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सुटिङमा दीपु विनोद र विशालको नयाँ कीर्तिमान",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509372",
-   "source": "Baahrakhari",
-   "ts": 1796655986,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सुटिङमा दीपु विनोद र विशालको नयाँ कीर्तिमान",
-   "en": "सुटिङमा दीपु विनोद र विशालको नयाँ कीर्तिमान",
-   "ne": "सुटिङमा दीपु विनोद र विशालको नयाँ कीर्तिमान",
-   "imp": 2,
-   "tags": [
-    "DeepuVinod",
-    "Vishal",
-    "Record"
-   ],
-   "cat": "sports",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -2516,29 +2470,6 @@
    ],
    "cat": "crime",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZnFIU2RablY1RDRoWWtCeEs1R2NhY2ZBOTZxdmRKN3pQZTF5M2ZaclVxOHZrdzFRWExvRjBxSHYwbWR0UGpqQ0JMQlFOMzRDQkw1LU1jeWlzV081cXcxNjcwWmswVGVVVWVQMWxaVGY3UC0xTHpldDVXaTdFRm1RM0NKdXhrblF4S0thQXVkLUx2U2EwWUpBd0ppeXJLaTBhbzNWaER2SnBsZTdGME4tN0xpandZQ3hRVXhOdGw3RTdhUDNXbVE?oc=5",
-   "source": "myRepublica",
-   "ts": 1796657400,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
-   "en": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
-   "ne": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
-   "imp": 3,
-   "tags": [
-    "Telecom",
-    "ApiHimal",
-    "BikramTimilsina"
-   ],
-   "cat": "tech",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -9238,10 +9169,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796685056.8863645,
+   "en": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
+   "ne": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
+   "link": "https://myrepublica.nagariknetwork.com/news/telecom-services-to-reach-api-himal-base-camp-soon-minister-dr-timalsina-28-26.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1796684486,
- "pending_since": null,
+ "updated": 1796685057,
+ "pending_since": 1796685052.6794136,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
