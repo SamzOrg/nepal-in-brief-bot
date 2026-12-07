@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89404": 1796450482.4518428,
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTmMtb0JMZVg0UzRPNTlPRmxLOUVheVBjSE9hUXkwMkMtVUxHUUZnVkkxanRQdXNhbXVHUlNQX21mcWk4REZsRm43UERaZTV5clR1Wi1JTXpzRTQyUF9UekxFRXNSUzlxQUozNmRMUVcxcFhCZ00xM0FRYnY1N1NTczl3NDZLaGVQNnVyNTNKS2JFSy1TS1A0dlhobEdURzZlaF9rLU53d19CcVhleFE?oc=5": 1796451050.1402135,
   "https://www.setopati.com/social/404047": 1796451650.8956628,
   "http://english.ratopati.com/story/89619/apf-wins-bronze-in-mens-football": 1796451650.8956628,
   "http://english.ratopati.com/story/89618/call-to-utilize-the-experience-of-nepali-health-experts-abroad-in-transforming-the-health-system": 1796451650.8956628,
@@ -1762,7 +1760,12 @@
   "https://www.gorkhapatraonline.com/news/231802": 1796623280.252803,
   "https://baahrakhari.com/detail/509263": 1796623280.252803,
   "http://english.ratopati.com/story/89844/who-is-vying-for-the-positions-of-president-vice-president-and-general-secretary-in-the-deuba-group": 1796623280.252803,
-  "https://baahrakhari.com/detail/509262": 1796623280.252803
+  "https://baahrakhari.com/detail/509262": 1796623280.252803,
+  "https://baahrakhari.com/detail/509267": 1796623851.2929907,
+  "http://english.ratopati.com/story/89848/shashank-koiralas-personal-secretary-tiwari-assaulted": 1796623851.2929907,
+  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPc3M2QmZmVTRWb1YyV3FOcUxTX3NydkFGQm9MWmVScUJYSHo1M0RaTTJaN3E3SDBJN2stMW4ySWM3amN3eWtTakZZWHU0LVI5Z0hMTmEyX01DRHdhSldMZjZPaXg2eEp2T1NzM0dJYmZ5amwxWVF2VkMxU0RNQU5iS2hhX3lNd1JUcTFuS1hoRk9NNVp0RGtDdy0yN2tKNUhCRVNKaFN6U1Y5OU4yUGJIajBQSkJWQVhLVGZkbl80aVFyQkk4UDR4a0J1N2JwM0NwYW45clI3eTBJZ0NkYlhES0I2RUtHOG1qWlhPTUJzcUpWME5YLVHSAfwBQVVfeXFMT2hWSDM0VllJWmZHUXRkQ091TE9rRWVZM3BjRkJuMzNkZWdYemgxUXZHNUF4OVJYVjJmWHNTeWtyNEpETkJkOWRBNDZ4ck9Ka0RtYU8tQWhqNldWc292dFo1WEV1dEM3UlBVYnlvd2FWcktoZC10UmNuazlQWmdBVFhzRGhGcWV1dHNLWnBicHJrLS1kTGRyZ2xoOXQxS1VLZ0JfTm5CRFBsM1pPQ1hWdUwzVUUtbDY3NVlIbm52OHJibldSVzkzNnJ6WmtpdlhMa29OQkZBaDJfNzIySmNadkhoZUhqZlJvS0JMd2lleElLZ3VnUkNFMTlpa0lR?oc=5": 1796623851.2929907,
+  "https://www.setopati.com/social/404168": 1796623851.2929907,
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM3lLZDlockswUC1lWUV2WkRaT2pXektmcW9RWVVMNTJjcmVDdm9DamliT0ZrMzg5dFR3STBKOTBzbHJMckhTbEVUd3ktUXRYdEIyLWVHQWlVcjZjYXNHMGctdEI4NGY5M2RuOXBtdkdJN2wzT28xbVBYakZ4OEVEODdMckRRZktDQXhuUzRqRGxSLW5lZ3ViNWxBV29tTDZUcUZLcURWQ3RlLVp6YngyY2l0anM5Z3ZDaEM4d0tUUnBwQQ?oc=5": 1796623851.2929907
  },
  "queue": [
   {
@@ -4630,7 +4633,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "CPN (UML) Directs All Ward and Municipal Conventions",
@@ -10973,10 +10976,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796623856.2750838,
+   "en": "युद्धविरामपछि पनि गजामा इसराइली आक्रमण जारी, हजारौँ परिवार कष्टकर पालमा बस्न बाध्य",
+   "ne": "युद्धविरामपछि पनि गजामा इसराइली आक्रमण जारी, हजारौँ परिवार कष्टकर पालमा बस्न बाध्य",
+   "link": "https://www.setopati.com/social/404168",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796623288,
- "pending_since": null,
+ "updated": 1796623858,
+ "pending_since": 1796623851.2929907,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
