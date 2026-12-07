@@ -1663,7 +1663,11 @@
   "http://english.ratopati.com/story/89807/why-did-shraddha-kapoor-consider-eetha-the-best-film-of-her-career": 1796605853.371183,
   "https://gorkhapatraonline.com/news/231760": 1796605853.371183,
   "https://gorkhapatraonline.com/news/231759": 1796605853.371183,
-  "https://gorkhapatraonline.com/news/231758": 1796605853.371183
+  "https://gorkhapatraonline.com/news/231758": 1796605853.371183,
+  "https://english.khabarhub.com/2026/07/578277/": 1796606449.1832914,
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXM3MG1ybFVoMW5HOUZnbldFR1pNS04xeHRWdVBJalI2dXJPMERfTE03TlU5OWNrSkV0NUR2dEhNX1VOZUtScmFHOUVpY1drU0RkRUxrdmVPRDVod20zWU1FejhTSGVsZDg1aGFIWUdUU3FyN3dwNExoMXotdTN0YzR6MGhzcVB5NnJDbjR2VlZEN2U5RWlTd3E1RGtUWkFqVG13d2s0OFpTckFrZTloT0o1N0hpVVptbzF1LWNhSnp5bE9zOVFmU3NXb3QwUGhQeEtmcGhVcw?oc=5": 1796606449.1832914,
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVZ1ZzlRTFhUa2ctRVVCLUlzWmszb2ItdlN4Yzl2ZjBTRDI0TFhHdUpaSGdIQ3hwcW9SbUgxc0dMLUlUTDhlLW9vZDBPZENZbG00LU9vZ2J5UzkzYjQ1MXBERDJpRmpka2xnZnRvandzYUp6QWVPUVlkUWl3SlZmd3M1LVpNQ1MyTjFnZzR4ZC1OSVdZNldKS0huNWVGejVqeDBDeQ?oc=5": 1796606449.1832914,
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOU09xTmpoYlczc0VYWVk5Sk5TajUzaV81WXc4LU0xTU1hcVBwUVlXeEtweUVGNVczVUt2b1Rvbm1YUXRjeG9yZU52c05Nc3NuTHRldV94QWtzS3JqbWt6b1NJeTFsNjhPRGM4V2xscHVIMkRfZE1ISkp5ZXNQVG1Qdy1Dem1yUnpYc0JBWUtOd012ODRTRnI4cklPZGJQV1V5clRYWGZpdGh6UXZqcHNibWRBR3ZaZVhaU0xOZzVNaG14QTZaTWE3OW5WcERIQdIBzgFBVV95cUxQNHpOVmRmVmluMGVlNXJOLXI0bXpPajVBb1daWjAyS0dSZGxMUTZDUHpidmtEbFhsWWIyODhaSUtMSTMzMGNENkw5U3FKMm8zX3hWNDNpeUloTHlYdHBiSEVwR1I3UEx6ck5aMUJvaS1WTEJJeW1BcUFDT3hNUUZiRjdySEI2T2pLSnJCSlJ4eUJnVzItelZtSXRkSTItTDNxQXpFODhLT0t3dVFDamVxNmlOaXNvSW1NX0pRUXBvTGV1Nzl5alhnMDBuRkdvQQ?oc=5": 1796606449.1832914
  },
  "queue": [
   {
@@ -1685,29 +1689,6 @@
     "मधेस"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "India advances rural tourism incentives in West Bengal and plans new air connection with Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzRoVFZ2bXV1M1BxMGtwMGRsUGJ5TWJ1eWxVOTlJNFJhNUZmNmN2Q2stV3RxOE1hYlFzVHY3T2NlQndfeS1NQXRYSVQtU2ZDdG5JOWItZGUyNVA4dkJvSkZLTDdMek5JUjQ2TVc1U2YwUGNON2lIcVgxc2xqUTgtazI3Z3dsYmV1akI2WVN3WjRjTnpFdURmNzNDdVh1Z0FMX0lQd0ZaRTk?oc=5",
-   "source": "Travel Daily News Asia-Pacific",
-   "ts": 1796577144,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India advances rural tourism incentives in West Bengal and plans new air connection with Nepal",
-   "en": "India advances rural tourism incentives in West Bengal and plans new air connection with Nepal",
-   "ne": "India advances rural tourism incentives in West Bengal and plans new air connection with Nepal",
-   "imp": 2,
-   "tags": [
-    "India",
-    "WestBengal",
-    "Tourism"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -8419,10 +8400,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796606474.5854383,
+   "en": "Anger grows in Nepal over sluggish flood aid 100 days after deadly disaster",
+   "ne": "Anger grows in Nepal over sluggish flood aid 100 days after deadly disaster",
+   "link": "https://www.scmp.com/news/asia/south-asia/article/3377048/anger-grows-nepal-over-sluggish-flood-rebuilding-aid-we-dont-need-bags-rice",
+   "source": "South China Morning Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796605865,
- "pending_since": null,
+ "updated": 1796606475,
+ "pending_since": 1796606449.1832914,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
