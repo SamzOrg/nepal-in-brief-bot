@@ -2002,7 +2002,10 @@
   "https://baahrakhari.com/detail/509384": 1796666490.0379677,
   "https://gorkhapatraonline.com/news/231869": 1796666490.0379677,
   "https://gorkhapatraonline.com/news/231873": 1796666490.0379677,
-  "https://gorkhapatraonline.com/news/231871": 1796666490.0379677
+  "https://gorkhapatraonline.com/news/231871": 1796666490.0379677,
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GS0xlQjdtUjN0WnZvSl90UnBqTEJadlhkdXI3czNQbjJwRjRYZmRVY3RCWXZiX3VtempZU2xzTV9BOU5zWENFdzRuRm5iandaTHVGSlpubjlUM3pza3AyalphX1BaeFJNYkdOREJfcjBNRmM?oc=5": 1796667046.0697243,
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uQlpHbkk2WlBGYVBOX1Y1ZE1fQjhXRWVGb1ZmOVRjMDUwbmhjNHlzNlNwWV9RVTVQYWYtVWwwbXVPV3AtYy1LNXhyOTk1VkRMb0FCaDJXZmFxd093cVo4ZVNhbkgyc250VVpwXzRIRE12NXJVNEJJaQ?oc=5": 1796667046.0697243,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcTBfd2xtR1JkUFdIWTBpMGlmb2RCOGZ5SmhkQXJJdXlrYkJhaXVuUllHWjE0S0l1NURwa1lWcHJ6UVZlM0dCWWxtbEp3YU9DTk9nZTlheU1HQy0tTWZxNHVvT0F0SlFjNEh0RXZOc3QzVC15TUVxX1c3c1VfRTl1OVVFYl9pci1sUi1GR0QyMndHOXJOR3dFQXgxZG9BSVBRSV80M2RoVDEya012SzlSQlBXU1M2NDhPOXJWT3JkY19vM2R0M2JmWGgyQzU5TU0?oc=5": 1796667046.0697243
  },
  "queue": [
   {
@@ -2276,28 +2279,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "नयाँ अनस्क्रिन जोडी प्रस्तुत गर्दै 'चिरञ्जीवी भवः', माघ १ देखि हलमा",
-   "summary": "गीतमा आशीर्वाद र प्रशंसाको केमेस्ट्रीलाई दर्शकले रूचाएका थिए। अब फिल्ममा पनि दर्शकले यो जोडीलाई मन पराउने निर्माण टिमको विश्वास छ।",
-   "link": "https://www.setopati.com/art/art-activity/404197",
-   "source": "Setopati",
-   "ts": 1796638020,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नयाँ अनस्क्रिन जोडी प्रस्तुत गर्दै 'चिरञ्जीवी भवः', माघ १ देखि हलमा",
-   "en": "नयाँ अनस्क्रिन जोडी प्रस्तुत गर्दै 'चिरञ्जीवी भवः', माघ १ देखि हलमा",
-   "ne": "नयाँ अनस्क्रिन जोडी प्रस्तुत गर्दै 'चिरञ्जीवी भवः', माघ १ देखि हलमा",
-   "imp": 1,
-   "tags": [
-    "ChiranjiviBhavah",
-    "Unscreened"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Prakash Sharan Mahat questions 'new faces' narrative after NC's electoral defeat",
@@ -3081,7 +3062,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "रानीगाउँमा राजगोमन सर्पको उद्धार",
@@ -11856,8 +11837,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1796666495,
- "pending_since": null,
+ "updated": 1796667047,
+ "pending_since": 1796667046.0697243,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
