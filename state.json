@@ -2012,7 +2012,8 @@
   "https://gorkhapatraonline.com/news/231854": 1796647851.694335,
   "https://www.setopati.com/kinmel/business/404228": 1796647851.694335,
   "https://www.setopati.com/politics/404225": 1796647851.694335,
-  "https://www.setopati.com/kinmel/tourism/404226": 1796647851.694335
+  "https://www.setopati.com/kinmel/tourism/404226": 1796647851.694335,
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYjdyempNOFFjZ3BqUUdQcFNSQmZyYmkweUxKd1ZqYWJNZWJ0c2R1V0hFQ085NDExMm9iN2ZPeEVGQmJtX0s5WmF4R3dtNlVpdnYxNTBQSzB5N3VpZG5GblJteWRQRmxtb0JBbUFET1pTZ2ZNQVVxRjgtM3BHcHVFd1R5d1RGOVluQlNnWHlPWVA3T2lFM01zbXBvekl5dlBabFh6UmxCR1BiTVZJM29LaXpkM2U2X3A1OXBXMGV3?oc=5": 1796648482.4372725
  },
  "queue": [
   {
@@ -6884,29 +6885,6 @@
    "hits": 1
   },
   {
-   "title": "१० मेगावाटसम्मका जलविद्युत् आयोजनाको पीपीए खुलाउने निर्णय",
-   "summary": "नेपाल विद्युत प्राधिकरणले १० मेगावाटसम्मका जलविद्युत् आयोजनाको विद्युत् खरिद सम्झौता (पीपीए) प्रक्रिया खुला गर्ने निर्णय गरेको छ ।",
-   "link": "https://baahrakhari.com/detail/509359",
-   "source": "Baahrakhari",
-   "ts": 1796647620,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "१० मेगावाटसम्मका जलविद्युत् आयोजनाको पीपीए खुलाउने निर्णय",
-   "en": "१० मेगावाटसम्मका जलविद्युत् आयोजनाको पीपीए खुलाउने निर्णय",
-   "ne": "१० मेगावाटसम्मका जलविद्युत् आयोजनाको पीपीए खुलाउने निर्णय",
-   "imp": 4,
-   "tags": [
-    "Hydropower",
-    "PPA",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "मलेशियाले म्यानमारका सयाैँ मानिसलाई फिर्ता पठाउने प्रक्रिया शुरू गर्‍याे",
    "summary": "आप्रवासी जनसङ्ख्या देशका लागि आर्थिक बोझ र सुरक्षाका लागि खतरा बन्दै गइरहेको मलेशियाको भनाइ छ ।",
    "link": "https://www.ujyaaloonline.com/detail/134220",
@@ -6950,7 +6928,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अतिरिक्त भत्ता रोकिएपछि भीमदत्तका १४९ ज्यालादारी कर्मचारी आन्दोलित",
@@ -13511,10 +13489,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796648546.9885325,
+   "en": "नेपाल विद्युत प्राधिकरणले १० मेगावाटसम्मका जलविद्युत् आयोजनाको पीपीए प्रक्रिया खुला गर्ने निर्णय",
+   "ne": "नेपाल विद्युत प्राधिकरणले १० मेगावाटसम्मका जलविद्युत् आयोजनाको पीपीए प्रक्रिया खुला गर्ने निर्णय",
+   "link": "https://baahrakhari.com/detail/509359",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796647860,
- "pending_since": null,
+ "updated": 1796648548,
+ "pending_since": 1796648482.4372725,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
