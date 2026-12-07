@@ -1673,7 +1673,10 @@
   "https://www.gorkhapatraonline.com/news/231769": 1796611846.7583747,
   "https://www.gorkhapatraonline.com/news/231768": 1796611846.7583747,
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEh3MGNKeTFmZUp2LS1qRkxmcElXaHlFWk1uQkk1akpOUXRma1JNZWFDNWEtUThYb1RWTE1GUG45Z1dxRlNoTm02aTg3dmZaS1JiREtZemtTVHM1a21XSThVYTVQV2VVX2pHbFJBazI0UUxLendrXzhjeWhZa0NqLUNfbnJybHhIWjNCd3dPMmpkSVBGUERMNzl0R3JRaXpCQlg3cHBveG9QM05ibVZ2Snk1RWdtSG9BWEhJVXZQY3MyN1RSR0HSAcYBQVVfeXFMT3hIdzBjSnkxZmVKdi0takZMZnBJV2h5RVpNbkJJNWpKTlF0ZmtSTWVhQzVhLVE4WG9UVkxNRlBuOWdXcUZTaE5tNmk4N3ZmWktSYkRLWXprU1RzNWttV0k4VWE1UFdlVV9qR2xSQWsyNFFMS3p3a184Y3loWWtDai1DX25ycmx4SFozQnd3TzJqZElQRlBETDc5dEdyUWl6QkJYN3Bwb3hvUDNOYm1Wdkp5NUVnbUhvQVhISVV2UGNzMjdUUkdB?oc=5": 1796611846.7583747,
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLSlhhTHVUaFFxTTA4YjYxMkZXd05JV3JneEpHXzZwV05JWjhuRjhrS1l6d1VtLTdFTm1qRS1QeTQxbWNja2NVMGREM2hQUkh0?oc=5": 1796611846.7583747
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLSlhhTHVUaFFxTTA4YjYxMkZXd05JV3JneEpHXzZwV05JWjhuRjhrS1l6d1VtLTdFTm1qRS1QeTQxbWNja2NVMGREM2hQUkh0?oc=5": 1796611846.7583747,
+  "https://theannapurnaexpress.com/story/69377": 1796612480.595682,
+  "https://kathmandupost.com/visual-stories/2026/12/07/devotees-observe-bala-chaturdashi-with-ritual-seed-scattering-at-pashupatinath": 1796612480.595682,
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY19HcEZGNnhqS09MRmY3RGlCZDgxUklnYkdLQ1hfVVRyakJ0S201TEVSX1k2OUxDdmo2bVI5aDVPWUJFSWM3YkNiOWZIWVVKbzA0LUt2VkN3SEVDYnVHVFVjcFp6Q1k5V2JSWWhudE1JRU10aENmUjBIaEtPUGF5Snd4RzVCdUVfTV9aSTBJNmh1dUo5SWc?oc=5": 1796612480.595682
  },
  "queue": [
   {
@@ -1928,7 +1931,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Nepal Rastra Bank Sets Today's Exchange Rates",
@@ -2947,29 +2950,6 @@
    "hits": 2
   },
   {
-   "title": "Hetaunda-Dhalkebar-Inaruwa 400kV Transmission Line Section Operational",
-   "summary": "Makwanpur. A section of the Hetauda-Dhalkebar-Inaruwa 400kV transmission line project, the Hetauda-Dhalkebar section, came into operation on Sunday.One circuit of...",
-   "link": "http://english.ratopati.com/story/89816/hetauda-dhalkebar-inruwa-400-kv-transmission-line-in-operation",
-   "source": "Ratopati EN",
-   "ts": 1796609404,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hetaunda-dhalke_zcJ92JFqdM.webp",
-   "lang": "en",
-   "hl": "Hetaunda-Dhalkebar-Inaruwa 400kV Transmission Line Section Operational",
-   "en": "Hetaunda-Dhalkebar-Inaruwa 400kV Transmission Line Section Operational",
-   "ne": "Hetaunda-Dhalkebar-Inaruwa 400kV Transmission Line Section Operational",
-   "imp": 4,
-   "tags": [
-    "TransmissionLine",
-    "Hetaunda",
-    "Inaruwa"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "वैदेशिक रोजगारका सबै खाले ठगीमा सुनुवाइ हुने",
    "summary": "गोरखापत्र समाचारदाता काठमाडौँ, मङ्सिर २१ गते । सरकारले वैदेशिक रोजगारीका नाममा ठगीमा परेका तर लिखित तथा भौतिक प्रमाण उपलब्ध गराउन नसकेका कारण न्याय नपाउने अवस्थाको अन्त्य गरेको छ ।...",
    "link": "https://gorkhapatraonline.com/news/231768",
@@ -3038,17 +3018,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796007060.9547951,
-   "en": "Nepalis pay 59.4% of healthcare costs out of pocket, report shows",
-   "ne": "Nepalis pay 59.4% of healthcare costs out of pocket, report shows",
-   "link": "https://english.onlinekhabar.com/healthcare-costs-govt-programme.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1796008258.6617758,
    "en": "बागमती प्रदेश सरकारद्वारा बाढी प्रभावित क्षेत्रमा पुनर्निर्माण र पुनःस्थापना कार्यलाई तीव्रता",
@@ -8922,9 +8891,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796612484.404946,
+   "en": "Hetauda-Dhalkebar 400kV transmission line section operational",
+   "ne": "Hetauda-Dhalkebar 400kV transmission line section operational",
+   "link": "http://english.ratopati.com/story/89816/hetauda-dhalkebar-inruwa-400-kv-transmission-line-in-operation",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796611853,
+ "updated": 1796612485,
  "pending_since": 1796611247.2637677,
  "fb_blocks": [
   1790350880.4125228,
