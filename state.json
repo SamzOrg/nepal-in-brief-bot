@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zRExpSU8taXAxQTRvalBvTVJScFhMdW4wX2xTMDJMaVhOUWdjRU9WUHNMbnkzdVZJcWhNYnZCS1R1bFdyb2JLN1R4bjdiQjl3VVNwdXk0NXVTM1NjRm1hRWpBblYxTUNkYmJsWG9R?oc=5": 1796448048.1455915,
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxObGM0akJYUmhFeDlTdGdCSlFJWFpPWExXQU5nQzEtSHhjYlJoQkpUMG1OSmNnRFp4YTNpMlNNbHJEaUVEeUM5MmJRMk9lS2U0U2FRd0RiNC1NZE9FTFhVLVhxTDlrZmhuN2VWTDgxTmxjZlVJWEpYX1pVR1B0QndPWW5VLTBJU1h1ai1aMGoyM0RPLUJRYnR6OWxia2ZMbEhMNk5QQlc3RndVU1NKb19ZenNCUVE4ZnVhWE96TA?oc=5": 1796448048.1455915,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcWFVNy1DU1gzOVRxSnJsS09GVk40MjlKSEcwS3J2eDZfbVEtT0g4Y2FHR1hrTGZzdVE5V0lqcnhOSU1TUkxndWNIMGpubk51Wm01UE9wTVpFZmZiSi14MTlqb29tTnpZeWRDNkpOTnBERDVZWDJoX1BLONIBe0FVX3lxTE1FNE5QV3J1MWE2OXltMXpJRjZvX2thVmEtRHdMTC1kWENkaUhsZXlaWGs5aWlGV1RuSkw3SkNsZjRHVmlNNTdiLUZWZTRBT0VuNHhWWVJVSTNOWlo2M3pSV0FjeFlxNkNLZmstMWhzWVBKeXM4c3UwRFg5WQ?oc=5": 1796448671.4016058,
   "http://english.ratopati.com/story/89605/speaker-aryal-not-in-favor-of-banning-journalists-from-parliamentary-committees": 1796449249.022253,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWEg0VWwtcGlWaGdkYWtXN1AyMzJzWGVEZ2tYMXo4bXVkN1VTeERmbUVxcFNxdy1sMGZWT05qLUE0aDltR3J6TFlPVjZ5RUJhQ0ZWb2tNZWE0N2RjMjhrR3ZCdHFTRy02bzZsWDIweXAtamE4QlJHTkFOXzhMRnRRVW8yRE0zajB0MWd0NldQSjZpdWN3N2ZaOWRYYk1qSzVYTzItLXZKd3Zfbl9JT01aYVVTSmxnbTlqTTFIMVd2ZVBjMUg0OFIxaUNn?oc=5": 1796449249.022253,
@@ -1726,7 +1724,10 @@
   "https://www.gorkhapatraonline.com/news/231796": 1796620848.001629,
   "https://www.gorkhapatraonline.com/news/231795": 1796620848.001629,
   "https://www.gorkhapatraonline.com/news/231794": 1796620848.001629,
-  "https://www.gorkhapatraonline.com/news/231792": 1796620848.001629
+  "https://www.gorkhapatraonline.com/news/231792": 1796620848.001629,
+  "http://english.ratopati.com/story/89840/the-price-of-gold-has-dropped-what-is-the-trading-price-today": 1796621469.6166997,
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeXB2RXBFQUktbjVram0tMTdUR1NVNEJTVklyUE9lUklYZVVJU3RLVWZveU1abVNUc3NSb1ZwVW0zYzJYUDZybkNOT19LbTk5UjlMQ0hNd1hYOVRWcERSWDhlWnNLNldINk5pcHVEU1hwLWtTN3lESC1DNHh4MlpnSDI5UFJka1JFSG9tU2JvZTRzOG5NM3lQTWlERjU3aTc0RGc2LVRpV2lqYUNIUVNCTjdFQU5OaXRHZ3c?oc=5": 1796621469.6166997,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE00T1RrcUwtdTBhR1BCZUV6Ti1BakcyeF9oOXA1MVIwWVlhZVc0YVhkR1NNbHF4dzZPS0hValBFaDZuWHUxMWF2VmJIYXRKYnpmMFZjSVFUaHFZUUlqbnNIWG5SRUNpZ05oa0gxRFlwc3RYdDY1NGowWWRHYTdvX28?oc=5": 1796621469.6166997
  },
  "queue": [
   {
@@ -4107,7 +4108,7 @@
    "cat": "sports",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "भारतको स्पाइसजेट एयरलाइन्स चरम संकटमा, सबै विमान 'ग्राउन्डेड'",
@@ -4201,29 +4202,6 @@
    "val": 1,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Armed Police Force Debunks Rohingya Infiltration Rumors",
-   "summary": "Kathmandu. The Armed Police Force, Nepal has clarified that the propaganda spread on social media about Rohingya community individuals entering...",
-   "link": "http://english.ratopati.com/story/89834/rumors-of-rohingya-entering-through-the-border-are-misleading-armed-police",
-   "source": "Ratopati EN",
-   "ts": 1796618038,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/APF-Headquarter_7tL4W2WNqX.jpg",
-   "lang": "en",
-   "hl": "Armed Police Force Debunks Rohingya Infiltration Rumors",
-   "en": "Armed Police Force Debunks Rohingya Infiltration Rumors",
-   "ne": "Armed Police Force Debunks Rohingya Infiltration Rumors",
-   "imp": 3,
-   "tags": [
-    "ArmedPoliceForce",
-    "Rohingya",
-    "Rumor"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "इजरायलमा नयाँ सरकार गठन गरेको आइजेनकोटको घोषणा",
@@ -4343,17 +4321,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796016058.5656493,
-   "en": "21-Year-Old Man Arrested for Rape of 20-Year-Old Woman in Budhanilkantha",
-   "ne": "21-Year-Old Man Arrested for Rape of 20-Year-Old Woman in Budhanilkantha",
-   "link": "http://english.ratopati.com/story/88886/20-year-old-woman-raped-in-kathmandu-found-injured",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796017868.4598954,
    "en": "Nepal Teachers' Federation warns of protests over seven-point demands",
@@ -10315,9 +10282,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796621472.9677362,
+   "en": "Armed Police Force Debunks Rumors of Rohingya Infiltration in Nepal",
+   "ne": "Armed Police Force Debunks Rumors of Rohingya Infiltration in Nepal",
+   "link": "http://english.ratopati.com/story/89834/rumors-of-rohingya-entering-through-the-border-are-misleading-armed-police",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796620852,
+ "updated": 1796621473,
  "pending_since": 1796620249.6829052,
  "fb_blocks": [
   1790350880.4125228,
