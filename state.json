@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVVnVS16WVpkTndoYmxDNmJGX2Itd19qcVpJTTMycngwaktrUDhxcnc0dGJOZ2lfVWt5bzdhUElIRkJPNmlBNFFNQTFzdW96TjZWMm5FZU1DVmZqWWJHeWhUb2lsa3lDdEhwZko3VW53aDg3REo5eEhmNFQ2NlhRbA?oc=5": 1796530846.3050716,
-  "http://english.ratopati.com/story/89720/how-much-risk-is-nepal-from-the-new-variant-of-covid-spreading-in-the-us-and-canada": 1796530846.3050716,
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NkcwYzdDcGdYYXE2b2RJTGxRQkE0eHIxd3VYT0NtMWxyNGRQWEJwWFpvMnZMZEhZR1NwanMwWjhWXzBxZ3ZvUURwRVJoUE9pV1JCUzRJdnlBTGs0M0hKV0JwRzh3TWN6OXdCenJZZHc?oc=5": 1796530846.3050716,
-  "https://kathmandupost.com/money/2026/12/06/nepal-s-road-network-is-struggling-to-keep-up-with-ev-growth": 1796530846.3050716,
   "http://english.ratopati.com/story/89722/volleyball-at-dashain-national-games-begins-today": 1796531469.4309578,
   "http://english.ratopati.com/story/89721/lets-fight-against-any-financial-criminals-who-rob-the-country-and-its-citizens-financially-oppressed-organization": 1796531469.4309578,
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcWthNWVBT0V0Z2ZlejR6Z0w3amVUTm1zOWhSUE1oSzMySzRoM1EzVlh6MEZ6R3NlQjJHd3J6SmxMWG85T2FTMHo4Sm54d1RObGk0SUxTbEl2ODNrWHRvcmpHVjUtbGdNRHgtbjdwOEJTbVM5ZklMZ0RUNkVHZ0M4YmVWRW9PekNkb2xndDVoaWI?oc=5": 1796532046.4541166,
@@ -2003,7 +1999,8 @@
   "https://gorkhapatraonline.com/news/231910": 1796703046.1574569,
   "https://theannapurnaexpress.com/story/69404": 1796703046.1574569,
   "https://gorkhapatraonline.com/news/231909": 1796703046.1574569,
-  "https://gorkhapatraonline.com/news/231904": 1796703046.1574569
+  "https://gorkhapatraonline.com/news/231904": 1796703046.1574569,
+  "http://english.ratopati.com/story/89990/foreign-minister-khanal-returns-home-after-participating-in-the-doha-forum": 1796703646.6741784
  },
  "queue": [
   {
@@ -3899,29 +3896,6 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "औषधि व्यवस्था विभागले आर्या फार्माका यी औषधि बजारबाट फिर्ता गरायो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509403",
-   "source": "Baahrakhari",
-   "ts": 1796702417,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "औषधि व्यवस्था विभागले आर्या फार्माका यी औषधि बजारबाट फिर्ता गरायो",
-   "en": "औषधि व्यवस्था विभागले आर्या फार्माका यी औषधि बजारबाट फिर्ता गरायो",
-   "ne": "औषधि व्यवस्था विभागले आर्या फार्माका यी औषधि बजारबाट फिर्ता गरायो",
-   "imp": 3,
-   "tags": [
-    "DepartmentOfDrugAdministration",
-    "MedicineRecall",
-    "औषधि"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -10888,10 +10862,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796703655.3604612,
+   "en": "औषधि व्यवस्था विभागले आर्या फार्माको न्यून गुणस्तरको सेफ्टम ५०० ट्याबलेट फिर्ता गरायो",
+   "ne": "औषधि व्यवस्था विभागले आर्या फार्माको न्यून गुणस्तरको सेफ्टम ५०० ट्याबलेट फिर्ता गरायो",
+   "link": "https://baahrakhari.com/detail/509403",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796703052,
- "pending_since": null,
+ "updated": 1796703656,
+ "pending_since": 1796703646.6741784,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
