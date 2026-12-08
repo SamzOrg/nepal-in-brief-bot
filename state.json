@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231656": 1796521245.3315048,
   "https://english.khabarhub.com/2026/06/578145/": 1796521844.5898592,
   "https://baahrakhari.com/detail/509155": 1796521844.5898592,
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVF4TU8tMEdZSXhYdUw5UkFuTU5qam1RdjlzRTdzUk9yZ25zb2RRSk04NFpSS21XbS1zdEZLWmJKcXh2NTZqOHNKeHZtbHVOMlliVmg0bGF3dzNXN0FZQ3NzMmRldS1HeXIzcWQ3Y0c4QXQzMFVUM1c0ejlQSXRybG5tWVItQ3VGWDNVaVR3?oc=5": 1796522487.497837,
@@ -1995,7 +1994,12 @@
   "https://english.khabarhub.com/2026/08/578388/": 1796692852.2384117,
   "https://gorkhapatraonline.com/news/231883": 1796692852.2384117,
   "https://gorkhapatraonline.com/news/231882": 1796692852.2384117,
-  "https://gorkhapatraonline.com/news/231880": 1796692852.2384117
+  "https://gorkhapatraonline.com/news/231880": 1796692852.2384117,
+  "https://english.khabarhub.com/2026/08/578406/": 1796694050.9988534,
+  "https://english.khabarhub.com/2026/08/578401/": 1796694050.9988534,
+  "http://english.ratopati.com/story/89966/a-high-level-political-mechanism-meeting-is-being-held-today-at-the-call-of-rashtriya-swayamsevak-sangh-rss-president-lamichhane": 1796694050.9988534,
+  "https://kathmandupost.com/editorial/2026/12/07/nepal-police-s-special-bureau-is-straying-from-its-mandate": 1796694050.9988534,
+  "https://kathmandupost.com/columns/2026/12/07/nepal-s-digital-ambitions-need-a-modern-data-protection-law": 1796694050.9988534
  },
  "queue": [
   {
@@ -2043,29 +2047,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "उत्पादनलाई उद्योग र बजारीकरणसँग जोड्न आवश्यक : सांसद ढकाल",
-   "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर २१ गते । गुल्मी क्षेत्र नम्वर १ का सांसद सागर ढकालले उत्पादनलाई उद्योग र बजारीकरणसँग जोडेर लैजानुपर्नेमा जोड दिनुभएको छ ।गुल्मीको सत्यवती गाउँपालिका वडा...",
-   "link": "https://gorkhapatraonline.com/news/231869",
-   "source": "Gorkhapatra",
-   "ts": 1796664705,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395328/conversions/sagar-dhakal-original.jpg",
-   "lang": "ne",
-   "hl": "उत्पादनलाई उद्योग र बजारीकरणसँग जोड्न आवश्यक : सांसद ढकाल",
-   "en": "उत्पादनलाई उद्योग र बजारीकरणसँग जोड्न आवश्यक : सांसद ढकाल",
-   "ne": "उत्पादनलाई उद्योग र बजारीकरणसँग जोड्न आवश्यक : सांसद ढकाल",
-   "imp": 2,
-   "tags": [
-    "Production",
-    "Market",
-    "उद्योग"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
   },
   {
    "title": "सांसद संख्या बढाउने विधेयक पारित गराउन भाजपाले कसरी जुटायो दुईतिहाइ ?",
@@ -2452,29 +2433,6 @@
     "विद्युत"
    ],
    "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "आठ दलको अग्रगामी मोर्चाले गर्दैछ दबाबमूलक अभियान",
-   "summary": "आठ दल सहभागी अग्रगामी मोर्चाले राष्ट्रिय समस्याहरूको समाधान गर्न दबाबमूलक अभियान सञ्चालन गर्ने भएको छ।",
-   "link": "https://www.setopati.com/politics/404243",
-   "source": "Setopati",
-   "ts": 1796692255,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "आठ दलको अग्रगामी मोर्चाले गर्दैछ दबाबमूलक अभियान",
-   "en": "आठ दलको अग्रगामी मोर्चाले गर्दैछ दबाबमूलक अभियान",
-   "ne": "आठ दलको अग्रगामी मोर्चाले गर्दैछ दबाबमूलक अभियान",
-   "imp": 3,
-   "tags": [
-    "PoliticalAlliance",
-    "Protest",
-    "नेपाल"
-   ],
-   "cat": "politics",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -9415,9 +9373,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796694054.9748802,
+   "en": "राष्ट्रिय समस्या समाधान गर्न आठ दलको मोर्चाले दबाबमूलक अभियान चलाउने",
+   "ne": "राष्ट्रिय समस्या समाधान गर्न आठ दलको मोर्चाले दबाबमूलक अभियान चलाउने",
+   "link": "https://www.setopati.com/politics/404243",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796693471,
+ "updated": 1796694056,
  "pending_since": 1796693466.699861,
  "fb_blocks": [
   1790350880.4125228,
