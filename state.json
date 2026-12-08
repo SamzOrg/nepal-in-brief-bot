@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231683": 1796538055.8189082,
-  "https://english.khabarhub.com/2026/06/578176/": 1796538055.8189082,
-  "https://gorkhapatraonline.com/news/231682": 1796538055.8189082,
-  "http://english.ratopati.com/story/89739/technical-study-of-flood-affected-areas-of-dhaulagiri": 1796538055.8189082,
-  "http://english.ratopati.com/story/89738/houthi-rebels-claim-8-killed-10-injured-in-saudi-airstrike": 1796538055.8189082,
-  "https://gorkhapatraonline.com/news/231684": 1796538667.2793374,
-  "http://english.ratopati.com/story/89740/despite-dna-reports-there-has-been-a-delay-in-identifying-the-bodies-with-only-13-identified": 1796538667.2793374,
-  "https://english.onlinekhabar.com/rasuwa-floods-govt-releases-fund.html": 1796538667.2793374,
   "https://baahrakhari.com/detail/509175": 1796539246.5696287,
   "https://english.onlinekhabar.com/gold-price-jumps.html": 1796539246.5696287,
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbU9MRDhrOFRaUFo0b3VJcUFoWmN2dkg0eGltOWtUQkxhZzFrUXJ2Szc0R1ZjQWZoV1VHQlFSOEdZbTZCNzFjTGREekZzUkJ4Q3JMZE5RUkhUWFhFM3hvV3JmTS1uSGJfYkZjX3VBazRpemJMazBRT1pMcnc4b1VkQ2Rsdk8weEhRM1VuZWdKRlF1NjZ0b3h0T21oV20wN1BidDVQNGU0UjFwQXdySGZxandiQU0wd0wyM2c?oc=5": 1796539246.5696287,
@@ -2043,7 +2035,9 @@
   "http://english.ratopati.com/story/90005/winter-wreaks-havoc-in-the-terai-thick-fog-affects-normal-life-photos": 1796710846.2032816,
   "https://english.onlinekhabar.com/rain-likely-in-parts-of-nepal-this-weekend.html": 1796710846.2032816,
   "https://theannapurnaexpress.com/story/69414": 1796710846.2032816,
-  "https://baahrakhari.com/detail/509418": 1796710846.2032816
+  "https://baahrakhari.com/detail/509418": 1796710846.2032816,
+  "http://english.ratopati.com/story/90008/nepalis-in-portugal-rejoice-as-consulate-general-opens-in-kathmandu": 1796711468.9742007,
+  "https://gorkhapatraonline.com/news/231933": 1796711468.9742007
  },
  "queue": [
   {
@@ -4725,29 +4719,6 @@
    "hits": 1
   },
   {
-   "title": "Three Held With Brown Sugar in Sunsari",
-   "summary": "Sunsari. Police have taken three people into custody with narcotic drug brown sugar from Bhansar Tole of Koshi Rural Municipality-1...",
-   "link": "http://english.ratopati.com/story/90001/three-arrested-with-drugs-from-sunsari",
-   "source": "Ratopati EN",
-   "ts": 1796708052,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/939707977_1520298229996461_5233032643991635099_n_sYuJmVdq0h.webp",
-   "lang": "en",
-   "hl": "Three Held With Brown Sugar in Sunsari",
-   "en": "Three Held With Brown Sugar in Sunsari",
-   "ne": "Three Held With Brown Sugar in Sunsari",
-   "imp": 3,
-   "tags": [
-    "Sunsari",
-    "BrownSugar",
-    "Arrest"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विकास निर्माणमा निजी क्षेत्रको लगानी आवश्यक : खरेल",
    "summary": "रुपन्देही समाचारदातारुपन्देही, मङ्सिर २२ गते । प्रतिनिधिसभा सदस्य सुलभ खरेलले देशको विकास निर्माणलाई तीव्रता दिन सरकारको बजेटमा मात्र निर्भर नभई निजी क्षेत्रको पूँजीसमेत परिचालन गर...",
    "link": "https://gorkhapatraonline.com/news/231931",
@@ -5154,7 +5125,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "CCCC instructor explores historic sites in India, Nepal",
@@ -5430,17 +5401,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796106061.491381,
-   "en": "19-Year-Old Nepali Aaditya Subedi Named To Forbes 30 Under 30 List",
-   "ne": "19-Year-Old Nepali Aaditya Subedi Named To Forbes 30 Under 30 List",
-   "link": "https://english.onlinekhabar.com/aaditya-subedi-forbes-30-under-30.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796107857.4086213,
    "en": "Nepal's public debt hits Rs 29.75trn or 45.08 percent of GDP",
@@ -12260,9 +12220,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796711473.6777153,
+   "en": "Three arrested with brown sugar in Sunsari, 6.86 g seized",
+   "ne": "Three arrested with brown sugar in Sunsari, 6.86 g seized",
+   "link": "http://english.ratopati.com/story/90001/three-arrested-with-drugs-from-sunsari",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796710858,
+ "updated": 1796711474,
  "pending_since": 1796710846.2032816,
  "fb_blocks": [
   1790350880.4125228,
