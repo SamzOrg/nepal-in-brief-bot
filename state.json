@@ -2048,28 +2048,6 @@
  },
  "queue": [
   {
-   "title": "सामाजिक सुरक्षा कोषमा के-के भए परिवर्तन?",
-   "summary": "सरकारले सामाजिक सुरक्षा कोषमा श्रमिकको सहभागिता बढाउने र कोषमा जम्मा भएको रकम लगानी गर्न पाउने क्षेत्र विस्तार गर्ने गरी कानुनी व्यवस्था परिवर्तन गरेको छ।",
-   "link": "https://www.setopati.com/kinmel/economy/404316",
-   "source": "Setopati",
-   "ts": 1796741612,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सामाजिक सुरक्षा कोषमा के-के भए परिवर्तन?",
-   "en": "सामाजिक सुरक्षा कोषमा के-के भए परिवर्तन?",
-   "ne": "सामाजिक सुरक्षा कोषमा के-के भए परिवर्तन?",
-   "imp": 3,
-   "tags": [
-    "SocialSecurity",
-    "FundChanges"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Rs 4 Crore Charas Seized From Nepalese Women At Border",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmdkWF96Vk9FS3VZNE56cTAtS3ctYkZjcUc1b043WXNuZ3lYYUh0U0ZPR0YwUnJ2N1VuV09wNXhfaThVekZlOWhveE1Ea2luMEVHN290ME1tMnZ0ZzRwR0lTbmxNMDJtb0ZQbWIzWHZVcTBVVGozR2dob0VSTGprTnE0eWlFVVBldVI3ZklkTUFlenRNNnU1emRKOUpyWXRWeW8zMHZVMmnSAasBQVVfeXFMTXMxNTNCTTlMTmhhR05rcWJzSVBqbEJkUFB3MURhdVBVWlBSOFA5eWQzUmRXdUZfTENmMzNWR2t3YnBvUGFhRlVPV1ppREFpSldadDdzV3hoMC1ESGVfYXBZSGsya1VOdnNxcldJekoxUVV1VldHVkc2NmgzVWpmbUp5MThVSTJWSXlVYnEwNjhwOEhDcnBsM1FlOTR2ZnFzRFlYVXpMTUlLMlRN?oc=5",
@@ -2178,28 +2156,6 @@
    "val": 2,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "भारतीय सडक यातायातमन्त्री गडकरी नेपालमा, पूर्वाधार सम्मेलनमा सहभागी हुँदै",
-   "summary": "काठमाडौँ, मङ्सिर २२ गते । भारतका सडक यातायात तथा राजमार्गमन्त्री नितिन गडकरी आज साँझ काठमाडौँ आइपुग्नुभएको छ । 'नेपाल पूर्वाधार सम्मेलन २०२६' मा सहभागी हुन उहाँ नेपाल आउनुभएको नेपा...",
-   "link": "https://www.gorkhapatraonline.com/news/231992",
-   "source": "Gorkhapatra",
-   "ts": 1796747273,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395497/conversions/WhatsApp-Image-2026-12-08-at-6.46.19-PM-original.jpg",
-   "lang": "ne",
-   "hl": "भारतीय सडक यातायातमन्त्री गडकरी नेपालमा, पूर्वाधार सम्मेलनमा सहभागी हुँदै",
-   "en": "भारतीय सडक यातायातमन्त्री गडकरी नेपालमा, पूर्वाधार सम्मेलनमा सहभागी हुँदै",
-   "ne": "भारतीय सडक यातायातमन्त्री गडकरी नेपालमा, पूर्वाधार सम्मेलनमा सहभागी हुँदै",
-   "imp": 3,
-   "tags": [
-    "NitinGadkari",
-    "InfrastructureConference"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "350 Nepali workers protest alleged exploitation at Turkish factory",
@@ -2562,17 +2518,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796165475.4732955,
-   "en": "Nepal and China in talks to open alternative Mansarovar routes for Indian pilgrims",
-   "ne": "Nepal and China in talks to open alternative Mansarovar routes for Indian pilgrims",
-   "link": "https://www.aninews.in/news/world/asia/nepal-in-active-talks-with-china-to-open-alternative-routes-for-indian-mansarovar-pilgrims-foreign-minister-khanal20261201223543",
-   "source": "ANI News",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1796167280.8543808,
    "en": "बिरामीलाई निजी अस्पताल र मेडिकलमा पठाउने आरोपमा नौ जना पक्राउ",
@@ -9887,9 +9832,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1796770890.5470483,
+   "en": "भारतीय मन्त्री नितिन गडकरी पूर्वाधार सम्मेलनमा सहभागी हुन काठमाडौँ आइपुगे",
+   "ne": "भारतीय मन्त्री नितिन गडकरी पूर्वाधार सम्मेलनमा सहभागी हुन काठमाडौँ आइपुगे",
+   "link": "https://www.gorkhapatraonline.com/news/231992",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796770254,
+ "updated": 1796770893,
  "pending_since": 1796770247.1457112,
  "fb_blocks": [
   1790350880.4125228,
