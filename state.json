@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/06/578145/": 1796521844.5898592,
-  "https://baahrakhari.com/detail/509155": 1796521844.5898592,
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVF4TU8tMEdZSXhYdUw5UkFuTU5qam1RdjlzRTdzUk9yZ25zb2RRSk04NFpSS21XbS1zdEZLWmJKcXh2NTZqOHNKeHZtbHVOMlliVmg0bGF3dzNXN0FZQ3NzMmRldS1HeXIzcWQ3Y0c4QXQzMFVUM1c0ejlQSXRybG5tWVItQ3VGWDNVaVR3?oc=5": 1796522487.497837,
   "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CQ2Z5Qm53WEZYREtseVl5akxNSTZfekZnWkRaekRvQlFNZlVHZEJwSHJpQ2xzSHNYR3BLRXBIbnlxUWo2bnpleVBjcEloQl9FSHpnSEFkT00wV3VmUXZZaEcyU0ZSaWpiV21pVjNudFJrNGFZYTM5eEdB?oc=5": 1796522487.497837,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcjFuQ3ZxcUlzaks4LXlfbGRleWtRZlJxZTRoUGFEQVoxdTF2ek5VUkIxTGpydVc2NXp4QzFIZFpBTmpZZXgwaVhwWnFyVXp1NWt1LUtoRkh1Y1g2aEN3cEE0UWRxaW9XcUdVZHptR3RQbmhWY2pqcmFfd2lSQ0pKcVh5QnFGY05TWWxmdzBVWXNJbHM?oc=5": 1796522487.497837,
@@ -2026,29 +2024,6 @@
    "hits": 1
   },
   {
-   "title": "नाइजेरिया इबोला-मुक्त घोषणा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509384",
-   "source": "Baahrakhari",
-   "ts": 1796665541,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "नाइजेरिया इबोला-मुक्त घोषणा",
-   "en": "नाइजेरिया इबोला-मुक्त घोषणा",
-   "ne": "नाइजेरिया इबोला-मुक्त घोषणा",
-   "imp": 1,
-   "tags": [
-    "Nigeria",
-    "Ebola",
-    "World"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सांसद संख्या बढाउने विधेयक पारित गराउन भाजपाले कसरी जुटायो दुईतिहाइ ?",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509376",
@@ -2525,29 +2500,6 @@
    ],
    "cat": "politics",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Gopal Hamal's Political Future Sparks Interest After Meeting Ravi Lamichhane",
-   "summary": "Dhangadhi. Interest is growing about the future political journey of Dhangadhi Sub-Metropolitan City Mayor Gopal Hamal. Interest has increased regarding...",
-   "link": "http://english.ratopati.com/story/89963/will-gopal-hamal-continue-as-mayor-or-move-forward-on-the-path-to-becoming-chief-minister",
-   "source": "Ratopati EN",
-   "ts": 1796691934,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/gopal-hamal-1-1_AOtAlx0ITI.webp",
-   "lang": "en",
-   "hl": "Gopal Hamal's Political Future Sparks Interest After Meeting Ravi Lamichhane",
-   "en": "Gopal Hamal's Political Future Sparks Interest After Meeting Ravi Lamichhane",
-   "ne": "Gopal Hamal's Political Future Sparks Interest After Meeting Ravi Lamichhane",
-   "imp": 3,
-   "tags": [
-    "GopalHamal",
-    "RabiLamichhane",
-    "RSP"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -9384,9 +9336,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796694668.1834352,
+   "en": "Dhangadhi Mayor Gopal Hamal Meets RSP Chair Ravi Lamichhane",
+   "ne": "Dhangadhi Mayor Gopal Hamal Meets RSP Chair Ravi Lamichhane",
+   "link": "http://english.ratopati.com/story/89963/will-gopal-hamal-continue-as-mayor-or-move-forward-on-the-path-to-becoming-chief-minister",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796694056,
+ "updated": 1796694668,
  "pending_since": 1796693466.699861,
  "fb_blocks": [
   1790350880.4125228,
