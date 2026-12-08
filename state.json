@@ -2158,28 +2158,6 @@
    "hits": 2
   },
   {
-   "title": "Constitutional amendments and restructuring matter more than election dates: NC Prez Thapa",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORkxBcFVOY3E4ZDNLdXZrdXpRSl9nSERlemxHZ1Fqd1dVMDJmVmMxS1hFN1FHdHcxWjYtVXFQQlJOcFMzRDJicXBYby1vX2d1ZXdwY3pZMDI0YXQ3VlJBbGUwcUdVSEZKRFlBdkhoVm1xaERhdDFrV1Y1Ui1fdXJaRS1kd0pzR0h4MU1tM3ZHaXpuaElrWXVNRlF4U1QxNXU4MW9aNkgyX0g0Ym9hNjh6S3lGWjVWclFBNmczb3V3X1RUaEFBazlVUFlR?oc=5",
-   "source": "myRepublica",
-   "ts": 1796739120,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Constitutional amendments and restructuring matter more than election dates: NC Prez Thapa",
-   "en": "Constitutional amendments and restructuring matter more than election dates: NC Prez Thapa",
-   "ne": "Constitutional amendments and restructuring matter more than election dates: NC Prez Thapa",
-   "imp": 3,
-   "tags": [
-    "ConstitutionalAmendments",
-    "NCPrezThapa"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "देउवा पक्षको १५औँ महाधिवेशन : निर्वाचन प्रक्रिया बुधबार बिहान ८ बजेदेखि",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509493",
@@ -2693,30 +2671,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "At least 14 killed in Nepal floods, landslides after heavy rain",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zV0luTVFuRFJBZ3FGUTlJbTdoODVLNW9aYUEyNlZveTNSRW5WdU1PTnRRMnM3aVlzTE9pZmZWM1ZhZ0FpN1lCYXFzaFo2QncxRkdWWk1udEYwN3ZtQWc?oc=5",
-   "source": "The Straits Times",
-   "ts": 1796750955,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "At least 14 killed in Nepal floods, landslides after heavy rain",
-   "en": "At least 14 killed in Nepal floods, landslides after heavy rain",
-   "ne": "At least 14 killed in Nepal floods, landslides after heavy rain",
-   "imp": 5,
-   "tags": [
-    "Nepal",
-    "Floods",
-    "Landslide",
-    "बाढीपहिरो"
-   ],
-   "cat": "disaster",
-   "val": 3,
    "teaser": false,
    "hits": 2
   },
@@ -10123,9 +10077,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796768453.4089115,
+   "en": "At least 14 killed in Nepal floods, landslides after heavy rain",
+   "ne": "At least 14 killed in Nepal floods, landslides after heavy rain",
+   "link": "https://www.straitstimes.com/videos/6405716604112",
+   "source": "The Straits Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796767848,
+ "updated": 1796768454,
  "pending_since": 1796767847.1232264,
  "fb_blocks": [
   1790350880.4125228,
