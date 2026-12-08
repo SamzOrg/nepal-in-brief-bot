@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231672": 1796528445.011677,
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZThkd200NUZKWHlEYUUzckpIQjNTMkRveGFvX1ZSRjN0UDZnVzRmMG9IbUdWTy00YWVLdE91RUlCZG5qaFRTUHFadUNGQnFLRVRtb1pB?oc=5": 1796528445.011677,
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUmJaek15eG9zQ25TVkt3dHg5WnRSRTVyRnRsWWZyMThGcjUtUm1nX2tGYmlRQUM0Zl9DNHIyejI3UmU0VFJuclRtbjJFeWtTTEJyd2ZDS3p6QzFaQlpUNzZHbW9IQVZ3QTByTldablIxT0RpUTJRalNxMGp2MTAzMU5tMndSb3BrN2FiRmwzUkREbXRDYlZlNk9iOUpBQk1mTV9BVnhFNUc4eW9L?oc=5": 1796528445.011677,
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUXFBOXh5ZzFGWkgtVDZHU3M3SDY0Vng2T3pwbU1tbTJXRWEzRVFpY29Ed2JYWXJsUmhzWnczek1iUmE4alpIdFY0el9MN0lzOUtlZEZOZFNzWmpfdmtRQm4wUnFaQ09KUzRSbEpkYWdycW1idDh4VEFTQzI0M21CeHdkM1dUdUtCa1ZrcXlLNTBHUXBvYUt5eDRMc25FdVUxbThtWWVXbw?oc=5": 1796528445.011677,
-  "https://kathmandupost.com/cricket/2026/12/06/nepal-bat-first-after-uganda-opt-to-field": 1796528445.011677,
-  "https://english.khabarhub.com/2026/06/578156/": 1796528445.011677,
   "https://risingnepaldaily.com/news/89431": 1796529047.679586,
   "https://www.gorkhapatraonline.com/news/231672": 1796529047.679586,
   "https://www.gorkhapatraonline.com/news/231676": 1796529047.679586,
@@ -1989,7 +1983,10 @@
   "https://baahrakhari.com/detail/509398": 1796700051.664504,
   "http://english.ratopati.com/story/89975/preparations-for-action-against-senior-fisheries-development-officer-who-is-absent-without-approved-leave": 1796700051.664504,
   "https://gorkhapatraonline.com/news/231907": 1796700663.6285007,
-  "https://kathmandupost.com/art-culture/2026/12/08/book-review-gunjan-upadhyay-s-nepal-where-irony-does-the-heavy-lifting": 1796700663.6285007
+  "https://kathmandupost.com/art-culture/2026/12/08/book-review-gunjan-upadhyay-s-nepal-where-irony-does-the-heavy-lifting": 1796700663.6285007,
+  "https://english.khabarhub.com/2026/08/578417/": 1796701245.8732588,
+  "http://english.ratopati.com/story/89979/light-rain-in-gandaki-temperature-in-jumla-minus-55-degrees": 1796701245.8732588,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KdXJ2SzRqWDVISEhGdWlRRmI0dzFuX3NiYVNxZXFsdEhQRlU0bXY0NlV3S3RxVkJSRG5QLVY4TUZrQjVxU2t2MVdBWFo0MzJXbFhFYUpqWQ?oc=5": 1796701245.8732588
  },
  "queue": [
   {
@@ -3424,29 +3421,6 @@
     "China"
    ],
    "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Rabies Confirmed in Stray Dogs in Bajhang's Chainpur Market Area",
-   "summary": "Bajhang. Rabies infection has been confirmed in stray dogs in the Chainpur market area of Jayaprithvi Municipality-10. The infection was...",
-   "link": "http://english.ratopati.com/story/89977/rabies-confirmed-in-community-dog-urges-caution",
-   "source": "Ratopati EN",
-   "ts": 1796699108,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/baglung-dog-hostel-(1)_AX7cw9LJRp.jpg",
-   "lang": "en",
-   "hl": "Rabies Confirmed in Stray Dogs in Bajhang's Chainpur Market Area",
-   "en": "Rabies Confirmed in Stray Dogs in Bajhang's Chainpur Market Area",
-   "ne": "Rabies Confirmed in Stray Dogs in Bajhang's Chainpur Market Area",
-   "imp": 3,
-   "tags": [
-    "Rabies",
-    "Bajhang",
-    "Chainpur"
-   ],
-   "cat": "health",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10266,9 +10240,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796701255.8679929,
+   "en": "Rabies confirmed in stray dogs in Bajhang's Chainpur market after biting incidents",
+   "ne": "Rabies confirmed in stray dogs in Bajhang's Chainpur market after biting incidents",
+   "link": "http://english.ratopati.com/story/89977/rabies-confirmed-in-community-dog-urges-caution",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796700667,
+ "updated": 1796701256,
  "pending_since": 1796700663.6285007,
  "fb_blocks": [
   1790350880.4125228,
