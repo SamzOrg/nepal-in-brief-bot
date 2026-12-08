@@ -2009,32 +2009,18 @@
   "https://baahrakhari.com/detail/509430": 1796715652.862723,
   "http://english.ratopati.com/story/90009/president-poudel-chairman-lamichhane-leadership-team-meets": 1796715652.862723,
   "https://theannapurnaexpress.com/story/69420": 1796715652.862723,
-  "https://baahrakhari.com/detail/509429": 1796715652.862723
+  "https://baahrakhari.com/detail/509429": 1796715652.862723,
+  "http://english.ratopati.com/story/90016/spectators-cheering-for-the-players-at-karnali-stadium-video-report": 1796716249.1811495,
+  "https://english.onlinekhabar.com/101-arrested-in-kathmandu-police-sweep-operation-within-24-hours.html": 1796716249.1811495,
+  "https://english.onlinekhabar.com/60-year-old-pedestrian-killed-in-motorcycle-accident-in-kalanki.html": 1796716249.1811495,
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xd1dtaEVjdC1PQ0ZzTHJFamxVRExpeWI5NVBsRHkta05xMWVfZGJnOFAtSjdEVDZkSEZqbHAxYk9yRGdOZzlVRVBnQnNreF9oUERBLXgyUFdyVDVOTGVHUG1BZlFXakNFc0dWYWNEdTItOGM?oc=5": 1796716249.1811495,
+  "https://gorkhapatraonline.com/news/231939": 1796716249.1811495,
+  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fNmRNcENKdXVtNXJnRGtrcllzZG44N0I2b2s5a1RYT2ZTbVhPUk1KLXVuZU1MaVdJU1Zsam85a2RpYk9jcjNxLXNHa3FYdlNuQ2hPTUV1Y0pkZ25U0gFcQVVfeXFMTV82ZE1wQ0p1dW01cmdEa2tyWXNkbjg3QjZvazlrVFhPZlNtWE9STUotdW5lTUxpV0lTVmxqbzlrZGliT2NyM3Etc0drcVh2U25DaE9NRXVjSmRnblQ?oc=5": 1796716249.1811495,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHlVLVB5YmJjYU1VUTcxaEx2MkpBdVVqejN0eDZGMlFJckVST0tuaTF6ajZ1dVdPVld6bmZZdmVrMnp4TkRZUmx5V055UzA4RW9VaVBkU05WZGl2X3VibHdvMW1FNWNLbHlOVUx5RzEwQ21NaHpVWTI5NmEtNVhQbFN0dDUzbG5Cb21oNWQxcV9Na0p3ZjZnWDhua0Z1MGVldkotTUs2bHA?oc=5": 1796716249.1811495,
+  "https://kathmandupost.com/politics/2026/12/08/oli-and-dahal-to-skip-all-party-meeting-called-by-lamichhane": 1796716249.1811495,
+  "https://gorkhapatraonline.com/news/231940": 1796716249.1811495
  },
  "queue": [
-  {
-   "title": "NRB fixes foreign exchange rates for today",
-   "summary": "KATHMANDU: Nepal Rastra Bank (NRB) has announced the foreign exchange rates for today, fixing the buying rate of one US dollar at Rs 148.07 and the selling rate at Rs 148.67. According to the central bank, the buying...",
-   "link": "https://english.khabarhub.com/2026/08/578391/",
-   "source": "Khabarhub EN",
-   "ts": 1796687348,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2024/04/FOREX-e1764984075308-400x220.webp",
-   "lang": "en",
-   "hl": "NRB fixes foreign exchange rates for today",
-   "en": "NRB fixes foreign exchange rates for today",
-   "ne": "NRB fixes foreign exchange rates for today",
-   "imp": 2,
-   "tags": [
-    "NepalRastraBank",
-    "ExchangeRate",
-    "नेपालराष्ट्रबैंक"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
-  },
   {
    "title": "43 women showcase their art in Pokhara",
    "summary": "By Our Correspondent, Kaski, Dec. 8: Pokhara, known as Nepal's tourism capital, is renowned for its natural beauty, cult...",
@@ -4688,7 +4674,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Rautahat Municipal Office Locked Down by Representatives Over Chief Administrative Officer's Absence",
@@ -5618,7 +5604,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "भारतीय ड्रोनले हवाई क्षेत्र उल्लंघन गरेको बंलादेशको आरोप",
@@ -5664,7 +5650,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Bhupendra Rai to Contest for Joint General Secretary in Nepali Congress 15th General Convention",
@@ -5714,30 +5700,6 @@
    "hits": 1
   },
   {
-   "title": "RSP Proposes Holding Local and Provincial Elections in Nepal in a Single Phase; Issue to Be Discussed at High-Level Meeting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3FOTzN2Y05ZbjJONzNxM1h3cEgxeWwweVVFTjVPUlg4bGYtSGtfNzZWeVpLbkphUU9Ndy0yLVlKTkdtMldndTVlVzVkSDlQWm9naGZlWG5qWmRMZzNuVHNtZXd0cVBfempySmc1RWFRVG1zakdqYno3a3NHMDItUkpqVFBUamtKSzZxWTJVcGZFZw?oc=5",
-   "source": "Hindusthan Samachar English",
-   "ts": 1796713853,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "RSP Proposes Holding Local and Provincial Elections in Nepal in a Single Phase; Issue to Be Discussed at High-Level Meeting",
-   "en": "RSP Proposes Holding Local and Provincial Elections in Nepal in a Single Phase; Issue to Be Discussed at High-Level Meeting",
-   "ne": "RSP Proposes Holding Local and Provincial Elections in Nepal in a Single Phase; Issue to Be Discussed at High-Level Meeting",
-   "imp": 4,
-   "tags": [
-    "RSP",
-    "Election",
-    "Nepal",
-    "राजनीति"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Vriitya Aravind expected to be fit for UAE's crunch Cricket World Cup qualifying clash with Nepal",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUTZ5NHhnYXZISjdZN1h1OVR3REM1Mmxta2JfRDcwNk9QYk5Ud3JDbTBtSkY0STZWZ0F5UElVQ1VTSVZsM25kM2RhbDVIZEsxTEktaGhTZ21IS2gzSWUyUkhwaFl0OHVmY20zdnlIbjRFVUY4NkVrQjFzWUpMdTlDYXlCOGN1WFJoTzNXY1l0VXZqeG81TnRMQ3ctbmhWV2lPSUR2YVJBSWE2Ql9iVlZVNzNYelZCbThQSGdTajA5UW9OcmtZeUtCY3BIeVRkcmpSMnl6ZmJuaFFEajR4THREWXBpR1BYY2RQcEE?oc=5",
@@ -5782,7 +5744,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "World Cup Qualifier Playoff: Nepal seeks its first win against Uganda",
@@ -5919,6 +5881,28 @@
     "कांग्रेस"
    ],
    "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "कलङ्कीमा मोटरसाइकलको ठक्करबाट पैदलयात्रीको मृत्यु",
+   "summary": "काठमाडौँ, मङ्सिर २२ गते । कलङ्कीमा मोटरसाइकलको ठक्करबाट एक पैदलयात्रीको मृत्यु भएको छ ।काठमाडौँ महानगरपालिका-१४ कलङ्कीमाई मन्दिर नजिक सडकमा बा ९१ प ५९८६ नम्बरको मोटरसाइकलको ठक्करबा...",
+   "link": "https://gorkhapatraonline.com/news/231940",
+   "source": "Gorkhapatra",
+   "ts": 1796715052,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/395417/conversions/death-original.jpg",
+   "lang": "ne",
+   "hl": "कलङ्कीमा मोटरसाइकलको ठक्करबाट पैदलयात्रीको मृत्यु",
+   "en": "कलङ्कीमा मोटरसाइकलको ठक्करबाट पैदलयात्रीको मृत्यु",
+   "ne": "कलङ्कीमा मोटरसाइकलको ठक्करबाट पैदलयात्रीको मृत्यु",
+   "imp": 2,
+   "tags": [
+    "Kalanki",
+    "TrafficAccident"
+   ],
+   "cat": "other",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -12799,10 +12783,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796716253.8814878,
+   "en": "RSP Proposes Holding Local and Provincial Elections in Nepal in a Single Phase; Issue to Be Discussed at High-Level Meeting",
+   "ne": "RSP Proposes Holding Local and Provincial Elections in Nepal in a Single Phase; Issue to Be Discussed at High-Level Meeting",
+   "link": "https://english.hindusthansamachar.in/Encyc/2026/12/8/NEPAL-LOCAL-PROVINCIAL-ELECTIO.php",
+   "source": "Hindusthan Samachar English",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796715660,
- "pending_since": null,
+ "updated": 1796716255,
+ "pending_since": 1796716249.1811495,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
