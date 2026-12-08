@@ -2002,7 +2002,12 @@
   "https://gorkhapatraonline.com/news/231890": 1796695283.747788,
   "https://kathmandupost.com/politics/2026/12/08/opposition-weighs-constitutional-move-to-force-parliament-session": 1796695283.747788,
   "https://gorkhapatraonline.com/news/231889": 1796695283.747788,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVWVJCZWNHYTJEdWhKMW9Kb2JnZXNPSkx4cGtibFpOblNXUjdSOEZ6a09JRDFVUGFYUGdOeXFnajdGc3d5NUxxcXljb2duMG9oREREdzlENTQ?oc=5": 1796695848.7813203
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVWVJCZWNHYTJEdWhKMW9Kb2JnZXNPSkx4cGtibFpOblNXUjdSOEZ6a09JRDFVUGFYUGdOeXFnajdGc3d5NUxxcXljb2duMG9oREREdzlENTQ?oc=5": 1796695848.7813203,
+  "https://www.setopati.com/politics/404247": 1796696458.7091076,
+  "https://www.ujyaaloonline.com/detail/134227": 1796696458.7091076,
+  "https://english.khabarhub.com/2026/08/578370/": 1796696458.7091076,
+  "http://english.ratopati.com/story/89971/congress-deuba-factions-general-convention-closed-session-begins-today": 1796696458.7091076,
+  "https://risingnepaldaily.com/news/89508": 1796696458.7091076
  },
  "queue": [
   {
@@ -2895,28 +2900,6 @@
    "hits": 1
   },
   {
-   "title": "Opinion | Nepal's digital ambitions need a modern data protection law",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbFJ0VkZuTEJoRlFaakQzbVZZTll4YkFZNWFycWF4QXpEdFBaa0hMN0hDNHdvRE5fRHhya1hiS3VMT1RHVDRhSVRPemd4elFtLU90NjZVeG1PX3h3ZURCa3FwelJ0NTB6alItemxFeTBtRU95bUNyRkJ2a3BUeVJkQXg0alRvQTlqOGt5S2sxSWR5YkNXMDdZb1JaOEFmRnR0ZEpKZHZmaw?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796693291,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Opinion | Nepal's digital ambitions need a modern data protection law",
-   "en": "Opinion | Nepal's digital ambitions need a modern data protection law",
-   "ne": "Opinion | Nepal's digital ambitions need a modern data protection law",
-   "imp": 3,
-   "tags": [
-    "DataProtection",
-    "DigitalAmbitions"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "ब्याट्रीको अदृश्य जोखिम",
    "summary": "आजको विश्व स्वच्छ ऊर्जा र वातावरण संरक्षणको नारासहित विद्युतीय युगतर्फ अघि बढिरहेको छ । जीवाश्म इन्धनबाट चल्ने सवारीसाधनको विकल्पमा विद्युतीय सवारीसाधन (इभी) को प्रयोग बढ्दो छ । मो...",
    "link": "https://gorkhapatraonline.com/news/231892",
@@ -3139,17 +3122,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796091653.4077575,
-   "en": "रसुवा बाढी प्रभावित ऋणीको कर्जा तथा ब्याजको निश्चित अंश मिनाहा गरिने",
-   "ne": "रसुवा बाढी प्रभावित ऋणीको कर्जा तथा ब्याजको निश्चित अंश मिनाहा गरिने",
-   "link": "https://www.setopati.com/kinmel/economy/403744",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796093457.9748504,
    "en": "पुसदेखि १५० युनिटभन्दा बढीको बिजुली खपतमा १ प्रतिशत मात्र भ्याट लाग्ने",
@@ -9782,9 +9754,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796696463.2080781,
+   "en": "Nepal aims to be IT hub but lacks modern data protection law, current privacy act caps fines at Rs30,000",
+   "ne": "Nepal aims to be IT hub but lacks modern data protection law, current privacy act caps fines at Rs30,000",
+   "link": "https://kathmandupost.com/columns/2026/12/07/nepal-s-digital-ambitions-need-a-modern-data-protection-law",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1796695856,
+ "updated": 1796696465,
  "pending_since": 1796695283.747788,
  "fb_blocks": [
   1790350880.4125228,
