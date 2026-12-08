@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134171": 1796517062.2359145,
-  "https://gorkhapatraonline.com/news/231643": 1796517062.2359145,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNazJhTUtlNzM4Q2VCei1SSklDZS1oS3YyNWRPOVEyOGlvV2VKM3ZQMlEyMnFacXNiaEhkbG9GRHJiMjJVT3BZUk1VbjQ1UndxbTQ4ZkZ4aTN1d0Z6bm1VWERoc3N4VGlCY1loREdoTnR6cThrTzRjb1lWeS01LVF4YTFwdnVueV9yOEN2QlBEdjVWdnNsRVFoQmRMRVFBbDQ0d2ZGNlNpeU9OUQ?oc=5": 1796517646.9916975,
   "https://risingnepaldaily.com/news/89420": 1796517646.9916975,
   "https://baahrakhari.com/detail/509152": 1796517646.9916975,
@@ -2117,29 +2115,6 @@
    "hits": 1
   },
   {
-   "title": "विभागीय डर्बीमा आर्मी विजयी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509378",
-   "source": "Baahrakhari",
-   "ts": 1796661448,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "विभागीय डर्बीमा आर्मी विजयी",
-   "en": "विभागीय डर्बीमा आर्मी विजयी",
-   "ne": "विभागीय डर्बीमा आर्मी विजयी",
-   "imp": 3,
-   "tags": [
-    "TribhuvanArmyClub",
-    "DepartmentalDerby",
-    "विभागीय"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सामुदायिक वनमा युवा नेतृत्व आवश्यकः मन्त्री आले मगर",
    "summary": "अनिल पराजुलीमकवानपुर, मङ्सिर २१ गते । बागमती प्रदेश सरकारका कृषि, पशुपन्छी, वन तथा वातावरणमन्त्री रमा आले मगरले सामुदायिक वनमा समयानुकूल नेतृत्व परिवर्तन गरी युवाको आकर्षण बढाउनुपर...",
    "link": "https://www.gorkhapatraonline.com/news/231870",
@@ -2438,17 +2413,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796084469.122516,
-   "en": "सरुवा भएको स्थानमा नगई अटेर गर्ने ६ स्थानीय तहका प्रमुख प्रशासकीय अधिकृतको आर्थिक अधिकार कटौती",
-   "ne": "सरुवा भएको स्थानमा नगई अटेर गर्ने ६ स्थानीय तहका प्रमुख प्रशासकीय अधिकृतको आर्थिक अधिकार कटौती",
-   "link": "https://gorkhapatraonline.com/news/231036",
-   "source": "Gorkhapatra",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796086265.10498,
    "en": "12 student organisations demand suspension of new programmes at TU",
@@ -8993,9 +8957,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796689876.9799166,
+   "en": "दशौँ राष्ट्रिय खेलकुद: पुरुष भलिबलमा विभागीय डर्बीमा आर्मीद्वारा पुलिस पराजित",
+   "ne": "दशौँ राष्ट्रिय खेलकुद: पुरुष भलिबलमा विभागीय डर्बीमा आर्मीद्वारा पुलिस पराजित",
+   "link": "https://baahrakhari.com/detail/509378",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796689253,
+ "updated": 1796689878,
  "pending_since": 1796688093.2313743,
  "fb_blocks": [
   1790350880.4125228,
