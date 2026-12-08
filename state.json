@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231680": 1796529678.3848097,
-  "https://gorkhapatraonline.com/news/231678": 1796529678.3848097,
-  "https://gorkhapatraonline.com/news/231677": 1796529678.3848097,
-  "https://www.ujyaaloonline.com/detail/134174": 1796529678.3848097,
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0pIdFBJUjRhdTJieTk4a210TldIOFFYU2xDYTlseUNzRTRNUHBuaTJzMkVtemRJazVLaVdBVU02N0xsQ1hHVjd6a3Z0dVdnR0U3ejFmYlhCRVhZTExqQmJUb3BocFk4cnVfVHk3MU15Wm9vaUNmQnhwSmxMWFJnN3QwM3o3TWhvLWdSSVhYYVVBRDE0N2lHR1hlSy0?oc=5": 1796529678.3848097,
-  "https://theannapurnaexpress.com/story/69339": 1796529678.3848097,
   "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcVVnVS16WVpkTndoYmxDNmJGX2Itd19qcVpJTTMycngwaktrUDhxcnc0dGJOZ2lfVWt5bzdhUElIRkJPNmlBNFFNQTFzdW96TjZWMm5FZU1DVmZqWWJHeWhUb2lsa3lDdEhwZko3VW53aDg3REo5eEhmNFQ2NlhRbA?oc=5": 1796530846.3050716,
   "http://english.ratopati.com/story/89720/how-much-risk-is-nepal-from-the-new-variant-of-covid-spreading-in-the-us-and-canada": 1796530846.3050716,
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE82NkcwYzdDcGdYYXE2b2RJTGxRQkE0eHIxd3VYT0NtMWxyNGRQWEJwWFpvMnZMZEhZR1NwanMwWjhWXzBxZ3ZvUURwRVJoUE9pV1JCUzRJdnlBTGs0M0hKV0JwRzh3TWN6OXdCenJZZHc?oc=5": 1796530846.3050716,
@@ -1984,7 +1978,10 @@
   "https://www.ujyaaloonline.com/detail/134230": 1796701853.8614078,
   "http://english.ratopati.com/story/89980/dozens-of-mountains-visible-at-a-glance-from-lekhani-village-photos": 1796701853.8614078,
   "https://www.setopati.com/politics/404252": 1796701853.8614078,
-  "https://gorkhapatraonline.com/news/231905": 1796701853.8614078
+  "https://gorkhapatraonline.com/news/231905": 1796701853.8614078,
+  "http://english.ratopati.com/story/89985/deuba-factions-general-convention-delegates-continue-to-arrive-for-closed-session-photos": 1796702485.8009791,
+  "https://risingnepaldaily.com/news/89517": 1796702485.8009791,
+  "https://www.ujyaaloonline.com/detail/134233": 1796702485.8009791
  },
  "queue": [
   {
@@ -3075,7 +3072,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "दोभानमा पुसेमेला सुरु हुँदै, अन्तर्राष्ट्रिय भलिबल मुख्य आकर्षण",
@@ -3216,29 +3213,6 @@
    "val": 1,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Yogesh Bhattarai Expresses Dissatisfaction Over Directive to Remove Koshi Chief Minister",
-   "summary": "Kathmandu. CPN (UML) Deputy General Secretary Yogesh Bhattarai has expressed dissatisfaction over the directive given to remove Koshi Province Chief...",
-   "link": "http://english.ratopati.com/story/89972/yogesh-bhattarais-dissatisfaction-over-the-removal-of-chief-minister-karki",
-   "source": "Ratopati EN",
-   "ts": 1796696448,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/yogesh-bhattarai_ZGREbNJjG7.png",
-   "lang": "en",
-   "hl": "Yogesh Bhattarai Expresses Dissatisfaction Over Directive to Remove Koshi Chief Minister",
-   "en": "Yogesh Bhattarai Expresses Dissatisfaction Over Directive to Remove Koshi Chief Minister",
-   "ne": "Yogesh Bhattarai Expresses Dissatisfaction Over Directive to Remove Koshi Chief Minister",
-   "imp": 3,
-   "tags": [
-    "YogeshBhattarai",
-    "Koshi",
-    "ChiefMinister"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "Koshi Province Paves 724km of Roads in Eight Years, Faces Challenges with Stalled Projects",
@@ -3884,17 +3858,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796097055.4157915,
-   "en": "कानुनविद्को सुझाव: तीन वटा अध्यादेश पुनर्विचारका लागि फिर्ता पठाइदिनुहोस्",
-   "ne": "कानुनविद्को सुझाव: तीन वटा अध्यादेश पुनर्विचारका लागि फिर्ता पठाइदिनुहोस्",
-   "link": "https://www.ujyaaloonline.com/detail/134024",
-   "source": "Ujyaalo",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796098864.6462374,
    "en": "Board of Peace officials brief Trump on Gaza stabilization force",
@@ -10604,9 +10567,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796702489.5086224,
+   "en": "UML Leader Yogesh Bhattarai Opposes Directive to Remove Koshi CM Hikmat Karki",
+   "ne": "UML Leader Yogesh Bhattarai Opposes Directive to Remove Koshi CM Hikmat Karki",
+   "link": "http://english.ratopati.com/story/89972/yogesh-bhattarais-dissatisfaction-over-the-removal-of-chief-minister-karki",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796701862,
+ "updated": 1796702490,
  "pending_since": 1796701853.8614078,
  "fb_blocks": [
   1790350880.4125228,
