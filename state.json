@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSkFLaXZVc180cFBBMklPSC12MFUzeTNIRkxvWjlFb1JhNlJKOGtVX2VnMi03OS1xZ0pncnRFS3c5bHpUR2c4MDg4bWtkVGwtaWZxYTVvYmpzNkkyaHVCLWpBU0VCeFYzX0lnV0dLc3JYY3NGMlZrQkhaWmRHeUtLd0VtVmJIMnBxcXBnNU1uRWdxeHJIS0JZS1ZiNjVtRmtBcldzQTFnV1NUWWpPWTRJ?oc=5": 1796520662.8310308,
-  "https://kathmandupost.com/sports/2026/12/06/gold-remains-the-sole-target-for-apf-women-s-football-in-10th-national-games": 1796520662.8310308,
-  "https://risingnepaldaily.com/news/89424": 1796520662.8310308,
   "https://gorkhapatraonline.com/news/231656": 1796521245.3315048,
   "https://english.khabarhub.com/2026/06/578145/": 1796521844.5898592,
   "https://baahrakhari.com/detail/509155": 1796521844.5898592,
@@ -2436,29 +2433,6 @@
    "hits": 2
   },
   {
-   "title": "Four House Committees to Meet Today",
-   "summary": "Kathmandu. Meetings of four committees under the House of Representatives are being held today. According to the Federal Parliament Secretariat,...",
-   "link": "http://english.ratopati.com/story/89965/meeting-of-four-committees-of-the-house-of-representatives-is-underway",
-   "source": "Ratopati EN",
-   "ts": 1796692714,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/artha-samiti_sTFV4mb52D.webp",
-   "lang": "en",
-   "hl": "Four House Committees to Meet Today",
-   "en": "Four House Committees to Meet Today",
-   "ne": "Four House Committees to Meet Today",
-   "imp": 3,
-   "tags": [
-    "HouseCommittees",
-    "Parliament",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "हेटौँडा-ढल्केबर प्रसारण लाइन सञ्चालन",
    "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, मङ्सिर २२ गते । हेटौँडा-ढल्केबर-इनरुवा चार सय केभी प्रसारण लाइन आयोजना अन्तर्गत हेटौँडा-ढल्केबर खण्ड सञ्चालनमा आएको छ । मकवानपुरको हेटौँडा उपमहानगरपाल...",
    "link": "https://gorkhapatraonline.com/news/231887",
@@ -2831,17 +2805,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796088067.6928244,
-   "en": "158 Indians rescued as Indian teams continue forensics, tunnel rescue efforts in Nepal",
-   "ne": "158 Indians rescued as Indian teams continue forensics, tunnel rescue efforts in Nepal",
-   "link": "https://ddnews.gov.in/en/158-indians-rescued-as-indian-teams-continue-forensics-tunnel-rescue-efforts-in-nepal/",
-   "source": "DD News",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796089858.5916522,
    "en": "मानव तस्करीमा डिजिटल प्लेटफर्मको दुरूपयोग बढ्यो, यौन शोषणमा पर्ने बालिकाको संख्या १२ प्रतिशतले बढेको",
@@ -9441,10 +9404,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1796693470.7080867,
+   "en": "Four House of Representatives Committees to Meet Today in Kathmandu",
+   "ne": "Four House of Representatives Committees to Meet Today in Kathmandu",
+   "link": "http://english.ratopati.com/story/89965/meeting-of-four-committees-of-the-house-of-representatives-is-underway",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796692861,
- "pending_since": null,
+ "updated": 1796693471,
+ "pending_since": 1796693466.699861,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
