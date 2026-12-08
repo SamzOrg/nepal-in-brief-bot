@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/06/578118/": 1796523662.6203873,
-  "https://baahrakhari.com/detail/509156": 1796524263.3955135,
-  "https://www.gorkhapatraonline.com/news/231658": 1796524263.3955135,
-  "https://www.gorkhapatraonline.com/news/231657": 1796524263.3955135,
-  "https://www.gorkhapatraonline.com/news/231656": 1796524263.3955135,
-  "https://www.gorkhapatraonline.com/news/231655": 1796524263.3955135,
-  "https://www.gorkhapatraonline.com/news/231654": 1796524263.3955135,
-  "https://www.gorkhapatraonline.com/news/231653": 1796524263.3955135,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uU2wzV2xVc3lWX2RmS2JGYURWbjJmMkpJajN4RmdkWXZLaGpjQmd4TXZJUENzVURzNkdnWUUzbGhDbk5FSFZtYU5RbEx1MUVXeEJ5N01jaWk?oc=5": 1796524263.3955135,
   "https://risingnepaldaily.com/news/89428": 1796524845.3793886,
   "https://gorkhapatraonline.com/news/231663": 1796524845.3793886,
   "https://www.setopati.com/kinmel/banking/404084": 1796524845.3793886,
@@ -2007,7 +1998,8 @@
   "https://www.ujyaaloonline.com/detail/134227": 1796696458.7091076,
   "https://english.khabarhub.com/2026/08/578370/": 1796696458.7091076,
   "http://english.ratopati.com/story/89971/congress-deuba-factions-general-convention-closed-session-begins-today": 1796696458.7091076,
-  "https://risingnepaldaily.com/news/89508": 1796696458.7091076
+  "https://risingnepaldaily.com/news/89508": 1796696458.7091076,
+  "https://risingnepaldaily.com/news/89510": 1796697063.7406666
  },
  "queue": [
   {
@@ -2944,28 +2936,6 @@
    "hits": 1
   },
   {
-   "title": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509362",
-   "source": "Baahrakhari",
-   "ts": 1796693209,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
-   "en": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
-   "ne": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
-   "imp": 3,
-   "tags": [
-    "HealthInsurance",
-    "Renewal"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Friendly Footpath",
    "summary": "A shocking accident that occurred at Chardobato, Thimi, a few months ago still haunts me, sending a shockwave through my...",
    "link": "https://risingnepaldaily.com/news/89505",
@@ -3117,6 +3087,30 @@
    ],
    "cat": "culture",
    "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Koshi go top with fourth straight win in PM Cup",
+   "summary": "By A Staff Reporter, Kathmandu, Dec. 8: Koshi Province extended their unbeaten run to four matches in the Prime Minister...",
+   "link": "https://risingnepaldaily.com/news/89510",
+   "source": "Rising Nepal",
+   "ts": 1796696997,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Koshi go top with fourth straight win in PM Cup",
+   "en": "Koshi go top with fourth straight win in PM Cup",
+   "ne": "Koshi go top with fourth straight win in PM Cup",
+   "imp": 3,
+   "tags": [
+    "PM_Cup",
+    "Koshi",
+    "Cricket",
+    "क्रिकेट"
+   ],
+   "cat": "sports",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -9765,9 +9759,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "tech"
+  },
+  {
+   "ts": 1796697069.1792052,
+   "en": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
+   "ne": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
+   "link": "https://baahrakhari.com/detail/509362",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1796696465,
+ "updated": 1796697070,
  "pending_since": 1796695283.747788,
  "fb_blocks": [
   1790350880.4125228,
