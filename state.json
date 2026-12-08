@@ -2000,7 +2000,9 @@
   "https://theannapurnaexpress.com/story/69404": 1796703046.1574569,
   "https://gorkhapatraonline.com/news/231909": 1796703046.1574569,
   "https://gorkhapatraonline.com/news/231904": 1796703046.1574569,
-  "http://english.ratopati.com/story/89990/foreign-minister-khanal-returns-home-after-participating-in-the-doha-forum": 1796703646.6741784
+  "http://english.ratopati.com/story/89990/foreign-minister-khanal-returns-home-after-participating-in-the-doha-forum": 1796703646.6741784,
+  "https://gorkhapatraonline.com/news/231919": 1796704266.7909317,
+  "https://gorkhapatraonline.com/news/231916": 1796704266.7909317
  },
  "queue": [
   {
@@ -3921,29 +3923,6 @@
    "hits": 1
   },
   {
-   "title": "First winter rain expected in Nepal from Friday, says meteorologist",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVp4WW12M2tIQXFJV3ZESFlrRjAyUnBmVVVnTGRLSTNJM2J2cno5Z3g3VWRmV1VVRTcwLTdhM1IwRW9KQ2JVVnBNM1lNdTM1cHRFNDUwdTN6ejI5N1dJaGstcVhraW1vcm9CQU9FYVhqanRaMnk3RXR1T1UzQVktZGxDbzQ0ZXpNSVRXWGVmMXgxTEhDRXFXRXZIZ2paZ2Qw?oc=5",
-   "source": "Deshsanchar",
-   "ts": 1796696548,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "First winter rain expected in Nepal from Friday, says meteorologist",
-   "en": "First winter rain expected in Nepal from Friday, says meteorologist",
-   "ne": "First winter rain expected in Nepal from Friday, says meteorologist",
-   "imp": 3,
-   "tags": [
-    "WinterRain",
-    "Weather",
-    "Meteorology"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "भूमि प्रशासन सेवा सुरु गर्न स्थानीय तहलाई निर्देशन",
    "summary": "रुपन्देही समाचारदातारुपन्देही, मङ्सिर २२ गते । रुपन्देही जिल्लाका १० स्थानीय तहले अब आफ्नै कार्यालयबाट भूमि प्रशासनसम्बन्धी सेवा सञ्चालन गर्नुपर्ने भएको छ । भूमि प्रशासन कार्यालय भ...",
    "link": "https://gorkhapatraonline.com/news/231912",
@@ -4131,17 +4110,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796098864.6462374,
-   "en": "Board of Peace officials brief Trump on Gaza stabilization force",
-   "ne": "Board of Peace officials brief Trump on Gaza stabilization force",
-   "link": "https://theannapurnaexpress.com/story/69205",
-   "source": "Annapurna Express",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1796100660.941752,
    "en": "Nepal Proposes Equal Investment and Property Rights for Nonresident Citizens",
@@ -10873,9 +10841,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1796704288.979309,
+   "en": "First winter rain expected in Nepal from Friday, says meteorologist",
+   "ne": "First winter rain expected in Nepal from Friday, says meteorologist",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVVp4WW12M2tIQXFJV3ZESFlrRjAyUnBmVVVnTGRLSTNJM2J2cno5Z3g3VWRmV1VVRTcwLTdhM1IwRW9KQ2JVVnBNM1lNdTM1cHRFNDUwdTN6ejI5N1dJaGstcVhraW1vcm9CQU9FYVhqanRaMnk3RXR1T1UzQVktZGxDbzQ0ZXpNSVRXWGVmMXgxTEhDRXFXRXZIZ2paZ2Qw?oc=5",
+   "source": "Deshsanchar",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796703656,
+ "updated": 1796704289,
  "pending_since": 1796703646.6741784,
  "fb_blocks": [
   1790350880.4125228,
