@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/06/578133/": 1796518248.0450275,
   "https://english.khabarhub.com/2026/06/578138/": 1796518876.916575,
   "https://www.setopati.com/politics/404082": 1796518876.916575,
   "https://risingnepaldaily.com/news/89423": 1796519446.5839307,
@@ -1998,32 +1997,11 @@
   "https://www.gorkhapatraonline.com/news/231879": 1796690733.3830664,
   "https://www.gorkhapatraonline.com/news/231878": 1796690733.3830664,
   "https://www.gorkhapatraonline.com/news/231877": 1796690733.3830664,
-  "https://www.gorkhapatraonline.com/news/231875": 1796690733.3830664
+  "https://www.gorkhapatraonline.com/news/231875": 1796690733.3830664,
+  "https://gorkhapatraonline.com/news/231881": 1796691674.2089193,
+  "https://english.khabarhub.com/2026/08/578394/": 1796691674.2089193
  },
  "queue": [
-  {
-   "title": "Nepal ended its civil war - but failed to tackle the inequalities that caused it",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWnMxM0htdDNWYjRWbmFEMVdwZkJpZjBKcG02aWZ0Zk1LUFNIOGN4WXRhWHY2clk4YUY4VkxuWWwtSlUtZTBwdURpZVljbk5hVVRRTjctZWtTR29NTm4zMnlGeXBSdnlYY0MwN0JxTHRFTlJHS2FoLUdSSjctclFvTnhmd0k4ZTdOWFQ3ZDM3ejRnVC0tY3dRUEppcUdyRFZBS01CNWUxRnItekx0MEdSWUpNd2o?oc=5",
-   "source": "The National Tribune",
-   "ts": 1796662358,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal ended its civil war - but failed to tackle the inequalities that caused it",
-   "en": "Nepal ended its civil war - but failed to tackle the inequalities that caused it",
-   "ne": "Nepal ended its civil war - but failed to tackle the inequalities that caused it",
-   "imp": 3,
-   "tags": [
-    "CivilWar",
-    "Inequality",
-    "Nepal"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": false,
-   "hits": 3
-  },
   {
    "title": "वैदेशिक रोजगारीमा जाने श्रमिकको सुरक्षा र अधिकार सुनिश्चित गर्नुपर्छ : परराष्ट्रमन्त्री खनाल",
    "summary": "काठमाडौँ, मङ्सिर २१ गते । परराष्ट्रमन्त्री शिशिर खनालले वैदेशिक रोजगारीमा जाने नेपाली श्रमिकको अधिकार, सुरक्षा र कल्याण सुनिश्चित गर्न श्रम गन्तव्य मुलुक तथा अन्तर्राष्ट्रिय संस्था...",
@@ -2390,28 +2368,6 @@
    "hits": 1
   },
   {
-   "title": "ट्याक्टर दुर्घटना हुँदा चालकको मृत्यु",
-   "summary": "साहारा लिम्बूताप्लेजुङ, मङ्सिर २२ गते । ताप्लेजुङको फुङलिङ नगरपालिका-३ नेवारडाँडामा ट्याक्टर दुर्घटना हुँदा चालकको मृत्यु भएको छ । मृत्यु हुनेमा आठराई त्रिवेणी गाउँपालिका-२ फुलबारी...",
-   "link": "https://gorkhapatraonline.com/news/231877",
-   "source": "Gorkhapatra",
-   "ts": 1796689826,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395338/conversions/accident-original.jpg",
-   "lang": "ne",
-   "hl": "ट्याक्टर दुर्घटना हुँदा चालकको मृत्यु",
-   "en": "ट्याक्टर दुर्घटना हुँदा चालकको मृत्यु",
-   "ne": "ट्याक्टर दुर्घटना हुँदा चालकको मृत्यु",
-   "imp": 3,
-   "tags": [
-    "TractorAccident",
-    "दुर्घटना"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "यसरी गाएकी थिइन् सानुले आफ्नो पहिलो गीत 'झोलाभरि फूलबुट्टे चोली...'",
    "summary": "फिल्म 'बाटुलो जून' को यो गीत अहिले सामाजिक सञ्जालमा निकै चर्चामा छ। विशेषगरी रिल्समा गीतको लोकप्रियता शिखरमा छ।",
    "link": "https://www.setopati.com/art/interview/404191",
@@ -2525,20 +2481,31 @@
    "val": 2,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "One person dies in tractor accident in Taplejung",
+   "summary": "TAPLEJUNG: One person died in a tractor accident in Taplejung district last night. The deceased has been identified as 34-year-old Yubaraj Sunuwar of Phulbari, Aathrai Triveni Rural Municipality-2, according to the...",
+   "link": "https://english.khabarhub.com/2026/08/578394/",
+   "source": "Khabarhub EN",
+   "ts": 1796691522,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2024/10/Khabar-Hub-News_Accident_1200px-630X-px-Final_2021.01.21-Upload-e1748330914908-400x220.webp",
+   "lang": "en",
+   "hl": "One person dies in tractor accident in Taplejung",
+   "en": "One person dies in tractor accident in Taplejung",
+   "ne": "One person dies in tractor accident in Taplejung",
+   "imp": 2,
+   "tags": [
+    "Taplejung",
+    "TractorAccident"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796086265.10498,
-   "en": "12 student organisations demand suspension of new programmes at TU",
-   "ne": "12 student organisations demand suspension of new programmes at TU",
-   "link": "https://english.onlinekhabar.com/suspension-new-programmes-tu-affiliated-campuses.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "education"
-  },
   {
    "ts": 1796088067.6928244,
    "en": "158 Indians rescued as Indian teams continue forensics, tunnel rescue efforts in Nepal",
@@ -9116,9 +9083,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796691681.4190626,
+   "en": "ताप्लेजुङमा ट्याक्टर दुर्घटना हुँदा चालक ३४ वर्षीय युवराज सुनुवारको मृत्यु",
+   "ne": "ताप्लेजुङमा ट्याक्टर दुर्घटना हुँदा चालक ३४ वर्षीय युवराज सुनुवारको मृत्यु",
+   "link": "https://gorkhapatraonline.com/news/231877",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796691049,
+ "updated": 1796691683,
  "pending_since": 1796690733.3830664,
  "fb_blocks": [
   1790350880.4125228,
