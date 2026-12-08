@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/509150": 1796515844.8865123,
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzRKYktvMDA2NkZKeTQ4UGN3R2FwVmg3NUZVNC02a1VzY0t6cS10YXl2VEVzRzF1SURrUEhvS1FEdExiR2ZlbTYxT3JDOXZFNW5adHFTZy1HSWdQamxZUld1alE3amY2bnNhbEEwaU84NjlJQUNOWG1MOWp5N0lGNlV1Z0c0elZUZ1hLWWxaTzB4SndWNUxVSmdTbUlOOEp5aXhHa3J1Z0dBTU3SAasBQVVfeXFMUDM0SmJLbzAwNjZGSnk0OFBjd0dhcFZoNzVGVTQtNmtVc2NLenEtdGF5dlRFc0cxdUlEa1BIb0tRRHRMYkdmZW02MU9yQzl2RTVuWnRxU2ctR0lnUGpsWVJXdWpRN2pmNm5zYWxBMGlPODY5SUFDTlhtTDlqeTdJRjZVdWdHNHpWVGdYS1lsWk8weEp3VjVMVUpnU21JTjhKeWl4R2tydWdHQU1N?oc=5": 1796516446.0962825,
   "https://www.ujyaaloonline.com/detail/134171": 1796517062.2359145,
   "https://gorkhapatraonline.com/news/231643": 1796517062.2359145,
@@ -2023,50 +2022,6 @@
    "val": 3,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "शेख हसिनाको सम्भावित फिर्तीलाई लिएर बंगलादेशमा हलचल",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509375",
-   "source": "Baahrakhari",
-   "ts": 1796659561,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "शेख हसिनाको सम्भावित फिर्तीलाई लिएर बंगलादेशमा हलचल",
-   "en": "शेख हसिनाको सम्भावित फिर्तीलाई लिएर बंगलादेशमा हलचल",
-   "ne": "शेख हसिनाको सम्भावित फिर्तीलाई लिएर बंगलादेशमा हलचल",
-   "imp": 1,
-   "tags": [
-    "SheikhHasina",
-    "Bangladesh"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "CHIMP SPORT: Ogwang Demands Quick Response after Nepal defeat",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3ZCTWhsWVlhUENNU2xsWjFlOUVlQzRDenYtcmg4RVRrUkduS214ZlZ0UFRIN2NXTkZWMmxiNTcweVc5RU9kQ3lmRDEwWnNLdjJFVzVaU0xKeFkzMHpCeTUzX1VaVjg2ZV9sRzE0R0xrY2s1aWlsT2ZVaFFUYnotaF9oQkpPclBZN3FvNnM3SQ?oc=5",
-   "source": "ChimpReports",
-   "ts": 1796659856,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "CHIMP SPORT: Ogwang Demands Quick Response after Nepal defeat",
-   "en": "CHIMP SPORT: Ogwang Demands Quick Response after Nepal defeat",
-   "ne": "CHIMP SPORT: Ogwang Demands Quick Response after Nepal defeat",
-   "imp": 3,
-   "tags": [
-    "Ogwang",
-    "NepalDefeat"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "16 Nepalis win Australian scholarships for 2027",
@@ -9084,9 +9039,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1796688654.7616189,
+   "en": "Nepal Defeats Uganda by 66 Runs in Cricket World Cup Qualifier Play-off",
+   "ne": "Nepal Defeats Uganda by 66 Runs in Cricket World Cup Qualifier Play-off",
+   "link": "https://chimpreports.com/chimp-sport-ogwang-demands-quick-response-after-nepal-defeat/",
+   "source": "ChimpReports",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796688097,
+ "updated": 1796688656,
  "pending_since": 1796688093.2313743,
  "fb_blocks": [
   1790350880.4125228,
