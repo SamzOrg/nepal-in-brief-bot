@@ -2060,73 +2060,6 @@
  },
  "queue": [
   {
-   "title": "सरकारले ल्याएका अध्यादेशबारे कानुनमन्त्रीले 'ब्रिफिङ' गर्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509427",
-   "source": "Baahrakhari",
-   "ts": 1796713107,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सरकारले ल्याएका अध्यादेशबारे कानुनमन्त्रीले 'ब्रिफिङ' गर्ने",
-   "en": "सरकारले ल्याएका अध्यादेशबारे कानुनमन्त्रीले 'ब्रिफिङ' गर्ने",
-   "ne": "सरकारले ल्याएका अध्यादेशबारे कानुनमन्त्रीले 'ब्रिफिङ' गर्ने",
-   "imp": 3,
-   "tags": [
-    "Ordinance",
-    "LawMinister"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "'ढकियामे नागरिकता' नाटक पुनः मञ्चनको तयारी",
-   "summary": "विजयकुमार साह ढल्केबर, मङ्सिर २२ गते । मधेशका सामाजिक, राजनीतिक, सांस्कृतिक तथा नागरिकताविहिन नागरिकको पीडा समेटिएको चिर्चित नाटक 'ढकियामे नागरिकता' पुनःमञ्चनको तयारी गरिएको छ । म...",
-   "link": "https://www.gorkhapatraonline.com/news/231938",
-   "source": "Gorkhapatra",
-   "ts": 1796712855,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395414/conversions/natak-original.jpg",
-   "lang": "ne",
-   "hl": "'ढकियामे नागरिकता' नाटक पुनः मञ्चनको तयारी",
-   "en": "'ढकियामे नागरिकता' नाटक पुनः मञ्चनको तयारी",
-   "ne": "'ढकियामे नागरिकता' नाटक पुनः मञ्चनको तयारी",
-   "imp": 2,
-   "tags": [
-    "Drama",
-    "Kathmandu"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "जब काँक्रेविहारमा योगासन देखियो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509425",
-   "source": "Baahrakhari",
-   "ts": 1796712783,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जब काँक्रेविहारमा योगासन देखियो",
-   "en": "जब काँक्रेविहारमा योगासन देखियो",
-   "ne": "जब काँक्रेविहारमा योगासन देखियो",
-   "imp": 1,
-   "tags": [
-    "Kankrebihar",
-    "Yoga",
-    "Surkhet"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Karnali Athletes Win Gold and Silver, Medals Added to Departmental Teams",
    "summary": "Surkhet. Two athletes from Karnali Province have won gold and silver medals in the Tenth National Games. However, even though...",
    "link": "http://english.ratopati.com/story/90011/two-runners-from-jumla-shine-in-their-own-province-medals-go-to-the-police-and-army",
@@ -5836,28 +5769,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "शशांकलाई बधाई दिँदै देउवाले भने- कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
-   "summary": "नेपाली कांग्रेसका निवर्तमान सभापति शेरबहादुर देउवाले पार्टीबाट सर्वसम्मत सभापतिका लागि प्रस्तावित डा. शशांक कोइरालालाई बधाई दिँदै कांग्रेसलाई आगामी दिनमा बहुमत प्राप्त गर्ने पार्टी बनाउन आग्रह गरेका छन्।",
-   "link": "https://www.setopati.com/politics/404313",
-   "source": "Setopati",
-   "ts": 1796738100,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "शशांकलाई बधाई दिँदै देउवाले भने- कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
-   "en": "शशांकलाई बधाई दिँदै देउवाले भने- कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
-   "ne": "शशांकलाई बधाई दिँदै देउवाले भने- कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
-   "imp": 3,
-   "tags": [
-    "DairyDevelopment",
-    "Arrest"
-   ],
-   "cat": "crime",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -13230,9 +13141,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796742106.5859663,
+   "en": "शशांक कोइरालालाई बधाई दिँदै देउवाको आग्रह: कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
+   "ne": "शशांक कोइरालालाई बधाई दिँदै देउवाको आग्रह: कांग्रेसलाई बहुमत ल्याउने पार्टी बनाउनुस्",
+   "link": "https://www.setopati.com/politics/404313",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796741464,
+ "updated": 1796742107,
  "pending_since": 1796740850.942934,
  "fb_blocks": [
   1790350880.4125228,
