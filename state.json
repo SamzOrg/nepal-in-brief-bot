@@ -2034,7 +2034,16 @@
   "https://baahrakhari.com/detail/509424": 1796713282.0543709,
   "https://www.gorkhapatraonline.com/news/231934": 1796713282.0543709,
   "https://english.onlinekhabar.com/4-leaders-vie-for-nepali-congress-chairmanship-in-dhankuta.html": 1796713282.0543709,
-  "https://baahrakhari.com/detail/509423": 1796713282.0543709
+  "https://baahrakhari.com/detail/509423": 1796713282.0543709,
+  "https://baahrakhari.com/detail/509428": 1796713847.2997015,
+  "https://risingnepaldaily.com/news/89521": 1796713847.2997015,
+  "https://gorkhapatraonline.com/news/231938": 1796713847.2997015,
+  "https://gorkhapatraonline.com/news/231937": 1796713847.2997015,
+  "https://gorkhapatraonline.com/news/231936": 1796713847.2997015,
+  "https://gorkhapatraonline.com/news/231934": 1796713847.2997015,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGlJOVNzdkdwdU1KdHVlSHVha0dNMk41VXNhSmNzTnRBTjRQMmo2VlVVV1UxcHBuYVgyazJmU25qQmpzaFo4ODlrRlBvNkZWMHZEc0Nna0JFeTktMUNiNkhibVRUZHlCT3BXWnlmVENRTjhmZTZrVy11WkFiNFV6dXRJcFRHbmVoNHVHcWpvOEw1REMzYU9oaEUxWHhFTnhlQWhENDZ1UTU?oc=5": 1796713847.2997015,
+  "https://theannapurnaexpress.com/story/69419": 1796713847.2997015,
+  "http://english.ratopati.com/story/90011/two-runners-from-jumla-shine-in-their-own-province-medals-go-to-the-police-and-army": 1796713847.2997015
  },
  "queue": [
   {
@@ -4277,7 +4286,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "Students link productivity to studies at Kawasoti school",
@@ -4736,7 +4745,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Rautahat Municipal Office Locked Down by Representatives Over Chief Administrative Officer's Absence",
@@ -5282,29 +5291,6 @@
    "hits": 1
   },
   {
-   "title": "RSP Chair Lamichhane reaches Sheetal Niwas with three ministers to meet President",
-   "summary": "KATHMANDU: Rastriya Swatantra Party (RSP) Chair Rabi Lamichhane has arrived at Sheetal Niwas to meet President Ram Chandra Paudel, accompanied by three ministers. Lamichhane is accompanied by party RSP Vice Chair and...",
-   "link": "https://english.khabarhub.com/2026/08/578445/",
-   "source": "Khabarhub EN",
-   "ts": 1796709155,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/06/rabi-lamichhane-400x220.jpg",
-   "lang": "en",
-   "hl": "RSP Chair Lamichhane reaches Sheetal Niwas with three ministers to meet President",
-   "en": "RSP Chair Lamichhane reaches Sheetal Niwas with three ministers to meet President",
-   "ne": "RSP Chair Lamichhane reaches Sheetal Niwas with three ministers to meet President",
-   "imp": 3,
-   "tags": [
-    "RSPChair",
-    "Lamichhane",
-    "SheetalNiwas"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सरकारले ल्याएका अध्यादेशबारे कानुनमन्त्रीले 'ब्रिफिङ' गर्ने",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509427",
@@ -5346,7 +5332,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Mother Watches Son Play Cricket in National Tournament",
@@ -5413,7 +5399,7 @@
    "cat": "tech",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Parliament should facilitate govt work, says RSP Lawmaker Darshana",
@@ -5505,7 +5491,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "China Ready to Resolve Differences with Europe Through Dialogue, Says Foreign Minister Wang Yi",
@@ -5619,7 +5605,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "4 leaders vie for Nepali Congress Chairmanship in Dhankuta",
@@ -5661,6 +5647,29 @@
     "Athletics",
     "NepalPolice",
     "GoldMedal"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Karnali Athletes Win Gold and Silver, Medals Added to Departmental Teams",
+   "summary": "Surkhet. Two athletes from Karnali Province have won gold and silver medals in the Tenth National Games. However, even though...",
+   "link": "http://english.ratopati.com/story/90011/two-runners-from-jumla-shine-in-their-own-province-medals-go-to-the-police-and-army",
+   "source": "Ratopati EN",
+   "ts": 1796713782,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/padak1_OptSk2EQz2.webp",
+   "lang": "en",
+   "hl": "Karnali Athletes Win Gold and Silver, Medals Added to Departmental Teams",
+   "en": "Karnali Athletes Win Gold and Silver, Medals Added to Departmental Teams",
+   "ne": "Karnali Athletes Win Gold and Silver, Medals Added to Departmental Teams",
+   "imp": 3,
+   "tags": [
+    "Karnali",
+    "GoldMedal",
+    "NepalSports"
    ],
    "cat": "sports",
    "val": 3,
@@ -12521,10 +12530,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796713853.2917984,
+   "en": "RSP Chair Lamichhane and Three Ministers Meet President Paudel in Kathmandu",
+   "ne": "RSP Chair Lamichhane and Three Ministers Meet President Paudel in Kathmandu",
+   "link": "https://english.khabarhub.com/2026/08/578445/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796713297,
- "pending_since": null,
+ "updated": 1796713853,
+ "pending_since": 1796713847.2997015,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
