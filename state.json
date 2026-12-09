@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Uc2ZhdGRNd2N3V3ZoUWoySVY5czZHSVM2a2U1RHZ5ajNEZVZBazVjai1VX2N3ZzY5czZhb2NKNnRMbk1LQ3poLUZweFFnNlZFU05sdFlnU2UwOHBaeVRleGlHQ3JqLW9EY3Vr?oc=5": 1796680247.573236,
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS1BfYXUwVUs3eGtsM1laVzM1S2djcnRxRGtPbFFfdl9tTE9NeG5hWVBySW1KcTd3dk51MWJUeE1FRVJCUkt1NThwRHNKTXpWWmJJMHE3N0R1aVU3RkZGZTZVcXNLUG92cXFMUmcwb0JSeHVjeVZCY2R0VWR0YjVfMmdYYw?oc=5": 1796680874.6206183,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zV2hIZ1BQQ1NYSm5jTFFXWWp2TVVhMGEzc3B6ZFBOUHpkSDFoMURHbnM0eWc4SjF0Y2tid0RCTU12VzM4dk1sRFJLUlhfRmJPYllYa0JvdkhOWHVxeVk4R3N5dzcyNUhZYWs2dHlpVTFHYWE3RUcycFNIbHRiZw?oc=5": 1796680874.6206183,
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE50YnozekFOYVJQTHlVT3A5SkFwd1U5eDRNNFVydE9yZzROekxmN1J5MGdodThpcXZHMUtWeTh2RExyOU5uTHFjc0YwU1pnb1c3QU9DSmVOOTZLOGdabkRVUW5xY2Q?oc=5": 1796680874.6206183,
@@ -2033,28 +2032,6 @@
    "tags": [
     "MedicalCommission",
     "SeatAllocation"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "काठमाडौँको सात सय २१ रोपनी जग्गा सरकारको नाममा ल्याइयो",
-   "summary": "काठमाडौँ, मङ्सिर २३ गते । काठमाडौँको सात सय २१ रोपनी जग्गा नेपाल सरकारको नाममा ल्याइएको छ । सरकारी तथा सार्वजनिक जग्गा छानबिन एवं संरक्षणसम्बन्धी उच्चस्तरीय आयोग (रावल आयोग) को प्...",
-   "link": "https://gorkhapatraonline.com/news/232106",
-   "source": "Gorkhapatra",
-   "ts": 1796823868,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395658/conversions/mantlay-photo.jpg-original.jpg",
-   "lang": "ne",
-   "hl": "काठमाडौँको सात सय २१ रोपनी जग्गा सरकारको नाममा ल्याइयो",
-   "en": "काठमाडौँको सात सय २१ रोपनी जग्गा सरकारको नाममा ल्याइयो",
-   "ne": "काठमाडौँको सात सय २१ रोपनी जग्गा सरकारको नाममा ल्याइयो",
-   "imp": 3,
-   "tags": [
-    "KathmanduLand",
-    "GovernmentAcquisition"
    ],
    "cat": "politics",
    "val": 3,
@@ -11209,8 +11186,8 @@
    "cat": "crime"
   }
  ],
- "updated": 1796852450,
- "pending_since": 1796852447.8610468,
+ "updated": 1796853051,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
