@@ -2047,7 +2047,14 @@
   "https://theannapurnaexpress.com/story/69442": 1796785849.4144945,
   "http://english.ratopati.com/story/90102/four-killed-two-injured-in-jeep-accident-in-siddhakumakh-salyan": 1796785849.4144945,
   "https://baahrakhari.com/detail/509511": 1796786452.4961782,
-  "https://baahrakhari.com/detail/509510": 1796786452.4961782
+  "https://baahrakhari.com/detail/509510": 1796786452.4961782,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TR09OSXFXLVJFSEdLeGlZZVdQVDhLcERmdjJzWndYd1dHNlF6akFIRUphZGJaZUx6M25VQ3Uxbm94dE5hQWVTME9rQ3IzRzFn?oc=5": 1796787063.8025706,
+  "http://english.ratopati.com/story/90105/nepal-infrastructure-conference-projects-from-metro-rail-to-hydropower-await-investment": 1796787063.8025706,
+  "https://risingnepaldaily.com/news/89552": 1796787063.8025706,
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE45X1Y1TzYzYkVmalZ6WnN5QTNhWGE3UHZkM0xVUWJDNDRwQ21EY01UTnl0UTVwWTJ6NjVYSzlxSF81S3VhZm5lSlVscDJYLVk2X3pQN0J5YlhYSjFpRjZLM2Q4Y215SThOWUtOMFJSamVkYmFKM0FPYw?oc=5": 1796787063.8025706,
+  "https://gorkhapatraonline.com/news/232020": 1796787063.8025706,
+  "https://theannapurnaexpress.com/story/69443": 1796787063.8025706,
+  "http://english.ratopati.com/story/90106/rafinhas-decisive-goal-stuns-manchester-city": 1796787063.8025706
  },
  "queue": [
   {
@@ -2403,29 +2410,6 @@
     "Conflict"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Karnali's sporting promise shines in Ram Maya Budha's gold medal",
-   "summary": "Switching from ultra trail running to the 1,500m on short notice, the Jumla-born Nepal Police runner stuns rivals and proves her province's endurance talent.",
-   "link": "https://kathmandupost.com/sports/2026/12/09/karnali-s-sporting-promise-shines-in-ram-maya-budha-s-gold-medal",
-   "source": "Kathmandu Post",
-   "ts": 1796763680.2976184,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Karnali's sporting promise shines in Ram Maya Budha's gold medal",
-   "en": "Karnali's sporting promise shines in Ram Maya Budha's gold medal",
-   "ne": "Karnali's sporting promise shines in Ram Maya Budha's gold medal",
-   "imp": 3,
-   "tags": [
-    "Karnali",
-    "RamMayaBudha",
-    "GoldMedal"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3724,20 +3708,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Barcelona Defeats Manchester City 2-1 in Champions League",
+   "summary": "Barcelona, in excellent form, has presented its strong claim in the Champions League by securing a thrilling 2-1 victory over...",
+   "link": "http://english.ratopati.com/story/90106/rafinhas-decisive-goal-stuns-manchester-city",
+   "source": "Ratopati EN",
+   "ts": 1796787008,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/city_WsF7tEAjlK.webp",
+   "lang": "en",
+   "hl": "Barcelona Defeats Manchester City 2-1 in Champions League",
+   "en": "Barcelona Defeats Manchester City 2-1 in Champions League",
+   "ne": "Barcelona Defeats Manchester City 2-1 in Champions League",
+   "imp": 1,
+   "tags": [
+    "Barcelona",
+    "ManchesterCity",
+    "ChampionsLeague"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796181665.6426353,
-   "en": "Veteran Nepali artist and former NAFA chancellor Ragini Upadhyay dies at stomach cancer",
-   "ne": "Veteran Nepali artist and former NAFA chancellor Ragini Upadhyay dies at stomach cancer",
-   "link": "https://kathmandupost.com/art-culture/2026/12/02/veteran-artist-ragini-upadhyay-dies",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1796183458.6539218,
    "en": "Nepal Rises to 144th in UN Human Development Index",
@@ -11184,9 +11180,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796787069.2336097,
+   "en": "Ram Maya Budha wins women's 1,500m gold at 10th National Games in Karnali",
+   "ne": "Ram Maya Budha wins women's 1,500m gold at 10th National Games in Karnali",
+   "link": "https://kathmandupost.com/sports/2026/12/09/karnali-s-sporting-promise-shines-in-ram-maya-budha-s-gold-medal",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796786457,
+ "updated": 1796787071,
  "pending_since": 1796785849.4144945,
  "fb_blocks": [
   1790350880.4125228,
