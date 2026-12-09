@@ -2050,7 +2050,11 @@
   "https://english.onlinekhabar.com/govt-services-restricted-for-employers-and-workers-not-registered-with-social-security-fund.html": 1796818249.4141147,
   "https://www.gorkhapatraonline.com/news/232091": 1796818249.4141147,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeDd5XzcxOTU5LTdxeHVXMzFiOEpSWktHbm8tZE5ObTNiVm5JVzkxV1RnanFpUUNiZjhoUmxtdVdwQ2JlWEQxanpKMG4xdHNhWEdQX1NCVFhtRHFEQ0JRTnp3ZVR4SUdGRTlTQWsxVjJPMG5tUERvcVF4Q3VoM1ZBZVY2RF9vZnhKSWNBMjlZS3lWTWpxYWU2MEszLThuV0pIeTNLdnU1UHpJbW9OT1hoTDNhYU1ERlJKQ3pz?oc=5": 1796818851.1676059,
-  "https://english.onlinekhabar.com/harka-sampang-says-death-threats-go-unpunished-despite-informing-home-minister.html": 1796818851.1676059
+  "https://english.onlinekhabar.com/harka-sampang-says-death-threats-go-unpunished-despite-informing-home-minister.html": 1796818851.1676059,
+  "https://gorkhapatraonline.com/news/232098": 1796819469.4324546,
+  "https://gorkhapatraonline.com/news/232096": 1796819469.4324546,
+  "https://gorkhapatraonline.com/news/232097": 1796819469.4324546,
+  "https://kathmandupost.com/national/2026/12/09/two-men-killed-in-wall-collapse-in-dolakha": 1796819469.4324546
  },
  "queue": [
   {
@@ -2075,29 +2079,6 @@
    "val": 1,
    "teaser": true,
    "hits": 2
-  },
-  {
-   "title": "Hydropower plant dispute halts bridge building",
-   "summary": "By Sher Bahadur Sarki,Bajura, Dec. 9: The construction of a motorable bridge over the Karnali River at Wai-Bandhu in Swa...",
-   "link": "https://risingnepaldaily.com/news/89553",
-   "source": "Rising Nepal",
-   "ts": 1796790126,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Hydropower plant dispute halts bridge building",
-   "en": "Hydropower plant dispute halts bridge building",
-   "ne": "Hydropower plant dispute halts bridge building",
-   "imp": 3,
-   "tags": [
-    "Hydropower",
-    "Bridge",
-    "Dispute"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "महिला प्रहरीको सहभागिता र नेतृत्वमा समान अवसर आवश्यक: आईजीपी केसी",
@@ -2279,52 +2260,6 @@
     "Price"
    ],
    "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Rangi Hospital Announces Vacancies for Various Positions",
-   "summary": "Morang. Rangi Hospital, located within Rangi Municipality, has announced applications for the recruitment of various positions on contract service for...",
-   "link": "http://english.ratopati.com/story/90118/morangs-rangeli-hospital-seeks-contract-employees",
-   "source": "Ratopati EN",
-   "ts": 1796790096,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/job-vaccancy-rojgari_QduCGJRlsX.jpg",
-   "lang": "en",
-   "hl": "Rangi Hospital Announces Vacancies for Various Positions",
-   "en": "Rangi Hospital Announces Vacancies for Various Positions",
-   "ne": "Rangi Hospital Announces Vacancies for Various Positions",
-   "imp": 1,
-   "tags": [
-    "RangiHospital",
-    "Vacancy",
-    "Jobs"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मोतीविन्दुको समस्या बढी",
-   "summary": "सुर्खेत समाचारदातासुर्खेत, मङ्सिर २३ गते । कर्णाली प्रदेशमा जनसङ्ख्याको झन्डै एक प्रतिशतमा दृष्टिविहीन समस्या रहेको पाइएको छ । मोतीविन्दु, जलविन्दुलगायतका कारण कर्णालीमा ११० जनामा...",
-   "link": "https://www.gorkhapatraonline.com/news/232034",
-   "source": "Gorkhapatra",
-   "ts": 1796790653,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395553/conversions/aakha-sibir-original.jpg",
-   "lang": "ne",
-   "hl": "मोतीविन्दुको समस्या बढी",
-   "en": "मोतीविन्दुको समस्या बढी",
-   "ne": "मोतीविन्दुको समस्या बढी",
-   "imp": 2,
-   "tags": [
-    "Cataract",
-    "Health",
-    "मोतीविन्दु"
-   ],
-   "cat": "health",
    "val": 2,
    "teaser": false,
    "hits": 2
@@ -6277,7 +6212,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "RIN Showcase 2026 Celebrates Entrepreneurial Success of Korea-Returned Migrants in Nepal",
@@ -6392,30 +6327,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बलात्कार मुद्दामा उच्च अदालतबाट दोषी ठहर भए इन्स्पेक्टर शिवाकोटी",
-   "summary": "उच्च अदालत पाटनका न्यायाधीशहरू नारायणप्रसाद सुवेदी र केशवप्रसाद अधिकारीको इजलासले सोमबार जिल्ला अदालत काठमाडौंले सफाइ पाउने गरी गरेको फैसलालाई उल्ट्याउँदै प्रहरी निरीक्षक शिवाकोटीलाई दोषी ठहर गरेको हो।",
-   "link": "https://www.setopati.com/social/404416",
-   "source": "Setopati",
-   "ts": 1796817396,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "बलात्कार मुद्दामा उच्च अदालतबाट दोषी ठहर भए इन्स्पेक्टर शिवाकोटी",
-   "en": "बलात्कार मुद्दामा उच्च अदालतबाट दोषी ठहर भए इन्स्पेक्टर शिवाकोटी",
-   "ne": "बलात्कार मुद्दामा उच्च अदालतबाट दोषी ठहर भए इन्स्पेक्टर शिवाकोटी",
-   "imp": 4,
-   "tags": [
-    "RapeCase",
-    "PoliceInspector",
-    "CourtVerdict"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "17-year-old arrested for raping and murdering 11-year-old girl in Mahottari",
@@ -6461,7 +6373,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सर्भरमा साइबर आक्रमण सम्बन्धमा प्रसारण भइरहेको समाचारप्रति हिमालयन बैंकको ध्यानाकर्षण",
@@ -14411,9 +14323,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796819473.5641248,
+   "en": "उच्च अदालत पाटनबाट प्रहरी निरीक्षक विदुरप्रसाद शिवाकोटी बलात्कार मुद्दामा दोषी ठहर",
+   "ne": "उच्च अदालत पाटनबाट प्रहरी निरीक्षक विदुरप्रसाद शिवाकोटी बलात्कार मुद्दामा दोषी ठहर",
+   "link": "https://www.setopati.com/social/404416",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796818856,
+ "updated": 1796819474,
  "pending_since": 1796818249.4141147,
  "fb_blocks": [
   1790350880.4125228,
