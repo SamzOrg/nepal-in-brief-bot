@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ00xQl9MWkdaQXBxam0xVUJMaUY0WmY1QmV5amItV3F1aUlFVHRKaHVIcEVBeUYxNzJIeHpvZFNHNlhkWl9lOHdPaGJ6X1hIeHdxanhLZUE5SVVKM0Zycjk5Tkt5SkdldVdLVGI5eVUtM3NPZFJrSVF6RXRkREhEdDdBcVdycXNQUjFNdWZVTHpsMDBUVTFvNGluVGVyRGRfNXMzbw?oc=5": 1796653869.9770987,
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdG9ORFVxTmlJZXRhaEEzZW1mR3E0ZVV6cGR1ei1teVZwTEJBWWQyZGNIVmI3c2NpSkJtc3ZTQV8yWXMyeTNkbEJNSW9NWDBHa1o2MW9FeEtJUFZ3ejl0NmdHYVBGS21aSjJ2SG5YcFZDQWdVUURtZ2gwQVlRU1g5Z2sxZDN5Z05iZjRQZDZjcUkzY1VpT2F3MWFDcldpWUdxZ2VIbDJXZl83RVE?oc=5": 1796653869.9770987,
-  "https://risingnepaldaily.com/news/89496": 1796653869.9770987,
   "https://english.khabarhub.com/2026/07/578381/": 1796654448.061118,
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOHJJOXNIN3JrdFJwMVZERFl0dHk3RGJtUkZlQ2hzcFkyRndkVHIxQ2EtX3RLMk42RmJWRVlhcU9aNjQzM2I2djdxNEpPRTVtTzlYa1FqLXM1Q1l3LXNiU1lMYWlybXpQaGVNNno5QWd1V0JyODJHWlNBVjFUT0UtMDF3R2Z4X2JmTERpSmVlODdWMjVPUk5qN1RpemRzMVlia1dWdklpcHN0X1VEalRETUhn?oc=5": 1796654448.061118,
   "https://theannapurnaexpress.com/story/69399": 1796654448.061118,
@@ -2046,7 +2043,9 @@
   "http://english.ratopati.com/story/90216/supreme-court-orders-human-rights-commission-to-submit-investigation-report-on-genji-movement": 1796824884.066821,
   "https://gorkhapatraonline.com/news/232106": 1796824884.066821,
   "https://gorkhapatraonline.com/news/232105": 1796824884.066821,
-  "https://gorkhapatraonline.com/news/232109": 1796825457.1053698
+  "https://gorkhapatraonline.com/news/232109": 1796825457.1053698,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOS0FSVEFiTXZpcnpHc1VXRWdyNXlYNjVkazFLaDVnTGRZZjJLb0JUY0VvX1FYbTMzaDJoWVZqY2pjaTE0M1R2QTJCRlFNRlhsWlZ1ZTJfS2NBTHk2WXhZQ3dHZ3BkY2VwYW5DMnF4MlRnaklSTVgwUkQxUDVfeDJZRUhOMDBkdkJIUE82V2p6YndSUlZudVVpbWYxZXp1UXU1ak1xX0gxb0LSAagBQVVfeXFMTktBUlRBYk12aXJ6R3NVV0VncjV5WDY1ZGsxS2g1Z0xkWWYyS29CVGNFb19RWG0zM2gyaFlWamNqY2kxNDNUdkEyQkZRTUZYbFpWdWUyX0tjQUx5Nll4WUN3R2dwZGNlcGFuQzJxeDJUZ2pJUk1YMFJEMVA1X3gyWUVITjAwZHZCSFBPNldqemJ3UlJWbnVVaW1mMWV6dVF1NWpNcV9IMW9C?oc=5": 1796826674.8688755,
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOFNoN0ZSUlE3emNYRnIwaXZNU2gzY1lMdzJvMGJGUzJWMGpIUHotbFhaMVRGTXRIQ3dZX0IzQWU2QzJxU1NNYmtaS0Z4c1BXa0hPWGZxQXQ1R0N0Q216T1VYTS1YV3RkSVhDVWI4Q0YwR2kySUFlNjNRR0FXZ1NvV1NjVThZYmlpQmdRamNmSFZwVk9XaGFYbU5pczV0R2hwUFIyYkVyTWVxU3M0ZGFFOUlLdlZlZThQcVVDeW9vVDdrZkpLRkRaMVhiVQ?oc=5": 1796826674.8688755
  },
  "queue": [
   {
@@ -2179,7 +2178,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Army Club's Khagita Sijali Wins Gold in Women's High Jump",
@@ -3876,53 +3875,6 @@
    ],
    "cat": "disaster",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "More than 300 Nepali Workers in Turkey Left Hungry on the Streets for Three Days",
-   "summary": "By Ajavi PaudyalMore than 300 Nepali migrant workers have been left stranded in Turkey with no food or water for the past three days after their employer allegedly failed to provide the wages and benefits promised under...",
-   "link": "https://theannapurnaexpress.com/story/69464",
-   "source": "Annapurna Express",
-   "ts": 1796797870.4275641,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "More than 300 Nepali Workers in Turkey Left Hungry on the Streets for Three Days",
-   "en": "More than 300 Nepali Workers in Turkey Left Hungry on the Streets for Three Days",
-   "ne": "More than 300 Nepali Workers in Turkey Left Hungry on the Streets for Three Days",
-   "imp": 3,
-   "tags": [
-    "MigrantWorkers",
-    "Turkey",
-    "NepaliWorkers"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Army dominates shooting with nine gold medals",
-   "summary": "Nepal Police and Bagmati Province share the remaining medals as all 10 shooting events conclude in Nepalgunj.",
-   "link": "https://kathmandupost.com/sports/2026/12/09/army-dominates-shooting-with-nine-gold-medals",
-   "source": "Kathmandu Post",
-   "ts": 1796797870.2924502,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Army dominates shooting with nine gold medals",
-   "en": "Army dominates shooting with nine gold medals",
-   "ne": "Army dominates shooting with nine gold medals",
-   "imp": 3,
-   "tags": [
-    "NepalArmy",
-    "Shooting",
-    "GoldMedal",
-    "खेलकुद"
-   ],
-   "cat": "sports",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -14017,9 +13969,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796826678.9458039,
+   "en": "Three killed, 40+ injured as school bus crashes in central Nepal",
+   "ne": "Three killed, 40+ injured as school bus crashes in central Nepal",
+   "link": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/09/three-killed-over-40-injured-in-school-bus-accident-in-central-nepal",
+   "source": "The Star",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796826063,
+ "updated": 1796826679,
  "pending_since": 1796825457.1053698,
  "fb_blocks": [
   1790350880.4125228,
