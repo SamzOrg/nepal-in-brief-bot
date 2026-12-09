@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/deuba-faction-convention.html": 1796615446.0091834,
-  "https://gorkhapatraonline.com/news/231780": 1796615446.0091834,
-  "https://gorkhapatraonline.com/news/231779": 1796615446.0091834,
-  "https://gorkhapatraonline.com/news/231778": 1796615446.0091834,
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRWZyWU40XzB2TDBsYk9yc0tuSWtGTmtXU3JETHhkU0Y0dFEzdlR4RmRTLVZ0TlVaeUpRRW9DZ1BFYmJadUlzaEYyZGhyWHphalhLYXhDMnVKd05vb1dVTnZMRlVWakdiMmZBS1R5YjA1Y2Z5OGsxcXNJeWFyWjViUXRQMUJpS3kxLWI1bWhBVmNaUWdCc0ZGTEttVlhTX2xjYTB2MEhsUXRJbEhqT00xbEY2WWRsTFZZdHc1VzhPamVzdw?oc=5": 1796615446.0091834,
   "https://www.ujyaaloonline.com/detail/134200": 1796616082.1044676,
   "https://kathmandupost.com/national/2026/12/07/nepal-police-s-covert-unit-faces-scrutiny-over-arrests-beyond-its-mandate": 1796616082.1044676,
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbnJub0Ywc2lmX19Cb0pFWGpXVUtQVnNQdkhVVnRFOEdfN2FEVWZDNEdHNG5SdUJNbTZNSkhBMS1nRE82V21LWnl1aDBvSW02M0t2ZlAxNTNTanBWeHlVMzBfbWRMYjFuRVZZYkVjSDhjbTdQdWM4ZzFfalpuUWU1UVRvNXVfYVBFYlJlU20zai1LbHk2NGFQMmdFR2NGbUFJZl9XNmhzQlpqcmdSTWVHeE9hSzR2clpIUGx1ME9jSVdud1ZGZlg4?oc=5": 1796616651.4500704,
@@ -2045,7 +2040,11 @@
   "http://english.ratopati.com/story/90103/extreme-energy-drink-joins-far-west-cricket-as-main-sponsor-of-arjuna-trophy": 1796787648.4400985,
   "https://gorkhapatraonline.com/news/232021": 1796787648.4400985,
   "https://gorkhapatraonline.com/news/232019": 1796787648.4400985,
-  "https://gorkhapatraonline.com/news/232018": 1796787648.4400985
+  "https://gorkhapatraonline.com/news/232018": 1796787648.4400985,
+  "http://english.ratopati.com/story/90110/transfer-of-55-undersecretaries-and-3-officers": 1796788247.5695703,
+  "https://english.onlinekhabar.com/shashanka-takes-charge-deuba-faction.html": 1796788247.5695703,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pay1XZHN2TXZ5eldJOERUbG5CNTZreF9CRTY3aW5yRy1ManFxcGNUNVpYTWZRdWFkS2NkUDl6ZW9FRmtoY2Nha3Bnc0dXVWVNcl8wdkxqTi00bXE1LUotSHVOa0hHWnk3Ml9XU29JYm8zZEJleTViTko1VTBBV0k?oc=5": 1796788247.5695703,
+  "http://english.ratopati.com/story/90109/singer-and-musician-susan-lama-passes-away": 1796788247.5695703
  },
  "queue": [
   {
@@ -3928,7 +3927,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सुगम बन्दै सोनारी क्षेत्र",
@@ -11538,10 +11537,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "tech"
+  },
+  {
+   "ts": 1796788251.5632443,
+   "en": "Singer-songwriter Susan Lama Tamang Dies at 48 in Kavre",
+   "ne": "Singer-songwriter Susan Lama Tamang Dies at 48 in Kavre",
+   "link": "http://english.ratopati.com/story/90109/singer-and-musician-susan-lama-passes-away",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796787656,
- "pending_since": null,
+ "updated": 1796788252,
+ "pending_since": 1796788247.5695703,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
