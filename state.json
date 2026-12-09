@@ -2113,7 +2113,8 @@
   "https://gorkhapatraonline.com/news/232058": 1796802053.7793276,
   "https://theannapurnaexpress.com/story/69456": 1796802053.7793276,
   "https://risingnepaldaily.com/news/89559": 1796802053.7793276,
-  "https://kathmandupost.com/national/2026/12/09/rhino-found-dead-in-chitwan-died-from-electrocution": 1796802053.7793276
+  "https://kathmandupost.com/national/2026/12/09/rhino-found-dead-in-chitwan-died-from-electrocution": 1796802053.7793276,
+  "https://gorkhapatraonline.com/news/232064": 1796802649.7890694
  },
  "queue": [
   {
@@ -5405,30 +5406,6 @@
     "MobilePhone"
    ],
    "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Cold Wave and Dense Fog Disrupt Life in Dhanusha and Other Madhesh Province Districts",
-   "summary": "Life has been disrupted in districts including Dhanusha in Madhesh Province due to the cold wave and dense fog. The...",
-   "link": "http://english.ratopati.com/story/90149/cold-wave-affects-normal-life-in-madhes-urges-people-to-be-cautious-to-avoid-cold",
-   "source": "Ratopati EN",
-   "ts": 1796795797,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/BZZARZ7C8R.jpg",
-   "lang": "en",
-   "hl": "Cold Wave and Dense Fog Disrupt Life in Dhanusha and Other Madhesh Province Districts",
-   "en": "Cold Wave and Dense Fog Disrupt Life in Dhanusha and Other Madhesh Province Districts",
-   "ne": "Cold Wave and Dense Fog Disrupt Life in Dhanusha and Other Madhesh Province Districts",
-   "imp": 3,
-   "tags": [
-    "ColdWave",
-    "Fog",
-    "Madhesh",
-    "चिसो"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -13847,9 +13824,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796802663.4609935,
+   "en": "Cold wave and dense fog disrupt life in Dhanusha and Madhesh",
+   "ne": "Cold wave and dense fog disrupt life in Dhanusha and Madhesh",
+   "link": "http://english.ratopati.com/story/90149/cold-wave-affects-normal-life-in-madhes-urges-people-to-be-cautious-to-avoid-cold",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796802060,
+ "updated": 1796802664,
  "pending_since": 1796802053.7793276,
  "fb_blocks": [
   1790350880.4125228,
