@@ -2101,7 +2101,12 @@
   "https://baahrakhari.com/detail/509529": 1796796662.7700531,
   "https://www.setopati.com/art/art-activity/404349": 1796796662.7700531,
   "http://english.ratopati.com/story/90152/nepal-is-in-a-hurry-to-make-up-for-lost-time-has-moved-forward-with-sweeping-amendments-to-more-than-30-acts-prime-minister-shah": 1796796662.7700531,
-  "https://gorkhapatraonline.com/news/232048": 1796796662.7700531
+  "https://gorkhapatraonline.com/news/232048": 1796796662.7700531,
+  "http://english.ratopati.com/story/90158/nepali-congresss-15th-general-convention-distribution-of-forms-for-candidacy-registration-continues": 1796797250.132987,
+  "http://english.ratopati.com/story/90157/police-win-double-gold-in-table-tennis-team-events": 1796797250.132987,
+  "https://english.onlinekhabar.com/world-vision-marks-25-years.html": 1796797250.132987,
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Jdm1qY0RIR2E3NEVGcG5EeXhfNXhxNEpHNC1OSnRFdy1aYWY3UWgwTEpGelh0VDQ4dG5vUFdjaVBHTnF5UkN5QXAwWS1IejJxanpuNlpoeThxbUY4bFBmbVRTaEthaDFfblc4VkFsenhYM00?oc=5": 1796797250.132987,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUajY0NnAyVmJnOVBzdVBDUDZxbHF1Vm5BdGpTMlIwZU9jU1NKbkt5ZEpHajlOanZRcy1KVzBaWDRjSS1OWjVCMnJZWVBkVkc4Z2FCZVlFdGQ?oc=5": 1796797250.132987
  },
  "queue": [
   {
@@ -4710,7 +4715,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "Dahal calls for removal of legal hurdles to infrastructure investment",
@@ -5141,29 +5146,6 @@
     "DeepakManange",
     "Gandaki",
     "Court"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Youth Arrested for Alleged Sexual Assault in Balkhu",
-   "summary": "Kathmandu. Police have arrested one person on charges of sexually assaulting a young woman in Balkhu, Kathmandu. The incident where...",
-   "link": "http://english.ratopati.com/story/90155/man-arrested-for-sexually-assaulting-25-year-old-woman-in-balkhu",
-   "source": "Ratopati EN",
-   "ts": 1796796556,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/pakrau-arrest_cFmetVHVbw.jpg",
-   "lang": "en",
-   "hl": "Youth Arrested for Alleged Sexual Assault in Balkhu",
-   "en": "Youth Arrested for Alleged Sexual Assault in Balkhu",
-   "ne": "Youth Arrested for Alleged Sexual Assault in Balkhu",
-   "imp": 3,
-   "tags": [
-    "Balkhu",
-    "SexualAssault",
-    "Arrest"
    ],
    "cat": "crime",
    "val": 3,
@@ -12929,9 +12911,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796797254.7839663,
+   "en": "26-year-old Gopal Khadka arrested for assaulting 25-year-old woman in Magar Tole, Kathmandu",
+   "ne": "26-year-old Gopal Khadka arrested for assaulting 25-year-old woman in Magar Tole, Kathmandu",
+   "link": "http://english.ratopati.com/story/90155/man-arrested-for-sexually-assaulting-25-year-old-woman-in-balkhu",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796796675,
+ "updated": 1796797255,
  "pending_since": 1796796662.7700531,
  "fb_blocks": [
   1790350880.4125228,
