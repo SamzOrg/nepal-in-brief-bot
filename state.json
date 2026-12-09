@@ -2067,7 +2067,13 @@
   "https://theannapurnaexpress.com/story/69439": 1796785282.0750546,
   "https://www.setopati.com/social/404315": 1796785282.0750546,
   "https://www.gorkhapatraonline.com/news/232009": 1796785282.0750546,
-  "https://theannapurnaexpress.com/story/69438": 1796785282.0750546
+  "https://theannapurnaexpress.com/story/69438": 1796785282.0750546,
+  "https://www.ujyaaloonline.com/detail/134270": 1796785849.4144945,
+  "https://gorkhapatraonline.com/news/232017": 1796785849.4144945,
+  "https://gorkhapatraonline.com/news/232016": 1796785849.4144945,
+  "https://gorkhapatraonline.com/news/232015": 1796785849.4144945,
+  "https://theannapurnaexpress.com/story/69442": 1796785849.4144945,
+  "http://english.ratopati.com/story/90102/four-killed-two-injured-in-jeep-accident-in-siddhakumakh-salyan": 1796785849.4144945
  },
  "queue": [
   {
@@ -3335,7 +3341,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "इन्डोनेसियासँग व्यापारिक सहकार्यमा छलफल",
@@ -3539,7 +3545,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "The untapped potential of India-Nepal economic ties",
@@ -3558,28 +3564,6 @@
     "India",
     "Nepal",
     "EconomicTies"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal's Investment Paradox",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWXZtMkE4SzVaWkFwaXVrT0pPcHpKcWFiUmRCYWlFTVRLQUtnWTM5YWh3SUN6Vmk4eW8tMXlDaC1mMjJrLVRERUFpMFJCMEgwQW5KYzc3WE9JYlJxZUhfczNPaWVsSzlfUlRQOVpkRnBLTTFjMmtyWTRKNGdOTkVQU2YySDFKb1U?oc=5",
-   "source": "myRepublica",
-   "ts": 1796781437,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's Investment Paradox",
-   "en": "Nepal's Investment Paradox",
-   "ne": "Nepal's Investment Paradox",
-   "imp": 3,
-   "tags": [
-    "Investment",
-    "Nepal"
    ],
    "cat": "economy",
    "val": 2,
@@ -3651,7 +3635,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "King cobra rescued in Tanahun",
@@ -3720,7 +3704,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Netanyahu pledges to lead protest against Eisenkot 'government of disaster'",
@@ -11249,10 +11233,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796785854.2575,
+   "en": "Nepal to Host 6th Infrastructure Summit in Kathmandu on Dec 9-10 to Showcase 22 Projects Worth $16B",
+   "ne": "Nepal to Host 6th Infrastructure Summit in Kathmandu on Dec 9-10 to Showcase 22 Projects Worth $16B",
+   "link": "https://myrepublica.nagariknetwork.com/news/nepals-investment-paradox-32-60.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796785291,
- "pending_since": null,
+ "updated": 1796785855,
+ "pending_since": 1796785849.4144945,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
