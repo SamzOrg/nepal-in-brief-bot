@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qZkhfcHdXVmNVczJIaHlkYkd0Q3FDRGxkT3MzZ05Nd2lsMXZ4N2Z0QzBtbVBtUHJpek8wRktPRW1QTF9hakpNeDlMWEtHSWh1c19Ob0ZpZlB1b3N5?oc=5": 1796686268.382229,
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN3lQNG04dmdMNmY5Z1VZTU0zREp3R1I0eHVsNzJaZ1JDNzdYbzlBcTVjVXYxb1hPZ0RybG9wQ3lRVVZuV25WbEdUOVI3cWNXR2dtamlYSm0wM0ZReEczeC1KcFJDMkdQVGxwOFdXbmVDX1ViTHVNMmhPMGpNUVdiTzl0dW5nY1MwTmJOdVgzc1Nkd3lwRGFjdHk3dHVxRUlqdE5fT3RyX3pmb01OMEhueDR0NGhMVFk?oc=5": 1796686848.825637,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWFdOWG9LbVVQZ1ZRVm81WnZmMUVTZUZhUEFhZk12NlhEQm5UYUU3X2xJWWdNV1o5SUljTVBWZEs0d1pUV0RRTEFhTHpnbWRzc0NGLWx4V2k1MEVVV0NPbmZSQ05vZWJ1UGo4NEF6V3dhdmFtQ21OLWxvWUg1c3V3OXNodF9CSDF4RTRKUjQ5ZWY5eHl5bFJVdWJJRDZFdU9iX0k0ZlVtaVBfVEVEYU9vZ2FLbEx1TEtaSGhEVGp30gG-AUFVX3lxTFBYV05Yb0ttVVBnVlFWbzVadmYxRVNlRmFQQWFmTXY2WERCblRhRTdfbElZZ01XWjlJSWNNUFZkSzR3WlRXRFFMQWFMemdtZHNzQ0YtbHhXaTUwRVVXQ09uZlJDTm9lYnVQajg0QXpXd2F2YW1DbU4tbG9ZSDVzdXc5c2h0X0JIMXhFNEpSNDllZjl4eXlsUlV1YklENkV1T2JfSTRmVW1pUF9URURhT29nYUtsTHVMS1pIaERUanc?oc=5": 1796686848.825637,
   "https://risingnepaldaily.com/news/89497": 1796687446.5463326,
@@ -2229,28 +2228,6 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अर्थसम्बन्धी अध्यादेशबाट यी ५ ऐनमा संशोधन, कहाँ के परिवर्तन?",
-   "summary": "सरकारले लगानी सहजीकरण गर्ने भन्दै अर्थसम्बन्धी अध्यादेशमार्फत विभिन्न ऐनका कर, भन्सार, बैंकिङ तथा पुँजी बजारसम्बन्धी व्यवस्था संशोधन गरेको छ।",
-   "link": "https://www.setopati.com/kinmel/economy/404431",
-   "source": "Setopati",
-   "ts": 1796835342,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "अर्थसम्बन्धी अध्यादेशबाट यी ५ ऐनमा संशोधन, कहाँ के परिवर्तन?",
-   "en": "अर्थसम्बन्धी अध्यादेशबाट यी ५ ऐनमा संशोधन, कहाँ के परिवर्तन?",
-   "ne": "अर्थसम्बन्धी अध्यादेशबाट यी ५ ऐनमा संशोधन, कहाँ के परिवर्तन?",
-   "imp": 3,
-   "tags": [
-    "FinanceAct",
-    "Legislation"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -10682,9 +10659,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796859073.7983968,
+   "en": "अर्थसम्बन्धी अध्यादेशबाट कर, भन्सार र पुँजी बजारसम्बन्धी ५ ऐनमा संशोधन",
+   "ne": "अर्थसम्बन्धी अध्यादेशबाट कर, भन्सार र पुँजी बजारसम्बन्धी ५ ऐनमा संशोधन",
+   "link": "https://www.setopati.com/kinmel/economy/404431",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796858605,
+ "updated": 1796859075,
  "pending_since": 1796858599.6145356,
  "fb_blocks": [
   1790350880.4125228,
