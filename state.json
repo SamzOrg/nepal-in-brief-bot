@@ -2065,31 +2065,12 @@
   "https://kathmandupost.com/province-no-2/2026/12/09/bridegroom-elder-brother-arrested-after-dowry-row-breaks-up-wedding": 1796778079.5409417,
   "https://kathmandupost.com/editorial/2026/12/08/the-government-must-strengthen-public-health-and-education-services": 1796778079.5409417,
   "https://kathmandupost.com/columns/2026/12/08/who-will-benefit-from-the-2-billion-plan-to-remake-kathmandu": 1796778079.5409417,
-  "https://kathmandupost.com/columns/2026/12/08/how-society-s-double-standards-perpetuate-violence-against-women": 1796778079.5409417
+  "https://kathmandupost.com/columns/2026/12/08/how-society-s-double-standards-perpetuate-violence-against-women": 1796778079.5409417,
+  "http://english.ratopati.com/story/90088/deuba-congress-general-convention-this-is-the-election-schedule": 1796778651.0023978,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wUUV6TGVaT2J4WlFtX0hHN05BMEg3anRMczNCX1kxeDRyTXgwanVRN05pT0E3U3BNcmpnc3BhV1NFVGVIbTJ1S0o2SVhCS0pIRENWXzhSUlM?oc=5": 1796778651.0023978,
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlo1VDBVWkpST0VuaU5mS2lvSEZwdXl2NEI0amRQQ3pUbEpjbGhZSTQ0NGJjU3lDRTBXN1F3N2llNFBOdDBhTUQ3R0JzSkc2aUtSSlJ4NmhBbTlpcVZrMDhrczNzZDAzblBfWjlVcVdSM25jcDEtbGJSYmhCMGIzSTA4VDZPeExOQnUxZE13Q2VtOWxVNGRJajFjcjhlN19NR1p3?oc=5": 1796778651.0023978
  },
  "queue": [
-  {
-   "title": "घोराही-२ का वडाध्यक्ष चौधरीको निधन",
-   "summary": "सन्तोष दहितदाङ, मङ्सिर २२ गते । दाङको घोराही उपमहानगरपालिका-२ का वडाध्यक्ष चित्रबहादुर चौधरीको निधन भएको छ ।ब्लड क्यान्सरबाट पीडित चौधरीको सोमबार साँझ ७ः४० बजे निधन भएको परिवार स्र...",
-   "link": "https://gorkhapatraonline.com/news/231993",
-   "source": "Gorkhapatra",
-   "ts": 1796749776,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395498/conversions/unnamed-original.jpg",
-   "lang": "ne",
-   "hl": "घोराही-२ का वडाध्यक्ष चौधरीको निधन",
-   "en": "घोराही-२ का वडाध्यक्ष चौधरीको निधन",
-   "ne": "घोराही-२ का वडाध्यक्ष चौधरीको निधन",
-   "imp": 2,
-   "tags": [
-    "Ghorahi",
-    "Dang"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "नेपाल-श्रीलंका व्यापार विस्तारका लागि एक्स्पो गरिँदै",
    "summary": "",
@@ -2628,7 +2609,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पाकिस्तानमा आफ्ना सेनाले आक्रमण गरेको अफगानिस्तानको दाबी",
@@ -10343,10 +10324,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796778655.1703722,
+   "en": "Nepal floods: PM Modi speaks to Balendra Shah, offers humanitarian assistance",
+   "ne": "Nepal floods: PM Modi speaks to Balendra Shah, offers humanitarian assistance",
+   "link": "https://ddnews.gov.in/en/nepal-floods-pm-modi-speaks-to-balendra-shah-offers-humanitarian-assistance/",
+   "source": "DD News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796778089,
- "pending_since": null,
+ "updated": 1796778657,
+ "pending_since": 1796778651.0023978,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
