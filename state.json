@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR0pZUkJYd2x5MEFWLUFGZ09HUEtMczZjWFZBZ1JwZjJrQXBXeXlrWEVuX0M1a1k0Rno2QzZxZ21jbWFUNUtKYXR2TDNVcTVQeDZibzFtcTF6NWxXMzFVcV9NZ09lVHV3eV9pUnJUT19OWGR1RzlYS2xnUE13Qm9XRUozTmp5SzJVSzA3SUttUnhCdmxTNmJXb0xPTFNFTzVKMmc3NFdkcTk3R2ox?oc=5": 1796730651.953015,
-  "https://www.ujyaaloonline.com/detail/134259": 1796731281.1833105,
   "http://english.ratopati.com/story/90066/and-the-high-level-political-mechanism-meeting-did-not-reach-an-agreement": 1796731849.712886,
   "https://baahrakhari.com/detail/509473": 1796731849.712886,
   "https://english.khabarhub.com/2026/08/578492/": 1796732452.4419029,
@@ -2028,7 +2026,8 @@
   "https://gorkhapatraonline.com/news/232215": 1796903449.4534187,
   "https://www.setopati.com/art/art-activity/404511": 1796903449.4534187,
   "https://risingnepaldaily.com/news/89595": 1796903449.4534187,
-  "https://baahrakhari.com/detail/509692": 1796903449.4534187
+  "https://baahrakhari.com/detail/509692": 1796903449.4534187,
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhXZGdWTmdiOHkzY0JZQVh6NU9ETnJDZmN4dWRieW5tQlp5ZXY4RnN3UFAyRkpLVE5zWGppeE4xV2hOZ0s5ZXFWcHdSSUhyUV9xclZVaHMzSzBzTE9uYnNRcXdtYWp0czdzQm1HYWY2VU8wdUFhaXc3YTYtNklIUUtldk1hUFp4MjNqamNCSTNUdHVBRnFBX2VyUU5vSEpTU0JaZVBn?oc=5": 1796904100.05751
  },
  "queue": [
   {
@@ -2098,98 +2097,6 @@
    "cat": "crime",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "समावेशी शिक्षामा जोड",
-   "summary": "बुलबुले समाचारदातासुर्खेत, मङ्सिर २४ गते । कर्णाली प्रदेशमा बालिका तथा समावेशी शिक्षाको अवस्था अझै चुनौतीपूर्ण देखिएको छ । गरिबी, मौसमी बसाइँसराइ, बालविवाह, अपाङ्गतामैत्री पूर्वाधा...",
-   "link": "https://gorkhapatraonline.com/news/232152",
-   "source": "Gorkhapatra",
-   "ts": 1796875251,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395710/conversions/556-original.jpg",
-   "lang": "ne",
-   "hl": "समावेशी शिक्षामा जोड",
-   "en": "समावेशी शिक्षामा जोड",
-   "ne": "समावेशी शिक्षामा जोड",
-   "imp": 2,
-   "tags": [
-    "InclusiveEducation",
-    "School",
-    "Education"
-   ],
-   "cat": "education",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "नराकोटदेखि धापासम्म कालोपत्रे गरिने",
-   "summary": "जुम्ला समाचारदाता जुम्ला, मङ्सिर २४ गते । जुम्लाको सिँजा गाउँपालिकाको नराकोट बजारदेखि वडा नं १, धापासम्मको सडक कालोपत्रे हुने भएको छ । कर्णाली प्रदेश सरकारका आर्थिक मामिला तथा योजन...",
-   "link": "https://gorkhapatraonline.com/news/232151",
-   "source": "Gorkhapatra",
-   "ts": 1796874996,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395709/conversions/Tekraj-pachi---jumla---naurate--original.jpg",
-   "lang": "ne",
-   "hl": "नराकोटदेखि धापासम्म कालोपत्रे गरिने",
-   "en": "नराकोटदेखि धापासम्म कालोपत्रे गरिने",
-   "ne": "नराकोटदेखि धापासम्म कालोपत्रे गरिने",
-   "imp": 2,
-   "tags": [
-    "Road",
-    "Narakot",
-    "Infrastructure"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मुहान सुकेपछि लोडसेडिङ",
-   "summary": "हुम्ला समाचारदाताहुम्ला, मङ्सिर २४ गते । सिमकोट र खार्पुनाथ गाउँपालिकाका बासिन्दाले दैनिक १३ घण्टा लोडसेडिङको समस्या भोगिरहेका छन् । पानीको मुहानमा पानीको स्रोत घटेपछि हिल्दुम लघुज...",
-   "link": "https://gorkhapatraonline.com/news/232150",
-   "source": "Gorkhapatra",
-   "ts": 1796874843,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395707/conversions/322-original.jpg",
-   "lang": "ne",
-   "hl": "मुहान सुकेपछि लोडसेडिङ",
-   "en": "मुहान सुकेपछि लोडसेडिङ",
-   "ne": "मुहान सुकेपछि लोडसेडिङ",
-   "imp": 3,
-   "tags": [
-    "Loadshedding",
-    "WaterCrisis",
-    "Energy"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "लुम्बिनीमा अन्तर्राष्ट्रिय सहकारी शान्ति सम्मेलन सुरु",
-   "summary": "रुपन्देही, मङ्सिर २४ गते । भगवान् गौतम बुद्धको जन्मस्थल लुम्बिनीमा बिहीबार (आज)देखि अन्तर्राष्ट्रिय सहकारी शान्ति सम्मेलन आयोजना हुने भएको छ । तीन दिनसम्म सञ्चालन हुने सम्मेलनमा ने...",
-   "link": "https://gorkhapatraonline.com/news/232147",
-   "source": "Gorkhapatra",
-   "ts": 1796874810,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395708/conversions/maydevi-temple-original.jpg",
-   "lang": "ne",
-   "hl": "लुम्बिनीमा अन्तर्राष्ट्रिय सहकारी शान्ति सम्मेलन सुरु",
-   "en": "लुम्बिनीमा अन्तर्राष्ट्रिय सहकारी शान्ति सम्मेलन सुरु",
-   "ne": "लुम्बिनीमा अन्तर्राष्ट्रिय सहकारी शान्ति सम्मेलन सुरु",
-   "imp": 2,
-   "tags": [
-    "Cooperative",
-    "Lumbini",
-    "Peace"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -4242,28 +4149,6 @@
    "val": 3,
    "teaser": false,
    "hits": 9
-  },
-  {
-   "title": "Five questions Nepal should ask before data centres become a national pledge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcXdaWTBIZUp2QmIxdXVMMV9lUGtIOU1CWmRlWldoazdCWTlITmd5YzduclAyaC1jVnJTRWNIV2R1RjFsU2pxaGRtOFNBOXpBczJXa3lNeUxxdnQ2akhETFJNRUk3cWJaZlNYQVhrM0pUTXZUMENPQ253MjY2cG84MTh2Tk0zYWtVWnI3akFKT29RLTZwSzlnMHl4VlhEcHpPQkJMaA?oc=5",
-   "source": "Asia News Network",
-   "ts": 1796875130,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Five questions Nepal should ask before data centres become a national pledge",
-   "en": "Five questions Nepal should ask before data centres become a national pledge",
-   "ne": "Five questions Nepal should ask before data centres become a national pledge",
-   "imp": 2,
-   "tags": [
-    "DataCenters",
-    "NationalPledge"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "प्रेमका लागि मित्रतामै युद्ध, यस्तो छ 'लभ एन्ड वार'को ट्रेलर",
@@ -6595,28 +6480,6 @@
    "hits": 1
   },
   {
-   "title": "Traders ordered to remove structures from Tilaurakot heritage site within 24 hours",
-   "summary": "The Lumbini Development Trust has also given occupants 35 days to vacate encroached land at Sagarahawa.",
-   "link": "https://kathmandupost.com/national/2026/12/10/traders-ordered-to-remove-structures-from-tilaurakot-heritage-site-within-24-hours",
-   "source": "Kathmandu Post",
-   "ts": 1796887250.1344256,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Traders ordered to remove structures from Tilaurakot heritage site within 24 hours",
-   "en": "Traders ordered to remove structures from Tilaurakot heritage site within 24 hours",
-   "ne": "Traders ordered to remove structures from Tilaurakot heritage site within 24 hours",
-   "imp": 3,
-   "tags": [
-    "Tilaurakot",
-    "HeritageSite"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "सुन्धारामा युवतीको मृत्यु प्रकरण: छानबिनका लागि जिम्मेवारीबाट हटाइए सुर्खेतका दुई प्रहरी",
    "summary": "सुन्धारामा युवतीको मृत्यु भएको घटनामा परिवारले खोजी गर्न भनेर फोन गर्दा उपयुक्त सुनुवाइ नगरिएको घटनामा दुई जना प्रहरीलाई जिम्मेवारीबाट हटाएको छ।",
    "link": "https://www.setopati.com/social/404508",
@@ -7302,17 +7165,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796298662.024229,
-   "en": "Canada defended $5M Nepal flood aid as proportional as US$50M appeal falls short",
-   "ne": "Canada defended $5M Nepal flood aid as proportional as US$50M appeal falls short",
-   "link": "https://thehub.ca/2026/12/03/officials-tell-committee-5-million-for-nepal-floods-was-proportional-as-us50-million-appeal-falls-short/?hubcta=home_free_row_analysis",
-   "source": "The Hub | More Signal. Less Noise.",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796300489.220565,
    "en": "Ashish Gajurel Initiates Dry Port Construction Push at Mustang Korala Border",
@@ -15892,10 +15744,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796904109.0001006,
+   "en": "Lumbini Trust orders removal of Tilaurakot structures in 24 hours",
+   "ne": "Lumbini Trust orders removal of Tilaurakot structures in 24 hours",
+   "link": "https://kathmandupost.com/national/2026/12/10/traders-ordered-to-remove-structures-from-tilaurakot-heritage-site-within-24-hours",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1796903472,
- "pending_since": null,
+ "updated": 1796904110,
+ "pending_since": 1796904100.05751,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
