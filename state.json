@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/509397": 1796698245.5864208,
-  "http://english.ratopati.com/story/89918/the-story-of-those-who-are-suffering-from-insurance-hardship-in-dhunche-on-top-of-the-pain-of-losing-their-son-in-the-flood": 1796698245.5864208,
   "https://gorkhapatraonline.com/news/231900": 1796698878.759492,
   "https://www.setopati.com/social/404249": 1796699452.5494013,
   "https://www.ujyaaloonline.com/detail/134229": 1796699452.5494013,
@@ -2010,7 +2008,9 @@
   "http://english.ratopati.com/story/90240/attempt-to-overthrow-netanyahu-in-israel-eisenkot-forms-alliance-with-ultra-orthodox-party": 1796870445.855601,
   "https://www.setopati.com/sports/cricket/404439": 1796870445.855601,
   "https://gorkhapatraonline.com/news/232135": 1796870445.855601,
-  "http://english.ratopati.com/story/90239/congress-deuba-faction-general-convention-voting-to-elect-new-working-committee-today": 1796870445.855601
+  "http://english.ratopati.com/story/90239/congress-deuba-faction-general-convention-voting-to-elect-new-working-committee-today": 1796870445.855601,
+  "https://news.google.com/rss/articles/CBMidkFVX3lxTE83a2U2OFNjOG81d3dyWEFlT2Y4cjBZWnZYZElqRk12UjVSZEd5M3E3T01ILWY3TU5rNVJwSUtmMjQ4S1hhbmJNOGpOVzNTazhSckJ2eWxNbVZKdElXQXl0dk1aQm4waWVOQXFYMEItQWdBalZJVVE?oc=5": 1796871048.370054,
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDZ2TVk3aGQtRWdJWjVPNkVlM3MtcWZwSUdkSzYxNGxkc1BiY3NaM3NTTTNUaTg3VHVCb3laeFNOel9adjFKSkxYSzJ6N0pBdlc2Q3owUC01LVIxQ3paeTU3NGdqLXFoYWVUMVU3U3hEeGxDeWpqSkFuZG84RlBvY2tFcGZ3N1pweEhTNVdXWW50QUsyOEtCZmpqVGR1aHQtNzdyY1R6eTJoa1REeFFuVjR5bnY5TERpSzBj?oc=5": 1796871048.370054
  },
  "queue": [
   {
@@ -3005,29 +3005,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Army sweep second-day athletics golds; Police claim table tennis team double",
-   "summary": "By Our Correspondents, Surkhet/Dailekh/Banke/Bardiya, Dec. 10: Tribhuvan Army Club made a clean sweep of all three track...",
-   "link": "https://risingnepaldaily.com/news/89578",
-   "source": "Rising Nepal",
-   "ts": 1796869994,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Army sweep second-day athletics golds; Police claim table tennis team double",
-   "en": "Army sweep second-day athletics golds; Police claim table tennis team double",
-   "ne": "Army sweep second-day athletics golds; Police claim table tennis team double",
-   "imp": 3,
-   "tags": [
-    "NationalSports",
-    "NepalArmy",
-    "NepalPolice"
-   ],
-   "cat": "sports",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11410,10 +11387,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796871072.6046221,
+   "en": "Army sweep second-day athletics golds; Police claim table tennis team double",
+   "ne": "Army sweep second-day athletics golds; Police claim table tennis team double",
+   "link": "https://risingnepaldaily.com/news/89578",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796870454,
- "pending_since": null,
+ "updated": 1796871088,
+ "pending_since": 1796871048.370054,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
