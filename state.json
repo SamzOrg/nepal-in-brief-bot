@@ -2036,7 +2036,9 @@
   "https://www.setopati.com/kinmel/business/404468": 1796889053.4915967,
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQV92T2ZYaG02YVhaRWRzWU1zbjRhcWxVc1hMTkJYdXpIZUg4V3RlYS02OXp5Rk1ScEtXMVV6SnVMYVhlZ0hQYU9ZMU5GR3duQkpuM2g4bHl4VmNZMkM2RFBjTHVoNEdLVjA4aVpXTXBNRGhXVzZNNTI4QVRhbU8wMHF0UlhkZEVMY2VqRXhJUmJXQVhmYnE2WVlSc1h0bXF6S1dpLUphQTY3Q1Z3OTM3MQ?oc=5": 1796889053.4915967,
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaVhOYUJTaXJwQzQtYXJuNW82SVdtbmNWS0xWSWttR0JES2lBYks1bUo0UE14VkloSGhSNkR6RGJVdldWZXp3Y3NKM3Z6MklSRkF0QlRZTFJIeWtabDdNWXR4QVNDdkRUczR4MDhHVFMzNDZpLVFEcTVSbndNYy1PQXBCenN0LUh0TmtPZGVVUk1SQ1Z0TXYyUlpvRGxKOWV1T3RSVWt4aEU5U3FmWHZBQVktQ2RHbHQtTkE?oc=5": 1796889053.4915967,
-  "https://baahrakhari.com/detail/509657": 1796889053.4915967
+  "https://baahrakhari.com/detail/509657": 1796889053.4915967,
+  "https://risingnepaldaily.com/news/89590": 1796889681.555016,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd2w5RzIweUxSRzhveW1nd0lpOUQ3d3pBR05ua0FSTGdfbVRkQzZXS3d6YUR1WHdBeTZITGlNbEhLNWpnSURSOUplZi1OM1o5T0t2ekdIZnQwZ1daYnlnWmcwOWxBaktjNHdUUG8zbzJleV9GSFZyZ09paVJFOWdiMzkzSnVtRVFnWnZzZzIwVDNPMHpjOFM3ZU53ZlNjREtuVWtfbHRZS1djRExHTXhZVFBwckRoYVRWZFJYeGI0UjI4cm5lZWhQSVJiOW9vNjQ?oc=5": 1796889681.555016
  },
  "queue": [
   {
@@ -4991,7 +4993,7 @@
    "cat": "education",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Nvidia CEO Jensen Huang's Salary Reduced to $1 Annually",
@@ -5633,29 +5635,6 @@
    "hits": 1
   },
   {
-   "title": "Supreme Court Orders Return of Land Confiscated During Panchayat Era, But Owner Awaits Justice",
-   "summary": "Kathmandu. Despite the Supreme Court issuing a mandamus to return land confiscated on grounds of political revenge during the Panchayat...",
-   "link": "http://english.ratopati.com/story/90271/supreme-courts-order-to-return-bharat-shumshers-confiscated-land-has-been-pending-for-three-decades",
-   "source": "Ratopati EN",
-   "ts": 1796885100,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cover_HPKZOb7BVV.webp",
-   "lang": "en",
-   "hl": "Supreme Court Orders Return of Land Confiscated During Panchayat Era, But Owner Awaits Justice",
-   "en": "Supreme Court Orders Return of Land Confiscated During Panchayat Era, But Owner Awaits Justice",
-   "ne": "Supreme Court Orders Return of Land Confiscated During Panchayat Era, But Owner Awaits Justice",
-   "imp": 3,
-   "tags": [
-    "SupremeCourt",
-    "Land",
-    "PanchayatEra"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "A call for safety, justice and accountability for women in Nepal",
    "summary": "In Nepal, deeply entrenched patriarchal norms and gender inequality constantly fuel one another in a continuous cycle. Violence against women and girls recognizes no boundaries, occurring behind closed doors in both...",
    "link": "https://english.onlinekhabar.com/a-call-for-safety-for-women-in-nepal.html",
@@ -5836,7 +5815,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "\"Mother of all deals\" cleared for takeoff EU Council authorises landmark India-EU FTA ahead of PM Modi's visit",
@@ -6093,17 +6072,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796284267.917977,
-   "en": "धनुषामा विवाहको ब्यानर टाँसेको गाडीबाट २८३ किलो गाँजासहित एक जना पक्राउ",
-   "ne": "धनुषामा विवाहको ब्यानर टाँसेको गाडीबाट २८३ किलो गाँजासहित एक जना पक्राउ",
-   "link": "https://www.setopati.com/social/403901",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796285462.7885528,
    "en": "Nepal Declares 3915 Missing In August Floods Dead",
@@ -14507,9 +14475,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796889687.7211528,
+   "en": "SC Orders Return of Land Confiscated in Panchayat Era",
+   "ne": "SC Orders Return of Land Confiscated in Panchayat Era",
+   "link": "http://english.ratopati.com/story/90271/supreme-courts-order-to-return-bharat-shumshers-confiscated-land-has-been-pending-for-three-decades",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796889081,
+ "updated": 1796889688,
  "pending_since": 1796888449.7351148,
  "fb_blocks": [
   1790350880.4125228,
