@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/509500": 1796753451.4896069,
   "https://www.gorkhapatraonline.com/news/231993": 1796754051.6994607,
   "https://www.gorkhapatraonline.com/news/231991": 1796754051.6994607,
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXZXM2RZNjNPUXdBRkF4aE8zSElUdm03LWU4d3l5Wmptd1JsdXcxbDRhdjBveWNaRmpVcjVPbW1zeElMb05vSl9oeS1IN1hnT1pGRmo4OXRfMHNOVkFWZGt1OVpSdDktLVB4dkZ5ZDkzem9FNFFQX3UyZjFLT0RHaE00T1NiWWUzT2c?oc=5": 1796754051.6994607,
@@ -2030,7 +2029,12 @@
   "https://gorkhapatraonline.com/news/232237": 1796923872.7554543,
   "http://english.ratopati.com/story/90361/south-koreas-chief-justice-impeached": 1796923872.7554543,
   "http://english.ratopati.com/story/90360/smart-police-control-room-operational-in-rupandehi": 1796923872.7554543,
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1obTJ4WmFWUWIxOFVZa2ZuZ2VDMTIzUmU3LUtpNVNqUWNKN1ZkMzZ5cWxYZzZ6RGtqdVg4NXozTllORFI3eUlLTE1UaThWWE5IOEluV0JfRQ?oc=5": 1796924450.7658205
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1obTJ4WmFWUWIxOFVZa2ZuZ2VDMTIzUmU3LUtpNVNqUWNKN1ZkMzZ5cWxYZzZ6RGtqdVg4NXozTllORFI3eUlLTE1UaThWWE5IOEluV0JfRQ?oc=5": 1796924450.7658205,
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYV8tWkVkdVBGN2xDQzk3M2UwU1FfSXVtOWJXQ3ZsRk83ZnhKSllWVjZrakIzRlVOclhPUXo1SmFKX01OZ0lNVVJNS2dDQ2IyTGNYb00zWDNJcmRDamtkWlRtbkxaUDJOT3NTeUlVR2VGb1UzTGlRWmVfT25oQ1RabjktQ2l0SXVsTEFDY1I2VEI4ZmI0c0pRajZieE5jbU56Z1dHMk9Eaw?oc=5": 1796926255.2169387,
+  "https://gorkhapatraonline.com/news/232242": 1796926255.2169387,
+  "https://baahrakhari.com/detail/509733": 1796926255.2169387,
+  "https://gorkhapatraonline.com/news/232236": 1796926255.2169387,
+  "https://baahrakhari.com/detail/509732": 1796926255.2169387
  },
  "queue": [
   {
@@ -2169,50 +2173,6 @@
    "hits": 1
   },
   {
-   "title": "उसुको थाउलोमा कर्णालीका दीपकलाई स्वर्ण",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509682",
-   "source": "Baahrakhari",
-   "ts": 1796897439,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "उसुको थाउलोमा कर्णालीका दीपकलाई स्वर्ण",
-   "en": "उसुको थाउलोमा कर्णालीका दीपकलाई स्वर्ण",
-   "ne": "उसुको थाउलोमा कर्णालीका दीपकलाई स्वर्ण",
-   "imp": 2,
-   "tags": [
-    "KarnaliDeepak",
-    "Gold"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project",
-   "summary": "Kathmandu, December 10 Indian company IRCON has expressed interest in the proposed Raxaul-Nijgadh-Kathmandu railway project. The company showed interest in the project during the ongoing Nepal Infrastructure Summit in...",
-   "link": "https://english.onlinekhabar.com/india-interest-raxaul-ktm-railway-project.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796897200,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2019/09/Nepal-india-railway-5.jpg",
-   "lang": "en",
-   "hl": "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project",
-   "en": "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project",
-   "ne": "Indian company shows interest in Raxaul-Nijgadh-Kathmandu railway project",
-   "imp": 3,
-   "tags": [
-    "IndianCompany",
-    "RaxaulNijgadhRailway"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "माटोले बोलाइरहन्छ!",
    "summary": "मध्यरातमा पानीको पालो परेको सम्झेर निद्रा त्यागेको दृश्य दोहोरिन्थ्यो। हातमा टर्च बोकेर वनको बाटो हुँदै घर फर्किरहेको हुन्थ्यो। सपनाको गाउँमा समय रोकिएको थियो, तर विपनाको गाउँमा समयले धेरै कुरा खोसेको थियो।",
    "link": "https://www.setopati.com/literature/404495",
@@ -2230,29 +2190,6 @@
    ],
    "cat": "culture",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "रक्सौल-निजगढ रेलमार्गमा भारतीय कम्पनी इर्कनको प्रस्ताव",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509680",
-   "source": "Baahrakhari",
-   "ts": 1796897090,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "रक्सौल-निजगढ रेलमार्गमा भारतीय कम्पनी इर्कनको प्रस्ताव",
-   "en": "रक्सौल-निजगढ रेलमार्गमा भारतीय कम्पनी इर्कनको प्रस्ताव",
-   "ne": "रक्सौल-निजगढ रेलमार्गमा भारतीय कम्पनी इर्कनको प्रस्ताव",
-   "imp": 3,
-   "tags": [
-    "RaxaulNijgadhRailway",
-    "IndianCompany",
-    "Irkan"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2367,29 +2304,6 @@
    ],
    "cat": "world",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Pokhara to host Nepal-China dragon boat race and mountain run",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdDZvQmE1Y2NUeVFHVWhTdnpvX2RPQmNJWkxObDNOTVl3Y2x6M0pXN3hVTGx0dGdXUUtXazU4TVFLXzdQYnlNUlFrX2pudklvSFFtSVVqdEhGZGU4RDhIRjJDT3hNdFpudDZkcEUwNGxjOThyanROX2drbDlaWnNsU1FIbFNQQTk3cVhTQkVEUFV1TTJvdkNiLUF6SVRuOUtWdTlmTjkwZDdXNkpNVFE?oc=5",
-   "source": "The Tourism Times",
-   "ts": 1796897160,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Pokhara to host Nepal-China dragon boat race and mountain run",
-   "en": "Pokhara to host Nepal-China dragon boat race and mountain run",
-   "ne": "Pokhara to host Nepal-China dragon boat race and mountain run",
-   "imp": 2,
-   "tags": [
-    "DragonBoat",
-    "Pokhara",
-    "China"
-   ],
-   "cat": "sports",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -5081,7 +4995,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "US announces USD 31 million support for flood-hit Nepal",
@@ -5400,6 +5314,75 @@
     "Security"
    ],
    "cat": "tech",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "मानव अधिकार संरक्षणमा कानुन व्यवसायीको भूमिका महत्वपूर्ण",
+   "summary": "चाँदनी आचार्यघोडाघोडी (कैलाली), मङ्सिर २४ गते । प्रधानन्यायाधीश मनोजकुमार शर्माले कानुन व्यवसायी मानव अधिकारको पहिलो रक्षक भएको बताउनुभएको छ । मानव अधिकारको सम्मान, संरक्षण र सुनिश...",
+   "link": "https://gorkhapatraonline.com/news/232242",
+   "source": "Gorkhapatra",
+   "ts": 1796926101,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/395837/conversions/c-1-original.jpg",
+   "lang": "ne",
+   "hl": "मानव अधिकार संरक्षणमा कानुन व्यवसायीको भूमिका महत्वपूर्ण",
+   "en": "मानव अधिकार संरक्षणमा कानुन व्यवसायीको भूमिका महत्वपूर्ण",
+   "ne": "मानव अधिकार संरक्षणमा कानुन व्यवसायीको भूमिका महत्वपूर्ण",
+   "imp": 2,
+   "tags": [
+    "HumanRights",
+    "Lawyers",
+    "मानवअधिकार"
+   ],
+   "cat": "society",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/509733",
+   "source": "Baahrakhari",
+   "ts": 1796925317,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
+   "en": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
+   "ne": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
+   "imp": 3,
+   "tags": [
+    "Bhotekoshi",
+    "Trishuli",
+    "पुनर्निर्माण"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "अण्डाको समर्थन मूल्यमा वृद्धि",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/509732",
+   "source": "Baahrakhari",
+   "ts": 1796924438,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "अण्डाको समर्थन मूल्यमा वृद्धि",
+   "en": "अण्डाको समर्थन मूल्यमा वृद्धि",
+   "ne": "अण्डाको समर्थन मूल्यमा वृद्धि",
+   "imp": 2,
+   "tags": [
+    "EggPrice",
+    "Agriculture",
+    "अण्डा"
+   ],
+   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -14075,8 +14058,8 @@
    "cat": "sports"
   }
  ],
- "updated": 1796925700,
- "pending_since": 1796924450.7658205,
+ "updated": 1796926265,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
