@@ -2017,7 +2017,9 @@
   "http://english.ratopati.com/story/90290/dhadings-unique-festival-that-brings-a-single-goddess-to-the-household-photos": 1796883651.6754742,
   "http://english.ratopati.com/story/90289/admissions-open-for-new-classes-in-11-languages-at-vishwabhasha-campus": 1796883651.6754742,
   "http://english.ratopati.com/story/90288/program-targeting-40000-children-to-improve-early-childhood-education": 1796883651.6754742,
-  "http://english.ratopati.com/story/90287/nvidia-ceo-jensen-huangs-annual-salary-has-been-cut-to-1-with-no-bonus": 1796883651.6754742
+  "http://english.ratopati.com/story/90287/nvidia-ceo-jensen-huangs-annual-salary-has-been-cut-to-1-with-no-bonus": 1796883651.6754742,
+  "https://english.onlinekhabar.com/families-of-rasuwagadhi-hydropower-employees-stage-protest-demanding-insurance-and-compensation.html": 1796884268.1806045,
+  "https://baahrakhari.com/detail/509644": 1796884268.1806045
  },
  "queue": [
   {
@@ -4797,29 +4799,6 @@
    "hits": 1
   },
   {
-   "title": "Families of Victims of Bhote Koshi Flood Protest in Kathmandu Demanding Insurance and Compensation",
-   "summary": "Kathmandu. Families of employees and laborers of the Rasuwagadhi Hydropower Project who died and went missing in the Bhote Koshi...",
-   "link": "http://english.ratopati.com/story/90280/victims-of-rasuwagadhi-hydro-sit-on-dharna-demanding-insurance-money-and-compensation-see-photos",
-   "source": "Ratopati EN",
-   "ts": 1796881251,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/dharna1_FO55Dm5Rfw.webp",
-   "lang": "en",
-   "hl": "Families of Victims of Bhote Koshi Flood Protest in Kathmandu Demanding Insurance and Compensation",
-   "en": "Families of Victims of Bhote Koshi Flood Protest in Kathmandu Demanding Insurance and Compensation",
-   "ne": "Families of Victims of Bhote Koshi Flood Protest in Kathmandu Demanding Insurance and Compensation",
-   "imp": 3,
-   "tags": [
-    "BhoteKoshi",
-    "Flood",
-    "Protest"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Sushma Bastola Emphasizes Citizen Needs in Future Infrastructure Development",
    "summary": "Kathmandu. The chairperson of the House of Representatives' Law, Justice and Human Rights Committee, Sushma Bastola, has stated that when...",
    "link": "http://english.ratopati.com/story/90279/priority-should-be-given-to-building-citizen-friendly-infrastructure-baskota",
@@ -5231,17 +5210,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796278863.0657148,
-   "en": "अन्तर्राष्ट्रिय बजारमा सुनको भाउ २६ वर्षमा १३ गुणा बढ्यो",
-   "ne": "अन्तर्राष्ट्रिय बजारमा सुनको भाउ २६ वर्षमा १३ गुणा बढ्यो",
-   "link": "https://www.setopati.com/kinmel/jewellery/403847",
-   "source": "Setopati",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796280656.890084,
    "en": "ICC Cricket World Cup Qualifier Play-off begins in Kathmandu on Friday",
@@ -13579,9 +13547,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796884272.853946,
+   "en": "Bhote Koshi Flood Victims Protest in Kathmandu Demanding Compensation and Insurance",
+   "ne": "Bhote Koshi Flood Victims Protest in Kathmandu Demanding Compensation and Insurance",
+   "link": "http://english.ratopati.com/story/90280/victims-of-rasuwagadhi-hydro-sit-on-dharna-demanding-insurance-money-and-compensation-see-photos",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796883659,
+ "updated": 1796884273,
  "pending_since": 1796883651.6754742,
  "fb_blocks": [
   1790350880.4125228,
