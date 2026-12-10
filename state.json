@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPalM4MjJMTDBQSHlSQTl5RzdrdzJTN0diSGtVYTl6WVRKNThWYUNJYkxWNmpIOExJUXp4OTFZV3g1cW8tX2xhT0ZpOGtsM2hFTjR4NUdpRVFJcnU0bFRMcnFXZnZsbDZLLUNvTW9VZUJqVEZoNW1sSzhKUGpMODR5MnBzLVBOc1plbGEyNmpfNGtlU2p3a0tuWU9wNm1uc2JfN2JzSF9URFBxWW1VUU1ybjhXVk9oVWs0NjZGTmI3d0JkeldmOVMyVE1HQk81Q2hWcWMtT0dlbGp0bVFpY0kyeWpOamRsYndlREE?oc=5": 1796736048.6835268,
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTE8tMkpTYy1ZZnVGRXV2T052V2pnUW95Sk5jc2hhcXBxU09pTlVpMEttRzc3RVhUUWdyLWlLUW9pOVoyUGZ6VjdyM1lnRkV2TWJjNERHZkx2ZW4ydlo0dFpuVTRDZlp4eUl6aFdPZDFxMS1QcENCTHZ5MFNWMWdPcmJRWHEza2JzTTZ2bHpGSDg1blhXTUZHTVhlTHBCdE1IYWxudlk0a2p6azlzeURZQUt6X1dhYjJxc2lyVEpxa1ZJc2pIaFJTQTk0WTVoaVE?oc=5": 1796736048.6835268,
-  "https://theannapurnaexpress.com/story/69429": 1796736048.6835268,
   "https://gorkhapatraonline.com/news/231982": 1796736674.3733854,
   "https://baahrakhari.com/detail/509489": 1796737248.475363,
   "https://www.gorkhapatraonline.com/news/231982": 1796737248.475363,
@@ -2015,7 +2012,11 @@
   "https://gorkhapatraonline.com/news/232220": 1796907050.1331856,
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BeTZEeFRpRFN4dHlaTzNXMF9zcHBKZks3c0VFMnV3WEx5WjMxZEEtTjk2cTlkYm93dmMxMnh2QWgycmVhU3NXSWxySzJPWGx3X0E?oc=5": 1796907050.1331856,
   "http://english.ratopati.com/story/90354/women-will-lead-infrastructure-development-minister-chaudhary": 1796907687.4668887,
-  "https://baahrakhari.com/detail/509709": 1796908254.39145
+  "https://baahrakhari.com/detail/509709": 1796908254.39145,
+  "https://english.khabarhub.com/2026/10/578760/": 1796908854.483763,
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1g1VGNfX3daSUxkYTRvZWhQa3ZkcGExS2tuTXI0dHVEdkFNb0g1QVJzZUZTMVlOdDA4T0Fad0lPTC1wSkpGcTRVWUtpYWdndlhmTVdteWo3UF9OVGxYWndKN1FFTjVtRlMzSWpyd1loTVBPUXowMUtiTkJiWm9PaTZCMFIzR2ZPQThwaGJ4M1JRNThkVVZLa25iZ2tuc1UwcWl5TjZB?oc=5": 1796908854.483763,
+  "https://theannapurnaexpress.com/story/69500": 1796908854.483763,
+  "https://theannapurnaexpress.com/story/69499": 1796908854.483763
  },
  "queue": [
   {
@@ -2083,29 +2084,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Severe droughts and floods disrupt lives worldwide",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEdkak5QV1Z2S2I4WXh5Wk9FV1dsM09FbWtUSktVNV90eFlaX2pEMGlib3UwRXU1cU9iSlE4ZkRoRl8yUjEyWjdqbVFOLXdhNzdMQjljWGNOcHplQ1FQQ1FjZ29vWVNKN3BfVnZCWVNfOVhiWE9nY3NYaldPWDhQalNDem1GXzczSzFkRTZmYkhDR1hiV3pyU2FDQ1JVamF6VnFxb1FrSG0?oc=5",
-   "source": "myRepublica",
-   "ts": 1796879760,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Severe droughts and floods disrupt lives worldwide",
-   "en": "Severe droughts and floods disrupt lives worldwide",
-   "ne": "Severe droughts and floods disrupt lives worldwide",
-   "imp": 1,
-   "tags": [
-    "Drought",
-    "Flood",
-    "ClimateChange"
-   ],
-   "cat": "disaster",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -2294,29 +2272,6 @@
    "hits": 1
   },
   {
-   "title": "Revisiting Hindu Dharma: Addressing Caste Discrimination and Promoting Equality",
-   "summary": "The greatness of religion lies not in making people high and low, but in establishing the dignity, freedom, and equality...",
-   "link": "http://english.ratopati.com/story/90267/ideological-stance-against-the-idea-of-racial-superiority",
-   "source": "Ratopati EN",
-   "ts": 1796879700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/d_K6NdAHd3Ju.webp",
-   "lang": "en",
-   "hl": "Revisiting Hindu Dharma: Addressing Caste Discrimination and Promoting Equality",
-   "en": "Revisiting Hindu Dharma: Addressing Caste Discrimination and Promoting Equality",
-   "ne": "Revisiting Hindu Dharma: Addressing Caste Discrimination and Promoting Equality",
-   "imp": 2,
-   "tags": [
-    "HinduDharma",
-    "CasteDiscrimination",
-    "Equality"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "दधि कँडेलको पर्या कविताकृति सार्वजनिक",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509643",
@@ -2356,29 +2311,6 @@
     "Hydropower",
     "PublicDebt",
     "Dhakal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मल्टी पर्पस फाइनान्सले घोषणा गऱ्यो लाभांश",
-   "summary": "फाइनान्सले हाल कायम चुक्ता पुँजीको ६.५० प्रतिशत नगद लाभांश (कर सहित) वितरण गर्ने घोषणा गरेको हो।",
-   "link": "https://www.setopati.com/kinmel/banking/404450",
-   "source": "Setopati",
-   "ts": 1796879460,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "मल्टी पर्पस फाइनान्सले घोषणा गऱ्यो लाभांश",
-   "en": "मल्टी पर्पस फाइनान्सले घोषणा गऱ्यो लाभांश",
-   "ne": "मल्टी पर्पस फाइनान्सले घोषणा गऱ्यो लाभांश",
-   "imp": 2,
-   "tags": [
-    "MultiPurposeFinance",
-    "Dividend",
-    "लाभांश"
    ],
    "cat": "economy",
    "val": 3,
@@ -2611,29 +2543,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Electricity Regulatory Commission Chairman Dhital Invites Investment in Nepal's Energy Sector",
-   "summary": "Kathmandu. Electricity Regulatory Commission Chairman Ram Prasad Dhital has invited domestic and foreign investors to invest in Nepal's energy sector.He...",
-   "link": "http://english.ratopati.com/story/90298/the-electricity-sector-should-be-moved-from-a-single-buyer-system-to-a-competitive-market-chairman-dhital",
-   "source": "Ratopati EN",
-   "ts": 1796884673,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ram-prasad-dhital_OEHUDgpDsO.webp",
-   "lang": "en",
-   "hl": "Electricity Regulatory Commission Chairman Dhital Invites Investment in Nepal's Energy Sector",
-   "en": "Electricity Regulatory Commission Chairman Dhital Invites Investment in Nepal's Energy Sector",
-   "ne": "Electricity Regulatory Commission Chairman Dhital Invites Investment in Nepal's Energy Sector",
-   "imp": 3,
-   "tags": [
-    "ElectricityRegulatoryCommissio",
-    "EnergySector",
-    "Investment"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "विवाहेत्तर सम्बन्धको मूल्य : एनभिडियाका सीईओको तलब वर्षको १ डलरमा सीमित",
@@ -3181,29 +3090,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Canada momentum, Trump invite: PM Modi kicks off 4-nation visit for a \"more stable world\"",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNay1VMHlOWThQck1yS1pwV091VXVMYXFDMXhRSzNtR3BqVDFLRzkxTGp5NTRXY21HcnN2ZFcyS0hPaUZqdWgwSXVVUUdaN0JncFlwN1JTWXR3dTF1bkNYNzRBM1ZQU0tYNHJ4LUdoeUplc0taVFZseTZYMkFOaEwzSFhVLVBoT2Y5ZTY3OE1aSWdzdjRHZnRhVC1vWV9SOUVxdTFPTkIyU2w2TDA2X25Ral81UWFESTR0OXZ2WmpFLWNkMEFJb2ltQUZB?oc=5",
-   "source": "myRepublica",
-   "ts": 1796879759,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Canada momentum, Trump invite: PM Modi kicks off 4-nation visit for a \"more stable world\"",
-   "en": "Canada momentum, Trump invite: PM Modi kicks off 4-nation visit for a \"more stable world\"",
-   "ne": "Canada momentum, Trump invite: PM Modi kicks off 4-nation visit for a \"more stable world\"",
-   "imp": 1,
-   "tags": [
-    "NarendraModi",
-    "India",
-    "Canada"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "Kathmandu Metropolitan City Acting Chief Sunita Dangol Directs Public Construction Department to Study and Repair Bhote Tole Sub-way",
@@ -4928,27 +4814,6 @@
    "hits": 1
   },
   {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Ta1ItUUpCS05iczhWal9VTEJ2bTNVZjNJY3F4a2hramFWUy05OWhORjlFelFvMGN2UWFFQXR6dlUzRWo2eEgyNlhIb3hZbzhiYVBJTHpLTjRIR2huVVZHWlhLM2NSZ3c?oc=5",
-   "source": "myRepublica",
-   "ts": 1796879870,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "माटोले बोलाइरहन्छ!",
    "summary": "मध्यरातमा पानीको पालो परेको सम्झेर निद्रा त्यागेको दृश्य दोहोरिन्थ्यो। हातमा टर्च बोकेर वनको बाटो हुँदै घर फर्किरहेको हुन्थ्यो। सपनाको गाउँमा समय रोकिएको थियो, तर विपनाको गाउँमा समयले धेरै कुरा खोसेको थियो।",
    "link": "https://www.setopati.com/literature/404495",
@@ -6606,7 +6471,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सरकार, हाम्रो घर कहिले बन्छ?",
@@ -15631,9 +15496,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796908858.6817596,
+   "en": "Electricity Regulatory Commission Invites Investment in Nepal's Energy Sector",
+   "ne": "Electricity Regulatory Commission Invites Investment in Nepal's Energy Sector",
+   "link": "http://english.ratopati.com/story/90298/the-electricity-sector-should-be-moved-from-a-single-buyer-system-to-a-competitive-market-chairman-dhital",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796908258,
+ "updated": 1796908859,
  "pending_since": 1796907687.4668887,
  "fb_blocks": [
   1790350880.4125228,
