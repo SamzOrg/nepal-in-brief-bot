@@ -2155,29 +2155,6 @@
    "hits": 3
   },
   {
-   "title": "रामग्राम स्तूपमा ध्यान केन्द्र र अतिथि गृह बन्ने",
-   "summary": "पश्चिम नवलपरासी, मङ्सिर २४ गते । विश्व शान्तिको महत्वपूर्ण केन्द्र तथा भगवान् गौतम बुद्धको अस्थिधातु सुरक्षित रहेको पश्चिम नवलपरासीको ऐतिहासिक रामग्राम स्तूप क्षेत्रमा करिब ४० करोड...",
-   "link": "https://gorkhapatraonline.com/news/232148",
-   "source": "Gorkhapatra",
-   "ts": 1796873503,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395704/conversions/ramgram-original.jpg",
-   "lang": "ne",
-   "hl": "रामग्राम स्तूपमा ध्यान केन्द्र र अतिथि गृह बन्ने",
-   "en": "रामग्राम स्तूपमा ध्यान केन्द्र र अतिथि गृह बन्ने",
-   "ne": "रामग्राम स्तूपमा ध्यान केन्द्र र अतिथि गृह बन्ने",
-   "imp": 2,
-   "tags": [
-    "RamgramStupa",
-    "MeditationCenter",
-    "Lumbini"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Declining agro production forces farmers to seek work in India",
    "summary": "By Harikrishna Aidi, Mugu, Dec. 10: Farmers in the mountainous district of Mugu are facing growing difficulties in makin...",
    "link": "https://risingnepaldaily.com/news/89583",
@@ -6987,28 +6964,6 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Govt seeks public input for new National Energy Policy",
-   "summary": "Key Takeaways: The government is drafting a new National Energy Policy Stakeholders have been asked to submit recommendations within seven days The policy aims to strengthen en...",
-   "link": "https://thehimalayantimes.com/nepal/govt-seeks-public-input-for-new-national-energy-policy",
-   "source": "Himalayan Times",
-   "ts": 1796900925,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/10/52218.JPG",
-   "lang": "en",
-   "hl": "Govt seeks public input for new National Energy Policy",
-   "en": "Govt seeks public input for new National Energy Policy",
-   "ne": "Govt seeks public input for new National Energy Policy",
-   "imp": 4,
-   "tags": [
-    "NationalEnergyPolicy",
-    "PublicInput"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -15746,9 +15701,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796902338.3788352,
+   "en": "Nepal Govt Seeks Public Input For New National Energy Policy",
+   "ne": "Nepal Govt Seeks Public Input For New National Energy Policy",
+   "link": "https://thehimalayantimes.com/nepal/govt-seeks-public-input-for-new-national-energy-policy",
+   "source": "Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796902281,
+ "updated": 1796902339,
  "pending_since": 1796901649.3690305,
  "fb_blocks": [
   1790350880.4125228,
