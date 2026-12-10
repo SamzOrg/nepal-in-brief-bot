@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVWVJCZWNHYTJEdWhKMW9Kb2JnZXNPSkx4cGtibFpOblNXUjdSOEZ6a09JRDFVUGFYUGdOeXFnajdGc3d5NUxxcXljb2duMG9oREREdzlENTQ?oc=5": 1796695848.7813203,
   "https://www.setopati.com/politics/404247": 1796696458.7091076,
   "https://www.ujyaaloonline.com/detail/134227": 1796696458.7091076,
   "https://english.khabarhub.com/2026/08/578370/": 1796696458.7091076,
@@ -2009,32 +2008,11 @@
   "https://gorkhapatraonline.com/news/232128": 1796868089.1340652,
   "https://gorkhapatraonline.com/news/232127": 1796868089.1340652,
   "https://gorkhapatraonline.com/news/232126": 1796868089.1340652,
-  "https://gorkhapatraonline.com/news/232125": 1796868089.1340652
+  "https://gorkhapatraonline.com/news/232125": 1796868089.1340652,
+  "http://english.ratopati.com/story/90238/vice-president-yadav-calls-for-ending-discrimination-and-exclusion": 1796868654.0164945,
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzRtc3ZGWllQQnJnYUZCQURBSndxdjJyUlpaTUlIb1lJbUJBd1ZNMVRjMlF3T3pMdms4a3pJMkhuVmF4RUstTzNwdi1Fc3V0V2lnNnh0MEV3X0VESnFzWXFSTE5jdjdnR1J5OEk1eTQxREZYOFVBMEpNZ1l2bjZxNzA4NTZMdUZ0RVRfWEh0NnV2QUliT1VvQW5pVU50a251ODlpbFcxQUVUbzBfQnl0Qk41d2dIQQ?oc=5": 1796868654.0164945
  },
  "queue": [
-  {
-   "title": "Nepal keen to deepen water, energy ties with BD",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ab1hTTThWdC0zTXQ5czFXa1hwX3UyRmNLc2R4NHd6dFdnSzk3YmNlU0xneWw3dkg4VllxSGpNVmpDRlhHNUZMSEF3?oc=5",
-   "source": "Daily Observer",
-   "ts": 1796839435,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal keen to deepen water, energy ties with BD",
-   "en": "Nepal keen to deepen water, energy ties with BD",
-   "ne": "Nepal keen to deepen water, energy ties with BD",
-   "imp": 2,
-   "tags": [
-    "Nepal",
-    "Bangladesh",
-    "WaterEnergy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Nepal hospital disaster drill exposes command and communication gaps",
    "summary": "",
@@ -2914,30 +2892,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Two Arrested with Three Weapons in Parsa After Armed Police Fire Warning Shots",
-   "summary": "Birgunj. The Intelligence Bureau of the Armed Police has arrested two people with three weapons from Parsa by firing shots....",
-   "link": "http://english.ratopati.com/story/90230/armed-police-force-arrests-two-people-with-three-weapons-from-parsa",
-   "source": "Ratopati EN",
-   "ts": 1796864023,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/two-arrest-jail_vasZWTNXwT.png",
-   "lang": "en",
-   "hl": "Two Arrested with Three Weapons in Parsa After Armed Police Fire Warning Shots",
-   "en": "Two Arrested with Three Weapons in Parsa After Armed Police Fire Warning Shots",
-   "ne": "Two Arrested with Three Weapons in Parsa After Armed Police Fire Warning Shots",
-   "imp": 3,
-   "tags": [
-    "Parsa",
-    "Police",
-    "Arrest",
-    "पर्सा"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Nepal Police, APF move to add 2,800 posts, including technical staff",
@@ -11240,10 +11194,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1796868657.8666897,
+   "en": "Two Arrested with Three Weapons in Parsa After Armed Police Fire Warning Shots",
+   "ne": "Two Arrested with Three Weapons in Parsa After Armed Police Fire Warning Shots",
+   "link": "http://english.ratopati.com/story/90230/armed-police-force-arrests-two-people-with-three-weapons-from-parsa",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796868094,
- "pending_since": null,
+ "updated": 1796868658,
+ "pending_since": 1796868654.0164945,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
