@@ -2010,7 +2010,9 @@
   "https://gorkhapatraonline.com/news/232126": 1796868089.1340652,
   "https://gorkhapatraonline.com/news/232125": 1796868089.1340652,
   "http://english.ratopati.com/story/90238/vice-president-yadav-calls-for-ending-discrimination-and-exclusion": 1796868654.0164945,
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzRtc3ZGWllQQnJnYUZCQURBSndxdjJyUlpaTUlIb1lJbUJBd1ZNMVRjMlF3T3pMdms4a3pJMkhuVmF4RUstTzNwdi1Fc3V0V2lnNnh0MEV3X0VESnFzWXFSTE5jdjdnR1J5OEk1eTQxREZYOFVBMEpNZ1l2bjZxNzA4NTZMdUZ0RVRfWEh0NnV2QUliT1VvQW5pVU50a251ODlpbFcxQUVUbzBfQnl0Qk41d2dIQQ?oc=5": 1796868654.0164945
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXzRtc3ZGWllQQnJnYUZCQURBSndxdjJyUlpaTUlIb1lJbUJBd1ZNMVRjMlF3T3pMdms4a3pJMkhuVmF4RUstTzNwdi1Fc3V0V2lnNnh0MEV3X0VESnFzWXFSTE5jdjdnR1J5OEk1eTQxREZYOFVBMEpNZ1l2bjZxNzA4NTZMdUZ0RVRfWEh0NnV2QUliT1VvQW5pVU50a251ODlpbFcxQUVUbzBfQnl0Qk41d2dIQQ?oc=5": 1796868654.0164945,
+  "https://english.khabarhub.com/2026/10/578653/": 1796869245.862915,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTWtiOWdVR3JBblZ6NmRnYXVlUUZ0d05Bd0FlX0dURUdmM3JRejlWekN3M0xqSFZib2NmQjlJczg5UW9xNWlaTlUwcUNDSllsY1JvQnNkZXN2ZHV0Uy1ibHZkR1Z4Vk04RkwwNnp2bE11UTF4NW1CSU44aTgtQXNDN1FoNGRnajg5U19ibnduUEJxOVFJUXI2N05kWG56MWJDRUdTaDlZLVlydm1WMDRLZ2hvREFpZGFOWktYMWNDT2RvSHRhOWE5QXpEZXBLN2s?oc=5": 1796869245.862915
  },
  "queue": [
   {
@@ -2571,29 +2573,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "President Paudel Emphasizes Collective Effort for Human Rights",
-   "summary": "Kathmandu. President Ram Chandra Paudel has stated that a common effort and cooperation among all state bodies, civil society, human...",
-   "link": "http://english.ratopati.com/story/90233/joint-efforts-necessary-for-protection-and-implementation-of-human-rights-president-poudel",
-   "source": "Ratopati EN",
-   "ts": 1796865872,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ramchandra-poudel_jmSKhgzi0o.jpg",
-   "lang": "en",
-   "hl": "President Paudel Emphasizes Collective Effort for Human Rights",
-   "en": "President Paudel Emphasizes Collective Effort for Human Rights",
-   "ne": "President Paudel Emphasizes Collective Effort for Human Rights",
-   "imp": 3,
-   "tags": [
-    "RamChandraPaudel",
-    "HumanRights",
-    "राष्ट्रपति"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Poets voice for gender equality",
@@ -11205,9 +11184,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796869249.639836,
+   "en": "President Paudel Calls for Collective Effort on 78th International Human Rights Day",
+   "ne": "President Paudel Calls for Collective Effort on 78th International Human Rights Day",
+   "link": "http://english.ratopati.com/story/90233/joint-efforts-necessary-for-protection-and-implementation-of-human-rights-president-poudel",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796868658,
+ "updated": 1796869250,
  "pending_since": 1796868654.0164945,
  "fb_blocks": [
   1790350880.4125228,
