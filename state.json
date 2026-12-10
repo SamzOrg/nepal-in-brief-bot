@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/89995/deuba-congress-leaders-and-activists-spending-time-basking-in-the-sun-see-photos": 1796706083.5237389,
   "https://risingnepaldaily.com/news/89515": 1796706648.4920535,
   "https://gorkhapatraonline.com/news/231928": 1796706648.4920535,
   "https://baahrakhari.com/detail/509411": 1796706648.4920535,
@@ -2010,7 +2009,9 @@
   "https://gorkhapatraonline.com/news/232155": 1796877648.5283678,
   "https://gorkhapatraonline.com/news/232154": 1796877648.5283678,
   "https://gorkhapatraonline.com/news/232153": 1796877648.5283678,
-  "http://english.ratopati.com/story/90266/nepal-can-become-the-power-bank-of-south-asia-sagar-dhakal": 1796878252.3455074
+  "http://english.ratopati.com/story/90266/nepal-can-become-the-power-bank-of-south-asia-sagar-dhakal": 1796878252.3455074,
+  "https://thehimalayantimes.com/nepal/nepal-marks-78th-international-human-rights-day": 1796878903.6299732,
+  "http://english.ratopati.com/story/90270/target-of-30000-mw-not-possible-without-opening-ppa-ippan-chairman-dangi": 1796878903.6299732
  },
  "queue": [
   {
@@ -3851,28 +3852,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal calls for climate-resilient water infrastructure at UN conference",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWm1Zc1RoVjBPQkg1dkpKcEVyT2xYYndBZnVKeENvenllZUJMSGJzbUlsc3ZvRGtBYlhGZUtsRmJCMnlUeUhnMGNmR2w2cnRzcmpBRUlOWWxaWUVaczhhY09mcl9wdjNCTzJrVkVLLW5tb3dmdFpEdFZkVGhyS1dDMnk2NFRrQmpJVFNDQllUbnZzZVVJR3h4dDRheVY2aEE3SHFWa2NtMUFPVjhQZzJFbTZ0dnJCQ1p1?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796874494,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal calls for climate-resilient water infrastructure at UN conference",
-   "en": "Nepal calls for climate-resilient water infrastructure at UN conference",
-   "ne": "Nepal calls for climate-resilient water infrastructure at UN conference",
-   "imp": 3,
-   "tags": [
-    "ClimateChange",
-    "WaterInfrastructure"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Cricket match squads | SPR vs LUL, 1st Match, Nepal Premier League 2026",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbEU1MXNRUHhGMlVqTW9KNHBocDBNc0JNTkd1MkFENk1scjhUaWhVWEVVY0JxcjFMSndRcXQxMmNjbnBRZXpqQnhYNFFvYlFSM2NONDBFLUFwQkpUUEtxQnlCeWd2SnNFUF9yOVMyNkhwbTJPdG52ZTM5bDdLUFpLMGF0LXU3QWRaeXpxRU9FV2Y2RUh0ZFVmNzZta0dNY3FQ?oc=5",
@@ -4494,28 +4473,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796273455.4947624,
-   "en": "19-Year-Old Nitesh Chaudhary Found Murdered and Buried in Bara Irrigation Canal",
-   "ne": "19-Year-Old Nitesh Chaudhary Found Murdered and Buried in Bara Irrigation Canal",
-   "link": "https://thehimalayantimes.com/nepal/19-year-old-found-murdered-buried-in-irrigation-canal-in-bara",
-   "source": "Himalayan Times",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "crime"
-  },
-  {
-   "ts": 1796274090.0414062,
-   "en": "Nepal death toll jumps to 5,366 in August flood: Disaster authority",
-   "ne": "Nepal death toll jumps to 5,366 in August flood: Disaster authority",
-   "link": "https://www.channelnewsasia.com/asia/nepal-tibet-floods-death-toll-jumps-thousands-missing-6601231",
-   "source": "CNA",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1796275259.3264883,
    "en": "21 kg gold seizure: Police still clueless about smuggling route",
@@ -12787,9 +12744,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796878907.6819093,
+   "en": "Nepal calls for climate-resilient water infrastructure at UN conference in Abu Dhabi",
+   "ne": "Nepal calls for climate-resilient water infrastructure at UN conference in Abu Dhabi",
+   "link": "https://kathmandupost.com/national/2026/12/10/nepal-calls-for-climate-resilient-water-infrastructure-at-un-conference",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1796878256,
+ "updated": 1796878909,
  "pending_since": 1796878252.3455074,
  "fb_blocks": [
   1790350880.4125228,
