@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231919": 1796704266.7909317,
-  "https://gorkhapatraonline.com/news/231916": 1796704266.7909317,
   "https://baahrakhari.com/detail/509408": 1796704849.7173066,
   "https://gorkhapatraonline.com/news/231921": 1796704849.7173066,
   "https://thehimalayantimes.com/nepal/former-minister-shrestha-appointed-ntb-ceo": 1796704849.7173066,
@@ -2018,7 +2016,9 @@
   "https://www.setopati.com/social/404446": 1796875848.6476088,
   "https://gorkhapatraonline.com/news/232149": 1796875848.6476088,
   "http://english.ratopati.com/story/90259/demonstration-at-maitighar-on-the-occasion-of-human-rights-day-photos": 1796876450.3320236,
-  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY0hfZkRXYmhfM01OTFFUYWh2d0g0dl9vQlBrMXhJbFc2clJFRUViMzVLYmFRNTU4VkMtX2lKYWM2LTVaZ1VCeklSTFR1S0J1dFN5SGd3VzRBWnl6aUtlaE9UM1pneXlmU3FMSXAzaDV2Wmo3T1lhU0JLZHpGX1RLanNXeU1uZHVtc0VnUFF3cmdQa2RJV0dMSVlPREJXZjl1RVl0SGpad05wSFBxOUZnbURoVndtb05rdkpUUGhqSnJmYzdSUFhCd1ZKUWpyMU5mOXZUOEhGWGJzbXBBZHBuVnZYeFN0ZzVRY3UyM2NpaU85dW1SUEtn?oc=5": 1796876450.3320236
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY0hfZkRXYmhfM01OTFFUYWh2d0g0dl9vQlBrMXhJbFc2clJFRUViMzVLYmFRNTU4VkMtX2lKYWM2LTVaZ1VCeklSTFR1S0J1dFN5SGd3VzRBWnl6aUtlaE9UM1pneXlmU3FMSXAzaDV2Wmo3T1lhU0JLZHpGX1RLanNXeU1uZHVtc0VnUFF3cmdQa2RJV0dMSVlPREJXZjl1RVl0SGpad05wSFBxOUZnbURoVndtb05rdkpUUGhqSnJmYzdSUFhCd1ZKUWpyMU5mOXZUOEhGWGJzbXBBZHBuVnZYeFN0ZzVRY3UyM2NpaU85dW1SUEtn?oc=5": 1796876450.3320236,
+  "https://baahrakhari.com/detail/509633": 1796877080.2575984,
+  "https://kathmandupost.com/valley/2026/12/10/woman-found-dead-in-kathmandu-hotel-man-detained": 1796877080.2575984
  },
  "queue": [
   {
@@ -4066,17 +4066,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796271666.30976,
-   "en": "54 Nepali Drivers In Kuwait Strike Over Unpaid Salaries And Fuel Costs",
-   "ne": "54 Nepali Drivers In Kuwait Strike Over Unpaid Salaries And Fuel Costs",
-   "link": "https://kathmandupost.com/national/2026/12/03/54-nepali-drivers-in-kuwait-on-strike-over-salary-dispute",
-   "source": "Kathmandu Post",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796273455.4947624,
    "en": "19-Year-Old Nitesh Chaudhary Found Murdered and Buried in Bara Irrigation Canal",
@@ -12337,9 +12326,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796877086.2216942,
+   "en": "Woman found dead in Kathmandu hotel room, man detained",
+   "ne": "Woman found dead in Kathmandu hotel room, man detained",
+   "link": "https://kathmandupost.com/valley/2026/12/10/woman-found-dead-in-kathmandu-hotel-man-detained",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796876454,
+ "updated": 1796877087,
  "pending_since": 1796876450.3320236,
  "fb_blocks": [
   1790350880.4125228,
