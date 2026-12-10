@@ -2011,7 +2011,10 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzNjMXR6THBwTVo4bDZuMjZMTEdzeDNQckxlSTZFNV9hVG1PTnpnaExGcFBEWXpaNGhLOHRhQ1FqVlVKZ0V6bzFKcGxTWVlnYWdGWWlPdUNxdEVtV1FNeWo3VUg2OWwxbG1ydUdOSUtkVUdTbERhcWxsTVVON2FhVnpOajlFQ2lwUG04ZkdTSlI2SElva24wTy1pRktpR3NIeXhjWjhXdGtnZ29hOHR1dmMzXzdlMHVzMU9JQjRfMA?oc=5": 1796866267.3414943,
   "https://english.khabarhub.com/2026/10/578673/": 1796866267.3414943,
   "http://english.ratopati.com/story/90232/prisoners-purifying-their-minds-through-silent-meditation": 1796866267.3414943,
-  "https://baahrakhari.com/detail/509620": 1796866267.3414943
+  "https://baahrakhari.com/detail/509620": 1796866267.3414943,
+  "http://english.ratopati.com/story/90235/world-cup-qualifiers-playoffs-nepal-aims-to-maintain-winning-streak-against-uae": 1796866849.7988603,
+  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPM2lmTjNoeGJYZFpwNFI5NU5nQVpZNDdxSkFOWEljQmFKdVE3bzBYYWVrOHRWQTRZZFU3bUx2QlMzaFhhcUYzb1dXaFR5b1pQMjhjVVFJTFptM2U3Z2k4VWV1VTljaGNTbERYMVgwVVo1SEl5RFZkMF92c3RMRVd4OHZHMFhXTEc5enpicG9WcU9XdnVrUVIyZEd3eXptUFNqd2h6WWlrU01GbHk2SHN6R0d5N1FFOXV1TWQ0WmJ6WXV0dVJpVGo2X05ESFpyZG16Y1pGQmZn?oc=5": 1796866849.7988603,
+  "https://kathmandupost.com/national/2026/12/10/nepal-police-apf-move-to-add-2-800-posts-including-technical-staff": 1796866849.7988603
  },
  "queue": [
   {
@@ -2059,29 +2062,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Nepali Guide Completes 208th Climb of Elbrus",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vTVZPRWJMVzhXd2dKZFNUUWJ1eVEzSW04V1Zna25nRXJldEU0NGt5d1hZcDM2Mk1JcWRQRFdwZ0FjYlFqdE1DV2N5czdlbWhUZWljSmFZWTZYWDV6VXpwZXRadXZUUVE1SUI0TXJkbTlIajlxT0kwWC13?oc=5",
-   "source": "Explorersweb »",
-   "ts": 1796837693,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepali Guide Completes 208th Climb of Elbrus",
-   "en": "Nepali Guide Completes 208th Climb of Elbrus",
-   "ne": "Nepali Guide Completes 208th Climb of Elbrus",
-   "imp": 2,
-   "tags": [
-    "Elbrus",
-    "Mountaineering",
-    "NepaliGuide"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "भन्सार छलीका सामान बरामद",
@@ -2530,29 +2510,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Observes 78th International Human Rights Day with Events",
-   "summary": "Kathmandu. Today, December 10, the 78th International Human Rights Day is being celebrated in Nepal with various programs. On...",
-   "link": "http://english.ratopati.com/story/90234/today-marks-the-78th-international-human-rights-day-with-various-programs-being-organized",
-   "source": "Ratopati EN",
-   "ts": 1796866100,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/manab_adhikar_vhVz2OCoV5.jpg",
-   "lang": "en",
-   "hl": "Nepal Observes 78th International Human Rights Day with Events",
-   "en": "Nepal Observes 78th International Human Rights Day with Events",
-   "ne": "Nepal Observes 78th International Human Rights Day with Events",
-   "imp": 3,
-   "tags": [
-    "HumanRightsDay",
-    "Nepal",
-    "मानवअधिकार"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Build Polite Society",
    "summary": "Just after the Tihar holiday is over, at Babarmahal I get on a Sajha bus, a long green shuttle bus that is popularly kno...",
    "link": "https://risingnepaldaily.com/news/89575",
@@ -2846,7 +2803,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "NRB announces foreign currency exchange rates for today",
@@ -11036,9 +10993,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796866853.9594276,
+   "en": "Nepal Celebrates 78th International Human Rights Day with Special Programs",
+   "ne": "Nepal Celebrates 78th International Human Rights Day with Special Programs",
+   "link": "http://english.ratopati.com/story/90234/today-marks-the-78th-international-human-rights-day-with-various-programs-being-organized",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796866276,
+ "updated": 1796866854,
  "pending_since": 1796866267.3414943,
  "fb_blocks": [
   1790350880.4125228,
