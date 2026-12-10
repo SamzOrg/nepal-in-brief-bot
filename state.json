@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/231900": 1796698878.759492,
   "https://www.setopati.com/social/404249": 1796699452.5494013,
   "https://www.ujyaaloonline.com/detail/134229": 1796699452.5494013,
   "https://risingnepaldaily.com/news/89512": 1796700051.664504,
@@ -2010,7 +2009,8 @@
   "https://gorkhapatraonline.com/news/232135": 1796870445.855601,
   "http://english.ratopati.com/story/90239/congress-deuba-faction-general-convention-voting-to-elect-new-working-committee-today": 1796870445.855601,
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE83a2U2OFNjOG81d3dyWEFlT2Y4cjBZWnZYZElqRk12UjVSZEd5M3E3T01ILWY3TU5rNVJwSUtmMjQ4S1hhbmJNOGpOVzNTazhSckJ2eWxNbVZKdElXQXl0dk1aQm4waWVOQXFYMEItQWdBalZJVVE?oc=5": 1796871048.370054,
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDZ2TVk3aGQtRWdJWjVPNkVlM3MtcWZwSUdkSzYxNGxkc1BiY3NaM3NTTTNUaTg3VHVCb3laeFNOel9adjFKSkxYSzJ6N0pBdlc2Q3owUC01LVIxQ3paeTU3NGdqLXFoYWVUMVU3U3hEeGxDeWpqSkFuZG84RlBvY2tFcGZ3N1pweEhTNVdXWW50QUsyOEtCZmpqVGR1aHQtNzdyY1R6eTJoa1REeFFuVjR5bnY5TERpSzBj?oc=5": 1796871048.370054
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDZ2TVk3aGQtRWdJWjVPNkVlM3MtcWZwSUdkSzYxNGxkc1BiY3NaM3NTTTNUaTg3VHVCb3laeFNOel9adjFKSkxYSzJ6N0pBdlc2Q3owUC01LVIxQ3paeTU3NGdqLXFoYWVUMVU3U3hEeGxDeWpqSkFuZG84RlBvY2tFcGZ3N1pweEhTNVdXWW50QUsyOEtCZmpqVGR1aHQtNzdyY1R6eTJoa1REeFFuVjR5bnY5TERpSzBj?oc=5": 1796871048.370054,
+  "https://theannapurnaexpress.com/story/69478": 1796871683.6142228
  },
  "queue": [
   {
@@ -2757,29 +2757,6 @@
    "hits": 1
   },
   {
-   "title": "पूर्वाधार सम्मेलन : विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
-   "summary": "नेपाल पूर्वाधार सम्मेलनमा विभिन्न परियोजनामा स्वदेशी तथा विदेशी लगानीकर्ताले चासो देखाएका छन् ।",
-   "link": "https://www.ujyaaloonline.com/detail/134299",
-   "source": "Ujyaalo",
-   "ts": 1796866998,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/PMO-Infrastructure-1796866880.jpg",
-   "lang": "ne",
-   "hl": "पूर्वाधार सम्मेलन : विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
-   "en": "पूर्वाधार सम्मेलन : विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
-   "ne": "पूर्वाधार सम्मेलन : विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
-   "imp": 3,
-   "tags": [
-    "Infrastructure",
-    "Investment",
-    "पूर्वाधार"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "वित्तीय प्रणालीमा एआई",
    "summary": "नेपालको बैङ्किङ क्षेत्रले पछिल्लो एक दशकमा निकै ठुलो फड्को मारेको छ । आज हाम्रो बैङ्किङ परम्परागत ढड्डा र भौतिक चेकबुकबाट निकै अगाडि बढेर आमनागरिकको हात वा खल्तीसम्म आइपुगेको छ । व...",
    "link": "https://gorkhapatraonline.com/news/232133",
@@ -3193,17 +3170,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796266254.3003428,
-   "en": "More than 100 foreign trekkers stranded in flood-hit region of Nepal, official says",
-   "ne": "More than 100 foreign trekkers stranded in flood-hit region of Nepal, official says",
-   "link": "https://ddnews.gov.in/en/more-than-100-foreign-trekkers-stranded-in-flood-hit-region-of-nepal-official-says/",
-   "source": "DD News",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796268075.3705986,
    "en": "UML Chair Oli Pressures Koshi CM Karki to Resign, Karki Refuses",
@@ -11398,9 +11364,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796871688.1578119,
+   "en": "नेपाल पूर्वाधार सम्मेलनमा विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
+   "ne": "नेपाल पूर्वाधार सम्मेलनमा विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
+   "link": "https://www.ujyaaloonline.com/detail/134299",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796871088,
+ "updated": 1796871688,
  "pending_since": 1796871048.370054,
  "fb_blocks": [
   1790350880.4125228,
