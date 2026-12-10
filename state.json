@@ -2038,7 +2038,12 @@
   "https://gorkhapatraonline.com/news/232145": 1796874046.1366453,
   "https://theannapurnaexpress.com/story/69481": 1796874046.1366453,
   "https://baahrakhari.com/detail/509626": 1796874046.1366453,
-  "http://english.ratopati.com/story/90249/prabhat-and-smarika-are-getting-married-today-enjoying-the-mehendi-and-turmeric": 1796874046.1366453
+  "http://english.ratopati.com/story/90249/prabhat-and-smarika-are-getting-married-today-enjoying-the-mehendi-and-turmeric": 1796874046.1366453,
+  "https://baahrakhari.com/detail/509630": 1796874647.8342466,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40NDlxVGRLdTBYUTRtaHpWOEtETzk5UzZpQ1FHZWtacWlNdW9VU081d1NzNWNZckJWZlVqbjRMYzVMNk0zSzdjcHFfY3lZTFVF?oc=5": 1796874647.8342466,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUVpxcGpWeGFCSlJaTHVJZVFJNXBGTlNmNG5HS1ZFM0x2Y1R5Rml1c2lyTm9wb3RNLVg4RVRRZHptb2ozQUtBa1UtVWdaVTlIR1lORjFScjFZX0dvV3VCanBvMTg1RVVMaENaQjhGVS04bXExSzlBalR5Z3l4aEFvZHI2aExEZ0VRcmJ2dXB3TGoyNUVGVmsyMEFxQTBBRWpPaW42YjgxV25LSjA?oc=5": 1796874647.8342466,
+  "https://kathmandupost.com/national/2026/12/10/nepal-calls-for-climate-resilient-water-infrastructure-at-un-conference": 1796874647.8342466,
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNXzR6NUJoSU5PTjhJTld3UmtCRlA4ejNVWjd3TDFWR2x4R2c3M0tmWkZ6ZVB1VXFBM0ttY3ltenRmT2l3N0tKX3cwSDlRYXl0WjJqWDJoay04MDcta1FQbkN1YmVBcjgzTS1CV2VrN0pYVEIwT3RSNng0bHJGd0NidjdBaGZrMmxqX3NJLVA0UzRRX2xub3pGbkZfYUdNcDBtWXQwaF90YU8tSTF3eVpwbC1BM3JIVGNlaTZEb1hxRVQ1MTlHTmYw?oc=5": 1796874647.8342466
  },
  "queue": [
   {
@@ -2443,30 +2448,6 @@
    "hits": 1
   },
   {
-   "title": "दशौँ राष्ट्रिय खेलकुद : कसरी भइरहेको छ कर्णालीमा 'डोपिङ टेस्ट' ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509575",
-   "source": "Baahrakhari",
-   "ts": 1796866046,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "दशौँ राष्ट्रिय खेलकुद : कसरी भइरहेको छ कर्णालीमा 'डोपिङ टेस्ट' ?",
-   "en": "दशौँ राष्ट्रिय खेलकुद : कसरी भइरहेको छ कर्णालीमा 'डोपिङ टेस्ट' ?",
-   "ne": "दशौँ राष्ट्रिय खेलकुद : कसरी भइरहेको छ कर्णालीमा 'डोपिङ टेस्ट' ?",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "Karnali",
-    "DopingTest",
-    "डोपिङ"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "एउटै गाउँमा आठ करोडको सुन्तला",
    "summary": "अर्घाखाँची समाचारदाताअर्घाखाँची, मङ्सिर २४ गते । अर्घाखाँचीको पाणिनि गाउँपालिका-२, सिम्लेमा यस वर्ष आठ करोड रुपियाँभन्दा बढी मूल्यको सुन्तला उत्पादन भएको छ । एउटै गाउँका ४४ घरपरिवा...",
    "link": "https://gorkhapatraonline.com/news/232130",
@@ -2532,7 +2513,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Create an environment to turn pledges into reality",
@@ -3500,7 +3481,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Photographer revisits Nepal through fundraising exhibit",
@@ -12073,9 +12054,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1796874652.7021992,
+   "en": "कर्णालीमा जारी दशौँ राष्ट्रिय खेलकुदमा कन्ट्याक्ट खेलका खेलाडीहरूको डोपिङ परीक्षण",
+   "ne": "कर्णालीमा जारी दशौँ राष्ट्रिय खेलकुदमा कन्ट्याक्ट खेलका खेलाडीहरूको डोपिङ परीक्षण",
+   "link": "https://baahrakhari.com/detail/509575",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796874054,
+ "updated": 1796874654,
  "pending_since": 1796874046.1366453,
  "fb_blocks": [
   1790350880.4125228,
