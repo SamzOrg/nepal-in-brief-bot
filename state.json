@@ -2024,7 +2024,11 @@
   "https://english.onlinekhabar.com/wow-nepal-festival-returns.html": 1796882495.3422737,
   "https://www.ujyaaloonline.com/detail/134306": 1796882495.3422737,
   "http://english.ratopati.com/story/90285/teenager-dies-after-being-hit-by-tipper-truck": 1796882495.3422737,
-  "https://kathmandupost.com/province-no-2/2026/12/10/wild-elephant-found-dead-in-saptari-cause-unknown": 1796882495.3422737
+  "https://kathmandupost.com/province-no-2/2026/12/10/wild-elephant-found-dead-in-saptari-cause-unknown": 1796882495.3422737,
+  "https://risingnepaldaily.com/news/89585": 1796883047.7205973,
+  "https://english.onlinekhabar.com/jaya-rani-tharu-wins-two-golds.html": 1796883047.7205973,
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE1LTFpBM3NyMFJ1OWpQQjFaOFZtTEtuaEJVbFhqa3pzbW1zX1M2S2xTbWcyb0Z5cktkVjdQNFZIZWp4eXdHT1JRaWszU215S3JfWWdHY0lobFlKMmxUbC15bEtPektWWGU2eHhOX2pKWmF0dw?oc=5": 1796883047.7205973,
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFhVb1lNa2dzZEZxMnZYdEVCWWJnNzNMel9IVmloN0VJMzFmS3ZiMVlzX2pOUVkzeU91S0ZnRFFNTUd1b3c2OWlsRHo1T0Y0UHNaeVAzVXB3bDMzdDlsdEFnYjhTN2JxNGZ4YjZSOEFOa2I5V0hlU1FlUXFGZkdJakd2cHZ6WnNIWHdNSUk2MUItMGI3anUzeHpCaDNUaFE?oc=5": 1796883047.7205973
  },
  "queue": [
   {
@@ -2135,27 +2139,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tNHA5T3hsbG9fQ2ZJTnZYb3l6X29CYjFfWTgtZlBSVmtTVDRNS3VHWHlwdzZpMk9GVVA2cmdYMmhHYUpKbGFSNmVfTjBtRG5PNEhDQ1owVExMRjRSbnpCZHFLZFhmSDJqRDgwbndTRVliN0RNT1E?oc=5",
-   "source": "myRepublica",
-   "ts": 1796853799,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -3371,7 +3354,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "रामग्राम स्तूपमा ध्यान केन्द्र र अतिथि गृह बन्ने",
@@ -4614,29 +4597,6 @@
    ],
    "cat": "disaster",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Vehicles Torched and Vandalized in Lahan Municipality; Property Damage Estimated at NPR 6 Lakh",
-   "summary": "Siraha. Government and private vehicles parked in Lahan Municipality-1 have been set on fire and vandalized. Police said that property...",
-   "link": "http://english.ratopati.com/story/90283/government-and-private-vehicles-set-on-fire-in-lahan",
-   "source": "Ratopati EN",
-   "ts": 1796881737,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/collage-14_gHV8emlN32.webp",
-   "lang": "en",
-   "hl": "Vehicles Torched and Vandalized in Lahan Municipality; Property Damage Estimated at NPR 6 Lakh",
-   "en": "Vehicles Torched and Vandalized in Lahan Municipality; Property Damage Estimated at NPR 6 Lakh",
-   "ne": "Vehicles Torched and Vandalized in Lahan Municipality; Property Damage Estimated at NPR 6 Lakh",
-   "imp": 3,
-   "tags": [
-    "Lahan",
-    "Vandalism",
-    "Police"
-   ],
-   "cat": "crime",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -13291,9 +13251,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1796883051.1767397,
+   "en": "Vehicles Torched and Vandalized in Lahan Municipality Causing NPR 6 Lakh Damage",
+   "ne": "Vehicles Torched and Vandalized in Lahan Municipality Causing NPR 6 Lakh Damage",
+   "link": "http://english.ratopati.com/story/90283/government-and-private-vehicles-set-on-fire-in-lahan",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796882500,
+ "updated": 1796883051,
  "pending_since": 1796882495.3422737,
  "fb_blocks": [
   1790350880.4125228,
