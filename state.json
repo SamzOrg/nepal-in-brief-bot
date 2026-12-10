@@ -2016,7 +2016,8 @@
   "https://english.khabarhub.com/2026/10/578760/": 1796908854.483763,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1g1VGNfX3daSUxkYTRvZWhQa3ZkcGExS2tuTXI0dHVEdkFNb0g1QVJzZUZTMVlOdDA4T0Fad0lPTC1wSkpGcTRVWUtpYWdndlhmTVdteWo3UF9OVGxYWndKN1FFTjVtRlMzSWpyd1loTVBPUXowMUtiTkJiWm9PaTZCMFIzR2ZPQThwaGJ4M1JRNThkVVZLa25iZ2tuc1UwcWl5TjZB?oc=5": 1796908854.483763,
   "https://theannapurnaexpress.com/story/69500": 1796908854.483763,
-  "https://theannapurnaexpress.com/story/69499": 1796908854.483763
+  "https://theannapurnaexpress.com/story/69499": 1796908854.483763,
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPdld6YThzbVNYWVVPOGxTaFAwSHlvMzRBQUotSUxEVTVPSm5JV3pTQ1pTekZucXpFUnhKcmFtVzUzb2dBY1RxX2llUDhWcGJ2UjdtRFNRZ1FPSnVfTXJ3dHl4eW0?oc=5": 1796909471.2671266
  },
  "queue": [
   {
@@ -2175,29 +2176,6 @@
     "Politics"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बादी समुदायका बालबालिकालक्षित छात्रवृत्ति कार्यक्रम",
-   "summary": "तारामान खड्का अछाम, मङ्सिर २४ गते । अछाममा आर्थिक अवस्था कमजोर भएका बादी समुदायका बालबालिकालाई शिक्षाको पहुँचमा ल्याउने उद्देश्यका साथ छात्रवृत्ति कार्यक्रम सञ्चालन गरिएको छ । सामा...",
-   "link": "https://gorkhapatraonline.com/news/232171",
-   "source": "Gorkhapatra",
-   "ts": 1796880089,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395731/conversions/samajik-original.jpg",
-   "lang": "ne",
-   "hl": "बादी समुदायका बालबालिकालक्षित छात्रवृत्ति कार्यक्रम",
-   "en": "बादी समुदायका बालबालिकालक्षित छात्रवृत्ति कार्यक्रम",
-   "ne": "बादी समुदायका बालबालिकालक्षित छात्रवृत्ति कार्यक्रम",
-   "imp": 2,
-   "tags": [
-    "BadiCommunity",
-    "Scholarship",
-    "Education"
-   ],
-   "cat": "society",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -6038,7 +6016,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "यात्रुको स्वास्थ्य जोखिम कम गर्न ट्राभल क्लिनिक विस्तार गरिने",
@@ -6497,29 +6475,6 @@
    "hits": 1
   },
   {
-   "title": "उच्च अदालतबाट राप्रपालाई महाधिवेशन गर्ने बाटो खुला",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509699",
-   "source": "Baahrakhari",
-   "ts": 1796904060,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "उच्च अदालतबाट राप्रपालाई महाधिवेशन गर्ने बाटो खुला",
-   "en": "उच्च अदालतबाट राप्रपालाई महाधिवेशन गर्ने बाटो खुला",
-   "ne": "उच्च अदालतबाट राप्रपालाई महाधिवेशन गर्ने बाटो खुला",
-   "imp": 3,
-   "tags": [
-    "RPP",
-    "HighCourt",
-    "Convention"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "Prachanda: No Need to Panic About Democracy, Dialogue Has Begun",
    "summary": "Biratnagar. CPN (Maoist Centre) Chairman Pushpa Kamal Dahal 'Prachanda' has stated that although the current political situation of the country...",
    "link": "http://english.ratopati.com/story/90349/if-parliament-session-is-not-called-we-will-demand-a-special-general-convention-prachanda",
@@ -6851,17 +6806,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796304065.3308854,
-   "en": "Foreign Minister Shishir Khanal to attend 24th Doha Forum in Qatar",
-   "ne": "Foreign Minister Shishir Khanal to attend 24th Doha Forum in Qatar",
-   "link": "https://english.onlinekhabar.com/foreign-minister-shishir-khanal-to-attend-doha-forum-in-qatar.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796305868.5926015,
    "en": "Lumbini wins both esports golds at 10th National Games in Surkhet",
@@ -15507,9 +15451,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796909480.8480346,
+   "en": "उच्च अदालत पाटनद्वारा राप्रपालाई महाधिवेशन गर्ने बाटो खुला",
+   "ne": "उच्च अदालत पाटनद्वारा राप्रपालाई महाधिवेशन गर्ने बाटो खुला",
+   "link": "https://baahrakhari.com/detail/509699",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796908859,
+ "updated": 1796909482,
  "pending_since": 1796907687.4668887,
  "fb_blocks": [
   1790350880.4125228,
