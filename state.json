@@ -2800,29 +2800,6 @@
    "hits": 1
   },
   {
-   "title": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNG0xdkRJa2NsVEtMcU9ZcmhvTURwUU9Cd2NGaF9DUW1pRGhYWHZlOEVjWDhyUjRJOTVGZkpvQ0FfVzdjdE8tR1dCWG04T1ZBQkljM3hvUTZiQ2Y2TWl0R0ZxZjFvVHdoeE1xdGRoNUxTZzRTQmtoTHhjMlFWTnBLX2lvOERuTXQtcHVhSjZ0Z0ZMUDJTXzBrUklCMXZyeFlVWWRCZWNSU1k5M0ZURkpwU1VuMC1xNjRVdlAwVGdQbGU?oc=5",
-   "source": "scanx.trade",
-   "ts": 1796926907,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
-   "en": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
-   "ne": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
-   "imp": 3,
-   "tags": [
-    "PowerGrid",
-    "IndiaNepal",
-    "Transmission"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "सार्वजनिक यातायातमा चर्को आवाजमा गीत बजाए कारबाही हुने",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509734",
@@ -2960,17 +2937,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796337087.5619097,
-   "en": "पोखरामा अपहरण गरी होटलमा बन्धक बनाएको आरोपमा चारजना पक्राउ",
-   "ne": "पोखरामा अपहरण गरी होटलमा बन्धक बनाएको आरोपमा चारजना पक्राउ",
-   "link": "https://baahrakhari.com/detail/508991",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796337679.1270595,
    "en": "Govt issues circular on Dec 3 to curb fuel use in official vehicles and limit employee foreign trips to once yearly",
@@ -11638,9 +11604,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796942450.5816896,
+   "en": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
+   "ne": "Power Grid Corporation incorporates India-Nepal transmission joint venture",
+   "link": "https://scanx.trade/stock-market-news/companies/power-grid-corporation-incorporates-india-nepal-transmission-joint/58472226",
+   "source": "scanx.trade",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796941877,
+ "updated": 1796942452,
  "pending_since": 1796940650.20261,
  "fb_blocks": [
   1790350880.4125228,
