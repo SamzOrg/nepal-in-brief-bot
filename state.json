@@ -2013,7 +2013,15 @@
   "https://www.gorkhapatraonline.com/news/232164": 1796879462.1952605,
   "https://www.gorkhapatraonline.com/news/232163": 1796879462.1952605,
   "https://www.gorkhapatraonline.com/news/232162": 1796879462.1952605,
-  "https://www.gorkhapatraonline.com/news/232160": 1796879462.1952605
+  "https://www.gorkhapatraonline.com/news/232160": 1796879462.1952605,
+  "https://gorkhapatraonline.com/news/232169": 1796880048.271434,
+  "https://gorkhapatraonline.com/news/232168": 1796880048.271434,
+  "https://gorkhapatraonline.com/news/232166": 1796880048.271434,
+  "https://gorkhapatraonline.com/news/232165": 1796880048.271434,
+  "https://gorkhapatraonline.com/news/232164": 1796880048.271434,
+  "https://gorkhapatraonline.com/news/232163": 1796880048.271434,
+  "https://gorkhapatraonline.com/news/232162": 1796880048.271434,
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUUt4SVJzUHMzb0JiakxCTHpIX2dKM01nMkdLNUVGZDV5a3ZUanp0Z1l0a2pYZXhYUFVJZEhDNUs2cmNfR1Z6V01EZkdSNG02dU5tcUpFeEd1T2p3VkR1Wml1RFB3cXVyVFE1cGtpNUZybV9nbEw3MW45OFMyMHNmQXhCZmRxNFVWcjhDZDRRNjd1NzVOQm1BYWpB?oc=5": 1796880048.271434
  },
  "queue": [
   {
@@ -2036,29 +2044,6 @@
    ],
    "cat": "society",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "A Nepali migrant worker reflects on his return from Qatar",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvWmIwU1VYVXVmUDlRV1k1N0Q4dmxPMjMtY1BYOWllNFhyODBaeldFY05DdURpM2lvLVFKV3ltdndmWG5ROVRsU05KbDBuaXlkdFV1ZTRha21LNW9vYUJLUl9wRG90c3B3NVZjVjJ1bXl4WFQx?oc=5",
-   "source": "MRRORs",
-   "ts": 1796850675,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "A Nepali migrant worker reflects on his return from Qatar",
-   "en": "A Nepali migrant worker reflects on his return from Qatar",
-   "ne": "A Nepali migrant worker reflects on his return from Qatar",
-   "imp": 2,
-   "tags": [
-    "MigrantWorker",
-    "Qatar",
-    "वैदेशिकरोजगारी"
-   ],
-   "cat": "society",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -4061,29 +4046,6 @@
    "hits": 1
   },
   {
-   "title": "भोटेकोसी बाढीको कारण पत्ता लगाउने नेपाली वैज्ञानिक चन्द 'नेचरका १०'मा सूचीकृत",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509634",
-   "source": "Baahrakhari",
-   "ts": 1796877303,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "भोटेकोसी बाढीको कारण पत्ता लगाउने नेपाली वैज्ञानिक चन्द 'नेचरका १०'मा सूचीकृत",
-   "en": "भोटेकोसी बाढीको कारण पत्ता लगाउने नेपाली वैज्ञानिक चन्द 'नेचरका १०'मा सूचीकृत",
-   "ne": "भोटेकोसी बाढीको कारण पत्ता लगाउने नेपाली वैज्ञानिक चन्द 'नेचरका १०'मा सूचीकृत",
-   "imp": 3,
-   "tags": [
-    "BhoteKoshi",
-    "Nature10",
-    "वैज्ञानिक"
-   ],
-   "cat": "science",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "भैरहवा भन्सारमा चालिस अर्बभन्दा बढी राजस्व",
    "summary": "रुपन्देही समाचारदातारुपन्देही, मङ्सिर २४ गते । रुपन्देहीको भैरहवा भन्सार कार्यालयले चालु आर्थिक वर्ष २०८३/८४ को पहिलो चार महिनामै राजस्व सङ्कलनको लक्ष्यभन्दा बढी रकम उठाएको छ । साउ...",
    "link": "https://gorkhapatraonline.com/news/232161",
@@ -4264,7 +4226,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "न्यायपालिकाको स्वतन्त्रता अपरिहार्य",
@@ -4493,7 +4455,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विवाहपञ्चमीको दोस्रो दिन आज फूलबारी लीला",
@@ -4606,7 +4568,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "'सुशासनलाई व्यवहारमा उतारौँ'",
@@ -4628,7 +4590,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Congress Leader Angdembe Criticizes Government for Attacking Press Freedom",
@@ -4674,7 +4636,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "बिदेसिने महिला बढ्दै",
@@ -4697,7 +4659,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "जवाफदेहिताको छाप छाडेर पाण्डेले लिनुभयो अवकाश",
@@ -4719,7 +4681,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "औषधी अध्यादेशका अधिकांश व्यवस्था सकारात्मक, अनलाइन कारोबारमा आपत्ति",
@@ -13039,10 +13001,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796880052.2618027,
+   "en": "भोटेकोसी बाढीको कारण पत्ता लगाउने वैज्ञानिक मोहनबहादुर चन्द 'नेचरको १०' मा सूचीकृत",
+   "ne": "भोटेकोसी बाढीको कारण पत्ता लगाउने वैज्ञानिक मोहनबहादुर चन्द 'नेचरको १०' मा सूचीकृत",
+   "link": "https://baahrakhari.com/detail/509634",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "science"
   }
  ],
- "updated": 1796879470,
- "pending_since": null,
+ "updated": 1796880054,
+ "pending_since": 1796880048.271434,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
