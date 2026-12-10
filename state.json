@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE05Zl9hY2xqdjVPeGlmemFWVnd5UTlQN1dEblZ6WktSVzMtYkN0c3RjQUxXREZnY3lsSmVvNkhRbWdONlFUMEVWQ3ZyNGVnamVBWV9UZXJDa2JYREZ2ci1aeXM0c3pPelRsc1hubjQzM3ZVYVlHWWVFT0gyaUVXazA?oc=5": 1796709682.7560966,
-  "http://english.ratopati.com/story/90003/congress-deuba-faction-general-convention-discussions-continue-among-top-leaders-on-statute-and-election-process": 1796709682.7560966,
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFhVb1lNa2dzZEZxMnZYdEVCWWJnNzNMel9IVmloN0VJMzFmS3ZiMVlzX2pOUVkzeU91S0ZnRFFNTUd1b3c2OWlsRHo1T0Y0UHNaeVAzVXB3bDMzdDlsdEFnYjhTN2JxNGZ4YjZSOEFOa2I5V0hlU1FlUXFGZkdJakd2cHZ6WnNIWHdNSUk2MUItMGI3anUzeHpCaDNUaFE?oc=5": 1796709682.7560966,
   "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVVlmdFVvdTMzYnpLcUx0V1I1MmkyeDdVLW81OGRfR1Q1Y1lIb1l3c1JXOWI4NzluendQRHpEV1FrRUo2NU8zTkhnUlRjNWhTRDdKSmFtMjNkX2tIa1dqQXZfck1qM2xyaXB3X2s3Q05LNk9nNDZRc2R4b0lFajRIRkdKYkg3M0FncWlqMVkzcWQ?oc=5": 1796710249.377986,
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUVwWFE0X0lycUNiczN5R1Mtd01wUXBCR2ExWF9PZTNpU25SUjRwcWJNVVlWdUVDaHRPX2RmakF1MEs4Sl9pODJOTzhCSUYyNnBNOXduSnpkWU5HdmZheENuM1NWY2FwbXd2UVNTdkdsa09hTXJCbUVhOXU4UGw1LTludDVwMkU?oc=5": 1796710249.377986,
   "https://english.khabarhub.com/2026/08/578432/": 1796710846.2032816,
@@ -2023,7 +2020,11 @@
   "http://english.ratopati.com/story/90280/victims-of-rasuwagadhi-hydro-sit-on-dharna-demanding-insurance-money-and-compensation-see-photos": 1796881848.6580188,
   "http://english.ratopati.com/story/90279/priority-should-be-given-to-building-citizen-friendly-infrastructure-baskota": 1796881848.6580188,
   "http://english.ratopati.com/story/90277/energy-development-should-be-linked-to-employment-and-skills-minister-yadav": 1796881848.6580188,
-  "http://english.ratopati.com/story/90267/ideological-stance-against-the-idea-of-racial-superiority": 1796881848.6580188
+  "http://english.ratopati.com/story/90267/ideological-stance-against-the-idea-of-racial-superiority": 1796881848.6580188,
+  "https://english.onlinekhabar.com/wow-nepal-festival-returns.html": 1796882495.3422737,
+  "https://www.ujyaaloonline.com/detail/134306": 1796882495.3422737,
+  "http://english.ratopati.com/story/90285/teenager-dies-after-being-hit-by-tipper-truck": 1796882495.3422737,
+  "https://kathmandupost.com/province-no-2/2026/12/10/wild-elephant-found-dead-in-saptari-cause-unknown": 1796882495.3422737
  },
  "queue": [
   {
@@ -2676,29 +2677,6 @@
    ],
    "cat": "tech",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "In Bhutan's Gelephu, there's tofu momo, mask dances, and a lesson in compassion",
-   "summary": "Amid prayers and sacred mask dances at Pema Yoedling Dratsang in Gelephu, a vegan food stall offers devotees a taste of compassionate eating.",
-   "link": "https://kathmandupost.com/art-culture/2026/12/10/in-bhutan-s-gelephu-there-s-tofu-momo-mask-dances-and-a-lesson-in-compassion",
-   "source": "Kathmandu Post",
-   "ts": 1796853689.825866,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "In Bhutan's Gelephu, there's tofu momo, mask dances, and a lesson in compassion",
-   "en": "In Bhutan's Gelephu, there's tofu momo, mask dances, and a lesson in compassion",
-   "ne": "In Bhutan's Gelephu, there's tofu momo, mask dances, and a lesson in compassion",
-   "imp": 1,
-   "tags": [
-    "Bhutan",
-    "Gelephu",
-    "Culture"
-   ],
-   "cat": "culture",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3393,7 +3371,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "रामग्राम स्तूपमा ध्यान केन्द्र र अतिथि गृह बन्ने",
@@ -4344,7 +4322,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "जङ्गलमा होइन घरगोठमा भेटिन्छ बाघ",
@@ -4960,20 +4938,33 @@
    "val": 1,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Wild elephant found dead in Saptari, cause unknown",
+   "summary": "More than two dozen wild elephants have been roaming the district for three months, killing two people and causing property damage worth over Rs10 million.",
+   "link": "https://kathmandupost.com/province-no-2/2026/12/10/wild-elephant-found-dead-in-saptari-cause-unknown",
+   "source": "Kathmandu Post",
+   "ts": 1796868096.2590957,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Wild elephant found dead in Saptari, cause unknown",
+   "en": "Wild elephant found dead in Saptari, cause unknown",
+   "ne": "Wild elephant found dead in Saptari, cause unknown",
+   "imp": 2,
+   "tags": [
+    "Saptari",
+    "WildElephant",
+    "Wildlife",
+    "हात्ती"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796277061.0914352,
-   "en": "Supreme Court Hears Writ on Vinod Chaudhary's Congress Eligibility",
-   "ne": "Supreme Court Hears Writ on Vinod Chaudhary's Congress Eligibility",
-   "link": "http://english.ratopati.com/story/89331/writ-petition-regarding-disqualification-of-binod-chaudhary-before-bench-of-justices-niraula-and-dangi",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796278863.0657148,
    "en": "अन्तर्राष्ट्रिय बजारमा सुनको भाउ २६ वर्षमा १३ गुणा बढ्यो",
@@ -13289,10 +13280,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1796882499.9498706,
+   "en": "16-Year-Old Motorcyclist Dies in Kapilvastu Tipper Collision",
+   "ne": "16-Year-Old Motorcyclist Dies in Kapilvastu Tipper Collision",
+   "link": "http://english.ratopati.com/story/90285/teenager-dies-after-being-hit-by-tipper-truck",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796881855,
- "pending_since": null,
+ "updated": 1796882500,
+ "pending_since": 1796882495.3422737,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
