@@ -1,9 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90051/bhotekoshi-and-trishuli-flood-victims-complain-the-state-has-not-looked-into-it-even-after-a-hundred-days": 1796727685.874859,
-  "https://risingnepaldaily.com/news/89527": 1796727685.874859,
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU2VCdFNEVUZzVlQ2aWJ3Ylo3ZEEtUGNLVl9NMldFeTNKRFBFUmRJQmxhNW1UMGdmY3JidTR4OVliYV9hR0FfUGlDalQ1VVlsS3JHR0NaUHNJT0tleFV4VnFMM3dyNE5FOFBpY0tMRUVxVDVzUFZpU3BTRDlBMklidWhFOXFKVnZYQTR0clVpSkdvdlhkRzdjamlRZFl2cTF0UWd3emNwdFFkRHBf?oc=5": 1796727685.874859,
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNW1ReTQ1TlBhdjZ6UzVDTUhVTFdHeFZIXzUtNTU0YjN0UWh5aW03VGVuTXdTSWFtdmR6bjJWNzhuVzhDeFVqMjdzSjBCdWVGeWNaTXRGM3JuVUZtdjRoVUNVOTVDc0FaamJreVAxSDZZM3djMDBhM2o2c0R3bW1rNlBPeW9IZ2ZVaVRYM0xXeldJODJrTTNLX2ZIaHp5SmMyelEtLWcwcVk?oc=5": 1796727685.874859,
   "http://english.ratopati.com/story/90054/shashank-koirala-said-in-a-political-report-the-party-ended-in-division-because-of-the-special-general-convention": 1796728252.1904352,
   "https://risingnepaldaily.com/news/89528": 1796728252.1904352,
   "http://english.ratopati.com/story/90053/ordinance-in-shital-niwas-road-show-canceled-infrastructure-conference-to-begin-tomorrow-amid-incomplete-preparations": 1796728252.1904352,
@@ -2044,7 +2040,10 @@
   "https://www.gorkhapatraonline.com/news/232205": 1796899849.6176379,
   "https://www.gorkhapatraonline.com/news/232204": 1796899849.6176379,
   "https://www.gorkhapatraonline.com/news/232203": 1796899849.6176379,
-  "https://www.gorkhapatraonline.com/news/232201": 1796899849.6176379
+  "https://www.gorkhapatraonline.com/news/232201": 1796899849.6176379,
+  "https://gorkhapatraonline.com/news/232212": 1796900487.334746,
+  "https://risingnepaldaily.com/news/89594": 1796900487.334746,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1MdUdqa3hHb0VpbVNhMllaU3JzeUlidmFGMW05M1VPZEt5T1BIQWlndzg2YzlKcE1uejBnZVhKVGpoTkV6UFlULTlGRlg2MWd0?oc=5": 1796900487.334746
  },
  "queue": [
   {
@@ -2091,29 +2090,6 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "शिक्षकको सहज व्यवस्थापन",
-   "summary": "शिक्षाबिना कुनै पनि राष्ट्र वा समाज जागरुक हुन सक्दैन । शिक्षाले नै समाजको प्रगति र राष्ट्रको उन्नतिमा सघाउँछ । त्यसैले समयानुकूल शिक्षा पाउनु हरेक नागरिकको अधिकार हो । नेपाल सरकार...",
-   "link": "https://gorkhapatraonline.com/news/232142",
-   "source": "Gorkhapatra",
-   "ts": 1796871209,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395697/conversions/sampadakiya-nnew-original.jpg",
-   "lang": "ne",
-   "hl": "शिक्षकको सहज व्यवस्थापन",
-   "en": "शिक्षकको सहज व्यवस्थापन",
-   "ne": "शिक्षकको सहज व्यवस्थापन",
-   "imp": 2,
-   "tags": [
-    "TeacherManagement",
-    "Education",
-    "शिक्षक"
-   ],
-   "cat": "education",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -5550,28 +5526,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Flood",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWhNcW5reVFpYkpKSXI0SjlXX2Y2ZGE2RU5TNlB6QXZYNEhYY3I2Q3d3TVpEZWlMYVE2M2Z4eGxTMU1hcFVKZzhFX3Y3MExCbGRLd0swQ2VlbWhMVDdZMlhYUEc4VlM5YnlvX1VZcG1JTmFualAyVTVfaEZkQllJdGlVMnc1X0VLMld1SVBjQWNTN2tOZjBzN1lubTJ1ZER3TWo2T1FLbTQxZHc?oc=5",
-   "source": "Bluefield Daily Telegraph",
-   "ts": 1796871429,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Flood",
-   "en": "Nepal Flood",
-   "ne": "Nepal Flood",
-   "imp": 3,
-   "tags": [
-    "Flood",
-    "Nepal"
-   ],
-   "cat": "disaster",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विश्वविद्यालय सञ्चालनको माग गर्दै विद्यार्थी नेता अनशनमा",
    "summary": "कञ्चनपुर समाचारदाताधनगढी, मङ्सिर २४ गते । सहिद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय तत्काल सञ्चालन गर्नुपर्ने मागसहित विद्यार्थी नेता भुवनसिंह विष्ट दुई दिनदेखि विश्वविद्यालयक...",
    "link": "https://gorkhapatraonline.com/news/232193",
@@ -5616,29 +5570,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Nepal And UAE Clash In Cricket World Cup Qualifier Play-Off | Nepal vs uae - YouTube",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KZHI0SFFhcHhrWHltbFJlNkg5SDBnNFcwSGJqdGg2NklCWXBtc2pZQmppZTdkbkRnRkFz?oc=5",
-   "source": "Howl.Link",
-   "ts": 1796892327,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal And UAE Clash In Cricket World Cup Qualifier Play-Off | Nepal vs uae - YouTube",
-   "en": "Nepal And UAE Clash In Cricket World Cup Qualifier Play-Off | Nepal vs uae - YouTube",
-   "ne": "Nepal And UAE Clash In Cricket World Cup Qualifier Play-Off | Nepal vs uae - YouTube",
-   "imp": 3,
-   "tags": [
-    "NepalVsUAE",
-    "Cricket",
-    "WorldCupQualifier"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "Rubio says Ukraine conflict unlikely to end soon",
@@ -6111,7 +6042,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "सुनसान गाउँमा मेरी एक्ली आमा!",
@@ -6833,7 +6764,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "घुस लिएको आरोपमा नायब सुब्बाविरुद्ध भ्रष्टाचार मुद्दा दायर",
@@ -7086,17 +7017,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796295077.8858747,
-   "en": "Nine-Party Front Decides to Contest Elections Under Single Symbol",
-   "ne": "Nine-Party Front Decides to Contest Elections Under Single Symbol",
-   "link": "http://english.ratopati.com/story/89364/agreement-to-go-to-the-elections-with-a-single-election-symbol-confusion-over-which-symbol",
-   "source": "Ratopati EN",
-   "n_fb": 1,
-   "n_ig": 1,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796296867.949759,
    "en": "Identities revealed of two killed in Panchkhal tipper collision",
@@ -15621,9 +15541,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1796900490.2677739,
+   "en": "Nepal And UAE Clash In Cricket World Cup Qualifier Play-Off | Nepal vs uae - YouTube",
+   "ne": "Nepal And UAE Clash In Cricket World Cup Qualifier Play-Off | Nepal vs uae - YouTube",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KZHI0SFFhcHhrWHltbFJlNkg5SDBnNFcwSGJqdGg2NklCWXBtc2pZQmppZTdkbkRnRkFz?oc=5",
+   "source": "Howl.Link",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1796899855,
+ "updated": 1796900490,
  "pending_since": 1796899849.6176379,
  "fb_blocks": [
   1790350880.4125228,
