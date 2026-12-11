@@ -2010,7 +2010,10 @@
   "http://english.ratopati.com/story/90382/murder-of-chinese-chef-in-new-york-famous-celebrities-pressured-to-speak-out-threatened-with-boycott-if-they-remain-silent": 1796957443.6344566,
   "https://www.ujyaaloonline.com/detail/134328": 1796958082.912801,
   "https://www.ujyaaloonline.com/detail/134327": 1796958082.912801,
-  "https://theannapurnaexpress.com/story/69505": 1796958082.912801
+  "https://theannapurnaexpress.com/story/69505": 1796958082.912801,
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNy1TQTRESHM4TWx4UzhfdGhPRTZuV0QzYnFsQmdTMGpsai10NWNKQUVmZTZqR05XZWc3UTJ5MkNFNkJFeDBrb0JHbmxrZzNhSElNaHhhSm8zUkRSTTNPOGtDNlI1d25RWFhNTHZXekNrV1M5VDF6OFhEeG5RcUFUQ2x0Q052X3VadWJSa1NLcm1vTHJId0dfRlJlOFVkeEFZTkdsOWdMTXV5SVUxdGlVYUY1UDQ5d1NzNnBV?oc=5": 1796958649.3109992,
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WSHJHbkRfLXhSa0VKQ0w2RTdmczRRYS1kVENKSW1Pbm1SZ2x6bFQyUURkZ3dyNkl4QWxFN0RWOUd5OUk4SlNxMHFsS0l5aTliNjdib3gwV1Jvbm1zbV94OXhrU2JacmQwbGFlczFoZ3Zmc1E4QnFvNUYxVXd4dw?oc=5": 1796958649.3109992,
+  "https://theannapurnaexpress.com/story/69508": 1796958649.3109992
  },
  "queue": [
   {
@@ -2300,7 +2303,7 @@
    "cat": "disaster",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Opinion | Nepal is no longer a yam between two boulders. Now it needs to prove it",
@@ -2364,28 +2367,6 @@
     "DomesticTourism"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "भोलि केही ठाउँमा ठूलो हिमपात हुने भएकाले सावधानी अपनाउन आग्रह",
-   "summary": "भोलि शनिवार गण्डकी, कर्णाली र सुदूरपश्चिम प्रदेशका हिमाली भेगका एक/दुुई ठाउँमा ठूलो हिमपातको सम्भावना रहेकोले सावधानी अपनाउन महाशाखाले आग्रह गरेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134322",
-   "source": "Ujyaalo",
-   "ts": 1796949391,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/WEATHER_TITLE_final_nwOH5ModPT_3F7UgSjv98-1783384475-1785636195.jpg",
-   "lang": "ne",
-   "hl": "भोलि केही ठाउँमा ठूलो हिमपात हुने भएकाले सावधानी अपनाउन आग्रह",
-   "en": "भोलि केही ठाउँमा ठूलो हिमपात हुने भएकाले सावधानी अपनाउन आग्रह",
-   "ne": "भोलि केही ठाउँमा ठूलो हिमपात हुने भएकाले सावधानी अपनाउन आग्रह",
-   "imp": 3,
-   "tags": [
-    "Snowfall",
-    "Precaution"
-   ],
-   "cat": "disaster",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -3633,17 +3614,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796353293.6824298,
-   "en": "Nepal Intensifies Reforms to Exit EU Air Safety List After 14 Years",
-   "ne": "Nepal Intensifies Reforms to Exit EU Air Safety List After 14 Years",
-   "link": "https://english.khabarhub.com/2026/04/577941/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1796353866.247503,
    "en": "Nepal declares 3,915 missing people dead after August floods, raising toll to 5,366",
@@ -12344,9 +12314,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796958654.0182264,
+   "en": "भोलि गण्डकी, कर्णाली र सुदूरपश्चिमका हिमाली भेगमा ठूलो हिमपातको सम्भावना",
+   "ne": "भोलि गण्डकी, कर्णाली र सुदूरपश्चिमका हिमाली भेगमा ठूलो हिमपातको सम्भावना",
+   "link": "https://www.ujyaaloonline.com/detail/134322",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796958087,
+ "updated": 1796958654,
  "pending_since": 1796957443.6344566,
  "fb_blocks": [
   1790350880.4125228,
