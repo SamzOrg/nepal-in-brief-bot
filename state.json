@@ -2022,32 +2022,10 @@
   "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JSTNYU0p3OWlsWXlfUGF5LXRoc0JSTFFZRFJJV1F4LV9haTdoV2o0YVRKUDFEeE9xNUtubUl6Znh4U19TZFVCd244QWowQTV4WEhORElKY1B4d3hQ?oc=5": 1796946050.318992,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjNqTzB3Z3FFdDBGQWJWc0t1T1pTV2tWd2dvWWdMUWRIN0F2SFBtQkRjc25KUHF5RWlXS2xnY3NaMmlSdkE4RzRVVzczcGplcFUxTkJOWmtOWVpMTk1SeERXSl8zcEEtWkZOWnl1N3hxaXNwZ3NwZjViTzdRdGJadnJzNzBlZ2hZZmRLWDRNeWRkVWfSAZcBQVVfeXFMTU9zYW5qNUFkWXF0Q3BBSUNZVDd2ZUcwQXNHd0F3c2xXMV9icUpfN1hQWU1pd1U4WHFvN1lpdXpCSnhkV3FWRDVOSHZZNjJRNm93T2Vhdnh5djlvNUo5dElmMkM4cVJ2WHV3cVQwVzNTamZYN21Dc2RUSGRsS183ZzZCWGR5M1U3QzQ5ek5FY3NQd1lpWkdTWQ?oc=5": 1796946050.318992,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM2VBUUpOa3FfLW5zdlROWXJpemxaeEpnSUF4cWFCcGxlZUl5MzlyZjJCSUNycS1IeEVsODQ1b0REcGUyb0hFNDZIOE53THY0djBvUE9SMjZMWUFab0kyR2s1X3JTNU9Ja3FpeTc0SmF3VU1MZjJGaGRnTDdDeFE0LTlkOGRkUlFoWl84c3BkVWdiZGVQNG0yNUp2ZTM0dlhKYVNET19LcjhXUQ?oc=5": 1796946662.477835,
-  "https://risingnepaldaily.com/news/89606": 1796947303.510807
+  "https://risingnepaldaily.com/news/89606": 1796947303.510807,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWi04d0lNVjlTY0hGNUJSM0M5elZsc0ZiYlplWkl5a0JmMk51dmxqeTFxX0hrMklVOGE4aXV2Q0tYY05TSzZpakxFb1dGUEJVRnpnZmdFQUdHY3Q1YkN1aE9iMlVUMjk2WWN5WHJsSDVYajIxa05fdE1TX255dFlxRGxzOV9WcnNBNEp4ckVsTjA0bHJjcFVTRGlfRE1IdDA1bUptMGdlcGZLYVFQQXcxSFN3?oc=5": 1796948448.6257617
  },
  "queue": [
-  {
-   "title": "बैतडीमा मिनी ट्रक दुर्घटना हुँदा एकजनाको मृत्यु",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509728",
-   "source": "Baahrakhari",
-   "ts": 1796920107,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बैतडीमा मिनी ट्रक दुर्घटना हुँदा एकजनाको मृत्यु",
-   "en": "बैतडीमा मिनी ट्रक दुर्घटना हुँदा एकजनाको मृत्यु",
-   "ne": "बैतडीमा मिनी ट्रक दुर्घटना हुँदा एकजनाको मृत्यु",
-   "imp": 3,
-   "tags": [
-    "Baitadi",
-    "TruckAccident",
-    "बैतडी"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "कपिलवस्तुमा सवारी दुर्घटनामा एकजनाको मृत्यु",
    "summary": "",
@@ -11113,9 +11091,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796948452.8974109,
+   "en": "बैतडीमा मिनी ट्रक दुर्घटना हुँदा एकजनाको मृत्यु, चार घाइते",
+   "ne": "बैतडीमा मिनी ट्रक दुर्घटना हुँदा एकजनाको मृत्यु, चार घाइते",
+   "link": "https://baahrakhari.com/detail/509728",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796947854,
+ "updated": 1796948454,
  "pending_since": 1796946662.477835,
  "fb_blocks": [
   1790350880.4125228,
