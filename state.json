@@ -2010,7 +2010,11 @@
   "https://www.gorkhapatraonline.com/news/232294": 1796967651.7618928,
   "https://www.gorkhapatraonline.com/news/232293": 1796967651.7618928,
   "https://www.gorkhapatraonline.com/news/232291": 1796967651.7618928,
-  "https://www.gorkhapatraonline.com/news/232288": 1796967651.7618928
+  "https://www.gorkhapatraonline.com/news/232288": 1796967651.7618928,
+  "http://english.ratopati.com/story/90414/youth-arrested-on-charges-of-rape": 1796968247.5468426,
+  "https://baahrakhari.com/detail/509759": 1796968247.5468426,
+  "https://baahrakhari.com/detail/509758": 1796968247.5468426,
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxONDktQ1hJbE1mOGhxUmtKM3o5RVVybjJCNXNYTkpPT3Zfd1JwUFJ1NDZlbG8zRXl2YWphcmI4MUVBQUJtUVlYVmFwNkd6Ri1DMGdNcXRmRGRXdWdqSDl3Mm5vYm5QbVhZeVgzSG8zN3d3dTZtOGFTUk56dVJOU1piREJmMVJoWHNaYU1kVWhPZWlHRjNVTjhoQlVmUFdsWExLaUVvZTZnVTFwU1M3N3U5OFA1d3ZrejJTa08ycjhHV3p5MnFDX3NJ?oc=5": 1796968247.5468426
  },
  "queue": [
   {
@@ -2431,7 +2435,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "खण्डहर बन्यो सोक्तिम चिया कारखाना",
@@ -4742,7 +4746,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "MIT Announces Spring 2027 Admissions Deadline",
@@ -5100,29 +5104,6 @@
    "hits": 1
   },
   {
-   "title": "Arrests and intimidation put Nepal's press freedom under scrutiny",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXh0dXAxMV9QNThodzBnUDVhV2pCSkxxSlUySEpNVzZJS1g1cEdRTkNraTdTQXcxUDltY2o1cV9lWkJ5UlJmUVBjQllkOUJlZGJGaWJWQWt2eHpFNzhwMm5IbnBOYTV6SnBEZnJKVTYwcXZRMERsZ29qZEFGeU9NWW9ZMWRTU2Y4SzR0d0xvR2RZTmduUHFIcWd3bnpOMEZMc2NpNFBSRDg2bEZOVDZPbQ?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796965729,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Arrests and intimidation put Nepal's press freedom under scrutiny",
-   "en": "Arrests and intimidation put Nepal's press freedom under scrutiny",
-   "ne": "Arrests and intimidation put Nepal's press freedom under scrutiny",
-   "imp": 4,
-   "tags": [
-    "PressFreedom",
-    "Journalism",
-    "Media"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Speaker Aryal welcomed in Doha ahead of NRN conference",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXZCVEhMcjVNQkQ1UXVMOGF6ang1a1U0MktGbHdqQlZRWjhMWW1GSEw2SUt4aWE2NW13Q3FWanRLd3gzQS0tZlhxWTdiYmkwTE5paUZrd1ZMNlEwWTBEcXI4Zml6OVRLV3dZaU1tMnlUZm5MTWJPd2RIN1l4WGVRZlFaZlh3dldjVVNHd01ZcVJSWGw5akdLRnNpWHVXMmQ3dmtabEdMSTZrYXNvSGc?oc=5",
@@ -5400,17 +5381,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796362862.160275,
-   "en": "Escaped Prisoner Devajung Sarki Rearrested in Humla",
-   "ne": "Escaped Prisoner Devajung Sarki Rearrested in Humla",
-   "link": "http://english.ratopati.com/story/89478/prisoner-who-escaped-while-sunbathing-arrested-the-next-day",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796363455.4503171,
    "en": "Gold price rises by Rs 1,300 per tola to Rs 251,000 in Nepal",
@@ -14122,9 +14092,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1796968251.8163118,
+   "en": "Six Nepali journalists arrested in under seven months, sparking protests",
+   "ne": "Six Nepali journalists arrested in under seven months, sparking protests",
+   "link": "https://kathmandupost.com/national/2026/12/11/arrests-and-intimidation-put-nepal-s-press-freedom-under-scrutiny",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796967660,
+ "updated": 1796968253,
  "pending_since": 1796967067.0484986,
  "fb_blocks": [
   1790350880.4125228,
