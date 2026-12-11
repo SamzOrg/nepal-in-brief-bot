@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVVdaS19xRHU5eWNTbTZGSllGZlJ6RWdBRk5iNXNCZUdiazhGZG10YUNjN295TDRsUk1KTTBVMWxoT0lIb0xVMUwxLXBOcGhlVG9ENkRpMVNRZGJpbXBFY2xsNGtlS0VtMmxwdXlLQkFmVjhEbG4ySFZMd0FpR0xxdlN6b0pBSm8?oc=5": 1796791249.2493398,
-  "https://gorkhapatraonline.com/news/232035": 1796791249.2493398,
   "http://english.ratopati.com/story/90125/nepal-infrastructure-conference-2026-begins-see-in-pictures": 1796791848.2465498,
   "https://english.khabarhub.com/2026/09/578547/": 1796791848.2465498,
   "http://english.ratopati.com/story/90122/learning-from-indias-street-revolution-ham-model-should-be-implemented-in-nepal-too-nicholas-pandey": 1796791848.2465498,
@@ -2402,28 +2400,6 @@
    "hits": 1
   },
   {
-   "title": "Domestic firms dominate investment pledges at Nepal infrastructure summit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZi1paDNEY1RzRDFtR3FvWDR6X3VfQnRqMEVRNnNIMTF5LTBFTVQwaHRSN2VfbXZScFA5SjlQSEFKSURqMWlEQkVzZjJidncxN1ZWc2xQZ0lGdGZGbDJDbjc5bm5kWXo1TVFTNGpXdEoxZUVTR2xZYU5nY3NUY1F5cVJYMGNIWkhEZHNRSWtkZzJjRXY1ekpLLWRGSXFrUFhyeGl4OUhhVnFjTGJ3eTZBMmg0Ukx6dHM?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796950103,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Domestic firms dominate investment pledges at Nepal infrastructure summit",
-   "en": "Domestic firms dominate investment pledges at Nepal infrastructure summit",
-   "ne": "Domestic firms dominate investment pledges at Nepal infrastructure summit",
-   "imp": 3,
-   "tags": [
-    "InfrastructureSummit",
-    "Investment"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "छ स्थानीय तह 'सुकुमवासी समस्यामुक्त पालिका' घोषणा",
    "summary": "गोरखापत्र समाचारदाता काठमाडौँ, मङ्सिर २५ गते । देशका चार जिल्लाका छ स्थानीय तहलाई 'सुकुमवासी तथा अव्यवस्थित बसोबासी समस्यामुक्त पालिका' घोषणा गरिएको छ । भूमि समस्या समाधान समितिले...",
    "link": "https://gorkhapatraonline.com/news/232247",
@@ -4713,17 +4689,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796359260.6660903,
-   "en": "डीएनए मिलान भएका १३ वटा शव सम्बन्धित नातेदारलाई हस्तान्तरण गरिँदै",
-   "ne": "डीएनए मिलान भएका १३ वटा शव सम्बन्धित नातेदारलाई हस्तान्तरण गरिँदै",
-   "link": "https://www.ujyaaloonline.com/detail/134116",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796359855.7355208,
    "en": "Consumer Welfare Protection Forum protests illegal OPD fee hike by private hospitals and Nepal Medical Association in Kathmandu",
@@ -13424,9 +13389,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796964195.878747,
+   "en": "Domestic firms dominate investment pledges at Nepal infrastructure summit",
+   "ne": "Domestic firms dominate investment pledges at Nepal infrastructure summit",
+   "link": "https://kathmandupost.com/money/2026/12/11/domestic-firms-dominate-investment-pledges-at-nepal-infrastructure-summit",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796964052,
+ "updated": 1796964197,
  "pending_since": 1796963468.7879307,
  "fb_blocks": [
   1790350880.4125228,
