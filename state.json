@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT2U4b1N4Rl8wMUtUVjlXN29aZ0JBdlRmT2RHNTMzX21oRjNLaXZVXzJLbEhSUG5jUU9jdjZVZjhoSThpRXFORXRQc1hVbGlFRVBpbW9UWmp1MUExTEFLeTZnQkNnejRxTTZzR0ZHSF9Td3R0aTR3N2ZZVi1vWXJNZVFzeWVhc25SeUZYTlBsbktqYVMtRER0dFZBbnJZZmJXQTh5blF5QXhacXNFNzZYemx3Q1RKVGd4X2dr?oc=5": 1796820650.290189,
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YVTF1M2RuY0YwWHlYbHBHT09ZZ0ZKS1B2TFNWdmNoeEhURjNQbkFRdmNjRGFXb0d3TGVoMEF0UUktcF9RcmZNSnBJQUI3eVgtOUdGWFFDdw?oc=5": 1796821282.8542278,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSlpPU0szTlF6YVJtTUFxMzFCTXpLLXBXYVluelg4eVN4RGRiQnczcm9vTWZMQ0gweDZWb2xTTVBWTFFNTzJNR0E4TW9BUVg3SmJaTUItMXg1VWVVaE9PaWowZndPNWR4TjktazFOYkFEdGhHa05ENFQ4ZVZpbWYxdUtiNGtUdkxwMEpxTkRlUzhMYVdSbTdsVVZScC0wdWcxQWg2akRXMHhRbFlyeU85dmVDYnA1ZlJvZGVZ?oc=5": 1796821282.8542278,
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNXBfZHpBNnNBQjkydnROZU5FZXU1V25BbnRFaG1tMGdBQm5yTE0tT0dfOVM0SWFhZmFDZk50ZzFNTjVTMHV1WUE1TU5VNVF3WTlicnFlLWdIRFA0cm5QSWlGY240bGNSYlYxS1M2dURsQ0k4LWVRZTFGWU95QjBjaVFWTzdpXzlxaUp6Y1lQdnFFVHdRT0VJc2x0UHNGUV9ORWRLMdIBpAFBVV95cUxNNXBfZHpBNnNBQjkydnROZU5FZXU1V25BbnRFaG1tMGdBQm5yTE0tT0dfOVM0SWFhZmFDZk50ZzFNTjVTMHV1WUE1TU5VNVF3WTlicnFlLWdIRFA0cm5QSWlGY240bGNSYlYxS1M2dURsQ0k4LWVRZTFGWU95QjBjaVFWTzdpXzlxaUp6Y1lQdnFFVHdRT0VJc2x0UHNGUV9ORWRLMQ?oc=5": 1796821282.8542278,
@@ -1947,7 +1946,9 @@
   "https://gorkhapatraonline.com/news/232349": 1796992272.6067827,
   "https://gorkhapatraonline.com/news/232348": 1796992272.6067827,
   "https://gorkhapatraonline.com/news/232347": 1796992272.6067827,
-  "https://kathmandupost.com/money/2026/12/11/nepal-opens-electricity-trade-and-transmission-projects-to-private-sector": 1796992272.6067827
+  "https://kathmandupost.com/money/2026/12/11/nepal-opens-electricity-trade-and-transmission-projects-to-private-sector": 1796992272.6067827,
+  "https://english.onlinekhabar.com/pm-discuss-election-prep-election-commission.html": 1796993459.266704,
+  "https://english.khabarhub.com/2026/11/578913/": 1796993459.266704
  },
  "queue": [
   {
@@ -2079,73 +2080,6 @@
    "cat": "disaster",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Ban on Prohibited Medicines for Vulture Conservation Emphasized",
-   "summary": "Kapilvastu. Stakeholders have emphasized the need to stop the use of prohibited medicines in animal treatment for vulture conservation.In the...",
-   "link": "http://english.ratopati.com/story/90400/calls-for-stopping-use-of-banned-drugs-for-vulture-conservation",
-   "source": "Ratopati EN",
-   "ts": 1796964638,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/eagle_Abpo3beVit.jpg",
-   "lang": "en",
-   "hl": "Ban on Prohibited Medicines for Vulture Conservation Emphasized",
-   "en": "Ban on Prohibited Medicines for Vulture Conservation Emphasized",
-   "ne": "Ban on Prohibited Medicines for Vulture Conservation Emphasized",
-   "imp": 2,
-   "tags": [
-    "VultureConservation",
-    "Medicine"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Pokhara's Development Potential: Beyond Tourism Capital",
-   "summary": "Pokhara is a beautiful city of Nepal, as we all know. Against this backdrop, this city has been declared the...",
-   "link": "http://english.ratopati.com/story/90397/pokharas-development-should-not-be-focused-on-a-few-limited-tourist-areas",
-   "source": "Ratopati EN",
-   "ts": 1796964320,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/sk_UuNslfrLkd.webp",
-   "lang": "en",
-   "hl": "Pokhara's Development Potential: Beyond Tourism Capital",
-   "en": "Pokhara's Development Potential: Beyond Tourism Capital",
-   "ne": "Pokhara's Development Potential: Beyond Tourism Capital",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "Tourism"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "US House Passes Bill Limiting Trump's Iran Military Action",
-   "summary": "America. The US House of Representatives has passed a proposal that prevents the US President Donald Trump from taking military...",
-   "link": "http://english.ratopati.com/story/90398/us-house-passes-resolution-to-prevent-war-with-iran",
-   "source": "Ratopati EN",
-   "ts": 1796964086,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/us_3EeJIJGTOU.webp",
-   "lang": "en",
-   "hl": "US House Passes Bill Limiting Trump's Iran Military Action",
-   "en": "US House Passes Bill Limiting Trump's Iran Military Action",
-   "ne": "US House Passes Bill Limiting Trump's Iran Military Action",
-   "imp": 1,
-   "tags": [
-    "USHouse",
-    "Trump",
-    "Iran"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2351,29 +2285,6 @@
     "GovernmentFormation"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नाइन हिल्स होटलमा युवतीको मृत्यु प्रकरण : प्रहरीको छानबिन सुरु",
-   "summary": "काठमाडौँ, मंसिर २५ गते। काठमाडौँको ठमेलस्थित नाइन हिल्स होटलमा एक युवतीको मृत्यु भएको घटनामा प्रहरी प्रधान कार्यालयले आन्तरिक छानबिन प्रक्रिया अघि बढाएको छ।नेपाल प्रहरी प्रधान कार्...",
-   "link": "https://gorkhapatraonline.com/news/232300",
-   "source": "Gorkhapatra",
-   "ts": 1796968644,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395905/conversions/police-mirror-2026-thumb-original.jpg",
-   "lang": "ne",
-   "hl": "नाइन हिल्स होटलमा युवतीको मृत्यु प्रकरण : प्रहरीको छानबिन सुरु",
-   "en": "नाइन हिल्स होटलमा युवतीको मृत्यु प्रकरण : प्रहरीको छानबिन सुरु",
-   "ne": "नाइन हिल्स होटलमा युवतीको मृत्यु प्रकरण : प्रहरीको छानबिन सुरु",
-   "imp": 4,
-   "tags": [
-    "Crime",
-    "Police",
-    "Hotel"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5725,29 +5636,6 @@
    "hits": 1
   },
   {
-   "title": "Western weather system to bring rain, snowfall across western Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOTc3SUFCY2djZ0ZwQ1VyOWhqVW9ZbWhTamR2bmg5V2M2NFBsNzF5cENIOTlNNG5wMVAtMTM4b3BreVZYaC1JSDZiVWhCMUlpNGZMZm5FZElyMV9rdW1ka0trYTIzZHhBZC03QXl4M1htVUNNZjJjSjd2bEs5NDNxVjlTbmZIMzBtLXhKeE1xSjFzcDFpZ3pkRUxPNEFSQy0tWTc0RQ?oc=5",
-   "source": "The Himalayan Times",
-   "ts": 1796964403,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Western weather system to bring rain, snowfall across western Nepal",
-   "en": "Western weather system to bring rain, snowfall across western Nepal",
-   "ne": "Western weather system to bring rain, snowfall across western Nepal",
-   "imp": 2,
-   "tags": [
-    "WesternWeather",
-    "Rain",
-    "Snowfall"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Parliamentary Committee concludes clause-by-clause discussion on Human Trafficking Control Bill",
    "summary": "Kathmandu, December 11 The clause-by-clause discussion on the bill to amend the Human Trafficking and Transportation (Control) Act has concluded at the House of Representatives' Women and Social Affairs Committee. The...",
    "link": "https://english.onlinekhabar.com/parliamentary-committee-concludes-clause-by-clause-discussion-on-human-trafficking-control-bill.html",
@@ -7062,17 +6950,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796388067.6056912,
-   "en": "Over 65,000 Nepalis take foreign work permits in November amid ongoing labor exodus",
-   "ne": "Over 65,000 Nepalis take foreign work permits in November amid ongoing labor exodus",
-   "link": "https://theannapurnaexpress.com/story/69320",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796388664.830205,
    "en": "Nepal Government to Amend Foreign Employment Act, Overhauling 67 Provisions",
@@ -15773,9 +15650,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1796993469.4156501,
+   "en": "सुन्धाराको नाइन हिल्स होटलमा युवतीको मृत्यु प्रकरणमा प्रहरीको आन्तरिक छानबिन सुरु",
+   "ne": "सुन्धाराको नाइन हिल्स होटलमा युवतीको मृत्यु प्रकरणमा प्रहरीको आन्तरिक छानबिन सुरु",
+   "link": "https://gorkhapatraonline.com/news/232300",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796992865,
+ "updated": 1796993470,
  "pending_since": 1796992272.6067827,
  "fb_blocks": [
   1790350880.4125228,
