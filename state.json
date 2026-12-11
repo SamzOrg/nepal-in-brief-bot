@@ -2004,29 +2004,6 @@
    "hits": 1
   },
   {
-   "title": "Better rural roads, decent jobs: Nepal explores scaling up road maintenance for inclusive development",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU3NNTE9ubGlVWlRheGNxaVJzV1ZGSnpXa2FsODRHVXk0REZfVTlXb0NGaE90OU5YWmhfaEs5UVFINnp5bmV5bjBtaTdqcWtkb1JwZGZ4VkdKeG5MbVNBUEhFZjIxRk90TUx2M3hYOF9TOTNLNlJjaUltZ0lxbmE3Ym55Q2k5OHMtN1pLN0VudkdTM1gzMFEyMEs5NHNOckk5UGpocnNjOA?oc=5",
-   "source": "International Labour Organization",
-   "ts": 1796975538,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Better rural roads, decent jobs: Nepal explores scaling up road maintenance for inclusive development",
-   "en": "Better rural roads, decent jobs: Nepal explores scaling up road maintenance for inclusive development",
-   "ne": "Better rural roads, decent jobs: Nepal explores scaling up road maintenance for inclusive development",
-   "imp": 2,
-   "tags": [
-    "RoadMaintenance",
-    "RuralRoads",
-    "Development"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Shahi announces bid for RPP chair, Lingden urges him to be patient",
    "summary": "Kathmandu, December 11 Rastriya Prajatantra Party (RPP) spokesperson and parliamentary party leader Gyanendra Shahi has announced his intention to contest for the party chairperson's position at its upcoming general...",
    "link": "https://english.onlinekhabar.com/shahi-bid-rpp-chair-lingden.html",
@@ -2117,29 +2094,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Stakeholders stress to stop use of band drugs for vulture conservation",
-   "summary": "Kapilvastu, Dec 11: The stakeholders have laid emphasis on the need of stopping the use of banned drugs in animal treatm...",
-   "link": "https://risingnepaldaily.com/news/89643",
-   "source": "Rising Nepal",
-   "ts": 1796975710,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Stakeholders stress to stop use of band drugs for vulture conservation",
-   "en": "Stakeholders stress to stop use of band drugs for vulture conservation",
-   "ne": "Stakeholders stress to stop use of band drugs for vulture conservation",
-   "imp": 2,
-   "tags": [
-    "VultureConservation",
-    "Wildlife",
-    "Nepal"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "Sara Ali Khan Teases Brother Ibrahim Ali Khan About Alia Bhatt Message",
@@ -5368,28 +5322,6 @@
    "hits": 1
   },
   {
-   "title": "Kathmandu ranked fifth most polluted city in the world on Friday morning",
-   "summary": "Rain forecast for Sunday may bring a few days of relief from worsening air quality.",
-   "link": "https://kathmandupost.com/national/2026/12/11/kathmandu-ranked-fifth-most-polluted-city-in-the-world-on-friday-morning",
-   "source": "Kathmandu Post",
-   "ts": 1796984453.627727,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Kathmandu ranked fifth most polluted city in the world on Friday morning",
-   "en": "Kathmandu ranked fifth most polluted city in the world on Friday morning",
-   "ne": "Kathmandu ranked fifth most polluted city in the world on Friday morning",
-   "imp": 3,
-   "tags": [
-    "Pollution",
-    "Kathmandu"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "डा. केसीलाई अनसन स्थगित गर्न सरकारको आग्रह- एउटा मन्त्रिपरिषद बैठकसम्म पर्खिनुस्",
    "summary": "",
    "link": "https://www.setopati.com/social/404613",
@@ -6000,17 +5932,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796399464.7052388,
-   "en": "Rock-ice avalanche on Langtang Lirung kills 4,027 people in Nepal-China disaster",
-   "ne": "Rock-ice avalanche on Langtang Lirung kills 4,027 people in Nepal-China disaster",
-   "link": "https://vocal.media/earth/seven-minutes-before-the-flood-how-a-himalayan-glacier-collapse-killed-thousands",
-   "source": "Vocal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796400087.4998517,
    "en": "पूर्वसांसद अमृतलाल राजवंशीलाई ५ करोड ८० लाख ठगी आरोपमा झापाबाट काठमाडौंमा पक्राउ",
@@ -14700,10 +14621,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797004902.4383008,
+   "en": "Kathmandu Ranks 5th Most Polluted City Globally as Air Reaches Very Unhealthy Levels",
+   "ne": "Kathmandu Ranks 5th Most Polluted City Globally as Air Reaches Very Unhealthy Levels",
+   "link": "https://kathmandupost.com/national/2026/12/11/kathmandu-ranked-fifth-most-polluted-city-in-the-world-on-friday-morning",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797004270,
- "pending_since": null,
+ "updated": 1797004904,
+ "pending_since": 1797004883.0290556,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
