@@ -2049,51 +2049,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal school records contain 277,898 duplicate student entries",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd0tEbGRwQTVrUEp2Z0NEWHlKUE5Rby12T1cyNlhrMllBWEpjekJoR3RfSmxzUVJSWGg5U0prT0pxUm9SVmVkMXdObVZTMGk0cnBjcVFsVkVTMjhGTUhtWldfRjU3cVRjaWJmZmRKbmFSRlNZTi1pMk1yc3NnMWtXWjZHRExZX0ZTSUdWV3hleTE2dXZmVzZCeXR3SDE0bWpad1lGakFrWjFKbHJk?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1796918651,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal school records contain 277,898 duplicate student entries",
-   "en": "Nepal school records contain 277,898 duplicate student entries",
-   "ne": "Nepal school records contain 277,898 duplicate student entries",
-   "imp": 3,
-   "tags": [
-    "DuplicateEntries",
-    "StudentData"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "हेम माविलाई धवलागिरि गाउँपालिकाको राष्ट्रपति रनिङ शिल्ड उपाधि",
-   "summary": "म्याग्दी समाचारदाता म्याग्दी, मंसिर २४ गते । म्याग्दीको धवलागिरि गाउँपालिकामा सञ्चालित सातौँ राष्ट्रपति रनिङ शिल्ड खेलकुद प्रतियोगिताको उपाधि हेम माध्यमिक विद्यालय सिवाङले जितेको छ...",
-   "link": "https://gorkhapatraonline.com/news/232233",
-   "source": "Gorkhapatra",
-   "ts": 1796918964,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395824/conversions/dhaulagiri-khel-original.jpg",
-   "lang": "ne",
-   "hl": "हेम माविलाई धवलागिरि गाउँपालिकाको राष्ट्रपति रनिङ शिल्ड उपाधि",
-   "en": "हेम माविलाई धवलागिरि गाउँपालिकाको राष्ट्रपति रनिङ शिल्ड उपाधि",
-   "ne": "हेम माविलाई धवलागिरि गाउँपालिकाको राष्ट्रपति रनिङ शिल्ड उपाधि",
-   "imp": 2,
-   "tags": [
-    "HemMawali",
-    "Dhalagiri",
-    "Award"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "कपिलवस्तुमा सवारी दुर्घटनामा एकजनाको मृत्यु",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509729",
@@ -2298,29 +2253,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509733",
-   "source": "Baahrakhari",
-   "ts": 1796925317,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
-   "en": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
-   "ne": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने",
-   "imp": 3,
-   "tags": [
-    "Bhotekoshi",
-    "Trishuli",
-    "पुनर्निर्माण"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "अण्डाको समर्थन मूल्यमा वृद्धि",
@@ -11170,9 +11102,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796947853.6345885,
+   "en": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने: ऊर्जा मन्त्री श्रेष्ठ",
+   "ne": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने: ऊर्जा मन्त्री श्रेष्ठ",
+   "link": "https://baahrakhari.com/detail/509733",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1796947305,
+ "updated": 1796947854,
  "pending_since": 1796946662.477835,
  "fb_blocks": [
   1790350880.4125228,
