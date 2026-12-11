@@ -2014,7 +2014,14 @@
   "https://gorkhapatraonline.com/news/232275": 1796962844.81095,
   "https://gorkhapatraonline.com/news/232274": 1796962844.81095,
   "http://english.ratopati.com/story/90395/4-people-including-3-bagmati-mps-injured-in-government-vehicle-accident": 1796963468.7879307,
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbElyZVRTcGZYQm1weXdQYzNRSEJ0MGZKalp5YVNtV0ZJTVdzU0QyODI5dmJJdmVYQXI4UVFTWTJxNHRXTXZBU29PcmNHZHBCcHhTX0RDSDM3Qm9zdzNycGVhOE5iei1VRm5rV1VVZkFfZ1RSVWZWME82Y00wRjY4Ung3S1pVa2NuMUZkcUJYbkNHTEVhTWdIQ3lpU2NfWUxNQU9BZ3N3c29WNzVHQmVKc0dVclhacEZMb3VNX0tJQQ?oc=5": 1796963468.7879307
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbElyZVRTcGZYQm1weXdQYzNRSEJ0MGZKalp5YVNtV0ZJTVdzU0QyODI5dmJJdmVYQXI4UVFTWTJxNHRXTXZBU29PcmNHZHBCcHhTX0RDSDM3Qm9zdzNycGVhOE5iei1VRm5rV1VVZkFfZ1RSVWZWME82Y00wRjY4Ung3S1pVa2NuMUZkcUJYbkNHTEVhTWdIQ3lpU2NfWUxNQU9BZ3N3c29WNzVHQmVKc0dVclhacEZMb3VNX0tJQQ?oc=5": 1796963468.7879307,
+  "http://english.ratopati.com/story/90396/voting-underway-at-deuba-congress-general-convention-photos": 1796964048.351542,
+  "https://www.gorkhapatraonline.com/news/232279": 1796964048.351542,
+  "https://www.gorkhapatraonline.com/news/232278": 1796964048.351542,
+  "https://www.gorkhapatraonline.com/news/232277": 1796964048.351542,
+  "https://www.gorkhapatraonline.com/news/232276": 1796964048.351542,
+  "https://www.gorkhapatraonline.com/news/232275": 1796964048.351542,
+  "https://www.gorkhapatraonline.com/news/232274": 1796964048.351542
  },
  "queue": [
   {
@@ -4352,7 +4359,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Bharatpur seeks Rs 889.9 million from federal government for Gautam Buddha Cricket Stadium",
@@ -4515,7 +4522,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सरकारका नौ महिना : रिक्त राजदूत नियुक्तिमा किन भयो असफल ?",
@@ -4588,30 +4595,6 @@
    "hits": 1
   },
   {
-   "title": "Students Protest Demanding Justice for Akriti Shah",
-   "summary": "Kathmandu. Students of Trichandra Campus have protested demanding justice for Akriti Shah. Students' organizations including the Free Student Union have...",
-   "link": "http://english.ratopati.com/story/90391/protest-in-trichandra-demanding-justice-for-aakriti-shah-photos",
-   "source": "Ratopati EN",
-   "ts": 1796961660,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/trichandra-birod-1_dAwhsrcesf.webp",
-   "lang": "en",
-   "hl": "Students Protest Demanding Justice for Akriti Shah",
-   "en": "Students Protest Demanding Justice for Akriti Shah",
-   "ne": "Students Protest Demanding Justice for Akriti Shah",
-   "imp": 3,
-   "tags": [
-    "AkritiShah",
-    "StudentProtest",
-    "Justice",
-    "अकृतिशाह"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सञ्चालनमा आयो आधारभूत अस्पताल",
    "summary": "गोकुल भुजेल भोजपुर, मङ्सिर २५ गते । भोजपुरको पूर्वी अरुण गाउँपालिका-३, प्याउलीमा नवनिर्मित १५ शय्याको आधारभूत अस्पताल सञ्चालनमा आएको छ । पालिकास्तरमा गुणस्तरीय स्वास्थ्य सेवा प्रवा...",
    "link": "https://gorkhapatraonline.com/news/232277",
@@ -4632,7 +4615,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Geminids Light December Nights",
@@ -4679,7 +4662,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "चिकित्साशास्त्रका कार्यक्रम निरन्तरताको माग",
@@ -4702,7 +4685,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पौराणिक युद्धको साक्षी 'झौलेक दुत्या'",
@@ -4726,21 +4709,10 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1796358680.4236925,
-   "en": "Kathmandu to publicly name and shame people dumping waste on streets",
-   "ne": "Kathmandu to publicly name and shame people dumping waste on streets",
-   "link": "https://myrepublica.nagariknetwork.com/amp/news/kmc-to-publicly-name-and-shame-people-dumping-waste-on-streets-41-84.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796359260.6660903,
    "en": "डीएनए मिलान भएका १३ वटा शव सम्बन्धित नातेदारलाई हस्तान्तरण गरिँदै",
@@ -13441,9 +13413,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1796964051.8186479,
+   "en": "Trichandra Campus Students Protest Demanding Justice for Akriti Shah in Kathmandu",
+   "ne": "Trichandra Campus Students Protest Demanding Justice for Akriti Shah in Kathmandu",
+   "link": "http://english.ratopati.com/story/90391/protest-in-trichandra-demanding-justice-for-aakriti-shah-photos",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1796963473,
+ "updated": 1796964052,
  "pending_since": 1796963468.7879307,
  "fb_blocks": [
   1790350880.4125228,
