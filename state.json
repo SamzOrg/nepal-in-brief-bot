@@ -1998,7 +1998,11 @@
   "https://gorkhapatraonline.com/news/232297": 1796968883.7395067,
   "http://english.ratopati.com/story/90412/no-confidence-motion-against-thai-pm-fails": 1796968883.7395067,
   "https://gorkhapatraonline.com/news/232296": 1796968883.7395067,
-  "http://english.ratopati.com/story/90411/new-faces-same-old-strategy": 1796968883.7395067
+  "http://english.ratopati.com/story/90411/new-faces-same-old-strategy": 1796968883.7395067,
+  "https://english.khabarhub.com/2026/11/578854/": 1796969461.9280756,
+  "https://risingnepaldaily.com/news/89636": 1796969461.9280756,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHR1bEZLRnQ4NmtOOGJUdkhSWUdUN0plbUJERVY2Y3B3UjUxYTA2TEpwd2NucFMxanR6eXRsZlNVc0R2NXNOd2R0ZHBpMVZ5UXpNbXRtSzFLeG9TU25ORmNVbmdSbDNScEVwMGRaOG1Gb25lTm56N1Q1Z19vRVhJQnQzeVRXcVlRUVVWV3Y5cDdHOHJtUEM1Z21aOTdlZ0xxZGpDc0VRYUQ?oc=5": 1796969461.9280756,
+  "https://theannapurnaexpress.com/story/69515": 1796969461.9280756
  },
  "queue": [
   {
@@ -2786,7 +2790,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Arjundhara: The Pashupatinath Of East",
@@ -4973,7 +4977,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Tityang-Bhakunde road stalled: only 50% complete after three years of construction",
@@ -5181,29 +5185,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "एकैदिन तोलामा ७३ सय रूपैयाँ घट्यो सुनको भाउ, आज कतिमा हुँदैछ किनबेच?",
-   "summary": "नेपाल सुनचाँदी व्यवसायी महासंघका अनुसार आज सुन प्रतितोला दुई लाख ४८ हजार चार सय रूपैयाँमा किनबेच भइरहेको छ।",
-   "link": "https://www.setopati.com/kinmel/jewellery/404557",
-   "source": "Setopati",
-   "ts": 1796965920,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "एकैदिन तोलामा ७३ सय रूपैयाँ घट्यो सुनको भाउ, आज कतिमा हुँदैछ किनबेच?",
-   "en": "एकैदिन तोलामा ७३ सय रूपैयाँ घट्यो सुनको भाउ, आज कतिमा हुँदैछ किनबेच?",
-   "ne": "एकैदिन तोलामा ७३ सय रूपैयाँ घट्यो सुनको भाउ, आज कतिमा हुँदैछ किनबेच?",
-   "imp": 3,
-   "tags": [
-    "GoldPrice",
-    "सुनचाँदी",
-    "Market"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "Putin gives no timeline for end of Ukraine war in marathon news conference",
@@ -5433,7 +5414,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Brazil Issues Panda Bonds in China, First Latin American Nation",
@@ -5621,28 +5602,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796364097.6577952,
-   "en": "दूधको भाउ समायोजन गर्न कृषि मन्त्रालयद्वारा गृहकार्य सुरु",
-   "ne": "दूधको भाउ समायोजन गर्न कृषि मन्त्रालयद्वारा गृहकार्य सुरु",
-   "link": "https://www.ujyaaloonline.com/detail/134122",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
-  {
-   "ts": 1796364661.130126,
-   "en": "Nepal Flood Death Toll Exceeds 4,000 After Missing Declared Dead",
-   "ne": "Nepal Flood Death Toll Exceeds 4,000 After Missing Declared Dead",
-   "link": "https://novanews.co.za/nepal-flood-death-toll-tops-4000-as-thousands-missing-declared-dead/",
-   "source": "novanews.co.za",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1796365258.6273525,
    "en": "Narayangadh-Muglin road landslide risk removal takes two more months",
@@ -14332,10 +14291,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1796969466.388831,
+   "en": "नेपाली बजारमा एकैदिन प्रतितोला ७,३०० रूपैयाँले घट्यो सुनको भाउ",
+   "ne": "नेपाली बजारमा एकैदिन प्रतितोला ७,३०० रूपैयाँले घट्यो सुनको भाउ",
+   "link": "https://www.setopati.com/kinmel/jewellery/404557",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796968893,
- "pending_since": null,
+ "updated": 1796969467,
+ "pending_since": 1796969461.9280756,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
