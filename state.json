@@ -2025,7 +2025,9 @@
   "http://english.ratopati.com/story/90387/emphasis-on-the-contribution-of-mountain-pastoralists-and-the-protection-of-grazing-areas": 1796961056.04515,
   "https://gorkhapatraonline.com/news/232270": 1796961056.04515,
   "https://theannapurnaexpress.com/story/69510": 1796961056.04515,
-  "http://english.ratopati.com/story/90386/bagmati-rural-municipality-built-its-own-crusher-industry-with-an-investment-of-rs-55-million": 1796961056.04515
+  "http://english.ratopati.com/story/90386/bagmati-rural-municipality-built-its-own-crusher-industry-with-an-investment-of-rs-55-million": 1796961056.04515,
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZFl5YnBtSEhqS3MtUTJuaG1Zc29mZEJKbHhndXpqRUd5WmRBRjlVVG1wdlRDWlRmU1RtTXlyTnRCMDVVXzNzRHhaejdCTzNQQlZnRXVGb0dvUF9FbnV5aDVtaTQtTHkzNnNhNDR6WmhrMFNuLUdLUlNLYVh6dFRMZ0IzblF1RWJGRVVVY0JVSWtxc2ZtSG10LTJjVWpUaGo3OXBJajVFOGdkcHlYTkpLYjJQSjZtc3pIM1E?oc=5": 1796961680.2387924,
+  "https://risingnepaldaily.com/news/89625": 1796961680.2387924
  },
  "queue": [
   {
@@ -2923,7 +2925,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Arjundhara: The Pashupatinath Of East",
@@ -4033,28 +4035,6 @@
    "hits": 1
   },
   {
-   "title": "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
-   "summary": "Kathmandu, December 11 Speaker DP Aryal is increasingly caught in an uncomfortable position. When Rastriya Swatantra Party (RSP) chair Rabi Lamichhane was in jail, Aryal, then the party's vice-chair, did everything he...",
-   "link": "https://english.onlinekhabar.com/rift-between-rabi-balen-rsp.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796960267,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/10/Rabi-balen-7-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
-   "en": "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
-   "ne": "10 flashpoints that have exposed the growing rift between Rabi Lamichhane and Balendra Shah",
-   "imp": 3,
-   "tags": [
-    "RabiLamichhane",
-    "BalendraShah"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "India A tour of Nepal, 2026 (Postponed) schedule, live scores and results",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeVJZbjItcU91RndFd0gzZVF4VEJCT3Z0WUJXbkJ2SzZ0eVF4cEZmV29UaGpjN2diOXlRSnhTT25uby1MYnlqYmpDQkV6SmpTQWNUcDhRQTdjSUlRLW9zM253emZ2YXh3TDdfX3F3cmhEN1lnVWdQcmlxSEg3UjZrT0pUMHRHU2paM2pOMXp2OU95aUVv?oc=5",
@@ -4384,20 +4364,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Canadian Poet Wins Nobel",
+   "summary": "The Nobel Prize in Literature is awarded for a lifetime's body of work and is regarded as the most prestigious award in...",
+   "link": "https://risingnepaldaily.com/news/89625",
+   "source": "Rising Nepal",
+   "ts": 1796961136,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Canadian Poet Wins Nobel",
+   "en": "Canadian Poet Wins Nobel",
+   "ne": "Canadian Poet Wins Nobel",
+   "imp": 2,
+   "tags": [
+    "Canada",
+    "Poet",
+    "NobelPrize"
+   ],
+   "cat": "culture",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796356263.1047168,
-   "en": "Three Malaysian Envoys Linked to Medical Test Scam Involving Nepali Workers",
-   "ne": "Three Malaysian Envoys Linked to Medical Test Scam Involving Nepali Workers",
-   "link": "https://english.onlinekhabar.com/malaysian-ambassadors-workers-scam.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796356896.956788,
    "en": "Nuwakot DAO Allocates NPR 12 Crore for Trishuli River Flood Victims",
@@ -13098,9 +13090,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796961684.3184297,
+   "en": "Speaker DP Aryal caught in tension between RSP chair Rabi Lamichhane and PM Balendra Shah",
+   "ne": "Speaker DP Aryal caught in tension between RSP chair Rabi Lamichhane and PM Balendra Shah",
+   "link": "https://english.onlinekhabar.com/rift-between-rabi-balen-rsp.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1796961063,
+ "updated": 1796961685,
  "pending_since": 1796961056.04515,
  "fb_blocks": [
   1790350880.4125228,
