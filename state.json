@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/232098": 1796819469.4324546,
-  "https://gorkhapatraonline.com/news/232096": 1796819469.4324546,
-  "https://gorkhapatraonline.com/news/232097": 1796819469.4324546,
-  "https://kathmandupost.com/national/2026/12/09/two-men-killed-in-wall-collapse-in-dolakha": 1796819469.4324546,
   "http://english.ratopati.com/story/90213/10th-national-sports-competition-police-win-first-gold-in-weightlifting": 1796820053.0348253,
   "http://english.ratopati.com/story/90212/shekhar-and-purna-bahadur-neither-one-nor-the-other-in-the-congress-on-both-sides": 1796820053.0348253,
   "https://english.onlinekhabar.com/groom-and-brother-arrested-over-dowry-dispute-that-led-to-wedding-party-returning-home-in-siraha.html": 1796820053.0348253,
@@ -1970,7 +1966,11 @@
   "https://www.gorkhapatraonline.com/news/232348": 1796991663.4710755,
   "https://baahrakhari.com/detail/509791": 1796991663.4710755,
   "https://www.gorkhapatraonline.com/news/232347": 1796991663.4710755,
-  "https://www.gorkhapatraonline.com/news/232341": 1796991663.4710755
+  "https://www.gorkhapatraonline.com/news/232341": 1796991663.4710755,
+  "https://gorkhapatraonline.com/news/232349": 1796992272.6067827,
+  "https://gorkhapatraonline.com/news/232348": 1796992272.6067827,
+  "https://gorkhapatraonline.com/news/232347": 1796992272.6067827,
+  "https://kathmandupost.com/money/2026/12/11/nepal-opens-electricity-trade-and-transmission-projects-to-private-sector": 1796992272.6067827
  },
  "queue": [
   {
@@ -2147,49 +2147,6 @@
    "hits": 1
   },
   {
-   "title": "जनकपुरले खडा गरेको नयाँ सिंहदरबार!",
-   "summary": "हिजो सिंहदरबारबाट थोपरिएको सांस्कृतिक एकरूपताको विरोध गर्ने मधेसका नेताहरू आज आफ्नै प्रदेशमा त्यस्तै अभ्यास दोहोर्‍याउन थालेका त होइनन्? मिथिलाको सांस्कृतिक गौरव पागलाई मधेसकै साझा पहिचानका रूपमा स्थापित गर्न खोज्दा...",
-   "link": "https://www.setopati.com/opinion/404519",
-   "source": "Setopati",
-   "ts": 1796962972,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "जनकपुरले खडा गरेको नयाँ सिंहदरबार!",
-   "en": "जनकपुरले खडा गरेको नयाँ सिंहदरबार!",
-   "ne": "जनकपुरले खडा गरेको नयाँ सिंहदरबार!",
-   "imp": 2,
-   "tags": [
-    "Janakpur"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "मकवानपुरमा पुरुषको शव फेला, पहिचान खुल्न बाँकी",
-   "summary": "अनिल पराजुलीमकवानपुर, मङ्सिर २५ गते । मकवानपुरको थाहा नगरपालिका-९, चित्लाङस्थित माझगाउँमा शुक्रबार बिहान एक पुरुषको शव फेला परेको छ । गणेश मन्दिर अगाडि गणेशमान मार्गको मुख्य सडकमा...",
-   "link": "https://gorkhapatraonline.com/news/232281",
-   "source": "Gorkhapatra",
-   "ts": 1796963208,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395884/conversions/death-original.jpg",
-   "lang": "ne",
-   "hl": "मकवानपुरमा पुरुषको शव फेला, पहिचान खुल्न बाँकी",
-   "en": "मकवानपुरमा पुरुषको शव फेला, पहिचान खुल्न बाँकी",
-   "ne": "मकवानपुरमा पुरुषको शव फेला, पहिचान खुल्न बाँकी",
-   "imp": 3,
-   "tags": [
-    "Makwanpur",
-    "DeadBody"
-   ],
-   "cat": "crime",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Ban on Prohibited Medicines for Vulture Conservation Emphasized",
    "summary": "Kapilvastu. Stakeholders have emphasized the need to stop the use of prohibited medicines in animal treatment for vulture conservation.In the...",
    "link": "http://english.ratopati.com/story/90400/calls-for-stopping-use-of-banned-drugs-for-vulture-conservation",
@@ -2207,28 +2164,6 @@
     "Medicine"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सामुदायिक विद्यालयमा घट्दै विद्यार्थी",
-   "summary": "गणेश खनालअर्घाखाँची, मङ्सिर २५ गते । विगतमा विद्यार्थीले भरिभराउ रहने अर्घाखाँचीका सामुदायिक विद्यालयमा पछिल्लो समय विद्यार्थी घट्दै गएका छन् । सन्धिखर्क नगरपालिकाभित्रका सामुदायिक...",
-   "link": "https://gorkhapatraonline.com/news/232280",
-   "source": "Gorkhapatra",
-   "ts": 1796963020,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395883/conversions/433-original.jpg",
-   "lang": "ne",
-   "hl": "सामुदायिक विद्यालयमा घट्दै विद्यार्थी",
-   "en": "सामुदायिक विद्यालयमा घट्दै विद्यार्थी",
-   "ne": "सामुदायिक विद्यालयमा घट्दै विद्यार्थी",
-   "imp": 3,
-   "tags": [
-    "CommunitySchools",
-    "StudentDecline"
-   ],
-   "cat": "education",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2275,28 +2210,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Pokhara's Development: A Critical Review of Past Promises and Future Aspirations",
-   "summary": "Nearly 300 years ago, King Siddhinaraian Shah of Kaski was known in history as an influential, visionary king. As a...",
-   "link": "http://english.ratopati.com/story/90394/people-take-it-as-a-sign-of-disgust-when-the-election-manifesto-is-presented-in-a-misleading-manner",
-   "source": "Ratopati EN",
-   "ts": 1796963100,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/am_oBBEw7Dndd.webp",
-   "lang": "en",
-   "hl": "Pokhara's Development: A Critical Review of Past Promises and Future Aspirations",
-   "en": "Pokhara's Development: A Critical Review of Past Promises and Future Aspirations",
-   "ne": "Pokhara's Development: A Critical Review of Past Promises and Future Aspirations",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "Development"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -6382,29 +6295,6 @@
    "hits": 1
   },
   {
-   "title": "IGP Manoj KC assures Aakriti Shah's family of thorough investigation",
-   "summary": "Kathmandu, December 11 Inspector General of Police (IGP) Manoj Kumar KC has met the family of deceased Aakriti Shah and assured them that the investigation into her death would be conducted thoroughly, without any...",
-   "link": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1796987323,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/manoj-kc-Aakriti-Shah.jpg",
-   "lang": "en",
-   "hl": "IGP Manoj KC assures Aakriti Shah's family of thorough investigation",
-   "en": "IGP Manoj KC assures Aakriti Shah's family of thorough investigation",
-   "ne": "IGP Manoj KC assures Aakriti Shah's family of thorough investigation",
-   "imp": 3,
-   "tags": [
-    "IGP",
-    "AakritiShah",
-    "Investigation"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "बालेन र रास्वपा असफल हुँदैमा देश असफल हुँदैन- विप्लव",
    "summary": "शुक्रबार काठमाडौंमा आयोजित पत्रकार सम्मेलनमा उनले देशको भविष्य कुनै एउटा व्यक्ति वा राजनीतिक दलसँग मात्र नजोडिएको र नयाँ विचार, व्यवस्था र नेतृत्व आवश्यक रहेको बताए।",
    "link": "https://www.setopati.com/politics/404597",
@@ -7186,7 +7076,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कामना सेवा विकास बैंकले चित्रकला प्रतियोगिता आयोजना गर्ने",
@@ -7278,7 +7168,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "डाँडाभरि दर्शक, मनभरि उत्साह : कर्णालीले देखाएको खेलकुदप्रतिको माया",
@@ -7324,7 +7214,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -16028,10 +15918,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796992276.7787232,
+   "en": "IGP Manoj Kumar KC Assures Aakriti Shah's Family of Thorough Investigation",
+   "ne": "IGP Manoj Kumar KC Assures Aakriti Shah's Family of Thorough Investigation",
+   "link": "https://english.onlinekhabar.com/igp-aakriti-shah-family-investigation.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796991694,
- "pending_since": null,
+ "updated": 1796992277,
+ "pending_since": 1796992272.6067827,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
