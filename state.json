@@ -1977,7 +1977,15 @@
   "http://english.ratopati.com/story/90461/school-is-the-basis-of-social-change-and-self-reliant-education-chief-minister-acharya": 1796980253.9132502,
   "https://english.khabarhub.com/2026/11/578896/": 1796980853.005948,
   "https://english.onlinekhabar.com/australian-ambassador-foreign-minister.html": 1796981475.3135767,
-  "https://gorkhapatraonline.com/news/232319": 1796981475.3135767
+  "https://gorkhapatraonline.com/news/232319": 1796981475.3135767,
+  "https://www.gorkhapatraonline.com/news/232319": 1796982051.1592996,
+  "https://www.gorkhapatraonline.com/news/232317": 1796982051.1592996,
+  "https://www.gorkhapatraonline.com/news/232316": 1796982051.1592996,
+  "https://www.gorkhapatraonline.com/news/232315": 1796982051.1592996,
+  "https://www.gorkhapatraonline.com/news/232314": 1796982051.1592996,
+  "https://www.gorkhapatraonline.com/news/232313": 1796982051.1592996,
+  "https://www.gorkhapatraonline.com/news/232311": 1796982051.1592996,
+  "https://theannapurnaexpress.com/story/69526": 1796982051.1592996
  },
  "queue": [
   {
@@ -2068,29 +2076,6 @@
    "val": 2,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "632 inmates screened for latent tuberculosis in Chitwan",
-   "summary": "CHITWAN: A total of 632 inmates at the Chitwan Prison have undergone screening for latent tuberculosis (TB) under an initiative organized by the Public Health Office with support from Rotary International's Rotary Club...",
-   "link": "https://english.khabarhub.com/2026/11/578825/",
-   "source": "Khabarhub EN",
-   "ts": 1796952908,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2021/01/Chitwan-District-Prison-640x360.jpg",
-   "lang": "en",
-   "hl": "632 inmates screened for latent tuberculosis in Chitwan",
-   "en": "632 inmates screened for latent tuberculosis in Chitwan",
-   "ne": "632 inmates screened for latent tuberculosis in Chitwan",
-   "imp": 2,
-   "tags": [
-    "TuberculosisScreening",
-    "Chitwan",
-    "Prisons"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "Arjundhara: The Pashupatinath Of East",
@@ -2287,51 +2272,6 @@
     "Construction"
    ],
    "cat": "society",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "काठमाडौंमा शनिबार वर्षाको पूर्वानुमान",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509743",
-   "source": "Baahrakhari",
-   "ts": 1796952948,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "काठमाडौंमा शनिबार वर्षाको पूर्वानुमान",
-   "en": "काठमाडौंमा शनिबार वर्षाको पूर्वानुमान",
-   "ne": "काठमाडौंमा शनिबार वर्षाको पूर्वानुमान",
-   "imp": 2,
-   "tags": [
-    "Kathmandu",
-    "Rain",
-    "Weather"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "पोडवेको सर्वेक्षण धमाधम",
-   "summary": "विराटनगर समाचारदाताविराटनगर, मङ्सिर २५ गते । विराटनगरमा छ अर्ब लागतमा नेपाल-भारत सीमाक्षेत्र रानीनाकाबाट बसपार्कसम्म निर्माण गरिने पोडवे परियोजना अन्तर्गत विभिन्न चरणका सर्वेक्षणका...",
-   "link": "https://gorkhapatraonline.com/news/232257",
-   "source": "Gorkhapatra",
-   "ts": 1796953054,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395852/conversions/POD-original.jpg",
-   "lang": "ne",
-   "hl": "पोडवेको सर्वेक्षण धमाधम",
-   "en": "पोडवेको सर्वेक्षण धमाधम",
-   "ne": "पोडवेको सर्वेक्षण धमाधम",
-   "imp": 2,
-   "tags": [
-    "Podav",
-    "Survey"
-   ],
-   "cat": "politics",
    "val": 1,
    "teaser": false,
    "hits": 2
@@ -5787,7 +5727,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "World reacts to Eisenkot becoming Israeli PM",
@@ -6110,7 +6050,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "'Daudinchhin Hajurama' on Dec 26",
@@ -6317,7 +6257,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "भित्तामा झुन्डिएको कालो कोट!",
@@ -6476,30 +6416,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "गेटा विश्वविद्यालय अन्यत्र सार्ने, सिट खारेज गर्ने र शैक्षिक कार्यक्रम प्रभावित पार्ने प्रयास स्वीकार्य छैन- नैनसिंह महर",
-   "summary": "नेपाली कांग्रेसका नेता नैनसिंह महरले कैलालीस्थित शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालयको अस्तित्व, संरचना र निर्धारित सिटमा असर पर्ने गरी कुनै पनि निर्णय नगर्न सरकारलाई आग्रह गरेका छन्।",
-   "link": "https://www.setopati.com/politics/404576",
-   "source": "Setopati",
-   "ts": 1796977200,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "गेटा विश्वविद्यालय अन्यत्र सार्ने, सिट खारेज गर्ने र शैक्षिक कार्यक्रम प्रभावित पार्ने प्रयास स्वीकार्य छैन- नैनसिंह महर",
-   "en": "गेटा विश्वविद्यालय अन्यत्र सार्ने, सिट खारेज गर्ने र शैक्षिक कार्यक्रम प्रभावित पार्ने प्रयास स्वीकार्य छैन- नैनसिंह महर",
-   "ne": "गेटा विश्वविद्यालय अन्यत्र सार्ने, सिट खारेज गर्ने र शैक्षिक कार्यक्रम प्रभावित पार्ने प्रयास स्वीकार्य छैन- नैनसिंह महर",
-   "imp": 3,
-   "tags": [
-    "GetaUniversity",
-    "Education",
-    "NainSinghMahar"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Supreme Court orders Gen Z probe investigation report",
@@ -6591,7 +6508,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Tag",
@@ -6727,7 +6644,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "PETA renews call to shut down Chitwan Elephant Festival over alleged abuse",
@@ -6866,7 +6783,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "वाग्मती महिला भलिबलको फाइनलमा, एपीएफ सोझो सेटमा पराजित",
@@ -6917,17 +6834,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796376677.3424745,
-   "en": "Koshi CM Hikmat Kumar Karki Denies Resignation Pressure And Affirms Stability",
-   "ne": "Koshi CM Hikmat Kumar Karki Denies Resignation Pressure And Affirms Stability",
-   "link": "http://english.ratopati.com/story/89485/after-meeting-with-oli-chief-minister-karki-said-there-is-no-pressure-to-resign-signature-campaign-is-not-going-on",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796377252.440213,
    "en": "सरकारले 'फ्री भिसा, फ्री टिकट' को व्यवस्था खारेज गर्ने",
@@ -15628,9 +15534,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1796982055.178213,
+   "en": "गेटा विश्वविद्यालय अन्यत्र सार्ने प्रयास स्वीकार्य छैन : नैनसिंह महर",
+   "ne": "गेटा विश्वविद्यालय अन्यत्र सार्ने प्रयास स्वीकार्य छैन : नैनसिंह महर",
+   "link": "https://www.setopati.com/politics/404576",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1796981481,
+ "updated": 1796982057,
  "pending_since": 1796980853.005948,
  "fb_blocks": [
   1790350880.4125228,
