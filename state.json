@@ -2017,7 +2017,12 @@
   "https://gorkhapatraonline.com/news/232280": 1796965288.6546817,
   "http://english.ratopati.com/story/90397/pokharas-development-should-not-be-focused-on-a-few-limited-tourist-areas": 1796965288.6546817,
   "http://english.ratopati.com/story/90398/us-house-passes-resolution-to-prevent-war-with-iran": 1796965288.6546817,
-  "http://english.ratopati.com/story/90394/people-take-it-as-a-sign-of-disgust-when-the-election-manifesto-is-presented-in-a-misleading-manner": 1796965288.6546817
+  "http://english.ratopati.com/story/90394/people-take-it-as-a-sign-of-disgust-when-the-election-manifesto-is-presented-in-a-misleading-manner": 1796965288.6546817,
+  "https://risingnepaldaily.com/news/89632": 1796965848.7132695,
+  "https://gorkhapatraonline.com/news/232288": 1796965848.7132695,
+  "https://risingnepaldaily.com/news/89631": 1796965848.7132695,
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHpGN3FJTVo3bmFYU2MwaThGejFQZDhfUTJvdWpIVWtiWk5lUzFZUmxkSVRHUXJlNGRVaURFSktLNUs2MVFMZ1loSkxLWW5xV3BXb2dxLXBCVm9QdEtfQmdRdWd4aEYtSUpONmVJX3NqYUtTN1huMVA4cThfYi1DeDdrN0R3ZTVFbXFPcEpJemNRRURuTWJXa0hWQnA5R2IwNENUSGNGTi1kdWMzV3BoV1I5Tjg?oc=5": 1796965848.7132695,
+  "https://kathmandupost.com/national/2026/12/11/arrests-and-intimidation-put-nepal-s-press-freedom-under-scrutiny": 1796965848.7132695
  },
  "queue": [
   {
@@ -2307,7 +2312,7 @@
    "cat": "disaster",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Opinion | Nepal is no longer a yam between two boulders. Now it needs to prove it",
@@ -3753,7 +3758,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Raksirang prepares to offer NID services",
@@ -4705,7 +4710,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Balendra Shah's climate rhetoric faces its biggest test in Nijgadh",
@@ -4813,28 +4818,6 @@
    ],
    "cat": "culture",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बलात्कार आरोपमा युवक पक्राउ",
-   "summary": "सोही उजुरीका आधारमा बिहीबार बेलुकी पख बडुवाल पक्राउ परेका थिए।",
-   "link": "https://www.setopati.com/social/404554",
-   "source": "Setopati",
-   "ts": 1796964161,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "बलात्कार आरोपमा युवक पक्राउ",
-   "en": "बलात्कार आरोपमा युवक पक्राउ",
-   "ne": "बलात्कार आरोपमा युवक पक्राउ",
-   "imp": 3,
-   "tags": [
-    "Rape",
-    "Arrest"
-   ],
-   "cat": "crime",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -5037,17 +5020,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796360498.8251548,
-   "en": "मदिराजन्य हानि न्यूनीकरण गर्न पहिलो राष्ट्रिय सम्मेलनबाट १२ बुँदे 'काठमाण्डौ घोषणापत्र' जारी",
-   "ne": "मदिराजन्य हानि न्यूनीकरण गर्न पहिलो राष्ट्रिय सम्मेलनबाट १२ बुँदे 'काठमाण्डौ घोषणापत्र' जारी",
-   "link": "https://www.ujyaaloonline.com/detail/134118",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796361074.7080967,
    "en": "Nepal and India Reach Air Route Agreement for Gautam Buddha Airport",
@@ -13759,10 +13731,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796965852.7899873,
+   "en": "तुलसीपुरमा महिलालाई बलात्कार गरेको आरोपमा २३ वर्षीय नरेन्द्र बडुवाल पक्राउ",
+   "ne": "तुलसीपुरमा महिलालाई बलात्कार गरेको आरोपमा २३ वर्षीय नरेन्द्र बडुवाल पक्राउ",
+   "link": "https://www.setopati.com/social/404554",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1796965295,
- "pending_since": null,
+ "updated": 1796965854,
+ "pending_since": 1796965848.7132695,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
