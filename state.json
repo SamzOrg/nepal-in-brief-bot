@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/509503": 1796776278.8808177,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wcnN4aHY4N2pZdVV2VDhhVXFRaG8xVkluZFNPelpzNUFfX2JheEZ2OUlESVlMbUVuQnRHWHVWbE5WTWNDdDN0di1GV21FTFlhdHpQYm93aWQ?oc=5": 1796776278.8808177,
   "https://www.setopati.com/social/404320": 1796776857.1412299,
   "https://english.khabarhub.com/2026/09/578516/": 1796776857.1412299,
   "http://english.ratopati.com/story/90085/foreign-currency-exchange-rates-set-for-today": 1796776857.1412299,
@@ -2034,7 +2032,9 @@
   "https://baahrakhari.com/detail/509735": 1796949066.2338362,
   "https://risingnepaldaily.com/news/89608": 1796949066.2338362,
   "https://risingnepaldaily.com/news/89607": 1796949066.2338362,
-  "https://risingnepaldaily.com/news/89605": 1796949066.2338362
+  "https://risingnepaldaily.com/news/89605": 1796949066.2338362,
+  "https://risingnepaldaily.com/news/89611": 1796949649.6508152,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wcnN4aHY4N2pZdVV2VDhhVXFRaG8xVkluZFNPelpzNUFfX2JheEZ2OUlESVlMbUVuQnRHWHVWbE5WTWNDdDN0di1GV21FTFlhdHpQYm93aWQ?oc=5": 1796949649.6508152
  },
  "queue": [
   {
@@ -2467,29 +2467,6 @@
    "hits": 1
   },
   {
-   "title": "किसानको भुक्तानी कर्मचारीको खातामा",
-   "summary": "काठमाडौँ, मङ्सिर २५ गते । बिहानदेखि साँझसम्म गोठमा पसिना बगाएर दुध उत्पादन गर्ने किसान आफ्नो उत्पादनको उचित मूल्य र भुक्तानीका लागि सङ्घर्ष गरिरहेका छन् । तर केही ठाउँमा भने किसानल...",
-   "link": "https://gorkhapatraonline.com/news/232243",
-   "source": "Gorkhapatra",
-   "ts": 1796947538,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/395838/conversions/DDC-original.jpg",
-   "lang": "ne",
-   "hl": "किसानको भुक्तानी कर्मचारीको खातामा",
-   "en": "किसानको भुक्तानी कर्मचारीको खातामा",
-   "ne": "किसानको भुक्तानी कर्मचारीको खातामा",
-   "imp": 3,
-   "tags": [
-    "Farmers",
-    "Payment",
-    "किसान"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "From Nepal's disaster zones to Melbourne: Dangerous Wonders opens to the public December 30",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWmFqeFhJNTJuck84OHVRbTlISzMzcTUtYTlKSFVTSVZtSEc4SDhNd3ZObVBGS0I5dVF4WHBUSjF0bmdXRDhSbURDUG1fQTBZeDlhNG56R1RiZ3BjeG5nRENzUkItUmVsQjJPYWVHT3lkT2x6NS1pWTJKa1Q3ZnZxcE5pRlNyN1BiUU44LUdia0Z1Wjh2UHlNT0xfZERad3Fwc2VIb0pOVUc0dDBQa2piTmpzMlBvNUU5Q0tNWGJhU2tRcG9NWVRxZWU2azBubGI3eFpr?oc=5",
@@ -2536,17 +2513,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796344357.651908,
-   "en": "NEPAL V BANGLADESH T20I TO PRECEED MIDDLESEX T20 BLAST FIXTURE AT LORD'S",
-   "ne": "NEPAL V BANGLADESH T20I TO PRECEED MIDDLESEX T20 BLAST FIXTURE AT LORD'S",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMWVNYW5KUlV3Z204cVFMSF9Iamg0YjlRUERxOTdYc2lDdjFxT2pPNUVCSWlkUGJxaWxMRlhwZ19yQ0JWaVZKMVVGT3VGbklDZXlYa1hXekpWZ01Udm51SmdaXzJJZ1haLXRQZ0RhOVQtMVgwbHVQb1lYOXJnZDdNTlE2S1VnQlRaaFh1Q0NJWU8xcERSdU9EdTU1VGdHSTJYV2dhU3QyT19yNnNUSUZGSWRqMA?oc=5",
-   "source": "Middlesex Cricket",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796344885.9525955,
    "en": "मंसिर १८ गते आज दशौँ राष्ट्रिय खेलकुदमा १२ खेलमा प्रतिस्पर्धा हुँदै",
@@ -11225,10 +11191,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1796949653.706591,
+   "en": "डिडिसीमा १२ करोड बढी हिनामिना, तत्कालीन महाप्रबन्धकसहित १० कर्मचारी पक्राउ",
+   "ne": "डिडिसीमा १२ करोड बढी हिनामिना, तत्कालीन महाप्रबन्धकसहित १० कर्मचारी पक्राउ",
+   "link": "https://gorkhapatraonline.com/news/232243",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1796949072,
- "pending_since": null,
+ "updated": 1796949655,
+ "pending_since": 1796949649.6508152,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
