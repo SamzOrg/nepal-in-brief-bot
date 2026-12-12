@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://thehimalayantimes.com/nepal/nepal-marks-78th-international-human-rights-day": 1796878903.6299732,
-  "http://english.ratopati.com/story/90270/target-of-30000-mw-not-possible-without-opening-ppa-ippan-chairman-dangi": 1796878903.6299732,
   "https://www.gorkhapatraonline.com/news/232169": 1796879462.1952605,
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjE1NzZUMUs5Nm9TWkpHSU5tcmVCNlR4cFRPOURZTDQtUV9GLVRKWFI5Nm1iWnptYmNZaGdtRXdfZ3VRTWFSblN2dFRmVzJrbGh4N1gxLXhxd1RGT3JOSURfb05NM090SFJEcFJkQzA5ZFM3WHkzcGQ5dkZabTgwSkhsa0JIWkZYR3Bn?oc=5": 1796879462.1952605,
   "https://english.khabarhub.com/2026/10/578699/": 1796879462.1952605,
@@ -1882,7 +1880,10 @@
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYTF3d3pLUnQ3YzlhQzBBOENBNkJqZG5nTzF4RXdBUHVXNTlrdDVVSHhRZk9VMkM1UktQOEE1UDU2ODIxamlFZTJoY2I4eGZmcnEzaExXNHdfZVdCVXc1bEhFNHdMVE9CVGNQQnBCcS15UVJlN1g1R3V1MjBsemplQm1halpITjNUVXJ5YV8tWGtSWFhWMU1jWXVEamhMclAwZ2dtR2dTWTUtejRSVFBSY25Vb2lCd1dOLXc5dHZUdGZORjFEaHo4?oc=5": 1797050447.7485557,
   "http://english.ratopati.com/story/90545/self-touch-hope-within-pain": 1797050447.7485557,
   "http://english.ratopati.com/story/90557/anyone-who-plays-with-the-sweat-labor-and-future-of-workers-should-be-brought-to-justice-speaker": 1797050447.7485557,
-  "https://www.ujyaaloonline.com/detail/134366": 1797051691.9713523
+  "https://www.ujyaaloonline.com/detail/134366": 1797051691.9713523,
+  "http://english.ratopati.com/story/90569/deuba-congress-general-convention-np-saud-ahead-for-vice-president-and-mohan-basnet-ahead-for-general-secretary": 1797052250.4047344,
+  "http://english.ratopati.com/story/90567/collaboration-between-government-private-sector-and-banking-sector-necessary-for-countrys-economic-development-chairman-agrawal": 1797052250.4047344,
+  "https://english.khabarhub.com/2026/12/579001/": 1797052250.4047344
  },
  "queue": [
   {
@@ -3801,29 +3802,6 @@
    "hits": 1
   },
   {
-   "title": "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-   "summary": "The death of 36-year-old Krishna Prasad Devkota in a tiger attack while cutting grass in Madi, Chitwan, has once again plunged the community into grief and outrage. This is not merely an isolated tragedy; it reflects...",
-   "link": "https://english.onlinekhabar.com/tiger-attack-madi-park-negligence.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797048900,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2024/02/tiger.jpg",
-   "lang": "en",
-   "hl": "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-   "en": "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-   "ne": "As tiger attacks claim lives, Madi residents pay the price of park negligence",
-   "imp": 3,
-   "tags": [
-    "TigerAttack",
-    "Madi",
-    "Chitwan"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "रारामा पर्यटक बढेसँगै फोहोर व्यवस्थापन चुनौती",
    "summary": "हरिकृष्ण ऐडीमुगु, मङ्सिर २४ गते । कर्णाली प्रदेशको प्रमुख पर्यटकीय गन्तव्य रारा तालमा पर्यटकको आवागमन बढेसँगै फोहोर व्यवस्थापन चुनौतीपूर्ण बन्दै गएको छ । तालको प्राकृतिक सुन्दरता अ...",
    "link": "https://gorkhapatraonline.com/news/232386",
@@ -4051,20 +4029,32 @@
    "val": 2,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Woman killed in tiger attack in Kanchanpur",
+   "summary": "KANCHANPUR: A 48-year-old woman was killed in a tiger attack in Kanchanpur district. The victim, Dalli Khatri of Beldandi Rural Municipality-5, was found dead inside Shuklaphanta National Park on Saturday morning....",
+   "link": "https://english.khabarhub.com/2026/12/579001/",
+   "source": "Khabarhub EN",
+   "ts": 1797051791,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2023/10/Dead-_-Death-640x360.jpg",
+   "lang": "en",
+   "hl": "Woman killed in tiger attack in Kanchanpur",
+   "en": "Woman killed in tiger attack in Kanchanpur",
+   "ne": "Woman killed in tiger attack in Kanchanpur",
+   "imp": 3,
+   "tags": [
+    "TigerAttack",
+    "Kanchanpur",
+    "बाघ"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796446901.2688277,
-   "en": "Tashi Lakpa Sherpa Becomes First Nepali to Complete 'Double Seven Summits'",
-   "ne": "Tashi Lakpa Sherpa Becomes First Nepali to Complete 'Double Seven Summits'",
-   "link": "https://nepalsamaj.com/en/tashi-lakpa-sherpa-becomes-first-nepali-to-complete-double-seven-summits/",
-   "source": "Nepal Samaj",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796447452.3351305,
    "en": "Health Secretary Dr. Devkota Highlights Elderly Healthcare Expansion in Kathmandu",
@@ -12699,9 +12689,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797052256.120667,
+   "en": "36-year-old Krishna Prasad Devkota killed by tiger in Madi, Chitwan",
+   "ne": "36-year-old Krishna Prasad Devkota killed by tiger in Madi, Chitwan",
+   "link": "https://english.onlinekhabar.com/tiger-attack-madi-park-negligence.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797051697,
+ "updated": 1797052257,
  "pending_since": 1797051049.5430639,
  "fb_blocks": [
   1790350880.4125228,
