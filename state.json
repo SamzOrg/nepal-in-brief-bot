@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYV8tWkVkdVBGN2xDQzk3M2UwU1FfSXVtOWJXQ3ZsRk83ZnhKSllWVjZrakIzRlVOclhPUXo1SmFKX01OZ0lNVVJNS2dDQ2IyTGNYb00zWDNJcmRDamtkWlRtbkxaUDJOT3NTeUlVR2VGb1UzTGlRWmVfT25oQ1RabjktQ2l0SXVsTEFDY1I2VEI4ZmI0c0pRajZieE5jbU56Z1dHMk9Eaw?oc=5": 1796926255.2169387,
-  "https://gorkhapatraonline.com/news/232242": 1796926255.2169387,
-  "https://baahrakhari.com/detail/509733": 1796926255.2169387,
-  "https://gorkhapatraonline.com/news/232236": 1796926255.2169387,
-  "https://baahrakhari.com/detail/509732": 1796926255.2169387,
   "https://www.gorkhapatraonline.com/news/232242": 1796928054.8389702,
   "https://www.gorkhapatraonline.com/news/232241": 1796928054.8389702,
   "https://www.gorkhapatraonline.com/news/232239": 1796928054.8389702,
@@ -1663,7 +1658,8 @@
   "https://gorkhapatraonline.com/news/232465": 1797098488.3459084,
   "https://gorkhapatraonline.com/news/232452": 1797098488.3459084,
   "https://gorkhapatraonline.com/news/232463": 1797098488.3459084,
-  "https://gorkhapatraonline.com/news/232462": 1797098488.3459084
+  "https://gorkhapatraonline.com/news/232462": 1797098488.3459084,
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVmE5bGNvaDRCVmpyN0Y5eFJTcTk2dG5IVFg5eGwzdktPVU8zbHdtSF9lcHZNUEhnRkpjQ290WnlZYWpjV1dWUDZOenBzU2loenRxODYwMlYyQ1g2Sml3UjhkbEhySHN0Qy1Tcjl3dGtnN0VaaTl1Z3N1UE5NeEEzdFpLYkF1RGZac2dVT0tKamFYaTBETngxNjRTdjd3WHFWTzgzUEQxLXE4OTkwRXdUTVRicFBSRDV5UlM3WnRjZ2paUlJ6TzJRODQzWUE?oc=5": 1797099650.1752
  },
  "queue": [
   {
@@ -1821,28 +1817,6 @@
    "hits": 1
   },
   {
-   "title": "ऊर्जा आधारित अर्थतन्त्र निर्माणको ढोका खुल्यो- मन्त्री श्रेष्ठ",
-   "summary": "ऊर्जा, जलस्रोत तथा सिँचाइमन्त्री विराजभक्त श्रेष्ठले विद्युतसम्बन्धी अध्यादेशले ऊर्जा आधारित अर्थतन्त्र निर्माणको ढोका खोलेको बताएका छन्।",
-   "link": "https://www.setopati.com/kinmel/medical/404654",
-   "source": "Setopati",
-   "ts": 1797070688,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "ऊर्जा आधारित अर्थतन्त्र निर्माणको ढोका खुल्यो- मन्त्री श्रेष्ठ",
-   "en": "ऊर्जा आधारित अर्थतन्त्र निर्माणको ढोका खुल्यो- मन्त्री श्रेष्ठ",
-   "ne": "ऊर्जा आधारित अर्थतन्त्र निर्माणको ढोका खुल्यो- मन्त्री श्रेष्ठ",
-   "imp": 3,
-   "tags": [
-    "EnergyEconomy",
-    "Shrestha"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Baglung Municipality Deposits Funds for 265 Girls Under 'Daughter of the City' Program",
    "summary": "Baglung. Under the 'Daughter of the City' program operated by Baglung Municipality, funds have been deposited in fixed accounts in...",
    "link": "http://english.ratopati.com/story/90630/265-girls-benefit-from-nagarki-chhori-program-in-baglung",
@@ -1861,49 +1835,6 @@
    ],
    "cat": "society",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Experts Advise Caution as Nipah Virus Cases Reported in India",
-   "summary": "Kathmandu. Experts have suggested adopting precautions to prevent potential Nipah virus infection in Nepal after cases were reported in neighboring...",
-   "link": "http://english.ratopati.com/story/90629/advice-on-taking-precautions-to-prevent-nipah-infection",
-   "source": "Ratopati EN",
-   "ts": 1797070660,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture3_kqqyhifvl3.webp",
-   "lang": "en",
-   "hl": "Experts Advise Caution as Nipah Virus Cases Reported in India",
-   "en": "Experts Advise Caution as Nipah Virus Cases Reported in India",
-   "ne": "Experts Advise Caution as Nipah Virus Cases Reported in India",
-   "imp": 2,
-   "tags": [
-    "Nipah",
-    "India"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 5
-  },
-  {
-   "title": "Xi Jinping Faces Potential Challenges in 2027 Amidst Power Consolidation",
-   "summary": "Beijing. As the Chinese Communist Party enters what is considered its election year, 2027, President Xi Jinping's fourth term appears...",
-   "link": "http://english.ratopati.com/story/90607/xi-jinping-a-lone-figure-in-the-crown",
-   "source": "Ratopati EN",
-   "ts": 1797070500,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/xi_nsBOUFHbbJ.webp",
-   "lang": "en",
-   "hl": "Xi Jinping Faces Potential Challenges in 2027 Amidst Power Consolidation",
-   "en": "Xi Jinping Faces Potential Challenges in 2027 Amidst Power Consolidation",
-   "ne": "Xi Jinping Faces Potential Challenges in 2027 Amidst Power Consolidation",
-   "imp": 1,
-   "tags": [
-    "XiJinping"
-   ],
-   "cat": "world",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -3335,29 +3266,6 @@
     "Chaudhary"
    ],
    "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Women in buffer zone become self-reliant through nature conservation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNmVudXJTRWVucWtqRUtfU1JYaUtKUzV2Q2h4cWJ4b1R4bDhPYUZNeWgyU3NUZjN3Q1lBY3RRd05wVHl4WUdoejZZQlNGQi1BR2h5ajFYOEJPRk1YbE9DYjMwVzRDWmFUejlVSi11Y3pkaWh6NUVBSldNcEY5UlZpSTBzVHRZdTBoMktUYUhrSUlvalNTRzg4YXdCcHpDQWI3Y25rZFRhQXEzR2RMZ2QtVWJLU2QzcnZKZXd1RmR2V3k?oc=5",
-   "source": "myRepublica",
-   "ts": 1797070500,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Women in buffer zone become self-reliant through nature conservation",
-   "en": "Women in buffer zone become self-reliant through nature conservation",
-   "ne": "Women in buffer zone become self-reliant through nature conservation",
-   "imp": 2,
-   "tags": [
-    "Conservation",
-    "Women",
-    "BufferZone"
-   ],
-   "cat": "society",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -12299,7 +12207,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1797099049,
+ "updated": 1797099652,
  "pending_since": 1797099047.2455397,
  "fb_blocks": [
   1790350880.4125228,
