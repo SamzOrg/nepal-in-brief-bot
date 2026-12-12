@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90259/demonstration-at-maitighar-on-the-occasion-of-human-rights-day-photos": 1796876450.3320236,
-  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY0hfZkRXYmhfM01OTFFUYWh2d0g0dl9vQlBrMXhJbFc2clJFRUViMzVLYmFRNTU4VkMtX2lKYWM2LTVaZ1VCeklSTFR1S0J1dFN5SGd3VzRBWnl6aUtlaE9UM1pneXlmU3FMSXAzaDV2Wmo3T1lhU0JLZHpGX1RLanNXeU1uZHVtc0VnUFF3cmdQa2RJV0dMSVlPREJXZjl1RVl0SGpad05wSFBxOUZnbURoVndtb05rdkpUUGhqSnJmYzdSUFhCd1ZKUWpyMU5mOXZUOEhGWGJzbXBBZHBuVnZYeFN0ZzVRY3UyM2NpaU85dW1SUEtn?oc=5": 1796876450.3320236,
   "https://baahrakhari.com/detail/509633": 1796877080.2575984,
   "https://kathmandupost.com/valley/2026/12/10/woman-found-dead-in-kathmandu-hotel-man-detained": 1796877080.2575984,
   "https://kathmandupost.com/national/2026/12/10/congress-deuba-faction-set-to-vote-for-new-leadership": 1796877648.5283678,
@@ -1884,7 +1882,8 @@
   "https://english.khabarhub.com/2026/12/578997/": 1797049245.32242,
   "https://gorkhapatraonline.com/news/232406": 1797049245.32242,
   "https://www.setopati.com/social/404625": 1797049245.32242,
-  "https://kathmandupost.com/national/2026/12/12/father-of-kantipur-editor-in-chief-gokarna-awasthi-dies-at-80": 1797049245.32242
+  "https://kathmandupost.com/national/2026/12/12/father-of-kantipur-editor-in-chief-gokarna-awasthi-dies-at-80": 1797049245.32242,
+  "http://english.ratopati.com/story/90559/economic-journalism-should-play-a-role-in-creating-a-positive-economic-environment-rajendra-malla": 1797049867.6072278
  },
  "queue": [
   {
@@ -3596,29 +3595,6 @@
    "hits": 1
   },
   {
-   "title": "Drop in Karnali river water level alarms locals",
-   "summary": "By Sher Bahadur Sarki, Bajura, Dec. 12: Residents living along the Karnali River in the northeastern part of the distric...",
-   "link": "https://risingnepaldaily.com/news/89677",
-   "source": "Rising Nepal",
-   "ts": 1797046590,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Drop in Karnali river water level alarms locals",
-   "en": "Drop in Karnali river water level alarms locals",
-   "ne": "Drop in Karnali river water level alarms locals",
-   "imp": 3,
-   "tags": [
-    "KarnaliRiver",
-    "WaterLevel",
-    "कर्णाली"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नाकावासीको साझा उत्सव बन्यो खेलकुद महोत्सव",
    "summary": "घोराही, मङ्सिर २६ गते । भौगोलिक विकटता, राज्यका सेवासुविधाबाट टाढा र विकासका दृष्टिले पछाडि परेको ठाउँ हो, दाङको सीमावर्ती नाका क्षेत्र । नाका क्षेत्रमा अहिले पनि सडक, विद्युत, सञ्...",
    "link": "https://gorkhapatraonline.com/news/232398",
@@ -3684,29 +3660,6 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Two Held with Suspected Brown Sugar in Parsa",
-   "summary": "Parsa. A special team deployed from the Intelligence Bureau of the Armed Police Force, Nepal, has taken two people into...",
-   "link": "http://english.ratopati.com/story/90553/two-people-arrested-with-brown-sugar",
-   "source": "Ratopati EN",
-   "ts": 1797045798,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/aa_I7negtp4Vo.webp",
-   "lang": "en",
-   "hl": "Two Held with Suspected Brown Sugar in Parsa",
-   "en": "Two Held with Suspected Brown Sugar in Parsa",
-   "ne": "Two Held with Suspected Brown Sugar in Parsa",
-   "imp": 3,
-   "tags": [
-    "Parsa",
-    "BrownSugar",
-    "DrugBust"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3849,17 +3802,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796444463.585589,
-   "en": "Nepal declares 3,292 missing flood victims dead to clear relief",
-   "ne": "Nepal declares 3,292 missing flood victims dead to clear relief",
-   "link": "https://english.onlinekhabar.com/declare-missing-flood-victim-dead.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1796445075.7178912,
    "en": "Italy defeat Nepal by seven wickets in first-ever ODI in Kirtipur",
@@ -12494,9 +12436,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797049873.1499918,
+   "en": "Two Arrested with 50 Grams of Suspected Brown Sugar in Parsa",
+   "ne": "Two Arrested with 50 Grams of Suspected Brown Sugar in Parsa",
+   "link": "http://english.ratopati.com/story/90553/two-people-arrested-with-brown-sugar",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797049251,
+ "updated": 1797049873,
  "pending_since": 1797048081.4016724,
  "fb_blocks": [
   1790350880.4125228,
