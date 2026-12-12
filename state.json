@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89573": 1796864484.3603454,
   "http://english.ratopati.com/story/90231/infrastructure-conference-here-is-the-schedule-for-the-second-day": 1796865064.7811947,
   "https://www.setopati.com/sports/NationalGames/404433": 1796865064.7811947,
   "https://english.khabarhub.com/2026/10/578679/": 1796866267.3414943,
@@ -1924,7 +1923,8 @@
   "https://www.setopati.com/social/404608": 1797037280.5883944,
   "https://baahrakhari.com/detail/509820": 1797037280.5883944,
   "https://www.ujyaaloonline.com/detail/134356": 1797037280.5883944,
-  "https://www.ujyaaloonline.com/detail/134355": 1797037280.5883944
+  "https://www.ujyaaloonline.com/detail/134355": 1797037280.5883944,
+  "https://gorkhapatraonline.com/news/232365": 1797037846.9147556
  },
  "queue": [
   {
@@ -2149,29 +2149,6 @@
     "Government"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "डुम्रे-बेसीसहर सडक दैनिक साढे सात घण्टा बन्द हुने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509823",
-   "source": "Baahrakhari",
-   "ts": 1797037140,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "डुम्रे-बेसीसहर सडक दैनिक साढे सात घण्टा बन्द हुने",
-   "en": "डुम्रे-बेसीसहर सडक दैनिक साढे सात घण्टा बन्द हुने",
-   "ne": "डुम्रे-बेसीसहर सडक दैनिक साढे सात घण्टा बन्द हुने",
-   "imp": 4,
-   "tags": [
-    "DumreBesisaharHighway",
-    "RoadClosure",
-    "Tanahu"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11016,10 +10993,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797037851.659332,
+   "en": "तनहुँको डुम्रे-बेसीसहर सडकखण्ड मंसिर २६ देखि पुस २ गतेसम्म दैनिक साढे सात घण्टा बन्द हुने",
+   "ne": "तनहुँको डुम्रे-बेसीसहर सडकखण्ड मंसिर २६ देखि पुस २ गतेसम्म दैनिक साढे सात घण्टा बन्द हुने",
+   "link": "https://baahrakhari.com/detail/509823",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797037286,
- "pending_since": null,
+ "updated": 1797037853,
+ "pending_since": 1797037846.9147556,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
