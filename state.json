@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE83a2U2OFNjOG81d3dyWEFlT2Y4cjBZWnZYZElqRk12UjVSZEd5M3E3T01ILWY3TU5rNVJwSUtmMjQ4S1hhbmJNOGpOVzNTazhSckJ2eWxNbVZKdElXQXl0dk1aQm4waWVOQXFYMEItQWdBalZJVVE?oc=5": 1796871048.370054,
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDZ2TVk3aGQtRWdJWjVPNkVlM3MtcWZwSUdkSzYxNGxkc1BiY3NaM3NTTTNUaTg3VHVCb3laeFNOel9adjFKSkxYSzJ6N0pBdlc2Q3owUC01LVIxQ3paeTU3NGdqLXFoYWVUMVU3U3hEeGxDeWpqSkFuZG84RlBvY2tFcGZ3N1pweEhTNVdXWW50QUsyOEtCZmpqVGR1aHQtNzdyY1R6eTJoa1REeFFuVjR5bnY5TERpSzBj?oc=5": 1796871048.370054,
   "https://theannapurnaexpress.com/story/69478": 1796871683.6142228,
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR1h5c0ttQ0I4bUpfWk1ucktFeko2MnM4MjVCSVJMQkRjeW9JMGhUYW1OV0JCSWtfZkJNX0VNY2Rnc1l5dzJ4RDdUS0VqdEtJdXN1dFpzZUFLNEdWclp3WFhTNE5xanhRSXBsVHN1blFRc1ZMTkNrMDNzWkdUbTZFTFRuYVVJUQ?oc=5": 1796872249.639973,
   "https://theannapurnaexpress.com/story/69479": 1796872249.639973,
@@ -2757,29 +2755,6 @@
    "hits": 1
   },
   {
-   "title": "Police dismissal of women's calls for help often leads to tragedy",
-   "summary": "IG Manoj KC has pledged an impartial investigation, but rights activists say such assurances come too late.",
-   "link": "https://kathmandupost.com/national/2026/12/12/police-dismissal-of-women-s-calls-for-help-often-leads-to-tragedy",
-   "source": "Kathmandu Post",
-   "ts": 1797027049.6821651,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police dismissal of women's calls for help often leads to tragedy",
-   "en": "Police dismissal of women's calls for help often leads to tragedy",
-   "ne": "Police dismissal of women's calls for help often leads to tragedy",
-   "imp": 3,
-   "tags": [
-    "Police",
-    "WomenSafety",
-    "Crime"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "आधुनिक यातायातको विकल्प",
    "summary": "विश्व तीव्र सहरीकरणमा छ । गाउँबस्ती खाली हुने र सहर भरिने क्रम जारी छ । नेपालको कठिन भौगोलिक बनावट, विशेष गरी पहाडी र हिमाली क्षेत्रका कारण बाह्रै महिना चल्ने भरपर्दो सडक सञ्जालको...",
    "link": "https://gorkhapatraonline.com/news/232376",
@@ -3309,17 +3284,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796439067.2319407,
-   "en": "Government cuts 2,450 employee positions across 18 federal ministries",
-   "ne": "Government cuts 2,450 employee positions across 18 federal ministries",
-   "link": "https://myrepublica.nagariknetwork.com/news/govt-cuts-2450-employee-positions-across-federal-ministries-62-85.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796439705.2229583,
    "en": "Warming permafrost in Himalayas causes catastrophic avalanches and floods",
@@ -11965,9 +11929,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797044485.1420941,
+   "en": "Three police personnel face action over negligence in Surkhet woman's murder case",
+   "ne": "Three police personnel face action over negligence in Surkhet woman's murder case",
+   "link": "https://kathmandupost.com/national/2026/12/12/police-dismissal-of-women-s-calls-for-help-often-leads-to-tragedy",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797043851,
+ "updated": 1797044489,
  "pending_since": 1797043846.8932965,
  "fb_blocks": [
   1790350880.4125228,
