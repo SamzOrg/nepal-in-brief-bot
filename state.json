@@ -3032,29 +3032,6 @@
    "hits": 1
   },
   {
-   "title": "कांग्रेस देउवा पक्षको महाधिवेशनमा पाँच हजार ९४५ मत खस्यो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509829",
-   "source": "Baahrakhari",
-   "ts": 1797042544,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कांग्रेस देउवा पक्षको महाधिवेशनमा पाँच हजार ९४५ मत खस्यो",
-   "en": "कांग्रेस देउवा पक्षको महाधिवेशनमा पाँच हजार ९४५ मत खस्यो",
-   "ne": "कांग्रेस देउवा पक्षको महाधिवेशनमा पाँच हजार ९४५ मत खस्यो",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Deuba",
-    "Convention"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "He started on YouTube. Now 'SLC' brings his journey full circle",
    "summary": "Rohit Maharjan, the creator behind 'RisingStar Nepal,' is back with his first feature film, 'SLC'.",
    "link": "https://kathmandupost.com/art-culture/2026/12/12/he-started-on-youtube-now-slc-brings-his-journey-full-circle",
@@ -3332,17 +3309,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796438460.435953,
-   "en": "रास्वपा भगौडाहरूको पार्टी हो : पूर्वप्रधानमन्त्री प्रचण्ड",
-   "ne": "रास्वपा भगौडाहरूको पार्टी हो : पूर्वप्रधानमन्त्री प्रचण्ड",
-   "link": "https://www.setopati.com/politics/404037",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796439067.2319407,
    "en": "Government cuts 2,450 employee positions across 18 federal ministries",
@@ -11988,10 +11954,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797043850.3463805,
+   "en": "कांग्रेस महाधिवेशन: नयाँ नेतृत्वका लागि ५,९४५ मत खस्यो",
+   "ne": "कांग्रेस महाधिवेशन: नयाँ नेतृत्वका लागि ५,९४५ मत खस्यो",
+   "link": "https://baahrakhari.com/detail/509829",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797043257,
- "pending_since": null,
+ "updated": 1797043851,
+ "pending_since": 1797043846.8932965,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
