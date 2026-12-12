@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/wow-nepal-festival-returns.html": 1796882495.3422737,
-  "https://www.ujyaaloonline.com/detail/134306": 1796882495.3422737,
-  "http://english.ratopati.com/story/90285/teenager-dies-after-being-hit-by-tipper-truck": 1796882495.3422737,
-  "https://kathmandupost.com/province-no-2/2026/12/10/wild-elephant-found-dead-in-saptari-cause-unknown": 1796882495.3422737,
   "https://risingnepaldaily.com/news/89585": 1796883047.7205973,
   "https://english.onlinekhabar.com/jaya-rani-tharu-wins-two-golds.html": 1796883047.7205973,
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1LTFpBM3NyMFJ1OWpQQjFaOFZtTEtuaEJVbFhqa3pzbW1zX1M2S2xTbWcyb0Z5cktkVjdQNFZIZWp4eXdHT1JRaWszU215S3JfWWdHY0lobFlKMmxUbC15bEtPektWWGU2eHhOX2pKWmF0dw?oc=5": 1796883047.7205973,
@@ -1836,7 +1832,9 @@
   "https://baahrakhari.com/detail/509840": 1797053465.0565548,
   "http://english.ratopati.com/story/90564/teku-hospital-conducts-preparedness-exercise-to-deal-with-emergency-health-crisis": 1797053465.0565548,
   "https://baahrakhari.com/detail/509839": 1797053465.0565548,
-  "http://english.ratopati.com/story/90573/final-results-of-party-elections-announced-who-won-from-office-bearers-to-central-members-full-details": 1797054659.3793554
+  "http://english.ratopati.com/story/90573/final-results-of-party-elections-announced-who-won-from-office-bearers-to-central-members-full-details": 1797054659.3793554,
+  "http://english.ratopati.com/story/90577/toxic-gas-leak-at-pharmaceutical-factory-in-maharashtra-five-workers-die": 1797055845.3142326,
+  "https://gorkhapatraonline.com/news/232408": 1797055845.3142326
  },
  "queue": [
   {
@@ -4095,29 +4093,6 @@
    "hits": 1
   },
   {
-   "title": "Five including former ward chairman arrested with 168kg of marijuana in Siraha",
-   "summary": "Siraha. Siraha police have taken under control five people including a former ward chairman involved in the business of banned...",
-   "link": "http://english.ratopati.com/story/90568/former-ward-chairman-and-four-associates-arrested-with-marijuana-after-firing-in-the-air-in-siraha",
-   "source": "Ratopati EN",
-   "ts": 1797052100,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/karobari_xgui5VwfPr.webp",
-   "lang": "en",
-   "hl": "Five including former ward chairman arrested with 168kg of marijuana in Siraha",
-   "en": "Five including former ward chairman arrested with 168kg of marijuana in Siraha",
-   "ne": "Five including former ward chairman arrested with 168kg of marijuana in Siraha",
-   "imp": 3,
-   "tags": [
-    "Siraha",
-    "Marijuana",
-    "Arrest"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "अमेरिकी सरकारको शटडाउन टर्‍यो, ट्रम्प प्रशासनलाई राहत",
    "summary": "विधेयकले आगामी मार्च १९ सम्म संघीय सरकारी निकाय सञ्चालनका लागि बजेट उपलब्ध गराउनेछ। यसले अधिकांश सरकारी निकायको खर्च अहिलेको स्तरमै कायम राख्नेछ।",
    "link": "https://www.setopati.com/politics/404628",
@@ -4255,20 +4230,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Five Workers Dead in Chemical Factory Gas Leak in India",
+   "summary": "Mumbai. Five workers have died due to toxic gas leakage at a medicine and chemical production factory in Chhatrapati Sambhajinagar,...",
+   "link": "http://english.ratopati.com/story/90577/toxic-gas-leak-at-pharmaceutical-factory-in-maharashtra-five-workers-die",
+   "source": "Ratopati EN",
+   "ts": 1797055675,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/image-15_g3Pf5jeWYQ.webp",
+   "lang": "en",
+   "hl": "Five Workers Dead in Chemical Factory Gas Leak in India",
+   "en": "Five Workers Dead in Chemical Factory Gas Leak in India",
+   "ne": "Five Workers Dead in Chemical Factory Gas Leak in India",
+   "imp": 1,
+   "tags": [
+    "India",
+    "FactoryGasLeak",
+    "Accident"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796450492.181139,
-   "en": "Prachanda Urges Stronger, People-Centred Local Governments in Kavrepalanchok",
-   "ne": "Prachanda Urges Stronger, People-Centred Local Governments in Kavrepalanchok",
-   "link": "https://english.khabarhub.com/2026/05/578059/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796451053.948066,
    "en": "Nepal's first modern road tunnel took nearly seven years to build as engineers battled rockfalls, collaps",
@@ -12903,9 +12890,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797055849.4225411,
+   "en": "Five Arrested with 168kg of Marijuana in Siraha",
+   "ne": "Five Arrested with 168kg of Marijuana in Siraha",
+   "link": "http://english.ratopati.com/story/90568/former-ward-chairman-and-four-associates-arrested-with-marijuana-after-firing-in-the-air-in-siraha",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797055288,
+ "updated": 1797055849,
  "pending_since": 1797054046.4305058,
  "fb_blocks": [
   1790350880.4125228,
