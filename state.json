@@ -3593,29 +3593,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Protests China's Construction Along Bhotekoshi River at Border",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOW9GY1pKODU0TWVIeFhvYkFnNXNob0Z3eXdQWVg0ckZiMGtCZWZDaUZ5YkVmeWVsLVpWMjBkbFNqVE1HcC1ucUFiS0ZlSVhscU9QOU41NDVCWXdwS0JseExCcHFUbkZxcDNxVml4RkpYY0t6U2Y1X2RkLVhKTlNaMjdJVGl4dFlxN2ZodVlpaWVhRUYwb05iSQ?oc=5",
-   "source": "News On AIR",
-   "ts": 1797040736,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Protests China's Construction Along Bhotekoshi River at Border",
-   "en": "Nepal Protests China's Construction Along Bhotekoshi River at Border",
-   "ne": "Nepal Protests China's Construction Along Bhotekoshi River at Border",
-   "imp": 4,
-   "tags": [
-    "China",
-    "Bhotekoshi",
-    "BorderIssue"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "NFL teams begin signing spree ahead of December 26 auction",
    "summary": "Kiran Chemjong, Ayush Ghalan and Mani Kumar Lama headline early marquee deals as player registrations open for the 10-team league.",
    "link": "https://kathmandupost.com/sports/2026/12/12/nfl-teams-begin-signing-spree-ahead-of-december-26-auction",
@@ -3915,17 +3892,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796442677.0874965,
-   "en": "Nepali Congress leader Purna Bahadur Khadka stands alone amid party transition",
-   "ne": "Nepali Congress leader Purna Bahadur Khadka stands alone amid party transition",
-   "link": "https://english.onlinekhabar.com/purna-bahadur-khadka-stands-alone.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796443307.588082,
    "en": "गेलेफु टी-२० क्रिकेटमा आज नेपाल 'ए' र थाइल्याण्ड भिड्दै",
@@ -12560,10 +12526,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797048087.7740912,
+   "en": "Nepal Protests China's Construction Along Bhotekoshi River at Border",
+   "ne": "Nepal Protests China's Construction Along Bhotekoshi River at Border",
+   "link": "https://newsonair.gov.in/nepal-protests-chinas-construction-along-bhotekoshi-river-at-border/",
+   "source": "News On AIR",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1797047463,
- "pending_since": null,
+ "updated": 1797048089,
+ "pending_since": 1797048081.4016724,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
