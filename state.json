@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90231/infrastructure-conference-here-is-the-schedule-for-the-second-day": 1796865064.7811947,
-  "https://www.setopati.com/sports/NationalGames/404433": 1796865064.7811947,
   "https://english.khabarhub.com/2026/10/578679/": 1796866267.3414943,
   "https://english.khabarhub.com/2026/10/578668/": 1796866267.3414943,
   "https://kathmandupost.com/money/2026/12/10/nepal-s-rs3-7-trillion-investment-ambition-runs-ahead-of-its-preparations": 1796866267.3414943,
@@ -1924,7 +1922,9 @@
   "https://baahrakhari.com/detail/509820": 1797037280.5883944,
   "https://www.ujyaaloonline.com/detail/134356": 1797037280.5883944,
   "https://www.ujyaaloonline.com/detail/134355": 1797037280.5883944,
-  "https://gorkhapatraonline.com/news/232365": 1797037846.9147556
+  "https://gorkhapatraonline.com/news/232365": 1797037846.9147556,
+  "http://english.ratopati.com/story/90528/new-marketing-of-eggs-fair-prices-for-farmers-and-consumers": 1797038448.0875952,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdW5jUXpvUnQ0dVNYZXlILWZFeEU3QkFSZUpOWV9KWjV3LVNpeDF2RFlJeGdiRWxpTzBRa1U0RzNaX3BVdENKZU1kVS1lR2N6Rl9QbnBJc0xXeVB4N0xqeXRpXzl5aFdlTGFia1ZsN3Z5V2JGTkl0VGZVM2xzczNRTkxBZnJZdjZQdjZiYkRCYVU5cWVGMmc1enlYbmF4OFNNQmRYcFpZRGRuX24yUmtKTg?oc=5": 1797038448.0875952
  },
  "queue": [
   {
@@ -1972,29 +1972,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "December 12, 2026: Bhutan vs Nepal A Prediction Market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSHRNTkJtN0w0aXJtVzlKQ3hBMTlZbXNkUV92U0dkMzgwaVZQcXktaXE3WExfemsyZk9iQ0JHVGtSTmhWZFA1eTJPd0tKNnh0T1k1QUpDTG1UT0lrbjM3cm1iQmg0Y2JfU0dyZ29jRTNMWERFY2REb0RYcmJERzdHbTNpMUNzT19jWDVQV056RFctUWR2N1E0?oc=5",
-   "source": "Robinhood",
-   "ts": 1797009574,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "December 12, 2026: Bhutan vs Nepal A Prediction Market",
-   "en": "December 12, 2026: Bhutan vs Nepal A Prediction Market",
-   "ne": "December 12, 2026: Bhutan vs Nepal A Prediction Market",
-   "imp": 1,
-   "tags": [
-    "Bhutan",
-    "Nepal",
-    "PredictionMarket"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "AASIA/NEPAL - New Diocese of Kathmandu, Father Perumana: \"Our God is a God of surprises\"",
@@ -2084,29 +2061,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Rainfall in Sudurpashchim and Karnali Provinces",
-   "summary": "Kathmandu. In the last 12 hours, light to moderate rainfall has occurred in many places in Sudurpashchim Province and some...",
-   "link": "http://english.ratopati.com/story/90524/rain-in-various-parts-of-sudurpaschim-and-karnali",
-   "source": "Ratopati EN",
-   "ts": 1797032743,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rain-(16)_b8axDETGiF.jpg",
-   "lang": "en",
-   "hl": "Rainfall in Sudurpashchim and Karnali Provinces",
-   "en": "Rainfall in Sudurpashchim and Karnali Provinces",
-   "ne": "Rainfall in Sudurpashchim and Karnali Provinces",
-   "imp": 3,
-   "tags": [
-    "Sudurpashchim",
-    "Karnali",
-    "Rainfall"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "Teaser for Nepali film 'Chiranjivi Bhavah' released during Maghe Sankranti",
@@ -11004,9 +10958,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797038450.8347318,
+   "en": "Light to moderate rainfall reported in Sudurpashchim and Karnali",
+   "ne": "Light to moderate rainfall reported in Sudurpashchim and Karnali",
+   "link": "http://english.ratopati.com/story/90524/rain-in-various-parts-of-sudurpaschim-and-karnali",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797037853,
+ "updated": 1797038451,
  "pending_since": 1797037846.9147556,
  "fb_blocks": [
   1790350880.4125228,
