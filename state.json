@@ -1658,7 +1658,8 @@
   "https://www.gorkhapatraonline.com/news/232462": 1797103865.5400283,
   "https://www.gorkhapatraonline.com/news/232461": 1797103865.5400283,
   "https://www.gorkhapatraonline.com/news/232460": 1797103865.5400283,
-  "https://www.gorkhapatraonline.com/news/232459": 1797103865.5400283
+  "https://www.gorkhapatraonline.com/news/232459": 1797103865.5400283,
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR0k0TnM2ckZmbDBkTkR6UkZkM3BQLUMwUHRhZHpTWEhsTXRHN2pob1RIaDZtTzNXaGNEMHhYQXhRZ3I1dG1hSUI4YTBKVXl4Skg5ekhfQnotS3hicXYxMzZncHFwNm5kZThtc290RmdhS3BKNFdsOXc1WTl2dGh2UFN5MXhHYUx6TE91RmczMlNpdw?oc=5": 1797104448.1793044
  },
  "queue": [
   {
@@ -1819,29 +1820,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "विदेशमा रहेका नेपाली र जिल्लाबाहिर बस्नेलाई मतदानको व्यवस्था गरिनुपर्नेमा रास्वपाको जोड",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509870",
-   "source": "Baahrakhari",
-   "ts": 1797075483,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "विदेशमा रहेका नेपाली र जिल्लाबाहिर बस्नेलाई मतदानको व्यवस्था गरिनुपर्नेमा रास्वपाको जोड",
-   "en": "विदेशमा रहेका नेपाली र जिल्लाबाहिर बस्नेलाई मतदानको व्यवस्था गरिनुपर्नेमा रास्वपाको जोड",
-   "ne": "विदेशमा रहेका नेपाली र जिल्लाबाहिर बस्नेलाई मतदानको व्यवस्था गरिनुपर्नेमा रास्वपाको जोड",
-   "imp": 3,
-   "tags": [
-    "RSP",
-    "VotingRights",
-    "रास्वपा"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2048,30 +2026,6 @@
     "कुस्ती"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सप्तरीमा हराए चार सय ७१ सीमा स्तम्भ, नेपाल-भारतबिच पुनर्निर्माणमा सहमति",
-   "summary": "धीरेन्द्रप्रसाद साहसप्तरी, मङ्सिर २६ गते । नेपाल-भारत सीमा नाकाअन्तर्गत सप्तरीमा चार सय ७१ वटा सीमा स्तम्भ हराएका छन् । जिल्लाको ७८ किलोमिटर लामो भारतीय सीमामा रहेका छ सय ४९ वटा सी...",
-   "link": "https://gorkhapatraonline.com/news/232439",
-   "source": "Gorkhapatra",
-   "ts": 1797075556,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396093/conversions/sima-original.jpg",
-   "lang": "ne",
-   "hl": "सप्तरीमा हराए चार सय ७१ सीमा स्तम्भ, नेपाल-भारतबिच पुनर्निर्माणमा सहमति",
-   "en": "सप्तरीमा हराए चार सय ७१ सीमा स्तम्भ, नेपाल-भारतबिच पुनर्निर्माणमा सहमति",
-   "ne": "सप्तरीमा हराए चार सय ७१ सीमा स्तम्भ, नेपाल-भारतबिच पुनर्निर्माणमा सहमति",
-   "imp": 3,
-   "tags": [
-    "Saptari",
-    "BorderPillars",
-    "NepalIndia",
-    "सीमा"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11725,8 +11679,8 @@
    "cat": "sports"
   }
  ],
- "updated": 1797103867,
- "pending_since": 1797102646.4252636,
+ "updated": 1797104451,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
