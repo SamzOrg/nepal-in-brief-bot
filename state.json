@@ -1664,29 +1664,6 @@
  },
  "queue": [
   {
-   "title": "पशुपन्छी औषधी व्यवसायी सङ्घको अध्यक्षमा सुना बडाल निर्वाचित",
-   "summary": "सरोज ढुङ्गेल काठमाडौँ, मङ्सिर २६ गते । नेपाल पशुपन्छी औषधी व्यवसायी संघको अध्यक्षमा सुना सुवेदी बडाल निर्वाचित हुनुभएको छ । संघको १५ औँ राष्ट्रिय महाधिवेशन तथा ३५ औँ वार्षिक साधारण...",
-   "link": "https://gorkhapatraonline.com/news/232454",
-   "source": "Gorkhapatra",
-   "ts": 1797085352,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396117/conversions/suna-badal--original.jpg",
-   "lang": "ne",
-   "hl": "पशुपन्छी औषधी व्यवसायी सङ्घको अध्यक्षमा सुना बडाल निर्वाचित",
-   "en": "पशुपन्छी औषधी व्यवसायी सङ्घको अध्यक्षमा सुना बडाल निर्वाचित",
-   "ne": "पशुपन्छी औषधी व्यवसायी सङ्घको अध्यक्षमा सुना बडाल निर्वाचित",
-   "imp": 2,
-   "tags": [
-    "SunaBadal",
-    "Vets",
-    "Nepal"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "चलचित्र 'चिरञ्जीवी भवः'को टिजरमा के छ ?",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509885",
@@ -2147,29 +2124,6 @@
    "hits": 2
   },
   {
-   "title": "कोहलपुर मेडिकल कलेजमा अत्याधुनिक क्याथ ल्याब सेवा सुरु, मुटु रोगीलाई सहज",
-   "summary": "सिराज खान बाँके, मङ्सिर २६ गते । नेपालगन्ज मेडिकल कलेज शिक्षण अस्पताल कोहलपुरमा अत्याधुनिक क्याथ ल्याब सेवा औपचारिक रूपमा सञ्चालनमा ल्याएको छ । करिब ६ करोड रुपियाँको लगानीमा स्थापन...",
-   "link": "https://gorkhapatraonline.com/news/232462",
-   "source": "Gorkhapatra",
-   "ts": 1797096035,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396130/conversions/kohalpur-maedical-collage-ko-cathlab-original.jpg",
-   "lang": "ne",
-   "hl": "कोहलपुर मेडिकल कलेजमा अत्याधुनिक क्याथ ल्याब सेवा सुरु, मुटु रोगीलाई सहज",
-   "en": "कोहलपुर मेडिकल कलेजमा अत्याधुनिक क्याथ ल्याब सेवा सुरु, मुटु रोगीलाई सहज",
-   "ne": "कोहलपुर मेडिकल कलेजमा अत्याधुनिक क्याथ ल्याब सेवा सुरु, मुटु रोगीलाई सहज",
-   "imp": 3,
-   "tags": [
-    "KohalpurMedicalCollege",
-    "CathLab",
-    "मुटु"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Nepal's Reformist Writer",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PaFk3eHo4ajkyTjloR2JwcGpkcXRoTUVvYzdHUGpFZnNYT3gyY01SM3FvSDd4TkNrNkNNMGpzUU40VncyMkNpaVlud3A3Wm5R?oc=5",
@@ -2289,17 +2243,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796509252.4572427,
-   "en": "Massive landslide plunges into Nepal's Kali Gandaki River",
-   "ne": "Massive landslide plunges into Nepal's Kali Gandaki River",
-   "link": "https://www.straitstimes.com/videos/6405789807112",
-   "source": "The Straits Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796509868.0643003,
    "en": "After 100 days Nepal flood survivors still await government aid",
@@ -10934,9 +10877,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797114672.0139275,
+   "en": "कोहलपुर मेडिकल कलेजमा ६ करोडको लगानीमा क्याथ ल्याब सेवा सुरु",
+   "ne": "कोहलपुर मेडिकल कलेजमा ६ करोडको लगानीमा क्याथ ल्याब सेवा सुरु",
+   "link": "https://gorkhapatraonline.com/news/232462",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797114056,
+ "updated": 1797114674,
  "pending_since": 1797113448.013038,
  "fb_blocks": [
   1790350880.4125228,
