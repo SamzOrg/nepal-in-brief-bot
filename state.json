@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxONl94eHRQRC1TSVRtYzRRNHJrQmU4cFZwUVpsdTh2SVFJS19QSDVhRHdBdkZBekd0S0xDODg5bTZpZnRXVFFqUkR4a3dwUGlERlRqdGQ0Vkg1WFZ1VWFXdWNFTTdTWHdmZFJ0VjN3TWU3UjFGU3ppdEdfVmpocERpUTNKMGNEQ3BTZUN1elFRQUh6UGFDQWlMOEpR?oc=5": 1796880668.8678167,
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZENkNE5UX2tqWENndk1NM1A3WlZWSTcxZXVLN3VObVA4b0xiUk41SEROeGFyUFpxRzM1ck5YcHZ0cThWR1cwb1hnOVpTNlF0WFhwZXR3NXh6VndoX0NueGVBX1VNV1gzdTFtSXhOOUJMU2NreDRPMnd3eDd0SEtvZlJabUFkVDAyOEJZNGU2SjNTTGswc1NHemhMOXctM216bTU3dXZQdEdXRnBGUllpOVN5aG02NFloRUxNdjN3?oc=5": 1796880668.8678167,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmZGbDI5djRwd2dreU16dndUTTNnam04TTE2RThZVXVkY29IdlJnNG5qYlpiLWY4eFJyZF9xSVJMazBub2tINF9xZlZlZnJLRXVtSHRYdGJFZVc0Y0dHRkJNcTFfYjlSRFgtTXJndFlnTGhxX215eEFZMl9sYVVla1RvcmZfNGphTXFtZ1ppenpESFltMnhvUjBXMDhCZHpZZEpwRXgtQ2xWTmhmUklxejA1eGtuVzVVU1Q0dGIwcnlUdC1RV0Jic0V3?oc=5": 1796881247.3954327,
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUk9FRWRFY2NNSloyMXdCSk84ek5kaWJOSE44R2ZSeFFyWkxaZUp2dmhPVWNZSE9PQlRzeHBNaWs3cVRnMFVmdEFjclV3Q1ZxOXZ4bkFmcUJHNmtmWk1EX25vaFF6UFJ3Y1VLNGVKTHZSQWFDU2poYjhPcW9oMFo3TFZpajY0aVJ4RFlHdExheXBTbXBkSVJQeUdOb3FMd2o5N1JKQnU1aHA4Y0ZkRlktbGttZVlMdTRmcE5tNTllQQ?oc=5": 1796881247.3954327,
   "https://gorkhapatraonline.com/news/232167": 1796881247.3954327,
@@ -3995,29 +3993,6 @@
    "hits": 1
   },
   {
-   "title": "Woman killed in tiger attack in Kanchanpur",
-   "summary": "KANCHANPUR: A 48-year-old woman was killed in a tiger attack in Kanchanpur district. The victim, Dalli Khatri of Beldandi Rural Municipality-5, was found dead inside Shuklaphanta National Park on Saturday morning....",
-   "link": "https://english.khabarhub.com/2026/12/579001/",
-   "source": "Khabarhub EN",
-   "ts": 1797051791,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2023/10/Dead-_-Death-640x360.jpg",
-   "lang": "en",
-   "hl": "Woman killed in tiger attack in Kanchanpur",
-   "en": "Woman killed in tiger attack in Kanchanpur",
-   "ne": "Woman killed in tiger attack in Kanchanpur",
-   "imp": 3,
-   "tags": [
-    "TigerAttack",
-    "Kanchanpur",
-    "बाघ"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "युक्रेनमा कार बम विस्फोटमा एक जनरलसहित चार जनाको मृत्यु,",
    "summary": "युक्रेनको राजधानी किभमा भएको कार बम विस्फोटमा एक जनरलसहित चार जनाको मृत्यु भएको छ।",
    "link": "https://www.setopati.com/social/404629",
@@ -4361,17 +4336,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796448713.8386862,
-   "en": "WHO Agency Classifies Cannabis Smoking as Probably Carcinogenic to Humans",
-   "ne": "WHO Agency Classifies Cannabis Smoking as Probably Carcinogenic to Humans",
-   "link": "http://english.ratopati.com/story/89598/who-research-concludes-that-marijuana-use-can-cause-cancer",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1796449255.1045246,
    "en": "Rs. 480 Million Distributed to Flood-Affected Families in Rasuwa-BhoteKoshi",
@@ -13006,10 +12970,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1797054053.0244484,
+   "en": "48-Year-Old Woman Killed in Tiger Attack in Kanchanpur District",
+   "ne": "48-Year-Old Woman Killed in Tiger Attack in Kanchanpur District",
+   "link": "https://english.khabarhub.com/2026/12/579001/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797053471,
- "pending_since": null,
+ "updated": 1797054053,
+ "pending_since": 1797054046.4305058,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
