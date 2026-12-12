@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90354/women-will-lead-infrastructure-development-minister-chaudhary": 1796907687.4668887,
   "https://baahrakhari.com/detail/509709": 1796908254.39145,
   "https://english.khabarhub.com/2026/10/578760/": 1796908854.483763,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1g1VGNfX3daSUxkYTRvZWhQa3ZkcGExS2tuTXI0dHVEdkFNb0g1QVJzZUZTMVlOdDA4T0Fad0lPTC1wSkpGcTRVWUtpYWdndlhmTVdteWo3UF9OVGxYWndKN1FFTjVtRlMzSWpyd1loTVBPUXowMUtiTkJiWm9PaTZCMFIzR2ZPQThwaGJ4M1JRNThkVVZLa25iZ2tuc1UwcWl5TjZB?oc=5": 1796908854.483763,
@@ -1805,28 +1804,6 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "आज अन्तर्राष्ट्रिय तटस्थता दिवस मनाइँदै",
-   "summary": "टस्थताको नीति अन्तरराष्ट्रिय शान्ति र सुरक्षा सुदृढ गर्ने तथा विश्वका राष्ट्रबीच शान्तिपूर्ण, मैत्रीपूर्ण र पारस्परिक लाभका सम्बन्ध विकास गर्ने महत्वपूर्ण आधार हो ।",
-   "link": "https://www.ujyaaloonline.com/detail/134367",
-   "source": "Ujyaalo",
-   "ts": 1797051894,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/neutrality-day-1797051859.JPG",
-   "lang": "ne",
-   "hl": "आज अन्तर्राष्ट्रिय तटस्थता दिवस मनाइँदै",
-   "en": "आज अन्तर्राष्ट्रिय तटस्थता दिवस मनाइँदै",
-   "ne": "आज अन्तर्राष्ट्रिय तटस्थता दिवस मनाइँदै",
-   "imp": 1,
-   "tags": [
-    "NeutralityDay",
-    "World"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -4449,30 +4426,6 @@
    "hits": 1
   },
   {
-   "title": "NC directs districts to submit list of Deuba faction supporters within a week",
-   "summary": "KATHMANDU: The Nepali Congress (NC) has directed its district and House of Representatives (HoR) constituency committees to submit, within a week, a list of regional convention representatives allegedly involved in...",
-   "link": "https://english.khabarhub.com/2026/12/579057/",
-   "source": "Khabarhub EN",
-   "ts": 1797079506,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2022/02/Nepali-Congress-Meeting-640x360.png",
-   "lang": "en",
-   "hl": "NC directs districts to submit list of Deuba faction supporters within a week",
-   "en": "NC directs districts to submit list of Deuba faction supporters within a week",
-   "ne": "NC directs districts to submit list of Deuba faction supporters within a week",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "GaganThapa",
-    "DeubaFaction",
-    "कांग्रेस"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "देउवा, ओली र प्रचण्ड सम्झँदै लिङ्देनले भने- राप्रपाले पुस्तान्तरण गर्‍यो",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509874",
@@ -4779,17 +4732,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796475684.6471782,
-   "en": "भोटेकोशी बाढी प्रभावितलाई अहिलेसम्म ४८ करोड नगद सहायता वितरण",
-   "ne": "भोटेकोशी बाढी प्रभावितलाई अहिलेसम्म ४८ करोड नगद सहायता वितरण",
-   "link": "https://www.ujyaaloonline.com/detail/134165",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796476258.6454732,
    "en": "Deputy Speaker Thakur calls for concerted efforts to end dowry system",
@@ -13435,9 +13377,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797081050.0566556,
+   "en": "NC directs committees to submit list of rule-violating representatives within a week",
+   "ne": "NC directs committees to submit list of rule-violating representatives within a week",
+   "link": "https://english.khabarhub.com/2026/12/579057/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797080507,
+ "updated": 1797081052,
  "pending_since": 1797080480.079797,
  "fb_blocks": [
   1790350880.4125228,
