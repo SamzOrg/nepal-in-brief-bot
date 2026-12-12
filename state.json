@@ -1742,7 +1742,8 @@
   "http://english.ratopati.com/story/90645/bagmati-wins-gold-in-womens-volleyball": 1797076175.843992,
   "http://english.ratopati.com/story/90644/we-need-to-shake-off-the-dust-and-move-forward-again-lingden": 1797076175.843992,
   "https://www.setopati.com/sports/NationalGames/404664": 1797076175.843992,
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnZySmMyVUV3TDdCY0Z5bTVXYU9Da2xDQ2QySjFSWmxUeks4OHRZUlZtWEdRNEp5UUZTcV9CXzhGc1k3ZTJnN0wwV0lIUjNaV2M3T3RNTlhwbXItQWJhRkdiS2hxcjRwWTgwTUZ3NUhTWjUwSjdBMnctNXdKTGtIQk1lNW1VZ2k5dVVQRmJHTjd5cjNkbGZQalc0ZjhqcFRROUtza0ZBa0E?oc=5": 1797076175.843992
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVnZySmMyVUV3TDdCY0Z5bTVXYU9Da2xDQ2QySjFSWmxUeks4OHRZUlZtWEdRNEp5UUZTcV9CXzhGc1k3ZTJnN0wwV0lIUjNaV2M3T3RNTlhwbXItQWJhRkdiS2hxcjRwWTgwTUZ3NUhTWjUwSjdBMnctNXdKTGtIQk1lNW1VZ2k5dVVQRmJHTjd5cjNkbGZQalc0ZjhqcFRROUtza0ZBa0E?oc=5": 1797076175.843992,
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNYUY0X25ab3NhUXhXbDgtNGRId0VyVFhzR2NnbTdqRDJxbnRaellnWXA1OEJEWTFSSXpvRndNeXVrNTdKR01qZUFOaEktNEtYM3lCN0dZd29TZ1FEQ1gzYWlsSWpkVTNPVmlSOXJLd0xROVczM3YyelhlOEM1cWlsNDZjUmFYZGVjTUwycl9mSFhBRGtTRWlacjJsTW8zaV9pT2FreFpNb3VBSFRZZWJNbG9VMm5ORTE0UThQQkZ3bl91SlN1TnhOLWNUcFNZTWszNkx3aDd1dnBlc0JZa2dVWg?oc=5": 1797076247.8674126
  },
  "queue": [
   {
@@ -4125,28 +4126,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Kamal Thapa Declares Neutrality in RPP Convention, Cautions Against Corruption",
-   "summary": "Kathmandu. Rastriya Prajatantra Party leader Kamal Thapa has stated that he has no personal gain from any position and has...",
-   "link": "http://english.ratopati.com/story/90632/i-have-no-vested-interest-in-office-i-remain-neutral-as-a-guardian-of-the-party-kamal-thapa",
-   "source": "Ratopati EN",
-   "ts": 1797071932,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/img_2587_mmC7RZwlQQ.webp",
-   "lang": "en",
-   "hl": "Kamal Thapa Declares Neutrality in RPP Convention, Cautions Against Corruption",
-   "en": "Kamal Thapa Declares Neutrality in RPP Convention, Cautions Against Corruption",
-   "ne": "Kamal Thapa Declares Neutrality in RPP Convention, Cautions Against Corruption",
-   "imp": 3,
-   "tags": [
-    "KamalThapa",
-    "RPP"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Baglung Municipality Deposits Funds for 265 Girls Under 'Daughter of the City' Program",
@@ -13189,9 +13168,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797076251.1653504,
+   "en": "Kamal Thapa Declares Neutrality in RPP Convention in Kathmandu",
+   "ne": "Kamal Thapa Declares Neutrality in RPP Convention in Kathmandu",
+   "link": "http://english.ratopati.com/story/90632/i-have-no-vested-interest-in-office-i-remain-neutral-as-a-guardian-of-the-party-kamal-thapa",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797076181,
+ "updated": 1797076252,
  "pending_since": 1797075651.9778972,
  "fb_blocks": [
   1790350880.4125228,
