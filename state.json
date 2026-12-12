@@ -1802,7 +1802,8 @@
   "http://english.ratopati.com/story/90585/five-years-of-torture-and-imprisonment-in-nagpurs-egg-cell": 1797061849.782501,
   "https://baahrakhari.com/detail/509850": 1797062484.062126,
   "https://www.gorkhapatraonline.com/news/232414": 1797062484.062126,
-  "https://www.gorkhapatraonline.com/news/232413": 1797062484.062126
+  "https://www.gorkhapatraonline.com/news/232413": 1797062484.062126,
+  "http://english.ratopati.com/story/90606/nipah-infection-suspected-in-telangana-india-alert-raised-after-two-deaths-reported": 1797063047.3228712
  },
  "queue": [
   {
@@ -4645,7 +4646,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Three Arrested for Selling Goat Meat as Mutton in Kathmandu",
@@ -4855,30 +4856,6 @@
    "hits": 2
   },
   {
-   "title": "लगानीकर्तामा लगानीको सुरक्षा र प्रतिफलको प्रत्याभूति नै देखिएको छैन",
-   "summary": "",
-   "link": "https://www.ujyaaloonline.com/detail/134372",
-   "source": "Ujyaalo",
-   "ts": 1797058980,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/11-1797058677.jpg",
-   "lang": "ne",
-   "hl": "लगानीकर्तामा लगानीको सुरक्षा र प्रतिफलको प्रत्याभूति नै देखिएको छैन",
-   "en": "लगानीकर्तामा लगानीको सुरक्षा र प्रतिफलको प्रत्याभूति नै देखिएको छैन",
-   "ne": "लगानीकर्तामा लगानीको सुरक्षा र प्रतिफलको प्रत्याभूति नै देखिएको छैन",
-   "imp": 3,
-   "tags": [
-    "Investment",
-    "Investors",
-    "Economy",
-    "लगानी"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "चुमनुब्रीका दुर्गम बस्तीमा फोरजी सेवा विस्तार हुँदै",
    "summary": "अस्मिता सिंखडागोरखा, मङ्सिर २६ गते । उत्तरी गोरखाको चुमनुब्री गाउँपालिकाका विभिन्न दुर्गम बस्तीमा फोरजी मोबाइल इन्टरनेट सेवा विस्तार गरिने भएको छ । नेपाल टेलिकमको वायरलेस सेवा निर्...",
    "link": "https://gorkhapatraonline.com/news/232413",
@@ -4949,17 +4926,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796457685.3427598,
-   "en": "पर्सामा १५९ किलो चरेससहित चारजना पक्राउ",
-   "ne": "पर्सामा १५९ किलो चरेससहित चारजना पक्राउ",
-   "link": "https://baahrakhari.com/detail/509118",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796458257.5886703,
    "en": "Three Arrested in Sunsari with Over 46 Grams of Brown Sugar-like Substance",
@@ -13594,9 +13560,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797063051.2099464,
+   "en": "छैटौँ पूर्वाधार सम्मेलनमा ४७ परियोजना प्रस्तुत, २८ मा मात्र आयो आशय पत्र",
+   "ne": "छैटौँ पूर्वाधार सम्मेलनमा ४७ परियोजना प्रस्तुत, २८ मा मात्र आयो आशय पत्र",
+   "link": "https://www.ujyaaloonline.com/detail/134372",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797062489,
+ "updated": 1797063051,
  "pending_since": 1797062484.062126,
  "fb_blocks": [
   1790350880.4125228,
