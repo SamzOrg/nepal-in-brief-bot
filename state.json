@@ -1624,7 +1624,8 @@
   "https://gorkhapatraonline.com/news/232503": 1797135512.742126,
   "https://gorkhapatraonline.com/news/232502": 1797135512.742126,
   "https://gorkhapatraonline.com/news/232501": 1797135512.742126,
-  "https://gorkhapatraonline.com/news/232500": 1797135512.742126
+  "https://gorkhapatraonline.com/news/232500": 1797135512.742126,
+  "http://english.ratopati.com/story/90696/nrna-demands-establishment-of-remittance-investment-authority-14-point-doha-declaration-issued": 1797136268.3775923
  },
  "queue": [
   {
@@ -3562,29 +3563,6 @@
     "Malaga"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Muglin-Malekhu Road Section Upgraded and Paved",
-   "summary": "Kathmandu. The upgrading and blacktopping work of the Muglin-Malekhu road section under the Prithvi Highway has been started. The blacktopping...",
-   "link": "http://english.ratopati.com/story/90694/blacktop-work-on-muglin-malekhu-road-section-intensifies",
-   "source": "Ratopati EN",
-   "ts": 1797135031,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/2-muglin-sadak-pitch_nepal-photo-library-8_2DcKSSg43M.webp",
-   "lang": "en",
-   "hl": "Muglin-Malekhu Road Section Upgraded and Paved",
-   "en": "Muglin-Malekhu Road Section Upgraded and Paved",
-   "ne": "Muglin-Malekhu Road Section Upgraded and Paved",
-   "imp": 3,
-   "tags": [
-    "MuglinMalekhuRoad",
-    "Infrastructure",
-    "Transport"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -12397,9 +12375,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797136271.775736,
+   "en": "Muglin-Malekhu Road Section on Prithvi Highway Upgraded and Paved",
+   "ne": "Muglin-Malekhu Road Section on Prithvi Highway Upgraded and Paved",
+   "link": "http://english.ratopati.com/story/90694/blacktop-work-on-muglin-malekhu-road-section-intensifies",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797135660,
+ "updated": 1797136273,
  "pending_since": 1797135652.8661458,
  "fb_blocks": [
   1790350880.4125228,
