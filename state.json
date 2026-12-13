@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTFhIT2Fjd3dQM3ZITkRxLWVRcTBqOHN0dzJWV0ZtaGlIM0ZkWnBobmF2MVBEVUdpN1R5TE5GU2puMEhWMnhDWkpoSS1fdGUwLVZpTG1lb0JuY2NRWVI5UlhKQmFkek84TFUwODFGNURYdXg1bmhGbkNFMUp6TlQtYmtsMDlRRUd0azI3eUxZTXBOdWtnUV9yLWU5b20xWUp2Tl8zeV85NWFjbTFuRGpSU3EySzUwWGpReHMzaHJNZGF4MEVsU1pOajEtMktxTTB3NkpvMC0zdVd2cEMxakppQlpwaEJiUHM3NHQ4?oc=5": 1797018050.1516483,
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSE9CZERHczZWbGZpYUdMTzl1cXpwUEZmRXlWQU9nc2tzbjAxcU82RHJWa1pGT2NIRnhUbnppQkVYc0lFMzdZLV9iaWZuWFVocTBlTS12c09iR0RRLVVpejJxc1dFczJjMW5jZXNSOWRGZTBsdVZZMkZtNHJINmtNaHVfT2hSWW1DYVhDY21DeGtXeUNHTjIya3JtcnctZFBaZVFETWVQMVIzRXNqTlow0gG8AUFVX3lxTE5aUEd6UUdhX1MwZ2s5VG53bHJsVHFKTkxpb0FIU2p6Rl9FNmlITDJKRndVWUVjeFZRR0xUM1Y4TUVral81WXpvdl9oUVR3ZzB2QW1taVlhV2F2cmU4Zk1wektDQ2VQM004SUU2UUNrVXBySEVYcEJWV3VYajl0R3FBT1ZydjdmYUw0MlNUUllmeng1ZmEtRXFFbTVocGtiXzNoSGR1N2hvNFR1OXJNQS00STFNU1FRa3ZrQkY5?oc=5": 1797018657.5475664,
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10R3htQ2JfWWVVOUlsQ0l5bFdpei1Jdm5za2szNzZwWWllYWw0UE5CM3VjQWpPZUphVkxfcHpmWW04UlBvbnJSNHh3R2dWRFRpUkdvZDRNTVVEa1RPa0VXdw?oc=5": 1797020448.7914023,
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnNjVWNEclNIenJyaWVoOHE1THVVajd1R2FPWE5tTnhNWVkyc1R2Z2JDZ29QcXFpOWNXMVREM2wyLXhNS3U1RDk3bWczeENDMndNTTZLZjhxeFU3NzJMQVpHYUtyYU9FOWloQThHakNOUnh1V01NeXMyWkQzNXpPVndNNmxMTms2clhlYUtwX25USlB3UjdjTzNZdUdiYXlxVVUxUGx2UG9JX3dRaTNfNnZET3NVS0pPbXhLLUlQcHVyb0dEV1Rj?oc=5": 1797021655.425284,
@@ -1564,29 +1563,6 @@
  },
  "queue": [
   {
-   "title": "9 killed, 7 injured in attack on buses in Pakistan's Balochistan",
-   "summary": "At least nine people, including eight security personnel, have been killed in an attack by an armed group in Lasbela district of Pakistan's Balochistan province. Government officials confirmed the incident, saying the...",
-   "link": "https://english.onlinekhabar.com/9-killed-7-injured-in-attack-on-buses-in-pakistans-balochistan.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797162160,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/pak.jpg",
-   "lang": "en",
-   "hl": "9 killed, 7 injured in attack on buses in Pakistan's Balochistan",
-   "en": "9 killed, 7 injured in attack on buses in Pakistan's Balochistan",
-   "ne": "9 killed, 7 injured in attack on buses in Pakistan's Balochistan",
-   "imp": 1,
-   "tags": [
-    "Pakistan",
-    "Balochistan",
-    "Attack"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "लागुऔषधसहित २२ जना पक्राउ",
    "summary": "काठमाडौँ, मङ्सिर २७ गते । नियमित गस्तीमा रहेको प्रहरी टोलीले देशका विभिन्न भागबाट लागुऔषधसहित २२ जनालाई पक्राउ गरेको छ । केन्द्रीय प्रहरी समाचारकक्षका अनुसार त्रिभुवन अन्तरराष्ट्रि...",
    "link": "https://gorkhapatraonline.com/news/232564",
@@ -1608,51 +1584,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "एआईको सम्भावना र चुनौतीबारे बहस",
-   "summary": "काठमाडौँ, मङ्सिर २७ गते । कृत्रिम बौद्धिकता (एआई) को विकास र विस्तारसँगै यसले मानव जीवन, समाज र संस्कृतिमा पार्ने प्रभावबारे बहस हुन थालेको छ । आइतबार काठमाडौँमा एआई र संस्कृतिबिचक...",
-   "link": "https://gorkhapatraonline.com/news/232563",
-   "source": "Gorkhapatra",
-   "ts": 1797162524,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396261/conversions/WhatsApp-Image-2026-12-13-at-17.12.15-original.jpg",
-   "lang": "ne",
-   "hl": "एआईको सम्भावना र चुनौतीबारे बहस",
-   "en": "एआईको सम्भावना र चुनौतीबारे बहस",
-   "ne": "एआईको सम्भावना र चुनौतीबारे बहस",
-   "imp": 2,
-   "tags": [
-    "Technology",
-    "Debate"
-   ],
-   "cat": "tech",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "क्युबामाथि सम्भावित अमेरिकी सैन्य कारबाहीबारे ट्रम्पले के भने ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509974",
-   "source": "Baahrakhari",
-   "ts": 1797162499,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "क्युबामाथि सम्भावित अमेरिकी सैन्य कारबाहीबारे ट्रम्पले के भने ?",
-   "en": "क्युबामाथि सम्भावित अमेरिकी सैन्य कारबाहीबारे ट्रम्पले के भने ?",
-   "ne": "क्युबामाथि सम्भावित अमेरिकी सैन्य कारबाहीबारे ट्रम्पले के भने ?",
-   "imp": 1,
-   "tags": [
-    "USA",
-    "Cuba",
-    "DonaldTrump"
-   ],
-   "cat": "world",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "अछाममा दुई कार्यालयका लेखापालको मोबाइल प्रहरी नियन्त्रणमा",
@@ -1949,29 +1880,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Seven dead, 1,300 injured in blasts at Serbian explosives factory",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRlpuelo4U2JoTXB4eWtCRkNFZW90ek5rSE9HYnAydXlVV3FUQmRpYzRjckYtSmN0VDlpVFpxWnh1akIzSTVJcUhndnctQjBxZWtaZXZYbFRLLVpOU245RjNkUW9BWTBlaTVPZXBWdzdhUmMtcTd0RmduZmE3TkVqYkVndkE5WnBKcHdlQkdnaHRPelJzUHliaHlGZHUybUJKYjdpOXdBTy1saVZ5OHpUallLSm5nejVlZVlOblBZeFBJU3R2bEJEdXhHS2M?oc=5",
-   "source": "myRepublica",
-   "ts": 1797162239,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Seven dead, 1,300 injured in blasts at Serbian explosives factory",
-   "en": "Seven dead, 1,300 injured in blasts at Serbian explosives factory",
-   "ne": "Seven dead, 1,300 injured in blasts at Serbian explosives factory",
-   "imp": 1,
-   "tags": [
-    "Serbia",
-    "Explosion",
-    "Factory"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
@@ -11407,8 +11315,8 @@
    "cat": "crime"
   }
  ],
- "updated": 1797190850,
- "pending_since": null,
+ "updated": 1797191450,
+ "pending_since": 1797191448.955779,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
