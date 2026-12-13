@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/232319": 1796982051.1592996,
-  "https://www.gorkhapatraonline.com/news/232317": 1796982051.1592996,
-  "https://www.gorkhapatraonline.com/news/232316": 1796982051.1592996,
-  "https://www.gorkhapatraonline.com/news/232315": 1796982051.1592996,
-  "https://www.gorkhapatraonline.com/news/232314": 1796982051.1592996,
-  "https://www.gorkhapatraonline.com/news/232313": 1796982051.1592996,
-  "https://www.gorkhapatraonline.com/news/232311": 1796982051.1592996,
-  "https://theannapurnaexpress.com/story/69526": 1796982051.1592996,
   "https://risingnepaldaily.com/news/89649": 1796982659.3774223,
   "https://www.setopati.com/politics/404587": 1796982659.3774223,
   "https://gorkhapatraonline.com/news/232324": 1796982659.3774223,
@@ -1610,7 +1602,8 @@
   "https://www.setopati.com/opinion/404733": 1797154846.3901916,
   "https://baahrakhari.com/detail/509950": 1797154846.3901916,
   "http://english.ratopati.com/story/90747/film-development-board-to-hold-all-party-meeting-every-one-and-a-half-months": 1797154846.3901916,
-  "https://www.setopati.com/politics/404734": 1797154846.3901916
+  "https://www.setopati.com/politics/404734": 1797154846.3901916,
+  "https://risingnepaldaily.com/news/89723": 1797155455.8644679
  },
  "queue": [
   {
@@ -1658,29 +1651,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "सुन्तला प्रवर्धन गर्न टिपाइ उत्सव",
-   "summary": "दैलेख समाचारदातादैलेख, मङ्सिर २७ गते । सुन्तला खेतीको प्रवर्धन, उत्पादनको गुणस्तर वृद्धि गर्न दैलेखमा सुन्तला फल टिपाइ उत्सव आयोजना गरिएको छ । जिल्लाको डुङ्गेश्वर गाउँपालिका-२ स्थि...",
-   "link": "https://gorkhapatraonline.com/news/232479",
-   "source": "Gorkhapatra",
-   "ts": 1797126155,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396152/conversions/Suntala-tipai-original.jpg",
-   "lang": "ne",
-   "hl": "सुन्तला प्रवर्धन गर्न टिपाइ उत्सव",
-   "en": "सुन्तला प्रवर्धन गर्न टिपाइ उत्सव",
-   "ne": "सुन्तला प्रवर्धन गर्न टिपाइ उत्सव",
-   "imp": 2,
-   "tags": [
-    "Orange",
-    "Festival",
-    "सुन्तला"
-   ],
-   "cat": "agriculture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Dilu, Padam, Babita win NAFIJ awards",
@@ -5928,29 +5898,6 @@
    "hits": 1
   },
   {
-   "title": "गृहमन्त्री गुरूङले आधा घन्टा शौचालयमा थुने वीर अस्पतालका सफाइ कर्मचारीलाई",
-   "summary": "अस्पतालको सरसफाइको जिम्मा लिएको इन्फोटेक कम्पनीका सुपरभाइजरलाई आधा घन्टा शौचालयमा थुनेको उनको सचिवालयले जानकारी दिएको छ।",
-   "link": "https://www.setopati.com/social/404735",
-   "source": "Setopati",
-   "ts": 1797153401,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "गृहमन्त्री गुरूङले आधा घन्टा शौचालयमा थुने वीर अस्पतालका सफाइ कर्मचारीलाई",
-   "en": "गृहमन्त्री गुरूङले आधा घन्टा शौचालयमा थुने वीर अस्पतालका सफाइ कर्मचारीलाई",
-   "ne": "गृहमन्त्री गुरूङले आधा घन्टा शौचालयमा थुने वीर अस्पतालका सफाइ कर्मचारीलाई",
-   "imp": 4,
-   "tags": [
-    "HomeMinister",
-    "Gurung",
-    "Abuse"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Rastriya Prajatantra Party Convention: Lingden and Shahi Register Candidacies for President",
    "summary": "Kathmandu. Current President Rajendra Lingden and Gyanendra Shahi have registered their candidacies for the post of President of the Rastriya...",
    "link": "http://english.ratopati.com/story/90749/lingden-and-shahi-file-candidacies-for-rpp-chairmanship",
@@ -6064,17 +6011,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796550055.5254176,
-   "en": "Govt drops Bhrikutimandap from Nepal Infrastructure Summit project list",
-   "ne": "Govt drops Bhrikutimandap from Nepal Infrastructure Summit project list",
-   "link": "https://english.onlinekhabar.com/govt-drops-bhrikutimandap.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796550656.4921534,
    "en": "लगानी सम्मेलनमा ३७ खर्ब बढीका ४५ परियोजना प्रस्तुत हुने, २५ देशका लगानीकर्ता आउँदै",
@@ -14698,10 +14634,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797155478.5311542,
+   "en": "गृहमन्त्री गुरूङद्वारा वीर अस्पतालका सफाइ सुपरभाइजर आधा घन्टा शौचालयमा थुनिए",
+   "ne": "गृहमन्त्री गुरूङद्वारा वीर अस्पतालका सफाइ सुपरभाइजर आधा घन्टा शौचालयमा थुनिए",
+   "link": "https://www.setopati.com/social/404735",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797154857,
- "pending_since": null,
+ "updated": 1797155480,
+ "pending_since": 1797155455.8644679,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
