@@ -1653,7 +1653,13 @@
   "https://gorkhapatraonline.com/news/232520": 1797138660.355396,
   "http://english.ratopati.com/story/90700/khemraj-shrestha-elected-as-nafiz-chairman": 1797138660.355396,
   "https://gorkhapatraonline.com/news/232505": 1797138660.355396,
-  "http://english.ratopati.com/story/90699/campaign-for-descendant-citizenship": 1797138660.355396
+  "http://english.ratopati.com/story/90699/campaign-for-descendant-citizenship": 1797138660.355396,
+  "https://risingnepaldaily.com/news/89713": 1797139249.4150515,
+  "http://english.ratopati.com/story/90711/the-price-of-gold-has-increased-what-is-the-trading-price-today": 1797139249.4150515,
+  "https://baahrakhari.com/detail/509919": 1797139249.4150515,
+  "http://english.ratopati.com/story/90710/one-lakh-fee-to-file-candidacy-for-rpp-chairmanship": 1797139249.4150515,
+  "http://english.ratopati.com/story/90709/why-did-the-police-seize-the-mobile-phones-of-more-than-two-dozen-employees": 1797139249.4150515,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2M1YU5lQlFVaXpPSzVTalgwd1l6YU4tZUJzLTVxaUVYZncxMmNEXzRYVDNDOFRacVUtUm95SWY3dmxIUzJNNENleG9QYm5pV1JCd0ZKcG5QSVRWVUJWTjZTQnk2d3pKcFpkUzhzRUs3eXFYTHI1Qlozc1psNm1GRlNYWjFva0tOcEdjTHNWV0hSaXh2T1cyM25fZGp2bEtBSUt1ME1IalBqcnZxdG9HMzVR?oc=5": 1797139249.4150515
  },
  "queue": [
   {
@@ -2609,7 +2615,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "१०० वर्ष अघिको गोर्खापत्र",
@@ -4169,29 +4175,6 @@
    "hits": 1
   },
   {
-   "title": "बाढीपछिको पुनर्निर्माणका लागि नेपाललाई आइएमएफको साढे १० करोड डलर सहयोग",
-   "summary": "अन्तर्राष्ट्रिय मुद्रा कोष (आइएमएफ) ले नेपाललाई १० करोड ५० लाख डलर आपतकालीन सहयोग स्वीकृत गरेको छ।",
-   "link": "https://www.setopati.com/kinmel/economy/404699",
-   "source": "Setopati",
-   "ts": 1797137580,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "बाढीपछिको पुनर्निर्माणका लागि नेपाललाई आइएमएफको साढे १० करोड डलर सहयोग",
-   "en": "बाढीपछिको पुनर्निर्माणका लागि नेपाललाई आइएमएफको साढे १० करोड डलर सहयोग",
-   "ne": "बाढीपछिको पुनर्निर्माणका लागि नेपाललाई आइएमएफको साढे १० करोड डलर सहयोग",
-   "imp": 4,
-   "tags": [
-    "IMF",
-    "Reconstruction",
-    "बाढी"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Humla's highlands covered in snow",
    "summary": "HUMLA: Snowfall and rain over the past three days have covered the highlands of Humla, including the district headquarters, Simkot. However, snowfall has been comparatively lighter this year than in previous years....",
    "link": "https://english.khabarhub.com/2026/13/579127/",
@@ -4258,7 +4241,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Two arrested with firearms and ammunition in Sarlahi",
@@ -13208,10 +13191,21 @@
    "n_ig": 0,
    "brk": true,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797139253.8802922,
+   "en": "आइएमएफले बाढीपछिको राहत र पुनर्निर्माणका लागि नेपाललाई १०.५ करोड डलर (१५ अर्ब २८ करोड रुपैयाँ) आपतकालीन सहयोग स्वीकृत",
+   "ne": "आइएमएफले बाढीपछिको राहत र पुनर्निर्माणका लागि नेपाललाई १०.५ करोड डलर (१५ अर्ब २८ करोड रुपैयाँ) आपतकालीन सहयोग स्वीकृत",
+   "link": "https://www.setopati.com/kinmel/economy/404699",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797138670,
- "pending_since": null,
+ "updated": 1797139255,
+ "pending_since": 1797139249.4150515,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
