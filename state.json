@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56MWt6Z1ozQXpZRDk1aTZhZ2duVVBlSHd5bXpfQUxialdiOERqeFJGakk4Z0g4YjFULW4xWkNMOWZmYXloVGM2RlQzdi1XSE5TWFE3TzF3?oc=5": 1797003073.0027502,
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2hjOVJJNl9mYzNOcHU2UkdLMUlrNWRKUGVpa283RWlqcEJwRGp5WFNsbXE3TS1Fb0duSWV3eWFiR0hxcl95UG5SYWZuS1gxQ0hGNUNUWElFa1duaUVlREg3VjNaQTE1V0M4QW9ZQWpSYlBmbmxqSXJDUG1xVkV5NEdxTXRTR3hfRmtSekllZ2hWU090UUVDM1dn?oc=5": 1797003073.0027502,
-  "https://gorkhapatraonline.com/news/232357": 1797003652.2646787,
-  "https://risingnepaldaily.com/news/89659": 1797003652.2646787,
   "https://english.khabarhub.com/2026/11/578948/": 1797004253.7522845,
   "http://english.ratopati.com/story/90513/baby-monkey-panch-who-became-famous-worldwide-through-japan-dies": 1797004253.7522845,
   "https://english.khabarhub.com/2026/11/578852/": 1797004253.7522845,
@@ -1565,7 +1561,8 @@
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbmdWS3hRZGNMQ0xUVHc5UF8wb1VacDdrYWNrakRfZ3l5OFZBS3dDcldudEJPcURmSlk2M0E4Z0ZmbmVqLVpZMnJkZnFLc1h4aDJFRXczRUM1bG9TNEs2c2Vlc2dJWGx0bzJZaV9CZHFEU3I0Z1ozWU8wUWhSQk1sUEVjOUc2a1VpblZ2ak1pRW9qM29KLUZ5MEw3R0VDbzVwcnFLSExXLWVkRjkxclNYVVlHQm5aRTBvVDk1Q1VRVWdjT3lVX0VkS2lXQ3BqQ28?oc=5": 1797175867.876343,
   "https://www.gorkhapatraonline.com/news/232568": 1797175867.876343,
   "https://www.gorkhapatraonline.com/news/232567": 1797175867.876343,
-  "https://www.gorkhapatraonline.com/news/232566": 1797175867.876343
+  "https://www.gorkhapatraonline.com/news/232566": 1797175867.876343,
+  "https://risingnepaldaily.com/news/89729": 1797176462.352304
  },
  "queue": [
   {
@@ -1615,29 +1612,6 @@
    "hits": 1
   },
   {
-   "title": "फाजिलमा परेका नायब सुब्बाको व्यवस्थापन गर्दै मन्त्रालय",
-   "summary": "काठमाडौँ, मङ्सिर २७ गते । भूमि व्यवस्था, सहकारी, सङ्घीय मामिला तथा सामान्य प्रशासन मन्त्रालयले फाजिलमा परेका नायब सुब्बा (नासु) हरूको धमाधम व्यवस्थापन गरिरहेको छ ।सरकारले गत वैशाखम...",
-   "link": "https://gorkhapatraonline.com/news/232537",
-   "source": "Gorkhapatra",
-   "ts": 1797147397,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396224/conversions/mantlay-photo-(1)-original.jpg",
-   "lang": "ne",
-   "hl": "फाजिलमा परेका नायब सुब्बाको व्यवस्थापन गर्दै मन्त्रालय",
-   "en": "फाजिलमा परेका नायब सुब्बाको व्यवस्थापन गर्दै मन्त्रालय",
-   "ne": "फाजिलमा परेका नायब सुब्बाको व्यवस्थापन गर्दै मन्त्रालय",
-   "imp": 2,
-   "tags": [
-    "CivilService",
-    "Nepal",
-    "प्रशासन"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पशुपति सेरामिक्सको दैनिक टायल्स उत्पादन क्षमता ५३ हजार वर्गमिटर पुग्ने",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509942",
@@ -1659,52 +1633,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "एमाले वडा अधिवेशन : सातदिनभित्र केन्द्रमा रिपोट पठाउनुपर्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509940",
-   "source": "Baahrakhari",
-   "ts": 1797147221,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एमाले वडा अधिवेशन : सातदिनभित्र केन्द्रमा रिपोट पठाउनुपर्ने",
-   "en": "एमाले वडा अधिवेशन : सातदिनभित्र केन्द्रमा रिपोट पठाउनुपर्ने",
-   "ne": "एमाले वडा अधिवेशन : सातदिनभित्र केन्द्रमा रिपोट पठाउनुपर्ने",
-   "imp": 2,
-   "tags": [
-    "CPNUML",
-    "Politics",
-    "एमाले"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बहराइनविरुद्ध ब्याटिङ गर्दै नेपाल 'ए'",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/509939",
-   "source": "Baahrakhari",
-   "ts": 1797147120,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बहराइनविरुद्ध ब्याटिङ गर्दै नेपाल 'ए'",
-   "en": "बहराइनविरुद्ध ब्याटिङ गर्दै नेपाल 'ए'",
-   "ne": "बहराइनविरुद्ध ब्याटिङ गर्दै नेपाल 'ए'",
-   "imp": 2,
-   "tags": [
-    "NepalCricket",
-    "Bahrain",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "इजरायली आक्रमणमा गर्भवती महिलाको मृत्यु, शिशुको उद्धार",
@@ -4466,54 +4394,9 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Khushbu Oli files candidacy for RPP general secretary",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmQ0empBUHFQbzJ6WHhSUmJyRmgyNG00N290VHVxLUtaWVhqUndOT04zeHNBRnhwb1YyUnhCRzFZT1Jibkg1SHhpUXhYc2w3Z2Z5SV84X1NRd2hHVTduODZQYWktdHJITWpIWnJCU04zbmNoMWg1TGJqdW1nMmxRdkVNRFRZVjhmM2VLb3Zkc09FWnJWNTF1THZHbzhyQ3cwN2pmSWZQbnlkUE1qWVMzN3ZfdWpiR3BjSmc?oc=5",
-   "source": "myRepublica",
-   "ts": 1797157238,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Khushbu Oli files candidacy for RPP general secretary",
-   "en": "Khushbu Oli files candidacy for RPP general secretary",
-   "ne": "Khushbu Oli files candidacy for RPP general secretary",
-   "imp": 3,
-   "tags": [
-    "KhushbuOli",
-    "RPP",
-    "राप्रपा"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796571073.6049147,
-   "en": "After Nepal's flood closure, 2 Odisha families await final news about missing kin",
-   "ne": "After Nepal's flood closure, 2 Odisha families await final news about missing kin",
-   "link": "https://timesofindia.indiatimes.com/city/bhubaneswar/after-nepals-flood-closure-2-odisha-families-await-final-news-about-missing-kin/articleshow/136503604.cms",
-   "source": "The Times of India",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
-  {
-   "ts": 1796571651.291346,
-   "en": "दशौँ राष्ट्रिय खेलकुद: महिला भलिबलमा कर्णाली र पुलिसको जित",
-   "ne": "दशौँ राष्ट्रिय खेलकुद: महिला भलिबलमा कर्णाली र पुलिसको जित",
-   "link": "https://baahrakhari.com/detail/509228",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796572255.6094713,
    "en": "Nepal bowled out in 47.3 overs for over 200 runs in Kirtipur",
@@ -13115,9 +12998,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797176478.1943085,
+   "en": "Khushbu Oli files candidacy for RPP general secretary",
+   "ne": "Khushbu Oli files candidacy for RPP general secretary",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMmQ0empBUHFQbzJ6WHhSUmJyRmgyNG00N290VHVxLUtaWVhqUndOT04zeHNBRnhwb1YyUnhCRzFZT1Jibkg1SHhpUXhYc2w3Z2Z5SV84X1NRd2hHVTduODZQYWktdHJITWpIWnJCU04zbmNoMWg1TGJqdW1nMmxRdkVNRFRZVjhmM2VLb3Zkc09FWnJWNTF1THZHbzhyQ3cwN2pmSWZQbnlkUE1qWVMzN3ZfdWpiR3BjSmc?oc=5",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797175873,
+ "updated": 1797176478,
  "pending_since": 1797175867.876343,
  "fb_blocks": [
   1790350880.4125228,
