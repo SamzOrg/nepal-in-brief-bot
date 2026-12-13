@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134328": 1796958082.912801,
-  "https://www.ujyaaloonline.com/detail/134327": 1796958082.912801,
-  "https://theannapurnaexpress.com/story/69505": 1796958082.912801,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNy1TQTRESHM4TWx4UzhfdGhPRTZuV0QzYnFsQmdTMGpsai10NWNKQUVmZTZqR05XZWc3UTJ5MkNFNkJFeDBrb0JHbmxrZzNhSElNaHhhSm8zUkRSTTNPOGtDNlI1d25RWFhNTHZXekNrV1M5VDF6OFhEeG5RcUFUQ2x0Q052X3VadWJSa1NLcm1vTHJId0dfRlJlOFVkeEFZTkdsOWdMTXV5SVUxdGlVYUY1UDQ5d1NzNnBV?oc=5": 1796958649.3109992,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WSHJHbkRfLXhSa0VKQ0w2RTdmczRRYS1kVENKSW1Pbm1SZ2x6bFQyUURkZ3dyNkl4QWxFN0RWOUd5OUk4SlNxMHFsS0l5aTliNjdib3gwV1Jvbm1zbV94OXhrU2JacmQwbGFlczFoZ3Zmc1E4QnFvNUYxVXd4dw?oc=5": 1796958649.3109992,
   "https://theannapurnaexpress.com/story/69508": 1796958649.3109992,
@@ -1629,7 +1626,9 @@
   "https://baahrakhari.com/detail/509902": 1797129651.448838,
   "http://english.ratopati.com/story/90678/dalit-entrepreneurs-now-get-up-to-rs-5-lakh-in-grants-extensive-changes-in-working-procedures": 1797129651.448838,
   "https://gorkhapatraonline.com/news/232483": 1797129651.448838,
-  "https://gorkhapatraonline.com/news/232482": 1797129651.448838
+  "https://gorkhapatraonline.com/news/232482": 1797129651.448838,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMFdyQTQ5ZGxpYk9hUVQtUmdtTjl5NDFnSVJpYW5mOVBHR3Rkd1BQR3pxMWdwRnVyb1l3Uy1kbWF3endJLVZRQmFramhhcUh3clFDOThUS0FoS1dOREE1TWRqYlg5b0ZuQjF4MmhCU1k5YV91dEVzYUtVdXEtMEtSdGgtT1lJWTZYanlKeFktM0ktWVBTUVlWY2pHMWZFbTQtTkRzSE1hRk9EdUhUUDU3MGNtb1VBa1lSX1JVN29fRUFEc2J6emktU2RB?oc=5": 1797130886.213185,
+  "https://baahrakhari.com/detail/509907": 1797130886.213185
  },
  "queue": [
   {
@@ -2031,29 +2030,6 @@
    "val": 1,
    "teaser": true,
    "hits": 2
-  },
-  {
-   "title": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3JqV05Pckg1QlM3M3hkTmtPOXU2LVU0UWFjN3R3QUIxcWJqV3BOYWFJeEhuSWRHbEQtMHRIOTNraGNZYVRicWJBQlJwVXVlLTRudWh2SEhhM2xsU2pKeTNRRk9ZNDFjNkl2eG1EWHo2cURLdDkyWHhvUFQyZTRZQlI1Q3JCeXFKLWw4NXpuNWk1QWFwQUdTYzlacEJaOFNrRnZTMVJnTlRKNzNqZDNaZ2FkNG4?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1797123009,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
-   "en": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
-   "ne": "Cold weather and toxic air drive up respiratory illnesses across Nepal",
-   "imp": 3,
-   "tags": [
-    "ColdWave",
-    "AirPollution",
-    "Health"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "उत्खनन र निर्यात व्यवस्थापन गर्न छुट्टै प्राधिकरण",
@@ -2724,20 +2700,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "सर्बियाको विस्फोटक कारखानामा विस्फोट : ११ जनाको मृत्यु, १७ सय घाइते",
+   "summary": "भग्नावशेषमा जीवित व्यक्ति खोज्ने कार्य जारी रहेकाले मृतकको संख्या थप बढ्न सक्ने अधिकारीहरूले जनाएका छन् ।",
+   "link": "https://baahrakhari.com/detail/509907",
+   "source": "Baahrakhari",
+   "ts": 1797130504,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "सर्बियाको विस्फोटक कारखानामा विस्फोट : ११ जनाको मृत्यु, १७ सय घाइते",
+   "en": "सर्बियाको विस्फोटक कारखानामा विस्फोट : ११ जनाको मृत्यु, १७ सय घाइते",
+   "ne": "सर्बियाको विस्फोटक कारखानामा विस्फोट : ११ जनाको मृत्यु, १७ सय घाइते",
+   "imp": 1,
+   "tags": [
+    "Serbia",
+    "Explosion",
+    "Factory"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796526085.5107224,
-   "en": "Tribhuvan University launches 'Earning While Learning' internship scheme with stipends up to Rs 1,500, but practical hurdles emerge",
-   "ne": "Tribhuvan University launches 'Earning While Learning' internship scheme with stipends up to Rs 1,500, but practical hurdles emerge",
-   "link": "https://risingnepaldaily.com/news/89425",
-   "source": "Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "education"
-  },
   {
    "ts": 1796526656.8317864,
    "en": "Prachanda calls RSP a party of political defectors in Kavre",
@@ -11339,9 +11327,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797130900.729963,
+   "en": "Nepal hospitals see surge in respiratory illnesses amid cold and toxic air",
+   "ne": "Nepal hospitals see surge in respiratory illnesses amid cold and toxic air",
+   "link": "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797130256,
+ "updated": 1797130902,
  "pending_since": 1797130250.1155417,
  "fb_blocks": [
   1790350880.4125228,
