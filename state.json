@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134324": 1796951448.4321015,
-  "https://english.khabarhub.com/2026/11/578808/": 1796951448.4321015,
-  "https://kathmandupost.com/sports/2026/12/11/prabin-rana-wants-to-put-nepali-sprinting-on-the-map": 1796951448.4321015,
-  "https://english.khabarhub.com/2026/11/578813/": 1796951448.4321015,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjNqTzB3Z3FFdDBGQWJWc0t1T1pTV2tWd2dvWWdMUWRIN0F2SFBtQkRjc25KUHF5RWlXS2xnY3NaMmlSdkE4RzRVVzczcGplcFUxTkJOWmtOWVpMTk1SeERXSl8zcEEtWkZOWnl1N3hxaXNwZ3NwZjViTzdRdGJadnJzNzBlZ2hZZmRLWDRNeWRkVWc?oc=5": 1796952048.4147806,
   "https://kathmandupost.com/art-culture/2026/12/11/as-podcasts-boom-in-nepal-who-takes-the-responsibility-for-truth": 1796952048.4147806,
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUmlva1dWTEljWW5pclZqNGRtNWp4S0l6bTQzdkgzY2daYzQ4MmY0TUJXdjU4R1l6SkhoTGtsYjFHTjRnUE9UYl9YUzlCTVVkZURFaWpBQndFY1ZldG5sUVVpRk5RTVk3dXJmMjZCOWtFcS1qQ21PRFJPMmFEeXl5WVdrZ3ZORWVR?oc=5": 1796952668.0789638,
@@ -1636,32 +1632,14 @@
   "http://english.ratopati.com/story/90668/the-influence-of-the-western-low-pressure-system-remains-with-rain-and-snowfall-likely-in-these-four-provinces-today": 1797123051.6729412,
   "https://english.khabarhub.com/2026/13/579086/": 1797123679.5739238,
   "https://gorkhapatraonline.com/news/232471": 1797123679.5739238,
-  "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal": 1797123679.5739238
+  "https://kathmandupost.com/health/2026/12/13/cold-weather-and-toxic-air-drive-up-respiratory-illnesses-across-nepal": 1797123679.5739238,
+  "https://www.setopati.com/sports/cricket/404684": 1797124252.564866,
+  "http://english.ratopati.com/story/90671/fulham-lost-2-0-to-brentford": 1797124252.564866,
+  "https://kathmandupost.com/columns/2026/12/12/can-nepal-gain-from-india-and-china-without-growing-more-dependent": 1797124252.564866,
+  "http://english.ratopati.com/story/90672/ipswich-lost-3-0-to-newcastle": 1797124252.564866,
+  "https://kathmandupost.com/sports/2026/12/13/nabita-shrestha-wins-tenth-national-title-in-table-tennis": 1797124252.564866
  },
  "queue": [
-  {
-   "title": "Liverpool and Leeds United Play to a Goalless Draw",
-   "summary": "Kathmandu. In a match held on Saturday under the English Premier League (EPL), Liverpool and Leeds United played to a...",
-   "link": "http://english.ratopati.com/story/90665/liverpool-held-to-a-draw-with-leeds-sharing-points-at-anfield",
-   "source": "Ratopati EN",
-   "ts": 1797094978,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/958894965_1519804863388953_2634205207395457176_n_KVElwP0u6v.webp",
-   "lang": "en",
-   "hl": "Liverpool and Leeds United Play to a Goalless Draw",
-   "en": "Liverpool and Leeds United Play to a Goalless Draw",
-   "ne": "Liverpool and Leeds United Play to a Goalless Draw",
-   "imp": 1,
-   "tags": [
-    "Liverpool",
-    "LeedsUnited",
-    "Football"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "December 13, 2026: Bahrain vs Nepal A Prediction Market",
    "summary": "",
@@ -1908,31 +1886,33 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Newcastle United Defeats Ipswich Town 3-0 in Premier League",
+   "summary": "Portman Road. In a game held on Saturday under the English Premier League (EPL), Newcastle United defeated Ipswich Town by...",
+   "link": "http://english.ratopati.com/story/90672/ipswich-lost-3-0-to-newcastle",
+   "source": "Ratopati EN",
+   "ts": 1797123768,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/image_4ocm7TQFqr.webp",
+   "lang": "en",
+   "hl": "Newcastle United Defeats Ipswich Town 3-0 in Premier League",
+   "en": "Newcastle United Defeats Ipswich Town 3-0 in Premier League",
+   "ne": "Newcastle United Defeats Ipswich Town 3-0 in Premier League",
+   "imp": 1,
+   "tags": [
+    "NewcastleUnited",
+    "IpswichTown",
+    "PremierLeague",
+    "Football"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796518882.1778164,
-   "en": "वर्तमान सरकार बाढी र आँधीहुरी जस्तै हो, यसको आयु लामो छैनः प्रचण्ड",
-   "ne": "वर्तमान सरकार बाढी र आँधीहुरी जस्तै हो, यसको आयु लामो छैनः प्रचण्ड",
-   "link": "https://www.setopati.com/politics/404082",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1796519451.4470737,
-   "en": "छैटौँ नेपाल पूर्वाधार सम्मेलन मङ्सिर २३ र २४ गते काठमाडौँमा हुँदै",
-   "ne": "छैटौँ नेपाल पूर्वाधार सम्मेलन मङ्सिर २३ र २४ गते काठमाडौँमा हुँदै",
-   "link": "https://gorkhapatraonline.com/news/231644",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796520052.8048332,
    "en": "Scammers steal Rs200,000 from Kalanki engineer via WhatsApp video call",
@@ -10545,9 +10525,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797124258.200136,
+   "en": "Nabita Shrestha wins tenth national table tennis title at 10th National Games",
+   "ne": "Nabita Shrestha wins tenth national table tennis title at 10th National Games",
+   "link": "https://kathmandupost.com/sports/2026/12/13/nabita-shrestha-wins-tenth-national-title-in-table-tennis",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797123693,
+ "updated": 1797124261,
  "pending_since": 1797123051.6729412,
  "fb_blocks": [
   1790350880.4125228,
