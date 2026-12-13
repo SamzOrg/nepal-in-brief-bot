@@ -1663,32 +1663,10 @@
   "https://gorkhapatraonline.com/news/232470": 1797124850.667334,
   "http://english.ratopati.com/story/90669/student-leader-bistas-hunger-strike-suspended-after-five-point-agreement-with-government": 1797124850.667334,
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd3JqV05Pckg1QlM3M3hkTmtPOXU2LVU0UWFjN3R3QUIxcWJqV3BOYWFJeEhuSWRHbEQtMHRIOTNraGNZYVRicWJBQlJwVXVlLTRudWh2SEhhM2xsU2pKeTNRRk9ZNDFjNkl2eG1EWHo2cURLdDkyWHhvUFQyZTRZQlI1Q3JCeXFKLWw4NXpuNWk1QWFwQUdTYzlacEJaOFNrRnZTMVJnTlRKNzNqZDNaZ2FkNG4?oc=5": 1797124850.667334,
-  "https://gorkhapatraonline.com/news/232469": 1797124850.667334
+  "https://gorkhapatraonline.com/news/232469": 1797124850.667334,
+  "https://gorkhapatraonline.com/news/232475": 1797125465.280342
  },
  "queue": [
-  {
-   "title": "December 13, 2026: Bahrain vs Nepal A Prediction Market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMnF4OC1MQ3dGT0FaVTNYMTFDeEFuZTkwcE5rT3lScDhYNjVrb0JIZFRCcDVYWE5sdzNHWEZlMHMzMTNkckF1RjkxeVNUQUs2UGRlYWRMdk1tdDJZeW9Ucm12ZGl0OXNHdVh2UVNmU2dJUjZqQlowVm9ubjRSQlEwaDdVVnZ4MDFudTVvRlRfU0x4dU9CWDluTA?oc=5",
-   "source": "Robinhood",
-   "ts": 1797096480,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "December 13, 2026: Bahrain vs Nepal A Prediction Market",
-   "en": "December 13, 2026: Bahrain vs Nepal A Prediction Market",
-   "ne": "December 13, 2026: Bahrain vs Nepal A Prediction Market",
-   "imp": 2,
-   "tags": [
-    "Bahrain",
-    "NepalA",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "मोटरसाइकल चोरी गर्ने तीन जना पक्राउ",
    "summary": "जनार्जन खत्रीसर्लाही, मङ्सिर २६ गते । सर्लाहीमा सरकारी मोटरसाइकल चोरीमा संलग्न तीन जना पक्राउ परेका छन् । पूर्वपश्चिम महेन्द्र राजमार्गस्थित बागमती नगरपालिका-१२, प्रहरी चेकपोष्ट अग...",
@@ -2026,28 +2004,6 @@
    "hits": 1
   },
   {
-   "title": "The toss goes against Nepal. Results go their way.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdnR4N1BpS3hFSVNFZENaSENBNl9JTHg4QmZIY0gycXh3Mm1ndUY0dHhVRE1WQURnOWZmenI5ZDFlQnk3bTFhdExIb3g0Wi1pVmdnd2ljVHR0YlkyUVdEVVhPMzYyTVk5ZjNFb1N4YUU3aWZ0MGdybkRSOF9nb3dlTnlxTlRrWFNZbUhMdzlpd1VzbGp6cTJN?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1797124212,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "The toss goes against Nepal. Results go their way.",
-   "en": "The toss goes against Nepal. Results go their way.",
-   "ne": "The toss goes against Nepal. Results go their way.",
-   "imp": 3,
-   "tags": [
-    "NepalCricket",
-    "T20"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Ruling RSP pledged to rid local elections of parties. That's easier said than done",
    "summary": "The ruling outfit has begun selecting candidates for local elections due in about five months, despite pledging constitutional amendments to introduce contests not involving political parties.",
    "link": "https://kathmandupost.com/politics/2026/12/13/ruling-rsp-pledged-to-rid-local-elections-of-parties-that-s-easier-said-than-done",
@@ -2340,17 +2296,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796520052.8048332,
-   "en": "Scammers steal Rs200,000 from Kalanki engineer via WhatsApp video call",
-   "ne": "Scammers steal Rs200,000 from Kalanki engineer via WhatsApp video call",
-   "link": "https://kathmandupost.com/money/2026/12/06/scammers-pose-as-bank-officials-in-video-calls-to-steal-money",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796520668.3586073,
    "en": "Nepal Real Estate Deals Surge 38% in Q1 2026/27 with Rs. 163B Turnover",
@@ -10974,10 +10919,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797125469.258825,
+   "en": "Nepal defeats Jersey by three wickets in CWC Qualifier Play-off after losing fourth consecutive toss",
+   "ne": "Nepal defeats Jersey by three wickets in CWC Qualifier Play-off after losing fourth consecutive toss",
+   "link": "https://kathmandupost.com/sports/2026/12/13/the-toss-goes-against-nepal-results-go-their-way",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797124858,
- "pending_since": null,
+ "updated": 1797125471,
+ "pending_since": 1797125465.280342,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
