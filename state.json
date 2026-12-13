@@ -1645,52 +1645,6 @@
  },
  "queue": [
   {
-   "title": "मोटरसाइकल चोरी गर्ने तीन जना पक्राउ",
-   "summary": "जनार्जन खत्रीसर्लाही, मङ्सिर २६ गते । सर्लाहीमा सरकारी मोटरसाइकल चोरीमा संलग्न तीन जना पक्राउ परेका छन् । पूर्वपश्चिम महेन्द्र राजमार्गस्थित बागमती नगरपालिका-१२, प्रहरी चेकपोष्ट अग...",
-   "link": "https://gorkhapatraonline.com/news/232464",
-   "source": "Gorkhapatra",
-   "ts": 1797097781,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396132/conversions/pakrau-original.jpg",
-   "lang": "ne",
-   "hl": "मोटरसाइकल चोरी गर्ने तीन जना पक्राउ",
-   "en": "मोटरसाइकल चोरी गर्ने तीन जना पक्राउ",
-   "ne": "मोटरसाइकल चोरी गर्ने तीन जना पक्राउ",
-   "imp": 2,
-   "tags": [
-    "MotorcycleTheft",
-    "Police",
-    "प्रहरी"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "बर्दियामा साढे तीन करोड रुपियाँको बंगुर बधशाला बन्दै",
-   "summary": "यज्ञप्रसाद सापकोटाबर्दिया, मंसिर २६गते । बर्दियाको राजापुरमा साढे तीन करोड रुपियाँको लागतमा आधुनि बंगुर बधशाला निर्माण हुने भएको छ । समावेशी ग्रामीण विकास परियोजना अन्तर्गत निर्माण...",
-   "link": "https://gorkhapatraonline.com/news/232465",
-   "source": "Gorkhapatra",
-   "ts": 1797097305,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396134/conversions/bangur-badhsala.....-original.jpg",
-   "lang": "ne",
-   "hl": "बर्दियामा साढे तीन करोड रुपियाँको बंगुर बधशाला बन्दै",
-   "en": "बर्दियामा साढे तीन करोड रुपियाँको बंगुर बधशाला बन्दै",
-   "ne": "बर्दियामा साढे तीन करोड रुपियाँको बंगुर बधशाला बन्दै",
-   "imp": 2,
-   "tags": [
-    "Bardiya",
-    "Slaughterhouse",
-    "बर्दिया"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Tag",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10dml5b3VRb2NyZFRkWUl4aVc0dzhjRERZQ0ltT0VuSEpUSG1KWWZzMURxb1JsUU5HZC16b3hpd3Y1Ul83aGx4M3VpbkJDeWR4NUZRNVJld3RiMVJlUWJpcTRRVlhfWHFwczNuRGlPbTlabldFa3hJ?oc=5",
@@ -2041,28 +1995,6 @@
     "Hydropower"
    ],
    "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "गेटा कोही अनशन बसेर चल्ने, नचल्ने विषय होइन- स्वास्थ्यमन्त्री",
-   "summary": "उनले लेखेका छन्, 'गेटा चल्छ, किनभने सुदूरपश्चिममा एउटा स्वास्थ्य विज्ञान विश्वविद्यालय आवश्यक छ। गेटा चल्छ, किनभने यसलाई सञ्चालन गर्न आवश्यक विधि, प्रक्रिया र सबै मापदण्ड पूरा भएका छन्।'",
-   "link": "https://www.setopati.com/politics/404683",
-   "source": "Setopati",
-   "ts": 1797123180,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "गेटा कोही अनशन बसेर चल्ने, नचल्ने विषय होइन- स्वास्थ्यमन्त्री",
-   "en": "गेटा कोही अनशन बसेर चल्ने, नचल्ने विषय होइन- स्वास्थ्यमन्त्री",
-   "ne": "गेटा कोही अनशन बसेर चल्ने, नचल्ने विषय होइन- स्वास्थ्यमन्त्री",
-   "imp": 3,
-   "tags": [
-    "GetaMedicalCollege",
-    "HealthMinister"
-   ],
-   "cat": "health",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -10850,9 +10782,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797126653.0598462,
+   "en": "गेटा विश्वविद्यालय अनशनले चल्ने वा नचल्ने विषय होइन: मन्त्री पोखरेल",
+   "ne": "गेटा विश्वविद्यालय अनशनले चल्ने वा नचल्ने विषय होइन: मन्त्री पोखरेल",
+   "link": "https://www.setopati.com/politics/404683",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797126054,
+ "updated": 1797126654,
  "pending_since": 1797125465.280342,
  "fb_blocks": [
   1790350880.4125228,
