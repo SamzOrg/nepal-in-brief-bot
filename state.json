@@ -1561,29 +1561,6 @@
  },
  "queue": [
   {
-   "title": "Iran's Foreign Minister Visits Libya for Political Consultations",
-   "summary": "Kathmandu. Iran's Foreign Minister Abbas Araghchi reached Libya's western region on Sunday.This is the first visit of an Iranian leader...",
-   "link": "http://english.ratopati.com/story/90776/iranian-foreign-minister-visits-libya-for-first-time-in-15-years",
-   "source": "Ratopati EN",
-   "ts": 1797172501,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/iranian-foreign-minister-abbas-araghchi_AsvQkSfinb.png",
-   "lang": "en",
-   "hl": "Iran's Foreign Minister Visits Libya for Political Consultations",
-   "en": "Iran's Foreign Minister Visits Libya for Political Consultations",
-   "ne": "Iran's Foreign Minister Visits Libya for Political Consultations",
-   "imp": 1,
-   "tags": [
-    "Iran",
-    "Libya",
-    "ForeignMinister"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "चार महिनामै बिमितले नवीकरणमा तिरे सात अर्ब बढी रकम",
    "summary": "",
    "link": "https://baahrakhari.com/detail/509986",
@@ -2066,28 +2043,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Inside the controversy over the Press Council ordinance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObEZoajc1VWZJeWJyS1c1cEhrOTBxMHNvN3E0SDJPSFFhUnAxT1RmbmwwX2hMaS01VGxjeVNHcGRnRmJELWtOUUQ0bk5paWJ5QW5JM3poUmRzRzk1OTV1M0pEdWIzNUdXZVl6RnJsMG1GSlA2cjRWS1hLZ1FQUXlyM09kcUUxWDlQeW9GZ2ZsdFR6TEJ2X2xJQWJlSWdQbTlMRTNqUHBKRWJWNFpFcEtv?oc=5",
-   "source": "myRepublica",
-   "ts": 1797180627,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Inside the controversy over the Press Council ordinance",
-   "en": "Inside the controversy over the Press Council ordinance",
-   "ne": "Inside the controversy over the Press Council ordinance",
-   "imp": 3,
-   "tags": [
-    "PressCouncil",
-    "Controversy"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
   },
   {
    "title": "78 percent of Sanga-Dhulikhel road expansion completed; project seeks seven-month extension",
@@ -10726,9 +10681,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797201650.733557,
+   "en": "President Ramchandra Paudel withholds proposed Press Council ordinance amid media backlash in Kathmandu",
+   "ne": "President Ramchandra Paudel withholds proposed Press Council ordinance amid media backlash in Kathmandu",
+   "link": "https://myrepublica.nagariknetwork.com/news/inside-the-controversy-over-the-press-council-ordinance-83-44.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797201078,
+ "updated": 1797201651,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
