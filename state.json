@@ -2046,28 +2046,6 @@
    "hits": 1
   },
   {
-   "title": "भेरी नदिमा एक युवाको शव फेला, चार युवा पक्राउ",
-   "summary": "राजु लामिछानेरुकुमपश्चिम, मङ्सिर २७ गते । गत बुधबार स्थानीय युवाहरुसँग भएको झगडापछि बेपत्ता एक युवाको शव पाँच दिनपछि फेला परेको छ । रुकुमपश्चिमको आठबिसकोट नगरपालिका -१४ छोटेबगरस्थि...",
-   "link": "https://gorkhapatraonline.com/news/232584",
-   "source": "Gorkhapatra",
-   "ts": 1797183458,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396289/conversions/Shab-fela-(4)-original.jpg",
-   "lang": "ne",
-   "hl": "भेरी नदिमा एक युवाको शव फेला, चार युवा पक्राउ",
-   "en": "भेरी नदिमा एक युवाको शव फेला, चार युवा पक्राउ",
-   "ne": "भेरी नदिमा एक युवाको शव फेला, चार युवा पक्राउ",
-   "imp": 3,
-   "tags": [
-    "BheriRiver",
-    "YouthDeath"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "After facing a $1.8 billion funding crisis, UK universities challenge visa crackdown as refusal rates for interviewed applicants from Nigeria, India and Nepal reach up to 92%",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ0Q4a1B3RGZNYnMyMlZWcUtpS0JvMXdXZWcycVVNSFNsVFNyZnFEVUdqV0VwZE5YR3BFWWhMVlpjU2M0ZU5ZMG9laE9zaXlsUDdXa3ZwM0VmdGlNR0x4Vi1VajVpaG5pMXAtYUo3NjNqaUFEMXlRTHRkOFhZMDEzbmUwTHdCTjE4WVNwVk1oSU9FOHpLZ3lOX3dtWTBQT2VIeFlja0VlSUFtNHp0b2VtZ05DbmhuSzJDV2ozN2tQMGVJTklLUlA5WkU3enBRRVdNTWc?oc=5",
@@ -2136,28 +2114,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796595655.550983,
-   "en": "रुपन्देहीको भैरहवामा ट्याक्टरको ठक्करबाट स्कुटरमा सवार महिलाको मृत्यु, छोरा घाइते",
-   "ne": "रुपन्देहीको भैरहवामा ट्याक्टरको ठक्करबाट स्कुटरमा सवार महिलाको मृत्यु, छोरा घाइते",
-   "link": "https://gorkhapatraonline.com/news/231747",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
-  {
-   "ts": 1796596267.9516866,
-   "en": "The Colchester Nepalese Society raises £23,000 for Nepal flood victims",
-   "ne": "The Colchester Nepalese Society raises £23,000 for Nepal flood victims",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNGxKeTJKdlZteTRMTHNrZUtHajJJTEN1ZnpkTkNQT0ZQUUltcklHV2Z5YWZsVXY2RDhXTWxJWVVMcmtsWXN2Q1JNNFRTTFpWODNIcmtvSU5pVDRtM05pSE9iNlVlSUVOR3VUQkFhc0xsMHBqbG1MWmN5LU5tSmFCbmwxQ3gxM3lKZm9xaUFIWGNMbE9HYlBGN3diMA?oc=5",
-   "source": "Colchester Gazette",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796596853.845033,
    "en": "देशका विभिन्न स्थानबाट लागुऔषधसहित २६ जना पक्राउ",
@@ -10759,10 +10715,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797201076.3416698,
+   "en": "रुकुमपश्चिममा झगडापछि बेपत्ता भएका युवाको शव भेरी नदीमा फेला, चार युवा पक्राउ",
+   "ne": "रुकुमपश्चिममा झगडापछि बेपत्ता भएका युवाको शव भेरी नदीमा फेला, चार युवा पक्राउ",
+   "link": "https://gorkhapatraonline.com/news/232584",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797200456,
- "pending_since": 1797200452.1590323,
+ "updated": 1797201078,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
