@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNy1TQTRESHM4TWx4UzhfdGhPRTZuV0QzYnFsQmdTMGpsai10NWNKQUVmZTZqR05XZWc3UTJ5MkNFNkJFeDBrb0JHbmxrZzNhSElNaHhhSm8zUkRSTTNPOGtDNlI1d25RWFhNTHZXekNrV1M5VDF6OFhEeG5RcUFUQ2x0Q052X3VadWJSa1NLcm1vTHJId0dfRlJlOFVkeEFZTkdsOWdMTXV5SVUxdGlVYUY1UDQ5d1NzNnBV?oc=5": 1796958649.3109992,
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WSHJHbkRfLXhSa0VKQ0w2RTdmczRRYS1kVENKSW1Pbm1SZ2x6bFQyUURkZ3dyNkl4QWxFN0RWOUd5OUk4SlNxMHFsS0l5aTliNjdib3gwV1Jvbm1zbV94OXhrU2JacmQwbGFlczFoZ3Zmc1E4QnFvNUYxVXd4dw?oc=5": 1796958649.3109992,
-  "https://theannapurnaexpress.com/story/69508": 1796958649.3109992,
   "http://english.ratopati.com/story/90385/deuba-congresss-15th-general-convention-voting-begins-for-leadership-selection": 1796959257.086999,
   "https://baahrakhari.com/detail/509744": 1796959257.086999,
   "https://english.khabarhub.com/2026/11/578837/": 1796959257.086999,
@@ -1650,7 +1647,10 @@
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ3ZWeFRMQkV4eWViWmpNTU1mb3F4TDR3azctRDJ2M3ZCZnRsSVNWYmlEUVdQRnkwSjVYcGVQWVhyTGZxdEtSZTd4WUR4SkhzNFZoalJoZHJtNWpCVWxBenV2ZWc5emRiNzhoT2ZsT2x2RzZYVGV5cHFvMHBqZDdzT0VRaDVRUk1iaHNRemk1dXVGaGYxN3gxTg?oc=5": 1797131446.823495,
   "https://gorkhapatraonline.com/news/232490": 1797131446.823495,
   "http://english.ratopati.com/story/90684/kodo-lost-in-the-village-searched-in-the-city": 1797131446.823495,
-  "https://gorkhapatraonline.com/news/232489": 1797131446.823495
+  "https://gorkhapatraonline.com/news/232489": 1797131446.823495,
+  "http://english.ratopati.com/story/90687/dashain-national-games-departmental-teams-dominate-medals-tally": 1797132049.8724453,
+  "https://kathmandupost.com/national/2026/12/13/student-leader-ends-hunger-strike-after-deal-on-geta-health-sciences-university": 1797132049.8724453,
+  "https://risingnepaldaily.com/news/89704": 1797132049.8724453
  },
  "queue": [
   {
@@ -2724,29 +2724,6 @@
    "hits": 1
   },
   {
-   "title": "दसौं राष्ट्रिय खेलकुदमा सुवासले दिलाए सुदूरपश्चिमलाई पाँचौं स्वर्ण",
-   "summary": "भारोत्तोलन प्रतियोगितामा सुदूरपश्चिम प्रदेशबाट दुई महिला र दुई पुरुष गरी चार खेलाडी सहभागी भएका थिए।",
-   "link": "https://www.setopati.com/sports/NationalGames/404691",
-   "source": "Setopati",
-   "ts": 1797131243,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "दसौं राष्ट्रिय खेलकुदमा सुवासले दिलाए सुदूरपश्चिमलाई पाँचौं स्वर्ण",
-   "en": "दसौं राष्ट्रिय खेलकुदमा सुवासले दिलाए सुदूरपश्चिमलाई पाँचौं स्वर्ण",
-   "ne": "दसौं राष्ट्रिय खेलकुदमा सुवासले दिलाए सुदूरपश्चिमलाई पाँचौं स्वर्ण",
-   "imp": 3,
-   "tags": [
-    "NationalGames",
-    "Sudurpashchim",
-    "GoldMedal"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "हराउँदै माटोको अर्गानिकपन",
    "summary": "नेपाल कृषिप्रधान देश हो तर कृषियोग्य भूमिको संरक्षण गर्न सकिएको छैन । परम्परागत खेती प्रणाली पनि विस्थापित हुँदै छ । आधुनिकताका नाउँमा वर्णशङ्कर बिउबिजन, रासायनिक मल, विषादी र आधुन...",
    "link": "https://gorkhapatraonline.com/news/232492",
@@ -3060,20 +3037,31 @@
    "val": 1,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Factory blast injures hundreds",
+   "summary": "Baric (Serbia), Dec. 13: Massive blasts at an explosives factory in Serbia on Saturday lit up the sky over Belgrade, inj...",
+   "link": "https://risingnepaldaily.com/news/89704",
+   "source": "Rising Nepal",
+   "ts": 1797131465,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Factory blast injures hundreds",
+   "en": "Factory blast injures hundreds",
+   "ne": "Factory blast injures hundreds",
+   "imp": 1,
+   "tags": [
+    "FactoryBlast",
+    "WorldNews"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796526656.8317864,
-   "en": "Prachanda calls RSP a party of political defectors in Kavre",
-   "ne": "Prachanda calls RSP a party of political defectors in Kavre",
-   "link": "https://myrepublica.nagariknetwork.com/news/prachanda-calls-rsp-a-party-of-political-defectors-26-17.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796527254.3113465,
    "en": "Nepal cabinet approves bill proposing up to 12 years in jail for foreign job fraudsters",
@@ -11686,10 +11674,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797132054.6916537,
+   "en": "दसौं राष्ट्रिय खेलकुद: भारोत्तोलनमा सुवास उपाध्यायले जिते कीर्तिमानसहित स्वर्ण",
+   "ne": "दसौं राष्ट्रिय खेलकुद: भारोत्तोलनमा सुवास उपाध्यायले जिते कीर्तिमानसहित स्वर्ण",
+   "link": "https://www.setopati.com/sports/NationalGames/404691",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797131454,
- "pending_since": null,
+ "updated": 1797132055,
+ "pending_since": 1797132049.8724453,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
