@@ -1622,7 +1622,9 @@
   "https://english.onlinekhabar.com/khanal-hotel-consent-rule-nonsense.html": 1797145842.8545306,
   "http://english.ratopati.com/story/90729/us-markets-improve-as-tech-stocks-rise": 1797145842.8545306,
   "https://english.khabarhub.com/2026/13/579153/": 1797146459.6578693,
-  "https://gorkhapatraonline.com/news/232535": 1797146459.6578693
+  "https://gorkhapatraonline.com/news/232535": 1797146459.6578693,
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1THVRLWhkNGZmZHE3M3NsZUJPLXlNcktkYjcySWRSVmtGODlOOXBUVFRpaXptb2lQaGs1MWNuU3hya1MwVzNubkhkRGxFNmxkQjVFdHVNNzAxcDQ?oc=5": 1797147073.9911435,
+  "https://kathmandupost.com/sports/2026/12/13/army-close-in-on-national-games-title-with-140-gold-medals": 1797147073.9911435
  },
  "queue": [
   {
@@ -4713,30 +4715,6 @@
    "hits": 1
   },
   {
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZDNiMWN0b25RZXpydi11b2I5LWRBbjlCUnFTX3NpUjFqaDZFaEVQbVBIN2UtSTAzdXRhS1ZQSk42d0ExNWs5ZzBTRTgxNEtvc1pTbV9ocVBsVzA5cWlyRDBtNi1FbmxxX1ByY0stemg4WWhOel95U09HQUtMRFM1bg?oc=5",
-   "source": "The Hacker News",
-   "ts": 1797142440,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "en": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "ne": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "imp": 3,
-   "tags": [
-    "China",
-    "Nepal",
-    "CyberSecurity",
-    "Phishing"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "राष्ट्रिय परिचयपत्रबिना स्वास्थ्य बिमाको सेवा नपाइने",
    "summary": "काठमाडौँ, मङ्सिर २७ गते । स्वास्थ्य बिमा कार्यक्रमअन्तर्गत नयाँ आबद्धता, नवीकरण तथा उपचार सेवा लिन राष्ट्रिय परिचयपत्र नम्बर अनिवार्य गरिएको छ । स्वास्थ्य बिमा बोर्डले आगामी पुस १...",
    "link": "https://gorkhapatraonline.com/news/232530",
@@ -5684,17 +5662,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796541672.4877765,
-   "en": "Rasuwa records 1,538 missing in Bhotekoshi flood",
-   "ne": "Rasuwa records 1,538 missing in Bhotekoshi flood",
-   "link": "https://theannapurnaexpress.com/story/69354",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796542285.2110636,
    "en": "Machhikhola Flood Destroys Homes and Bridge in Gorkha",
@@ -14318,9 +14285,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797147076.6734197,
+   "en": "China-linked hackers target over 200 with Nepal-Tibet flood lures",
+   "ne": "China-linked hackers target over 200 with Nepal-Tibet flood lures",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "source": "The Hacker News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1797146463,
+ "updated": 1797147077,
  "pending_since": 1797146459.6578693,
  "fb_blocks": [
   1790350880.4125228,
