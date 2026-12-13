@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5MV042SUp0d2VNaWV1dzZ1R2pfNUlObktELXhpMi1aU0p1dkdlUkp1bHdpd1pnbkprY1Z5VHlad0hJOXV1eFZZNG9KbDJNdG52cmZhZ2R3WHhpWEhFLURiRTFfM0g0OHB3N05J?oc=5": 1797025999.7980325,
-  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA4YzdKMExzbkllQWk0ZDVNZjBWNzRBcUFRaXNfVU1CVm50RGpxM0s0azNYSFVOY0Zuc0dkcEZKYnlUZm1WR2Q1c0QtR2o1M1BMMFJiLUhyMTlMOWJ6VUpNYVFaX3dSQQ?oc=5": 1797025999.7980325,
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPRXdJbG9aUFlrcHpPd3JYWkZsOTZjMm0yend6WGVkT200elEwWkc4bjlkYzZNSUh1aHBmNTh3WHlyY2V6bUpnU2hsaFJyOWZDTFFjUXJDUlR5QUc3NGc0ZzlUUjFmTU8xSHdPa0xYZUVaVnlaX1pDNFpSVE9OV01nZVM4MWZrTHJ5UWRnV0pDUEpoZC1RNjRTT2JOUEhUQQ?oc=5": 1797027646.5905173,
   "https://risingnepaldaily.com/news/89664": 1797033692.8567674,
   "https://www.ujyaaloonline.com/detail/134354": 1797033692.8567674,
@@ -1563,53 +1561,6 @@
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTE1cExaempmNGRkX2UtTGxBYmhzSURCb3lNYzhuQTg2YnNkdnoxZ0lzSEYwVHc4dVVZamx3MEJqU1dsR1FQczhhYjNTRlp5b1Jfa29EUG11MXMxMkJOZlFwOWVoWmVQWmZHdHRYeFhWRGtkOVBnLUhxTi1NaDBKd0FOQ0pzQkM2NURrNnRtTzdEYUNuR3lhaw?oc=5": 1797197474.7954414
  },
  "queue": [
-  {
-   "title": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-   "summary": "Kathmandu. The European Central Bank (ECB) is expected to raise interest rates again on Thursday in an effort to control...",
-   "link": "http://english.ratopati.com/story/90774/ecb-expected-to-end-year-with-another-interest-rate-hike",
-   "source": "Ratopati EN",
-   "ts": 1797170430,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ecb_BpvF8E8sbK.jpg",
-   "lang": "en",
-   "hl": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-   "en": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-   "ne": "ECB Expected to Raise Interest Rates Again Amid Inflation Concerns",
-   "imp": 1,
-   "tags": [
-    "ECB",
-    "InterestRates",
-    "Inflation"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-   "summary": "बाँके, मङ्सिर २७ गते । हिउँदे वर्षाका कारण बाँकेका इँटा उद्योगमा ठुलो क्षति पुगेको छ । वर्षाले जिल्लाका करिब ६२ वटा इँटा उद्योगमा तयार पारिएका करिब एक करोड काँचो इँटा नष्ट भएका छन्...",
-   "link": "https://gorkhapatraonline.com/news/232573",
-   "source": "Gorkhapatra",
-   "ts": 1797170400,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396273/conversions/rain-1-original.jpg",
-   "lang": "ne",
-   "hl": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-   "en": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-   "ne": "वर्षाले बाँकेका इँटा उद्योगमा करोडौँको क्षति",
-   "imp": 3,
-   "tags": [
-    "Rain",
-    "Banke",
-    "BrickIndustry",
-    "वर्षा"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "Iran's Foreign Minister Visits Libya for Political Consultations",
    "summary": "Kathmandu. Iran's Foreign Minister Abbas Araghchi reached Libya's western region on Sunday.This is the first visit of an Iranian leader...",
@@ -10845,7 +10796,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1797198654,
+ "updated": 1797199280,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
