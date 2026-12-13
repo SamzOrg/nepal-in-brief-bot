@@ -1661,7 +1661,8 @@
   "https://gorkhapatraonline.com/news/232466": 1797122469.5199065,
   "https://risingnepaldaily.com/news/89692": 1797122469.5199065,
   "https://risingnepaldaily.com/news/89691": 1797122469.5199065,
-  "https://risingnepaldaily.com/news/89690": 1797122469.5199065
+  "https://risingnepaldaily.com/news/89690": 1797122469.5199065,
+  "http://english.ratopati.com/story/90668/the-influence-of-the-western-low-pressure-system-remains-with-rain-and-snowfall-likely-in-these-four-provinces-today": 1797123051.6729412
  },
  "queue": [
   {
@@ -1704,52 +1705,6 @@
     "Kathmandu",
     "Disability",
     "CulturalCompetition"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पोखरामा पाँचदिने तमु ल्होछार महोत्सवको तयारी",
-   "summary": "गोरखापत्र अनलाइनपोखरा, मंसिर २६ गते। गुरुङ तमु समुदायको नयाँ वर्ष तथा महान् पर्व तमु ल्होछारको अवसरमा तमु धिं नेपालले आगामी पुस ११ देखि १५ गतेसम्म पोखरामा पाँचदिने 'तमु ल्होछार मह...",
-   "link": "https://gorkhapatraonline.com/news/232459",
-   "source": "Gorkhapatra",
-   "ts": 1797094101,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396126/conversions/losar-1-original.jpg",
-   "lang": "ne",
-   "hl": "पोखरामा पाँचदिने तमु ल्होछार महोत्सवको तयारी",
-   "en": "पोखरामा पाँचदिने तमु ल्होछार महोत्सवको तयारी",
-   "ne": "पोखरामा पाँचदिने तमु ल्होछार महोत्सवको तयारी",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "TamuLhosar",
-    "तमुल्होछार"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Far-Western Literature Festival Begins in Dhangadhi",
-   "summary": "Dhangadhi. The 'Far-Western Literature Festival' has started in Dhangadhi, Kailali. The two-day festival has begun here with the organization of...",
-   "link": "http://english.ratopati.com/story/90663/far-western-literature-festival-begins-in-dhangadhi",
-   "source": "Ratopati EN",
-   "ts": 1797094163,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kailali-map_kznzdtkbxk_IZaujX2iw5.webp",
-   "lang": "en",
-   "hl": "Far-Western Literature Festival Begins in Dhangadhi",
-   "en": "Far-Western Literature Festival Begins in Dhangadhi",
-   "ne": "Far-Western Literature Festival Begins in Dhangadhi",
-   "imp": 2,
-   "tags": [
-    "Dhangadhi",
-    "LiteratureFestival",
-    "FarWestern"
    ],
    "cat": "culture",
    "val": 3,
@@ -1868,51 +1823,6 @@
    "val": 1,
    "teaser": false,
    "hits": 5
-  },
-  {
-   "title": "Minister stresses on energy-based economy",
-   "summary": "By A Staff Reporter, Kathmandu, Dec. 13: Minister for Energy, Water Resources and Irrigation Biraj Bhakta Shrestha has s...",
-   "link": "https://risingnepaldaily.com/news/89695",
-   "source": "Rising Nepal",
-   "ts": 1797122392,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Minister stresses on energy-based economy",
-   "en": "Minister stresses on energy-based economy",
-   "ne": "Minister stresses on energy-based economy",
-   "imp": 3,
-   "tags": [
-    "EnergyEconomy",
-    "Minister"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "उपाधिका लागि नेपाल 'ए' टोली बहराइनसँग खेल्दै",
-   "summary": "नेपाल 'ए' र बहराइन दुवै प्रतियोगितामा उत्कृष्ट लयमा रहेका टोली हुन् । प्रतियोगितामा नेपाल 'ए' ले अहिलेसम्म पाँच खेल खेलेको छ ।",
-   "link": "https://baahrakhari.com/detail/509896",
-   "source": "Baahrakhari",
-   "ts": 1797122298,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "उपाधिका लागि नेपाल 'ए' टोली बहराइनसँग खेल्दै",
-   "en": "उपाधिका लागि नेपाल 'ए' टोली बहराइनसँग खेल्दै",
-   "ne": "उपाधिका लागि नेपाल 'ए' टोली बहराइनसँग खेल्दै",
-   "imp": 3,
-   "tags": [
-    "NepalA",
-    "Cricket",
-    "Bahrain"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "109 Nepal Ct, Winchester, VA 22602",
@@ -10762,10 +10672,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797123056.856509,
+   "en": "गेलेफु टी-२० क्रिकेटको उपाधिका लागि नेपाल 'ए' र बहराइन आज भिड्दै",
+   "ne": "गेलेफु टी-२० क्रिकेटको उपाधिका लागि नेपाल 'ए' र बहराइन आज भिड्दै",
+   "link": "https://baahrakhari.com/detail/509896",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797122478,
- "pending_since": null,
+ "updated": 1797123058,
+ "pending_since": 1797123051.6729412,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
