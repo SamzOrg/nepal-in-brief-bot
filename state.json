@@ -1599,7 +1599,9 @@
   "https://baahrakhari.com/detail/510011": 1797214852.7074044,
   "https://www.setopati.com/social/404778": 1797215477.3248546,
   "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVc3R1lUNDZ0UE5Kc0R4akJyZ01zZHFZdXdsc0M4TFZMaFUzZnpPVmFOSzFRLUQ0elZJTmVKLTNmUFJRV25HRzJRV1p4RFlzS3dORnJ6YjhobWdsQk1ILXRLZVl6UTF2WThBSUplOGJERmFTdWo2UHRIQU1iX3VLZGhkZ3M1a3g5bE1yVkdXNktwLUtHUThHRUlzQ2VnOVNCWkM3SHJ0MmpjdUF2VHk4amtiU3hoVE9FMExCVDRCNGY?oc=5": 1797215477.3248546,
-  "http://english.ratopati.com/story/90803/taarak-mehta-ka-ooltah-chashmah-singer-vijay-gatlewar-passed-away": 1797215477.3248546
+  "http://english.ratopati.com/story/90803/taarak-mehta-ka-ooltah-chashmah-singer-vijay-gatlewar-passed-away": 1797215477.3248546,
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmc3bTRuSkQtUnd3SGkwX1BTNHl3VUp4V1hsSVRrVDV3WWlLeVpTSU1DZVdrdFNCZTRLVzJ2TWhOWHh3dUdJNExMelBKUEZsNzB6YkpINGFCTG1ydHFjTEZsZTlyZ3FSRFEzb1BNekhwcnBLOWRHTHlzbWRkTEVoY0pvR1g4dXctT1JJZVVZR1ozLVFCR3dsNXZKOW5HNXFydTcxUlp3QU1vUQ?oc=5": 1797216046.9708211,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS3JMV3R2aEVVOWl4VzFrUDdsNnFPcUxoeDF2VzFFRTl3WnpZMU4tYjlCV2VBWnVsY0NBTE5XYTRneUlucDg2N1lKSXBHR19qc0VnczM1Q08zM3ZUS19IYW5ITVQ2Sm1IVkdsbm5hSy1JamVhQ0dlY18yRVNsR2gyMTdLd3EyZkh1VFVvRU1lUFFxb2tNc0JVMzAzUnJuSDJ0ZHRHZzJHR25jUkpsMlR0TlBNZldCWkhXZUk1OVphNmU4TXpYT1Atckd3?oc=5": 1797216046.9708211
  },
  "queue": [
   {
@@ -2452,7 +2454,7 @@
    "cat": "tech",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "रुसलाई अन्तर्राष्ट्रिय मञ्चमा पुनः स्वागत नगर्न जेलेन्स्कीको आग्रह",
@@ -2587,29 +2589,6 @@
    ],
    "cat": "tech",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "ठगीमा बढाइयो कैद जरिबाना",
-   "summary": "काठमाडौँ, मङ्सिर २८ गते । वैदेशिक रोजगारीका नाममा हुने ठगी नियन्त्रण गर्न र दोषीमाथि कडा कानुनी कारबाही सुनिश्चित गर्न सरकारले कसुरको प्रकृति हेरी १२ वर्षसम्म कैद र बिगोको पाँच गुण...",
-   "link": "https://gorkhapatraonline.com/news/232604",
-   "source": "Gorkhapatra",
-   "ts": 1797212609,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396311/conversions/yuba-saram-original.jpg",
-   "lang": "ne",
-   "hl": "ठगीमा बढाइयो कैद जरिबाना",
-   "en": "ठगीमा बढाइयो कैद जरिबाना",
-   "ne": "ठगीमा बढाइयो कैद जरिबाना",
-   "imp": 3,
-   "tags": [
-    "Fraud",
-    "Law",
-    "कानून"
-   ],
-   "cat": "crime",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -11208,9 +11187,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797216051.8388824,
+   "en": "वैदेशिक रोजगारीको ठगीमा १२ वर्षसम्म कैद र पाँच गुणासम्म जरिबाना प्रस्ताव",
+   "ne": "वैदेशिक रोजगारीको ठगीमा १२ वर्षसम्म कैद र पाँच गुणासम्म जरिबाना प्रस्ताव",
+   "link": "https://gorkhapatraonline.com/news/232604",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797215483,
+ "updated": 1797216053,
  "pending_since": 1797215477.3248546,
  "fb_blocks": [
   1790350880.4125228,
