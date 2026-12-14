@@ -1858,51 +1858,6 @@
    "hits": 4
   },
   {
-   "title": "सेजको रिक्त कार्यकारी निर्देशकमा १४ जनाको नाम स्वीकृत",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510097",
-   "source": "Baahrakhari",
-   "ts": 1797257461,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सेजको रिक्त कार्यकारी निर्देशकमा १४ जनाको नाम स्वीकृत",
-   "en": "सेजको रिक्त कार्यकारी निर्देशकमा १४ जनाको नाम स्वीकृत",
-   "ne": "सेजको रिक्त कार्यकारी निर्देशकमा १४ जनाको नाम स्वीकृत",
-   "imp": 1,
-   "tags": [
-    "Sage",
-    "ExecutiveDirector"
-   ],
-   "cat": "other",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मलेसिया जाने श्रमिक ठगी प्रकरणमा पूर्वमन्त्रीसहित २८ जनाविरुद्ध मुद्दा",
-   "summary": "काठमाडौँ, मङ्सिर २८ गते । मलेसिया जाने नेपाली श्रमिकको स्वास्थ्य परीक्षणका नाममा भएको भनिएको ठगी र अवैध आर्थिक कारोबार प्रकरणमा पूर्वमन्त्री, पूर्वमुख्यसचिव तथा सरकारी अधिकारीसहित...",
-   "link": "https://gorkhapatraonline.com/news/232693",
-   "source": "Gorkhapatra",
-   "ts": 1797257546,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396439/conversions/CIB-original.jpg",
-   "lang": "ne",
-   "hl": "मलेसिया जाने श्रमिक ठगी प्रकरणमा पूर्वमन्त्रीसहित २८ जनाविरुद्ध मुद्दा",
-   "en": "मलेसिया जाने श्रमिक ठगी प्रकरणमा पूर्वमन्त्रीसहित २८ जनाविरुद्ध मुद्दा",
-   "ne": "मलेसिया जाने श्रमिक ठगी प्रकरणमा पूर्वमन्त्रीसहित २८ जनाविरुद्ध मुद्दा",
-   "imp": 3,
-   "tags": [
-    "Malaysia",
-    "WorkerFraud",
-    "ExMinister"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Gulmi produces oranges worth over Rs 308 million",
    "summary": "GULMI: Orange production in Gulmi district has reached 5,616 metric tonnes this year, generating an estimated revenue of Rs 308.88 million. Production has increased by 600 metric tonnes compared to last year, when the...",
    "link": "https://english.khabarhub.com/2026/14/579358/",
@@ -2819,29 +2774,6 @@
     "Dubai"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Five killed, 32 injured in bus accident in W. Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDFjbXlmaFdXR1JRUHIxR3A1OXdWeE1XUGk2blhfXzVNZXd6WkpicnFRYjBJZnFkWkhRc0tqR0hGU1h6OE45em8yTV80Nk1Nekxzc1p4WFZHRm5TeVlRTllYRW94ckRGV1ZDTzJ2WWpibmp2UXpBQ1N4RXljcWZCWUNJQjZzVGpC?oc=5",
-   "source": "Apa.az",
-   "ts": 1797279840,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Five killed, 32 injured in bus accident in W. Nepal",
-   "en": "Five killed, 32 injured in bus accident in W. Nepal",
-   "ne": "Five killed, 32 injured in bus accident in W. Nepal",
-   "imp": 4,
-   "tags": [
-    "BusAccident",
-    "Nepal",
-    "दुर्घटना"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11418,9 +11350,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797286860.1555324,
+   "en": "Five killed, 32 injured in bus accident in Tanahun district, W. Nepal",
+   "ne": "Five killed, 32 injured in bus accident in Tanahun district, W. Nepal",
+   "link": "https://en.apa.az/africa/five-killed-32-injured-in-bus-accident-in-w-nepal-542209",
+   "source": "Apa.az",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797286253,
+ "updated": 1797286861,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
