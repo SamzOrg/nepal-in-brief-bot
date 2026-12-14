@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90523/nepali-armys-thapa-receives-international-honor-in-britain-prince-william-presents-international-sword": 1797036048.4031088,
-  "http://english.ratopati.com/story/90522/the-influence-of-the-western-low-pressure-system-remains-with-a-possibility-of-rain-in-all-seven-provinces-today": 1797036048.4031088,
   "https://www.gorkhapatraonline.com/news/232365": 1797036648.214728,
   "http://english.ratopati.com/story/90525/load-shedding-throughout-the-day-in-these-places-in-kathmandu-and-lalitpur-today": 1797036648.214728,
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfMGE1Q0xFQjZaX1pEMWlGc0dsWG9QOEJ6czJjVFdFd1pkQWI5ekpqbWFHcnlteFN2NWJCbTBNeDQtRTRqSG9jSTB1dUNhN1B6OUZKUjN3?oc=5": 1797036648.214728,
@@ -1584,33 +1582,11 @@
   "http://english.ratopati.com/story/90784/you-cant-put-a-bandage-on-your-elbow-when-you-need-knee-surgery-ranju-darshana": 1797207656.9146478,
   "http://english.ratopati.com/story/90782/how-will-your-day-be-today": 1797207656.9146478,
   "http://english.ratopati.com/story/90788/how-much-has-the-dollar-value-reached": 1797208278.6008387,
-  "https://baahrakhari.com/detail/510006": 1797208278.6008387
+  "https://baahrakhari.com/detail/510006": 1797208278.6008387,
+  "https://baahrakhari.com/detail/510007": 1797208852.7815857,
+  "https://english.khabarhub.com/2026/14/579228/": 1797208852.7815857
  },
  "queue": [
-  {
-   "title": "थारु देवथानको भूमि फिर्ता गर्न माग",
-   "summary": "अविनाश चौधरीकैलाली, मङ्सिर २७ गते । थारु समुदायसंग सम्बन्धित संघ संस्थाका प्रतिनिधिले धनगढी उपमहानगरपालिका -५ मा रहेको हसनपुर गाउँको देवथान (कुलदेवता) को भूमि फिर्ता गर्न माग गरेका...",
-   "link": "https://gorkhapatraonline.com/news/232578",
-   "source": "Gorkhapatra",
-   "ts": 1797179481,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396281/conversions/Deuthanuwa-newas.-222-original.jpg",
-   "lang": "ne",
-   "hl": "थारु देवथानको भूमि फिर्ता गर्न माग",
-   "en": "थारु देवथानको भूमि फिर्ता गर्न माग",
-   "ne": "थारु देवथानको भूमि फिर्ता गर्न माग",
-   "imp": 2,
-   "tags": [
-    "Tharu",
-    "Devthan",
-    "LandRights",
-    "थारु"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "Speaker Aryal Meets Qatari Counterpart in Doha",
    "summary": "Doha. Speaker Dol Prasad (DP) Aryal and Speaker of Qatar's Shura Council Hassan bin Abdullah Al Ghanim held a courtesy...",
@@ -1926,29 +1902,6 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Renu clinches silver medal on wrestling mat while caring for her daughter",
-   "summary": "By Baburam Karki, Sunsari, Dec. 14: Balancing an hour of wrestling practice each morning and evening with office duties,...",
-   "link": "https://risingnepaldaily.com/news/89731",
-   "source": "Rising Nepal",
-   "ts": 1797205558,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Renu clinches silver medal on wrestling mat while caring for her daughter",
-   "en": "Renu clinches silver medal on wrestling mat while caring for her daughter",
-   "ne": "Renu clinches silver medal on wrestling mat while caring for her daughter",
-   "imp": 3,
-   "tags": [
-    "Wrestling",
-    "Renu",
-    "SilverMedal"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -10590,7 +10543,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1797208282,
+ "updated": 1797208867,
  "pending_since": 1797208278.6008387,
  "fb_blocks": [
   1790350880.4125228,
