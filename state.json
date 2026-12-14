@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMickFVX3lxTFBBN2FCYnloZEw2aDZnRlJuWmtVSFY5Q0pMZU1aT2RyRC1sQ1A0RlNNQVVVS0NxU0JOdkxKcHhaemFTM18zLWx3a0tzNmFLeFc5ZVVKVnVsdE5PM1p4YVFBaWVTTkdtbWE0c19nYTRBMG9xZw?oc=5": 1797118849.7761018,
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FYk0wRE5iR0FCR3MxcXBlQW5lZHhVbzlvMDNVY0w2RmhkTGdqczlaN3AzSTUteFN0OU5WV0J6YVA2ODM2VjBjMmZuTk8yV2VYX1ZHOTliZzJCR19Vak81X0UwbGR4QTNEZWNVMkhxSERhQUU?oc=5": 1797120085.78618,
   "http://english.ratopati.com/story/90666/sundays-horoscope-which-zodiac-sign-benefits-which-faces-challenges": 1797121871.2233307,
   "http://english.ratopati.com/story/90667/this-is-the-foreign-currency-exchange-rate-for-today": 1797122469.5199065,
@@ -1812,74 +1811,6 @@
  },
  "queue": [
   {
-   "title": "Today's News in a Nutshell",
-   "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Rajendra Lingden re-elected RPP chair for second consecutive...",
-   "link": "https://english.khabarhub.com/2026/14/579266/",
-   "source": "Khabarhub EN",
-   "ts": 1797262818,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
-   "lang": "en",
-   "hl": "Today's News in a Nutshell",
-   "en": "Today's News in a Nutshell",
-   "ne": "Today's News in a Nutshell",
-   "imp": 1,
-   "tags": [
-    "News",
-    "Nutshell"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "विपक्षीको समावेदनलाई रास्वपाले भन्यो- स्वाभाविक प्रक्रिया, सरकारले नै आह्वान गर्ने विश्वास",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510103",
-   "source": "Baahrakhari",
-   "ts": 1797262753,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "विपक्षीको समावेदनलाई रास्वपाले भन्यो- स्वाभाविक प्रक्रिया, सरकारले नै आह्वान गर्ने विश्वास",
-   "en": "विपक्षीको समावेदनलाई रास्वपाले भन्यो- स्वाभाविक प्रक्रिया, सरकारले नै आह्वान गर्ने विश्वास",
-   "ne": "विपक्षीको समावेदनलाई रास्वपाले भन्यो- स्वाभाविक प्रक्रिया, सरकारले नै आह्वान गर्ने विश्वास",
-   "imp": 3,
-   "tags": [
-    "RSP",
-    "Parliament",
-    "Opposition"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मुक्तिनाथ मन्दिरमा हिमपात",
-   "summary": "मुस्ताङ, मंसिर २८ गते । पश्चिमी न्यून चापीय प्रणालीको प्रभावका कारण मुक्तिनाथ मन्दिर आसपासका क्षेत्रमा हिमपात परेको छ । मौसममा बदलीसँगै हिन्दु तथा बौद्धमार्गीहरूको महत्वपूर्ण तीर्थ...",
-   "link": "https://gorkhapatraonline.com/news/232697",
-   "source": "Gorkhapatra",
-   "ts": 1797262711,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396445/conversions/%E0%A4%AE%E0%A5%81%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%A8%E0%A4%BE%E0%A4%A5-%E0%A4%AE%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A4%BF%E0%A4%B0%E0%A4%AE%E0%A4%BE-%E0%A4%B9%E0%A4%BF%E0%A4%AE%E0%A4%AA%E0%A4%BE%E0%A4%A4-..-%283%29-original.jpg",
-   "lang": "ne",
-   "hl": "मुक्तिनाथ मन्दिरमा हिमपात",
-   "en": "मुक्तिनाथ मन्दिरमा हिमपात",
-   "ne": "मुक्तिनाथ मन्दिरमा हिमपात",
-   "imp": 2,
-   "tags": [
-    "Muktinath",
-    "Snowfall",
-    "हिउँपात"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "डेँगी संक्रमण बढेपछि पेरुमा स्वास्थ्य संकटकाल घोषणा",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510106",
@@ -2065,30 +1996,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "Nepal News Highlights: Court Indictment in Malaysia Case, Parliament Session Demand, RPP Chairman Election",
-   "summary": "Today is Monday, Mansir 28, 2083. We have presented the main 12 events of the day on Ratopati.com's regular presentation...",
-   "link": "http://english.ratopati.com/story/90900/12-news-at-1200-pm",
-   "source": "Ratopati EN",
-   "ts": 1797268699,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
-   "lang": "en",
-   "hl": "Nepal News Highlights: Court Indictment in Malaysia Case, Parliament Session Demand, RPP Chairman Election",
-   "en": "Nepal News Highlights: Court Indictment in Malaysia Case, Parliament Session Demand, RPP Chairman Election",
-   "ne": "Nepal News Highlights: Court Indictment in Malaysia Case, Parliament Session Demand, RPP Chairman Election",
-   "imp": 3,
-   "tags": [
-    "Malaysia",
-    "Parliament",
-    "RPP",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "२३ बुँदे घोषणापत्र जारी गर्दै सकियो मानवअधिकार महाभेला",
@@ -2526,17 +2433,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796686274.0378723,
-   "en": "काठमाडौँमा स्थानीय तह र प्रदेश कार्यालयको समीक्षा सम्पन्न",
-   "ne": "काठमाडौँमा स्थानीय तह र प्रदेश कार्यालयको समीक्षा सम्पन्न",
-   "link": "https://www.gorkhapatraonline.com/news/231866",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796686857.9426403,
    "en": "मन्त्री चौधरी र अमेरिकी कार्यवाहक राजदूत बाउल्डिनबीच भेटवार्ता",
@@ -11083,9 +10979,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797291660.2513971,
+   "en": "Kathmandu Court Receives Malaysia Labor Fraud Indictment and RPP Elects Lingden",
+   "ne": "Kathmandu Court Receives Malaysia Labor Fraud Indictment and RPP Elects Lingden",
+   "link": "http://english.ratopati.com/story/90900/12-news-at-1200-pm",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797291081,
+ "updated": 1797291660,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
