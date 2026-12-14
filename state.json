@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/232365": 1797036648.214728,
-  "http://english.ratopati.com/story/90525/load-shedding-throughout-the-day-in-these-places-in-kathmandu-and-lalitpur-today": 1797036648.214728,
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfMGE1Q0xFQjZaX1pEMWlGc0dsWG9QOEJ6czJjVFdFd1pkQWI5ekpqbWFHcnlteFN2NWJCbTBNeDQtRTRqSG9jSTB1dUNhN1B6OUZKUjN3?oc=5": 1797036648.214728,
   "https://baahrakhari.com/detail/509823": 1797037280.5883944,
   "https://www.ujyaaloonline.com/detail/134358": 1797037280.5883944,
   "http://english.ratopati.com/story/90526/rpp-general-convention-begins-today-lingden-shahi-face-off-for-chairmanship": 1797037280.5883944,
@@ -1584,7 +1581,15 @@
   "http://english.ratopati.com/story/90788/how-much-has-the-dollar-value-reached": 1797208278.6008387,
   "https://baahrakhari.com/detail/510006": 1797208278.6008387,
   "https://baahrakhari.com/detail/510007": 1797208852.7815857,
-  "https://english.khabarhub.com/2026/14/579228/": 1797208852.7815857
+  "https://english.khabarhub.com/2026/14/579228/": 1797208852.7815857,
+  "https://gorkhapatraonline.com/news/232590": 1797209454.2621074,
+  "https://risingnepaldaily.com/news/89736": 1797209454.2621074,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MMFlCSzN3M2hMcndNa1BfU0gtakM4enZuMUUzV1dCRWNYUjRBTmQ5eHhXNTlBWndqTXF3UU5wcjh1Q0g5RnVoQWVqM2xXdk9rT1Zlb0g4RUs?oc=5": 1797209454.2621074,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10dFFWeFFLSG5pbkh0dExvYnQ3bUN2bGFoMVBBb1ZnaURPSE11V1Q3eGYtYjVDNHpxdlZYWXMtNFdaSUdSRUhmUzQzYU9GV28x?oc=5": 1797209454.2621074,
+  "https://english.khabarhub.com/2026/14/579235/": 1797209454.2621074,
+  "https://risingnepaldaily.com/news/89735": 1797209454.2621074,
+  "https://english.khabarhub.com/2026/14/579230/": 1797209454.2621074,
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHlIMGlKZmhfQWVnYjN3WEx2MEc3b2h3OUlUc2N5UmJkblRDQXNtLW1PeUdZYS01YlczSGZSeUJaVGVaTDVmZDllMWpSVzVmMUloQmRBVTJmd0NXcXBoeS02eHZualgtSVI3UThRc3RiWkFicTB3UVBEUVRxb2o5a1ZXcGtGNjhNeXJLaG5ZWms2MXp3LS00MFI2WGg?oc=5": 1797209454.2621074
  },
  "queue": [
   {
@@ -1766,7 +1771,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "Junkirika Hul released",
@@ -1929,28 +1934,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796604060.4693677,
-   "en": "Nepal leftist parties' 15-member delegation begins 10-day China visit",
-   "ne": "Nepal leftist parties' 15-member delegation begins 10-day China visit",
-   "link": "https://english.khabarhub.com/2026/07/578245/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1796604652.9348104,
-   "en": "Care International launches three-year plan for Nepal flood survivors",
-   "ne": "Care International launches three-year plan for Nepal flood survivors",
-   "link": "https://www.rediff.com/news/commentary/2026/dec/07/a-flood-without-rain-a-nepal-survivor-on-the-tsunami-that-swept-her-home-and-livelihood-away/5447fa2fd7fbb94d007fd21c3f98c63b",
-   "source": "Rediff.com",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796605277.356358,
    "en": "दशौँ राष्ट्रिय खेलकुद अन्तर्गत आज ११ विधाका खेलमा प्रतिस्पर्धा हुँदै",
@@ -10543,7 +10526,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1797208867,
+ "updated": 1797209456,
  "pending_since": 1797208278.6008387,
  "fb_blocks": [
   1790350880.4125228,
