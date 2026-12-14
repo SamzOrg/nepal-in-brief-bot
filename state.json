@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/509832": 1797045649.3068411,
-  "http://english.ratopati.com/story/90536/lack-of-economic-diplomacy-at-nepal-infrastructure-summit": 1797046262.6390634,
-  "https://gorkhapatraonline.com/news/232396": 1797046262.6390634,
   "https://gorkhapatraonline.com/news/232391": 1797046846.051406,
   "https://english.khabarhub.com/2026/12/578994/": 1797046846.051406,
   "https://risingnepaldaily.com/news/89680": 1797046846.051406,
@@ -1615,7 +1612,10 @@
   "https://gorkhapatraonline.com/news/232616": 1797218447.862293,
   "https://gorkhapatraonline.com/news/232615": 1797218447.862293,
   "https://gorkhapatraonline.com/news/232613": 1797218447.862293,
-  "https://gorkhapatraonline.com/news/232609": 1797218447.862293
+  "https://gorkhapatraonline.com/news/232609": 1797218447.862293,
+  "http://english.ratopati.com/story/90811/winter-session-of-parliament-to-begin-within-a-week-asim-shah": 1797219073.876782,
+  "https://www.ujyaaloonline.com/detail/134426": 1797219073.876782,
+  "https://kathmandupost.com/national/2026/12/14/poor-visibility-grounds-flights-at-most-airports-across-nepal": 1797219073.876782
  },
  "queue": [
   {
@@ -2906,51 +2906,6 @@
    "hits": 1
   },
   {
-   "title": "16-hour daily power cuts in Humla",
-   "summary": "By Our Correspondent,Humla, Dec. 14: Simkot, the district headquarters, and Kharpunath Rural Municipality have been expe...",
-   "link": "https://risingnepaldaily.com/news/89748",
-   "source": "Rising Nepal",
-   "ts": 1797218428,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "16-hour daily power cuts in Humla",
-   "en": "16-hour daily power cuts in Humla",
-   "ne": "16-hour daily power cuts in Humla",
-   "imp": 3,
-   "tags": [
-    "Humla",
-    "PowerCut",
-    "विद्युत"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "एमसीसी सम्झौताको अवधि एक वर्ष थपियो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510022",
-   "source": "Baahrakhari",
-   "ts": 1797218405,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एमसीसी सम्झौताको अवधि एक वर्ष थपियो",
-   "en": "एमसीसी सम्झौताको अवधि एक वर्ष थपियो",
-   "ne": "एमसीसी सम्झौताको अवधि एक वर्ष थपियो",
-   "imp": 3,
-   "tags": [
-    "MCC",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Rastriya Prajatantra Party Convention: Gyanendra Shahi Seeks Votes",
    "summary": "Kathmandu. In the National Democratic Party (Rastriya Prajatantra Party) convention, presidential candidate Gyanendra Shahi is meeting with convention representatives at...",
    "link": "http://english.ratopati.com/story/90809/gyanendra-shahi-asking-for-votes-from-representatives-at-the-polling-station",
@@ -3203,28 +3158,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796613650.3861892,
-   "en": "Nepal PM Shah's proposed climate mechanism omitted from India talks",
-   "ne": "Nepal PM Shah's proposed climate mechanism omitted from India talks",
-   "link": "https://asianews.network/himalayan-resilience-mechanism-was-a-highlight-of-nepal-pm-shahs-un-speech-why-didnt-it-make-it-to-india/",
-   "source": "Asia News Network",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
-  {
-   "ts": 1796614269.7080133,
-   "en": "Nepal, China discuss reopening Tatopani border and upgrading Korala point",
-   "ne": "Nepal, China discuss reopening Tatopani border and upgrading Korala point",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYW93WDVTOGExemdjMGNBcXRlX3R1T193bU1VeGhKN0ZaN3YxQ0ZfZF9ReW5YUzU2elNWd01QOHIzd3pCWGJieG5xbUF1RzI2Skxpc2dTSTdxRjNXWUxndzNhNGt1OWVsZFVsSTlURXlZenNKbUs1cURZTkgyRkEtWWw4aGVpWmdIOWNFMFZaNmlQaXM4eW9fNmpiRjFEZzF0Y2p3c2VKQjlBVlVJWmZCVEJSSzRfakQ5RWNXODdDcDNIMnJ0LUE?oc=5",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796614853.6786122,
    "en": "पुराना दललाई गाली गर्ने एज र फेज सकियो : रवि लामिछाने",
@@ -11760,10 +11693,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797219082.156957,
+   "en": "एमसीसी नेपाल सम्झौताको कार्यान्वयन अवधि एक वर्ष थप, २०८६ भदौ १४ सम्म कायम",
+   "ne": "एमसीसी नेपाल सम्झौताको कार्यान्वयन अवधि एक वर्ष थप, २०८६ भदौ १४ सम्म कायम",
+   "link": "https://baahrakhari.com/detail/510022",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797218484,
- "pending_since": null,
+ "updated": 1797219086,
+ "pending_since": 1797219073.876782,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
