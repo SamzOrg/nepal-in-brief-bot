@@ -2570,29 +2570,6 @@
    "hits": 1
   },
   {
-   "title": "Union Minister Nitin Gadkari calls on Nepal's Prime Minister Balendra Shah in Kathmandu",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmlRTTJCRVRSTWdWR0dycjhKaHFrUlBrM21ZSXJ6Z2hJemhPazBoWS1WeEJJNEpOT0NpLTVOaUoySmhGLVMwV0t5cGlDeGR2anNLbmlqdEhydWFRQjBtYU55Q2VxM0trOGp2Um1zWXhxejRyRzJTNmVDcnZPMzRHR1VfRzlmVnpIRXpvUmhTdTQxSUJqQjdzWG9uMnVVUHNtdVNMbVRMcG1Nc0duaWRPYmNn?oc=5",
-   "source": "News On AIR",
-   "ts": 1797269582,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Union Minister Nitin Gadkari calls on Nepal's Prime Minister Balendra Shah in Kathmandu",
-   "en": "Union Minister Nitin Gadkari calls on Nepal's Prime Minister Balendra Shah in Kathmandu",
-   "ne": "Union Minister Nitin Gadkari calls on Nepal's Prime Minister Balendra Shah in Kathmandu",
-   "imp": 4,
-   "tags": [
-    "NitinGadkari",
-    "BalendraShah",
-    "Kathmandu"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "उखु किसानको बक्यौता र समर्थन मूल्यमा विवाद",
    "summary": "काठमाडौँ, मङ्सिर २८ गते । नेपालको महत्वपूर्ण नगदे बालीका रूपमा चिनिने उखु खेतीमा आबद्ध नेपाली किसान वर्षौंदेखि 'उधारो खेती', बक्यौता भुक्तानीमा ढिलाइ र नीतिगत अस्पष्टताको मारमा पर्...",
    "link": "https://www.gorkhapatraonline.com/news/232701",
@@ -2638,17 +2615,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796684486.3688316,
-   "en": "Nepal President Paudel Urges Government to Ensure Investor-Friendly Environment",
-   "ne": "Nepal President Paudel Urges Government to Ensure Investor-Friendly Environment",
-   "link": "https://www.dailyexcelsior.com/nepal-president-urges-balendra-shah-govt-to-create-conducive-environment-for-investors/",
-   "source": "Daily Excelsior",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796685056.8863645,
    "en": "Telecom services to reach Api Himal base camp soon: Minister Dr Timalsina",
@@ -11184,9 +11150,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797289293.8918042,
+   "en": "Union Minister Nitin Gadkari calls on Nepal's Prime Minister Balendra Shah in Kathmandu",
+   "ne": "Union Minister Nitin Gadkari calls on Nepal's Prime Minister Balendra Shah in Kathmandu",
+   "link": "https://newsonair.gov.in/union-minister-nitin-gadkari-calls-on-nepals-prime-minister-balendra-shah-in-kathmandu/",
+   "source": "News On AIR",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797288654,
+ "updated": 1797289296,
  "pending_since": 1797288651.4190147,
  "fb_blocks": [
   1790350880.4125228,
