@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/509850": 1797062484.062126,
-  "https://www.gorkhapatraonline.com/news/232414": 1797062484.062126,
-  "https://www.gorkhapatraonline.com/news/232413": 1797062484.062126,
-  "http://english.ratopati.com/story/90606/nipah-infection-suspected-in-telangana-india-alert-raised-after-two-deaths-reported": 1797063047.3228712,
   "https://gorkhapatraonline.com/news/232418": 1797063646.9914289,
   "https://kathmandupost.com/world/2026/12/12/kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-strikes": 1797063646.9914289,
   "https://gorkhapatraonline.com/news/232419": 1797064277.8270526,
@@ -1684,7 +1680,9 @@
   "https://baahrakhari.com/detail/510044": 1797235282.1503353,
   "https://english.onlinekhabar.com/kmc-fines-deuba-faction-littering.html": 1797235282.1503353,
   "https://baahrakhari.com/detail/510043": 1797235282.1503353,
-  "https://english.onlinekhabar.com/kushal-bhurtel-12th-odi-half-century.html": 1797235282.1503353
+  "https://english.onlinekhabar.com/kushal-bhurtel-12th-odi-half-century.html": 1797235282.1503353,
+  "https://english.onlinekhabar.com/2-killed-in-bus-accident-in-tanahun.html": 1797235854.2081168,
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcDJWWTB4LVRiaHFUckQyLWc0ekw0M21RdjZFdXMwY2hEVHpoOWM1Mmd3czROeFFlbDNJX0syb2dydmktdUVnMDhDQ2ZvUUR0VDlSc2tEdm5zbVloMmg2M0czNXREZXNDVm9hNWl6SDJrZjRKcGwxNkRvRGdZT0t5eVFnT0VYM2p6R3N0MEQtM0xhQzVibG1IbG9ET3lOckw1eUo1SG15UmJZcG9acTRFc2phVi1BN1Z4Tjl5OGxrZXU?oc=5": 1797235854.2081168
  },
  "queue": [
   {
@@ -1777,29 +1775,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "युरोपियन युरोको मूल्य कति छ ?",
-   "summary": "जापानी येन १० को खरिददर नौ रुपैयाँ १४ पैसा र बिक्रीदर नौ रुपैयाँ १८ पैसा, चिनियाँ युआन एकको खरिददर २२ रुपैयाँ ०९ पैसा र बिक्रीदर २२ रुपैयाँ १८ पैसा निर्धारण गरिएको छ ।",
-   "link": "https://baahrakhari.com/detail/510004",
-   "source": "Baahrakhari",
-   "ts": 1797206516,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "युरोपियन युरोको मूल्य कति छ ?",
-   "en": "युरोपियन युरोको मूल्य कति छ ?",
-   "ne": "युरोपियन युरोको मूल्य कति छ ?",
-   "imp": 2,
-   "tags": [
-    "Euro",
-    "ExchangeRate",
-    "युरो"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
   },
   {
    "title": "G20 Summit in Miami Addresses Trade, War, Peace, and Global Economy",
@@ -3201,29 +3176,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Burnham will call out Putin if he joins G20 via video",
-   "summary": "Andy Burnham has said he will call out Vladimir Putin and not walk out of meetings at the G20 summit attended remotely by Russia's president, having \"thought carefully about this,\" BBC reported. Speaking on his way to...",
-   "link": "https://theannapurnaexpress.com/story/69579",
-   "source": "Annapurna Express",
-   "ts": 1797206482.6823304,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Burnham will call out Putin if he joins G20 via video",
-   "en": "Burnham will call out Putin if he joins G20 via video",
-   "ne": "Burnham will call out Putin if he joins G20 via video",
-   "imp": 2,
-   "tags": [
-    "Putin",
-    "G20",
-    "Burnham"
-   ],
-   "cat": "world",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -4729,7 +4681,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेपाली हाते कागजलाई बजारको अभाव",
@@ -5099,29 +5051,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal's loan shark sinkhole: Life comes to a halt, dignity is lost, meter byaaj keeps running",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNk5xTjFxVzFobHpZUElzdGx5ZllBZFRpM1ZCbWpqNmNGWFcyRjlOUVBKWkx0aklsaTZMakJYYjJETVAxR2xrMl9XTHByWXpSc3RTV2dtZHNlQVVpN012MEhCRXRCUFNsTkxqWGdnZ081WWRWZGY1NTg3SVhmUW5NVmhVOXNxZkQ0ZUZuUDBSSFJHZ0dhUkoxR1BRRjlkc29qaVpOZWlwclJ6Tno4QjNUTHJoVmYwVHduMjgwOFlhSG90QdIBxwFBVV95cUxQWWlLT0puLVpnNzdKcnpNRlcxSUdzaWVwWUQ2X3FlNEc4RWNxd0hBUG1iTHJIYVh2cG52YllqbEZHbXdMM29MWVgwejVVY3MyRFRBTE51c3VKOFNGcEhUd1lVZ25FX3Btb0gzY1hmd3VoWDE4dHROZmJTa1I3Y1I0LWZGMFU5LTRoUFZXVWpNSndaSXI2dll4bkdWdzE0Q1diM2h4d0ZtNXJsOXhCMWxBOGdNRXdxMlk2WEpmN2kyaXBURFg5QmRB?oc=5",
-   "source": "ThePrint",
-   "ts": 1797232276,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's loan shark sinkhole: Life comes to a halt, dignity is lost, meter byaaj keeps running",
-   "en": "Nepal's loan shark sinkhole: Life comes to a halt, dignity is lost, meter byaaj keeps running",
-   "ne": "Nepal's loan shark sinkhole: Life comes to a halt, dignity is lost, meter byaaj keeps running",
-   "imp": 4,
-   "tags": [
-    "MeterByaaj",
-    "LoanShark",
-    "Nepal"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal PM Balendra to make first bilateral visit to India",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3lWZzR6QU1UZ0dvTk1HNHR4QTYyb0ZXT0s1aXJVR21SZjVxaG1xdHNSUExQVThVbnNVUFF0WHVDSmFRNmFkcllaazd1M09OMm9hQzhETmtDQnd1ZG0zbzZWTFlMVDVNM0RNd1lTemUyNXhKZkM5RTZLdmtYbUY1NUZiaHE?oc=5",
@@ -5353,17 +5282,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796630485.33989,
-   "en": "अवैध रूपमा बसेका ६२ बंगलादेशी नागरिक काठमाडौंबाट पक्राउ",
-   "ne": "अवैध रूपमा बसेका ६२ बंगलादेशी नागरिक काठमाडौंबाट पक्राउ",
-   "link": "https://baahrakhari.com/detail/509286",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796631058.8213856,
    "en": "Himalaya Airlines to launch Kathmandu-Sharjah direct flights on Dec 23",
@@ -13910,10 +13828,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797235858.3133159,
+   "en": "Nepali women trapped in informal loan shark debt cycles face harassment and court cases",
+   "ne": "Nepali women trapped in informal loan shark debt cycles face harassment and court cases",
+   "link": "https://theprint.in/world/nepals-loan-shark-sinkhole-life-comes-to-a-halt-dignity-is-lost-meter-byaaj-keeps-running/3125572/",
+   "source": "ThePrint",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797235310,
- "pending_since": null,
+ "updated": 1797235859,
+ "pending_since": 1797235854.2081168,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
