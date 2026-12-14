@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/232391": 1797046846.051406,
-  "https://english.khabarhub.com/2026/12/578994/": 1797046846.051406,
-  "https://risingnepaldaily.com/news/89680": 1797046846.051406,
   "http://english.ratopati.com/story/90555/garbage-piles-up-on-the-open-stage-after-deuba-congresss-general-convention-photos": 1797047448.984007,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaDdVaEhoUUphWld1ZlZJM09fTnhyTUlNS1d5Wno1SnUtSWV4VnhwcWtMdk9pQkZsXzJ1TDN3Ri1TaVY5Y0l4QVc4QVJzZVcyM1hvSnl3eWJEM1J2Tm1jMDAyUHE5X2toVENHVlg5cGNxTXFpUmFqNTVHcDNFdkZnZENPNHVTc245cHVfVlBFOEx2UFBzQ1VNRWYtWER6X2NDZm0tQ25HNVdLRFdUT1J0dUdGMWFWczZzYmllTTRB?oc=5": 1797047448.984007,
   "https://gorkhapatraonline.com/news/232400": 1797047448.984007,
@@ -1615,7 +1612,10 @@
   "https://gorkhapatraonline.com/news/232609": 1797218447.862293,
   "http://english.ratopati.com/story/90811/winter-session-of-parliament-to-begin-within-a-week-asim-shah": 1797219073.876782,
   "https://www.ujyaaloonline.com/detail/134426": 1797219073.876782,
-  "https://kathmandupost.com/national/2026/12/14/poor-visibility-grounds-flights-at-most-airports-across-nepal": 1797219073.876782
+  "https://kathmandupost.com/national/2026/12/14/poor-visibility-grounds-flights-at-most-airports-across-nepal": 1797219073.876782,
+  "https://baahrakhari.com/detail/510024": 1797219658.7901425,
+  "https://theannapurnaexpress.com/story/69581": 1797219658.7901425,
+  "https://theannapurnaexpress.com/story/69580": 1797219658.7901425
  },
  "queue": [
   {
@@ -2399,7 +2399,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Trump Eyes Exit From Iran",
@@ -2973,30 +2973,6 @@
    "hits": 1
   },
   {
-   "title": "ट्रम्पले इजरायली प्रधानमन्त्री आइजेनकोटलाई मार-ए-लागोमा भेट्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510021",
-   "source": "Baahrakhari",
-   "ts": 1797218280,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "ट्रम्पले इजरायली प्रधानमन्त्री आइजेनकोटलाई मार-ए-लागोमा भेट्ने",
-   "en": "ट्रम्पले इजरायली प्रधानमन्त्री आइजेनकोटलाई मार-ए-लागोमा भेट्ने",
-   "ne": "ट्रम्पले इजरायली प्रधानमन्त्री आइजेनकोटलाई मार-ए-लागोमा भेट्ने",
-   "imp": 3,
-   "tags": [
-    "Trump",
-    "Eisenkot",
-    "Israel",
-    "MarALago"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "First National Gathering of River and Environment Conservationists to be Held in Chitwan",
    "summary": "Rupandehi. The first national gathering of national river and environment conservationists is to be held in Chitwan. A discussion was...",
    "link": "http://english.ratopati.com/story/90808/first-national-gathering-of-river-and-environment-conservation-activists-to-be-held-in-chitwan",
@@ -3155,20 +3131,53 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "summary": "Paul Martin, who served as the 21st prime minister of Canada from 2003 to 2006, has died aged 88, his family says, BBC reported. Martin's three sons and his wife Sheila said their goodbyes as a family, according to a...",
+   "link": "https://theannapurnaexpress.com/story/69581",
+   "source": "Annapurna Express",
+   "ts": 1797205259.9369516,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "en": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "ne": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "imp": 1,
+   "tags": [
+    "PaulMartin",
+    "Canada"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "China earthquake kills 39 as rescuers rush aid to survivors in sub-zero weather",
+   "summary": "At least 39 people have been killed and dozens of others injured in a magnitude 5.8 earthquake in China's north-west, BBC reported. The quake hit Huining county in Baiyin city at 05:13 local time (21:13 GMT) Monday. It...",
+   "link": "https://theannapurnaexpress.com/story/69580",
+   "source": "Annapurna Express",
+   "ts": 1797205259.9369516,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "China earthquake kills 39 as rescuers rush aid to survivors in sub-zero weather",
+   "en": "China earthquake kills 39 as rescuers rush aid to survivors in sub-zero weather",
+   "ne": "China earthquake kills 39 as rescuers rush aid to survivors in sub-zero weather",
+   "imp": 2,
+   "tags": [
+    "Earthquake",
+    "China"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796614853.6786122,
-   "en": "पुराना दललाई गाली गर्ने एज र फेज सकियो : रवि लामिछाने",
-   "ne": "पुराना दललाई गाली गर्ने एज र फेज सकियो : रवि लामिछाने",
-   "link": "https://baahrakhari.com/detail/509254",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1796615449.281059,
    "en": "Nepal Opposition Parties to Meet at Singh Durbar to Discuss Winter Session",
@@ -11704,9 +11713,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797219663.8834436,
+   "en": "अमेरिकी राष्ट्रपति ट्रम्प र इजरायली प्रधानमन्त्री आइजेनकोटबीच मार-ए-लागोमा भेटवार्ता हुने",
+   "ne": "अमेरिकी राष्ट्रपति ट्रम्प र इजरायली प्रधानमन्त्री आइजेनकोटबीच मार-ए-लागोमा भेटवार्ता हुने",
+   "link": "https://baahrakhari.com/detail/510021",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1797219086,
+ "updated": 1797219665,
  "pending_since": 1797219073.876782,
  "fb_blocks": [
   1790350880.4125228,
