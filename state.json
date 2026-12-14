@@ -2184,29 +2184,6 @@
    "hits": 1
   },
   {
-   "title": "Weakened Trump goes to G20 in Florida in search of win",
-   "summary": "Facing political setbacks at home and strained ties with allies abroad, Trump is seeking trade deals and diplomatic wins at the G20, though major breakthroughs on China and Ukraine remain uncertain.",
-   "link": "https://kathmandupost.com/world/2026/12/14/weakened-trump-goes-to-g20-in-florida-in-search-of-win",
-   "source": "Kathmandu Post",
-   "ts": 1797198051.0772748,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Weakened Trump goes to G20 in Florida in search of win",
-   "en": "Weakened Trump goes to G20 in Florida in search of win",
-   "ne": "Weakened Trump goes to G20 in Florida in search of win",
-   "imp": 1,
-   "tags": [
-    "Trump",
-    "G20",
-    "Florida"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Upgrade Bhrikutimandap",
    "summary": "Nepal does not have to look far for an example. In New Delhi, Pragati Maidan, the city's old exhibition ground, has been...",
    "link": "https://risingnepaldaily.com/news/89740",
@@ -3768,29 +3745,6 @@
    "hits": 1
   },
   {
-   "title": "Govt enters gravel and stone trade through new authority",
-   "summary": "Kathmandu, December 14 The government has stepped into the business of trading natural resources such as gravel, stones and sand by introducing a legal framework to establish a Construction Materials Management...",
-   "link": "https://english.onlinekhabar.com/govt-gravel-stone-trade-new-authority.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797224736,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/crusher-khola-nadi-dohan-crusser-crosser-gitti-baluwa-5-1024x589-1.jpg",
-   "lang": "en",
-   "hl": "Govt enters gravel and stone trade through new authority",
-   "en": "Govt enters gravel and stone trade through new authority",
-   "ne": "Govt enters gravel and stone trade through new authority",
-   "imp": 3,
-   "tags": [
-    "Government",
-    "GravelAndStone",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सिक्टा सिँचाइ आयोजनाको संसदीय उपसमितिद्वारा स्थलगत अनुगमन",
    "summary": "बाँके, मङ्सिर २८ गते । प्रतिनिधिसभाको सार्वजनिक लेखा समिति अन्तर्गत गठित राज्य सुरक्षा, न्याय, कानुन तथा प्रशासन उपसमितिले राष्ट्रिय गौरवको आयोजना सिक्टा सिँचाइको स्थलगत अनुगमन तथा...",
    "link": "https://gorkhapatraonline.com/news/232633",
@@ -4272,17 +4226,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796622056.0483692,
-   "en": "A power fixer & a phone-turned-political time bomb: In Nepal, Balen Shah govt faces a credibility test",
-   "ne": "A power fixer & a phone-turned-political time bomb: In Nepal, Balen Shah govt faces a credibility test",
-   "link": "https://theprint.in/world/a-power-fixer-a-phone-turned-political-time-bomb-in-nepal-balen-shah-govt-faces-a-credibility-test/3119282/",
-   "source": "ThePrint",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796622653.0053778,
    "en": "Motorcyclist Sandeep Chaudhary Dies in Kapilvastu Bus Collision",
@@ -12829,10 +12772,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797227454.0480254,
+   "en": "Govt enters gravel and stone trade via new Construction Materials Authority",
+   "ne": "Govt enters gravel and stone trade via new Construction Materials Authority",
+   "link": "https://english.onlinekhabar.com/govt-gravel-stone-trade-new-authority.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797226857,
- "pending_since": null,
+ "updated": 1797227454,
+ "pending_since": 1797227449.4608974,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
