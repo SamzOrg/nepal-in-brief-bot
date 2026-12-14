@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/12/578997/": 1797049245.32242,
-  "https://gorkhapatraonline.com/news/232406": 1797049245.32242,
-  "https://www.setopati.com/social/404625": 1797049245.32242,
-  "https://kathmandupost.com/national/2026/12/12/father-of-kantipur-editor-in-chief-gokarna-awasthi-dies-at-80": 1797049245.32242,
   "http://english.ratopati.com/story/90559/economic-journalism-should-play-a-role-in-creating-a-positive-economic-environment-rajendra-malla": 1797049867.6072278,
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNazR4ZUtjdDJYTlVIbzJjY0d4WWpWSFQ5WmVqYURZenhQazBkNk9IRW8ydVNiUG12dEhjMUV2a0hPRTk1eE5NaEdfVkE3NDdyeXo3SUtVeVM2bTJRY1Bkc3lHV05CTUFheHhtY1prYXNna1Z6ekl5cGp0ZmpxY2ExaGdZelczN28xWVJ6RU96ZUtHQWhNdHVRRXdrTmxtNHIxSUM2bFdNeFpoOVlqMkRVek5tR3E0MnBPVEFNdC1Sc3pLOGl3bHlN?oc=5": 1797050447.7485557,
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwY2JGOWtiUEJtbEN2eDFnMU5LMmo3THR2WWxucllZdVJLN3FubVV6d2FMeUdaeGQ2a29EekhidmswU2V3ZkVzNHJRS2hESWhCQmwzU2owVnpUd3hIVlhvSHRxZFo?oc=5": 1797050447.7485557,
@@ -1622,7 +1618,8 @@
   "https://www.gorkhapatraonline.com/news/232619": 1797221450.7923992,
   "https://www.gorkhapatraonline.com/news/232618": 1797221450.7923992,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDhOSWNLTTNtMUdySnNLWXVwVE1YclZLZ2VON3hIVEh5Y2E5TVhQYnJ4T2pWRkNZQXU0UjhpbFpKZDIxUDBEZ3hmQzc0eGdaQm1lNVhST05LQUgtR0tRVUtLQnJoX0pRWXE4UGdpLXRER0VfazFFZmlSeVhsVmFhTUFVdXlkXzR0M2Q4OFRTdFVzb1NJUGEwWEg3TzVucGZFclBRc3FTNnJaUQ?oc=5": 1797221450.7923992,
-  "https://www.ujyaaloonline.com/detail/134428": 1797221450.7923992
+  "https://www.ujyaaloonline.com/detail/134428": 1797221450.7923992,
+  "https://theannapurnaexpress.com/story/69585": 1797222048.4959147
  },
  "queue": [
   {
@@ -3277,30 +3274,6 @@
    "hits": 1
   },
   {
-   "title": "नेपाल र मलेसियाबीचको 'तनाव' ले दुुई महिनादेखि श्रम स्वीकृति ठप्प",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510025",
-   "source": "Baahrakhari",
-   "ts": 1797219602,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपाल र मलेसियाबीचको 'तनाव' ले दुुई महिनादेखि श्रम स्वीकृति ठप्प",
-   "en": "नेपाल र मलेसियाबीचको 'तनाव' ले दुुई महिनादेखि श्रम स्वीकृति ठप्प",
-   "ne": "नेपाल र मलेसियाबीचको 'तनाव' ले दुुई महिनादेखि श्रम स्वीकृति ठप्प",
-   "imp": 4,
-   "tags": [
-    "Malaysia",
-    "Nepal",
-    "LabourPermit",
-    "वैदेशिकरोजगारी"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित ह्योल्मो भाषा",
    "summary": "",
    "link": "https://gorkhapatraonline.com/news/232622",
@@ -3462,20 +3435,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Man United's relegation fears deepen after defeat at bottom club Palace",
+   "summary": "Manchester United's relegation nightmare moved a step closer to reality on Sunday as Mauricio Pochettino's side crashed to a 2-1 defeat at bottom club Crystal Palace, leaving the fallen giants above last place only on...",
+   "link": "https://theannapurnaexpress.com/story/69585",
+   "source": "Annapurna Express",
+   "ts": 1797207649.7558608,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Man United's relegation fears deepen after defeat at bottom club Palace",
+   "en": "Man United's relegation fears deepen after defeat at bottom club Palace",
+   "ne": "Man United's relegation fears deepen after defeat at bottom club Palace",
+   "imp": 1,
+   "tags": [
+    "ManUtd",
+    "PremierLeague",
+    "Football"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796616655.952435,
-   "en": "पछिल्लो ३ महिनामा नेप्से २.६० प्रतिशत बढ्दा १३ मध्ये ५ समूहको मात्रै बढ्यो परिसूचक",
-   "ne": "पछिल्लो ३ महिनामा नेप्से २.६० प्रतिशत बढ्दा १३ मध्ये ५ समूहको मात्रै बढ्यो परिसूचक",
-   "link": "https://www.setopati.com/kinmel/banking/404128",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796617262.0509357,
    "en": "NEA to cut power for six hours in Kathmandu and Lalitpur on Sat and Sun",
@@ -12022,9 +12007,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797222052.9591002,
+   "en": "नेपाल र मलेसियाबीचको विवादले दुई महिनादेखि मलेसिया जानेको श्रम स्वीकृति ठप्प",
+   "ne": "नेपाल र मलेसियाबीचको विवादले दुई महिनादेखि मलेसिया जानेको श्रम स्वीकृति ठप्प",
+   "link": "https://baahrakhari.com/detail/510025",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797221456,
+ "updated": 1797222054,
  "pending_since": 1797221450.7923992,
  "fb_blocks": [
   1790350880.4125228,
