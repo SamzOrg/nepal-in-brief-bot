@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90558/see-the-competition-between-nepal-and-jersey-in-pictures": 1797048648.2331672,
-  "https://gorkhapatraonline.com/news/232403": 1797048648.2331672,
   "https://english.khabarhub.com/2026/12/578997/": 1797049245.32242,
   "https://gorkhapatraonline.com/news/232406": 1797049245.32242,
   "https://www.setopati.com/social/404625": 1797049245.32242,
@@ -1614,7 +1612,17 @@
   "https://www.setopati.com/politics/404782": 1797220881.3325272,
   "https://theannapurnaexpress.com/story/69579": 1797220881.3325272,
   "http://english.ratopati.com/story/90812/trump-threatens-to-veto-defense-bill-if-military-action-against-iran-is-limited": 1797220881.3325272,
-  "https://www.setopati.com/politics/404781": 1797220881.3325272
+  "https://www.setopati.com/politics/404781": 1797220881.3325272,
+  "https://english.onlinekhabar.com/opposition-parties-special-parliament.html": 1797221450.7923992,
+  "https://www.setopati.com/social/404784": 1797221450.7923992,
+  "https://risingnepaldaily.com/news/89751": 1797221450.7923992,
+  "https://www.gorkhapatraonline.com/news/232623": 1797221450.7923992,
+  "https://www.gorkhapatraonline.com/news/232622": 1797221450.7923992,
+  "https://www.gorkhapatraonline.com/news/232621": 1797221450.7923992,
+  "https://www.gorkhapatraonline.com/news/232619": 1797221450.7923992,
+  "https://www.gorkhapatraonline.com/news/232618": 1797221450.7923992,
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDhOSWNLTTNtMUdySnNLWXVwVE1YclZLZ2VON3hIVEh5Y2E5TVhQYnJ4T2pWRkNZQXU0UjhpbFpKZDIxUDBEZ3hmQzc0eGdaQm1lNVhST05LQUgtR0tRVUtLQnJoX0pRWXE4UGdpLXRER0VfazFFZmlSeVhsVmFhTUFVdXlkXzR0M2Q4OFRTdFVzb1NJUGEwWEg3TzVucGZFclBRc3FTNnJaUQ?oc=5": 1797221450.7923992,
+  "https://www.ujyaaloonline.com/detail/134428": 1797221450.7923992
  },
  "queue": [
   {
@@ -2398,7 +2406,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "Trump Eyes Exit From Iran",
@@ -2947,7 +2955,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "The Missing Link in Nepal's Investment Promotion",
@@ -2969,7 +2977,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "First National Gathering of River and Environment Conservationists to be Held in Chitwan",
@@ -3015,7 +3023,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "हुस्सु",
@@ -3175,7 +3183,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Salman Khan Addresses 'Maatr Bhoomi' Box Office Performance and Career Speculation",
@@ -3314,7 +3322,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "Geta University Faces Delays Amidst Protests and Assurances",
@@ -3457,17 +3465,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796616086.3196633,
-   "en": "कांग्रेसद्वारा प्रतिपक्षी दलहरूको बैठक आह्वान, हिउँदे अधिवेशनबारे छलफल हुने",
-   "ne": "कांग्रेसद्वारा प्रतिपक्षी दलहरूको बैठक आह्वान, हिउँदे अधिवेशनबारे छलफल हुने",
-   "link": "https://baahrakhari.com/detail/509255",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796616655.952435,
    "en": "पछिल्लो ३ महिनामा नेप्से २.६० प्रतिशत बढ्दा १३ मध्ये ५ समूहको मात्रै बढ्यो परिसूचक",
@@ -12014,10 +12011,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797221455.9563031,
+   "en": "बाढी प्रभावित ८ जिल्लाका २ हजार १६७ जनासँग अनुदान सम्झौता",
+   "ne": "बाढी प्रभावित ८ जिल्लाका २ हजार १६७ जनासँग अनुदान सम्झौता",
+   "link": "https://www.ujyaaloonline.com/detail/134428",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797220890,
- "pending_since": null,
+ "updated": 1797221456,
+ "pending_since": 1797221450.7923992,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
