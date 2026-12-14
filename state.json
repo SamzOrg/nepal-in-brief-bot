@@ -1652,7 +1652,12 @@
   "http://english.ratopati.com/story/90832/vivah-panchami-celebrating-the-192nd-birth-anniversary-of-balaguru-shadananda": 1797229252.4095786,
   "https://www.setopati.com/kinmel/banking/404790": 1797229252.4095786,
   "https://gorkhapatraonline.com/news/232640": 1797229252.4095786,
-  "https://theannapurnaexpress.com/story/69591": 1797229252.4095786
+  "https://theannapurnaexpress.com/story/69591": 1797229252.4095786,
+  "https://www.ujyaaloonline.com/detail/134436": 1797229872.5963988,
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFqZHAwS01Ibk9YYU4xWlhveUhhRzV4TGZRbDM1aXc1Z09YQndMb0hYU2NqQnpQYTRFRks5YWtrWVhSc0VyVU9XWXc3ZnJzTDlMWTdZYkpUWFNmUk5tOVhQam9oLXFWcC1TVHM4UmdIN2xCbXBHQnFHSDlSX19lME5KQjA3bEtKWS04Ujlpb1VjWkRWY0EteG5Eb3ZnZ1lq?oc=5": 1797229872.5963988,
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmRjVzRRRFh6VU1ZaXFoaWViLTVnNVZOU0pOTUdsUHpFcDVHVXdVVFhkNE85NmVOWWlfZlFWcWxBQ293YVdrRFVLU0MzVmFJVWVLaFFnWnZTenFWbVRhbEhuMFNDM3NlWl9sdUYtZ2VRYlFfVXZKTzVKWGZ2SmV0aWF6Z1JtSjIydmk1TGUzRk1xSTlUZ09Ia18wWjduRzhBdGlSQQ?oc=5": 1797229872.5963988,
+  "https://kathmandupost.com/science-technology/2026/12/14/meta-s-instagram-facebook-whatsapp-down-for-thousands-of-users": 1797229872.5963988,
+  "https://gorkhapatraonline.com/news/232645": 1797229872.5963988
  },
  "queue": [
   {
@@ -4042,7 +4047,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 5
+   "hits": 6
   },
   {
    "title": "GANDAKI CHIEF MINISTER'S WRIT CASE SET FOR HEARING AT SUPREME COURT",
@@ -4227,29 +4232,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "नेपालविरुद्ध क्यानडा १९९ रनमा अलआउट",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510032",
-   "source": "Baahrakhari",
-   "ts": 1797228808,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपालविरुद्ध क्यानडा १९९ रनमा अलआउट",
-   "en": "नेपालविरुद्ध क्यानडा १९९ रनमा अलआउट",
-   "ne": "नेपालविरुद्ध क्यानडा १९९ रनमा अलआउट",
-   "imp": 4,
-   "tags": [
-    "Nepal",
-    "Canada",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "शत्रुसँग चिया (कथा)",
@@ -4600,20 +4582,33 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "तुइनखोलामा पहिरो रोकथामका लागि सडक बन्द हुने समय हेरफेर",
+   "summary": "चितवन, मङ्सिर २८ गते । नारायणगढ-मुग्लिन सडकखण्डको तुइनखोलामा भइरहेको पहिरो रोकथामको कामलाई निरन्तरता दिँदै जिल्ला प्रशासन कार्यालय चितवनले सवारी आवागमन बन्द हुने समयतालिका संशोधन ग...",
+   "link": "https://gorkhapatraonline.com/news/232645",
+   "source": "Gorkhapatra",
+   "ts": 1797229573,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396366/conversions/TUimkhola_-pahiro-katan-(1)-original.jpg",
+   "lang": "ne",
+   "hl": "तुइनखोलामा पहिरो रोकथामका लागि सडक बन्द हुने समय हेरफेर",
+   "en": "तुइनखोलामा पहिरो रोकथामका लागि सडक बन्द हुने समय हेरफेर",
+   "ne": "तुइनखोलामा पहिरो रोकथामका लागि सडक बन्द हुने समय हेरफेर",
+   "imp": 4,
+   "tags": [
+    "TuinKhola",
+    "Landslide",
+    "NarayanGhatMuglingHighway",
+    "पहिरो"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796624453.756406,
-   "en": "NC Gen Sec Sangraula warns Deuba faction against misusing party flag and symbol",
-   "ne": "NC Gen Sec Sangraula warns Deuba faction against misusing party flag and symbol",
-   "link": "https://english.khabarhub.com/2026/07/578287/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796625089.7334971,
    "en": "Bagmati Irrigation Project workers strike for 35 days over age limit in Sarlahi",
@@ -13160,9 +13155,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797229878.3494816,
+   "en": "आईसीसी क्रिकेट विश्वकप प्लेअफ: नेपालविरुद्ध क्यानडा १९९ रनमा अलआउट",
+   "ne": "आईसीसी क्रिकेट विश्वकप प्लेअफ: नेपालविरुद्ध क्यानडा १९९ रनमा अलआउट",
+   "link": "https://baahrakhari.com/detail/510032",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797229260,
+ "updated": 1797229879,
  "pending_since": 1797229252.4095786,
  "fb_blocks": [
   1790350880.4125228,
