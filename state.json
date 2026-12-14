@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU3VqQnIwa1YtNHRnb2JoQXNZSjZMVGh4OFpYMlUtMElDUi1IZ3ZYbWQwNXo1a3p5c0h2U0duZlBiVDd1d1JNZERiVTk1OGV1cVZibzd1VlVrREdBUVJSbUd0Zk9RQ0FSRnBET2VGZGI0Q3UtOFVIX2gzTU5xSjV4MGxuUy03S0wySnZlSlNnVEFuSjVQU1oydTVNaG5CbC1ybElmQ19RQ0lBUQ?oc=5": 1797057076.7900274,
-  "https://kathmandupost.com/sports/2026/12/12/nepal-need-169-runs-to-win-against-jersey": 1797057076.7900274,
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSGJXaUduRXVSMVl5eTF4dzBvenJKRldSUEZKN1hUaDl3NWdMUUU4OXBsRTFaQ1RJMXh4cGFub284QTV4ZktnakFmVjF5T1p1MG9CUjl6U2pmdjExVHdOZTBLOWNQVFFST1pfZy16bC1hRWNPV3RKNEs4Vnpxai1uN2wxLUZPcWJWQ1VhTXdB?oc=5": 1797057652.2672215,
   "https://www.gorkhapatraonline.com/news/232407": 1797057652.2672215,
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWlluSWNHQUlCS1M3NkNIdlJySnEtRTdUMWsxTmpzLXRiUGNNajRrcnZQQmZXamxTeUlSd1pkUzhIMS1DTFJnMWxzZVpjMnpLUXRKRDA3RFk1eGZJZWRneDhGUUxxSUJqOXh3Q3VyNmpOa1BiX3dFaWpEOUQ0Z3JRaURzR19Ncy11WW1GOGRSVVFpdkVxMVJEZmgyQU5KcWFfWFp5MW1YX2gwSlcxR2hfdm1qeWtYeTQ?oc=5": 1797057652.2672215,
@@ -1657,7 +1655,9 @@
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRFFqZHAwS01Ibk9YYU4xWlhveUhhRzV4TGZRbDM1aXc1Z09YQndMb0hYU2NqQnpQYTRFRks5YWtrWVhSc0VyVU9XWXc3ZnJzTDlMWTdZYkpUWFNmUk5tOVhQam9oLXFWcC1TVHM4UmdIN2xCbXBHQnFHSDlSX19lME5KQjA3bEtKWS04Ujlpb1VjWkRWY0EteG5Eb3ZnZ1lq?oc=5": 1797229872.5963988,
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZmRjVzRRRFh6VU1ZaXFoaWViLTVnNVZOU0pOTUdsUHpFcDVHVXdVVFhkNE85NmVOWWlfZlFWcWxBQ293YVdrRFVLU0MzVmFJVWVLaFFnWnZTenFWbVRhbEhuMFNDM3NlWl9sdUYtZ2VRYlFfVXZKTzVKWGZ2SmV0aWF6Z1JtSjIydmk1TGUzRk1xSTlUZ09Ia18wWjduRzhBdGlSQQ?oc=5": 1797229872.5963988,
   "https://kathmandupost.com/science-technology/2026/12/14/meta-s-instagram-facebook-whatsapp-down-for-thousands-of-users": 1797229872.5963988,
-  "https://gorkhapatraonline.com/news/232645": 1797229872.5963988
+  "https://gorkhapatraonline.com/news/232645": 1797229872.5963988,
+  "https://kathmandupost.com/cricket/2026/12/14/canada-post-modest-199-against-nepal": 1797230448.7828732,
+  "https://english.khabarhub.com/2026/14/579271/": 1797230448.7828732
  },
  "queue": [
   {
@@ -1683,27 +1683,6 @@
    "val": 3,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiZFV1b0NPcENVWHQ4RmQ0ZFFxQnBCZ0gxRlNyRVpZX3hwZDhBYV9BNzVNYW82NFdCMnZWX0VyTUxfam5uLWpuTkFRbGxENUpDc1J4MGE3RTZnNnFOYkh5TkhPT3NJNjhlMFptRTRSR1NDWmM?oc=5",
-   "source": "myRepublica",
-   "ts": 1797201475,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 9
   },
   {
    "title": "राष्ट्रिय एकता र सांस्कृतिक सद्भावको प्रतीक विवाह पञ्चमी : राष्ट्रपति",
@@ -4210,30 +4189,6 @@
    "hits": 1
   },
   {
-   "title": "POWERGRID and NEA incorporate JV for India-Nepal transmission links",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWjFkZDBaZmpyNUUtWFlBcDZhaWZ0QnJxbTB5TkFsZDBIczRwS2xsQ1ZjamNoWnlKOTFXM2JmaUZHODg2NFlzdE1NaHo2X1hNYWRjN1F3QXZyVWJkQWd6UlUwbm8tWlE5N1laTlp5cW1KY2lSUlpDOHdGczVjYmV2LU9oY0hmTGkxT2ZsdktFeTNjNTNsbml2VGdqRDVKcnJxQUFibHdldTZTQQ?oc=5",
-   "source": "Powerline Magazine",
-   "ts": 1797228949,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "POWERGRID and NEA incorporate JV for India-Nepal transmission links",
-   "en": "POWERGRID and NEA incorporate JV for India-Nepal transmission links",
-   "ne": "POWERGRID and NEA incorporate JV for India-Nepal transmission links",
-   "imp": 3,
-   "tags": [
-    "POWERGRID",
-    "NEA",
-    "IndiaNepal",
-    "TransmissionLines"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "शत्रुसँग चिया (कथा)",
    "summary": "आज एक्कासि उनीसँग चियाको संयोग जुरेको छ । डेढ वर्षपछि यो संयोग कसरी जु-यो थाहा छैन । उनले प्रस्ताव राखिन् कि मैले, याद छैन । दुई वर्षअघि बिदा हुँदै गर्दा उनले मलाई सामाजिक सञ्जालमा...",
    "link": "https://gorkhapatraonline.com/news/232642",
@@ -4606,20 +4561,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Death toll rises to 61, more than 121 injured after powerful quake hits Northwest China",
+   "summary": "BEIJING: The death toll from the powerful earthquake that struck Northwestern China has risen to 61, with 121 injured. The magnitude-5.8 earthquake struck northwest China's Gansu eraly this morning. Of the fatalities,...",
+   "link": "https://english.khabarhub.com/2026/14/579271/",
+   "source": "Khabarhub EN",
+   "ts": 1797229988,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/China-Earthquake-400x220.webp",
+   "lang": "en",
+   "hl": "Death toll rises to 61, more than 121 injured after powerful quake hits Northwest China",
+   "en": "Death toll rises to 61, more than 121 injured after powerful quake hits Northwest China",
+   "ne": "Death toll rises to 61, more than 121 injured after powerful quake hits Northwest China",
+   "imp": 1,
+   "tags": [
+    "China",
+    "Earthquake",
+    "ChinaEarthquake"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796625089.7334971,
-   "en": "Bagmati Irrigation Project workers strike for 35 days over age limit in Sarlahi",
-   "ne": "Bagmati Irrigation Project workers strike for 35 days over age limit in Sarlahi",
-   "link": "https://english.onlinekhabar.com/bagmati-irrigation-project-workers-continue-strike-for-35-days.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796625660.953409,
    "en": "12 injured in jeep accident in Baseri, Gorkha",
@@ -13166,9 +13133,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797230453.4125226,
+   "en": "POWERGRID and NEA incorporate JV for India-Nepal transmission links",
+   "ne": "POWERGRID and NEA incorporate JV for India-Nepal transmission links",
+   "link": "https://powerline.net.in/news/powergrid-and-nea-incorporate-jv-for-india-nepal-transmission-links-12906219",
+   "source": "Powerline Magazine",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797229879,
+ "updated": 1797230453,
  "pending_since": 1797229252.4095786,
  "fb_blocks": [
   1790350880.4125228,
