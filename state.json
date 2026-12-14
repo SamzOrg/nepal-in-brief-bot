@@ -1620,7 +1620,9 @@
   "https://gorkhapatraonline.com/news/232611": 1797223251.7470958,
   "https://gorkhapatraonline.com/news/232626": 1797223251.7470958,
   "https://gorkhapatraonline.com/news/232625": 1797223251.7470958,
-  "https://gorkhapatraonline.com/news/232624": 1797223251.7470958
+  "https://gorkhapatraonline.com/news/232624": 1797223251.7470958,
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGRSYVhWREp3UkEzOXlnY1VPWXFibWtOakxXT1FtUjFkczdkTGx2azNlNE5OaHZneUJRWmlWNWNwLVVnS0ZwZGlhdHcyZDdQV2hOTW9kRlNYaWh6ZDV0UzVuWEZ4VndLRHllbFp6RlpzMXBWRk1vSVZkS21nV0JZaW1uQmlmSm5sZF9RVC0tbGtLZUxqdW15WjM0TnBXZUFMdW9pTg?oc=5": 1797223855.3459916,
+  "http://english.ratopati.com/story/90822/bhotekoshi-flood-pain-in-saptari-51-people-missing-children-left-helpless": 1797223855.3459916
  },
  "queue": [
   {
@@ -3787,28 +3789,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796618455.0224028,
-   "en": "Ruling Parties' Representation Uncertain for Nepali Congress Convention Opening",
-   "ne": "Ruling Parties' Representation Uncertain for Nepali Congress Convention Opening",
-   "link": "http://english.ratopati.com/story/89830/ravi-and-prachandas-participation-in-deuba-factions-general-convention-uncertain",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1796619053.7477698,
-   "en": "Karnali Stadium construction completed ahead of schedule for Tenth National Games",
-   "ne": "Karnali Stadium construction completed ahead of schedule for Tenth National Games",
-   "link": "http://english.ratopati.com/story/89828/karnali-stadium-can-be-made-self-sufficient",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796619688.0442903,
    "en": "Nepal officially declares 3,915 people missing after floods dead - Korea Herald",
@@ -12344,9 +12324,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797223878.707176,
+   "en": "Children Suffer After Fathers Disappear in Bhote Koshi Flood in Saptari",
+   "ne": "Children Suffer After Fathers Disappear in Bhote Koshi Flood in Saptari",
+   "link": "http://english.ratopati.com/story/90822/bhotekoshi-flood-pain-in-saptari-51-people-missing-children-left-helpless",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797223255,
+ "updated": 1797223879,
  "pending_since": 1797223251.7470958,
  "fb_blocks": [
   1790350880.4125228,
