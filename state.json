@@ -3323,29 +3323,6 @@
    "hits": 3
   },
   {
-   "title": "गेटामा एमबिबिएस पढाउन मापदण्ड पुगेको शिक्षामन्त्रीको दाबीलाई छानबिन समितिले गर्छ खण्डन",
-   "summary": "सुदूरपश्चिमको सहिद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा) मा एमबिबिएस पढाउन आवश्यक मापदण्ड पूरा भएको छ कि छैन भन्ने विषय अहिले विवादित बनेको छ।",
-   "link": "https://www.setopati.com/politics/404769",
-   "source": "Setopati",
-   "ts": 1797219900,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "गेटामा एमबिबिएस पढाउन मापदण्ड पुगेको शिक्षामन्त्रीको दाबीलाई छानबिन समितिले गर्छ खण्डन",
-   "en": "गेटामा एमबिबिएस पढाउन मापदण्ड पुगेको शिक्षामन्त्रीको दाबीलाई छानबिन समितिले गर्छ खण्डन",
-   "ne": "गेटामा एमबिबिएस पढाउन मापदण्ड पुगेको शिक्षामन्त्रीको दाबीलाई छानबिन समितिले गर्छ खण्डन",
-   "imp": 3,
-   "tags": [
-    "GetaMedicalCollege",
-    "MBBS",
-    "EducationMinister"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "गत साता सेयर बजारमा के भयो, अब कता जाला?",
    "summary": "गत साता सेयर बजारमा ठूलो गिरावट आएन, तर कारोबारमा सुस्तता देखियो। केही समूहमा सुधार देखिए पनि समग्र बजारमा किन्नेहरू बलियो रूपमा अघि बढ्न सकेनन्। अब बजारले गति समात्ला कि अझै केही समय अलमलमै रहला?",
    "link": "https://www.setopati.com/kinmel/banking/404755",
@@ -3529,29 +3506,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Bibaha Panchami contributes to social harmony and national unity, says President Paudel",
-   "summary": "Kathmandu, Dec 14: President Ramchandra Paudel has expressed his belief that the festival of Bibaha Panchami contributes...",
-   "link": "https://risingnepaldaily.com/news/89752",
-   "source": "Rising Nepal",
-   "ts": 1797221229,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Bibaha Panchami contributes to social harmony and national unity, says President Paudel",
-   "en": "Bibaha Panchami contributes to social harmony and national unity, says President Paudel",
-   "ne": "Bibaha Panchami contributes to social harmony and national unity, says President Paudel",
-   "imp": 3,
-   "tags": [
-    "BibahaPanchami",
-    "RamchandraPaudel",
-    "विवाहपञ्चमी"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "एकैदिनमा ४ डिग्री झर्‍यो काठमाडौंको तापक्रम",
@@ -12610,10 +12564,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797225652.1736243,
+   "en": "गेटामा एमबिबिएस पढाउन मापदण्ड नपुगेको छानबिन समितिको निष्कर्ष",
+   "ne": "गेटामा एमबिबिएस पढाउन मापदण्ड नपुगेको छानबिन समितिको निष्कर्ष",
+   "link": "https://www.setopati.com/politics/404769",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1797225063,
- "pending_since": null,
+ "updated": 1797225653,
+ "pending_since": 1797225646.4052997,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
