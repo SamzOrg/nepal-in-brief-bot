@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/12/578943/": 1797042664.2326124,
   "https://www.ujyaaloonline.com/detail/134360": 1797043249.9102254,
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzdld3Z3UkRKcENoNVBodHlXOFhXUTNBYjVNMk5RaHR1SFloS0E1TEM2eVl0ckd5UXJiT2hRNmhBcFNUbUxXbXlzYjJFVUljRHNJWU0wSE5OeWdHUHlJTlY0RjlUQW41OE15OTVOdGZDZzZuQmRTZHo1Y1BTc29uU2xOT3FCUGJlTEhzQ2h5Z2R6eEZZbnY2ZjJBTUZCLW10WFAxNDJVcV9FU2hCc3NUMUN0Uml2OFhaUlVGeHVlLUV2aFE?oc=5": 1797043249.9102254,
   "https://gorkhapatraonline.com/news/232384": 1797043249.9102254,
@@ -1597,7 +1596,10 @@
   "https://baahrakhari.com/detail/510012": 1797214852.7074044,
   "http://english.ratopati.com/story/90797/two-supermassive-black-holes-are-approaching-may-become-one-in-the-future": 1797214852.7074044,
   "https://gorkhapatraonline.com/news/232604": 1797214852.7074044,
-  "https://baahrakhari.com/detail/510011": 1797214852.7074044
+  "https://baahrakhari.com/detail/510011": 1797214852.7074044,
+  "https://www.setopati.com/social/404778": 1797215477.3248546,
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLVc3R1lUNDZ0UE5Kc0R4akJyZ01zZHFZdXdsc0M4TFZMaFUzZnpPVmFOSzFRLUQ0elZJTmVKLTNmUFJRV25HRzJRV1p4RFlzS3dORnJ6YjhobWdsQk1ILXRLZVl6UTF2WThBSUplOGJERmFTdWo2UHRIQU1iX3VLZGhkZ3M1a3g5bE1yVkdXNktwLUtHUThHRUlzQ2VnOVNCWkM3SHJ0MmpjdUF2VHk4amtiU3hoVE9FMExCVDRCNGY?oc=5": 1797215477.3248546,
+  "http://english.ratopati.com/story/90803/taarak-mehta-ka-ooltah-chashmah-singer-vijay-gatlewar-passed-away": 1797215477.3248546
  },
  "queue": [
   {
@@ -2223,29 +2225,6 @@
    "hits": 1
   },
   {
-   "title": "Airlines told to provide meals for delays of two hours or more",
-   "summary": "Nepal's civil aviation regulator also directs domestic carriers to offer full refunds or alternative flights at no extra cost for cancellations, and improve assistance to stranded passengers.",
-   "link": "https://kathmandupost.com/money/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations",
-   "source": "Kathmandu Post",
-   "ts": 1797198051.0772748,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Airlines told to provide meals for delays of two hours or more",
-   "en": "Airlines told to provide meals for delays of two hours or more",
-   "ne": "Airlines told to provide meals for delays of two hours or more",
-   "imp": 3,
-   "tags": [
-    "Airlines",
-    "FlightDelay",
-    "CAAN"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'आयुर्वेदिक गुड' बजार पुर्‍याउन समस्या",
    "summary": "बैतडी समाचारदाताबैतडी, मङ्सिर २८ गते । परम्परागत काठे कोलमा पलेर तामाको भाँडामा पाक्दै गरेको गुडको बास्नाले बैतडी सिगासका गाउँ मगमगाउन थालेका छन् तर यही प्रसिद्ध आयुर्वेदिक गुड (सक...",
    "link": "https://gorkhapatraonline.com/news/232600",
@@ -2657,20 +2636,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Singer Vijay Gatlewar, Who Voiced 'Taarak Mehta Ka Ooltah Chashmah' Title Song, Dies at 49",
+   "summary": "Mumbai. Singer Vijay Gatlewar, who lent his voice to the popular title song of the famous comedy series 'Taarak Mehta...",
+   "link": "http://english.ratopati.com/story/90803/taarak-mehta-ka-ooltah-chashmah-singer-vijay-gatlewar-passed-away",
+   "source": "Ratopati EN",
+   "ts": 1797215303,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/taarak-mehta-title-track-singer_KUiKvK6nSy.webp",
+   "lang": "en",
+   "hl": "Singer Vijay Gatlewar, Who Voiced 'Taarak Mehta Ka Ooltah Chashmah' Title Song, Dies at 49",
+   "en": "Singer Vijay Gatlewar, Who Voiced 'Taarak Mehta Ka Ooltah Chashmah' Title Song, Dies at 49",
+   "ne": "Singer Vijay Gatlewar, Who Voiced 'Taarak Mehta Ka Ooltah Chashmah' Title Song, Dies at 49",
+   "imp": 1,
+   "tags": [
+    "VijayGatlewar",
+    "TaarakMehtaKaOoltahChashmah",
+    "Singer"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796610668.3900495,
-   "en": "Nepal Govt recommends new investment ordinance to President amid pending bills",
-   "ne": "Nepal Govt recommends new investment ordinance to President amid pending bills",
-   "link": "https://english.onlinekhabar.com/ordinances-pressure-on-president.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796611252.0383286,
    "en": "Nepal's inflation rises to 6.37% in mid-October 2026",
@@ -11206,10 +11197,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797215482.1932027,
+   "en": "CAAN orders domestic airlines to provide meals for flight delays of two hours or more",
+   "ne": "CAAN orders domestic airlines to provide meals for flight delays of two hours or more",
+   "link": "https://kathmandupost.com/money/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797214861,
- "pending_since": null,
+ "updated": 1797215483,
+ "pending_since": 1797215477.3248546,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
