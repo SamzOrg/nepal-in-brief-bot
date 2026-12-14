@@ -1609,7 +1609,10 @@
   "https://risingnepaldaily.com/news/89743": 1797216662.4926183,
   "https://www.gorkhapatraonline.com/news/232609": 1797216662.4926183,
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGMwNkpCV1ZlZGdfd2JJc1duanNNNVJ3bVNJellBT1QzRXhha2poUE1kbksyWHVaWDhHQVNuN1k3UjVoU2FTOWlZalItTmt1cFJiRGJVdjgxeGZsaDlabGQwWHBLZ0RrNnJwNUR4U3h1OE16S0Z6X2hiT3dkNUp0NG9xV0l4dHlQcW9yY2JmM3l0azNPTkVhclp6TEVNUXVlQ25Udm1tTEJ0dmxCdjJFcWdwQkE?oc=5": 1797216662.4926183,
-  "http://english.ratopati.com/story/90802/skipping-meals-to-lose-weight-there-may-be-more-harm-than-good": 1797216662.4926183
+  "http://english.ratopati.com/story/90802/skipping-meals-to-lose-weight-there-may-be-more-harm-than-good": 1797216662.4926183,
+  "https://gorkhapatraonline.com/news/232614": 1797217282.7954676,
+  "https://gorkhapatraonline.com/news/232610": 1797217282.7954676,
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3R6cWU4cWxrRGFVWU9zcnFSem9IZE55WXJ2MnhweTFnR3F5NXdvWm5saXdIMDNCYWNNc2JOS09jbVdpWVBma2p4Q2ZQanFCUllwWTN4clNqd2pCUGhha3BRdlpXTFRQUHRYRjBFWFBLVUNobzNiS2pOa3FDTkxMcWRMb3FrdEowWlJaX2F1cFRaWVZGYjVCaTRpRzdtQnlvRTM3S0ZiM0NtaWtfSGZNX0RQa2FLeW5teVl6eU8tYw?oc=5": 1797217282.7954676
  },
  "queue": [
   {
@@ -2691,7 +2694,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ट्रम्प-सी भेटअघि सुस्तायो अमेरिका र चीनबीचको एआई संवाद",
@@ -2782,7 +2785,7 @@
    "cat": "education",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "इजरायलका विदेशीमन्त्रीद्वारा वेस्ट बैंकका यहुदीलाई 'आतंकवादी'को संज्ञा",
@@ -2803,28 +2806,6 @@
     "ForeignMinister"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Parliament session likely within a week, says PM's adviser",
-   "summary": "KATHMANDU: Asim Shah, chief political adviser to Prime Minister Balendra Shah (Balen), has said that the government will convene a session of Parliament within a week. Shah shared the information through social media on...",
-   "link": "https://english.khabarhub.com/2026/14/579241/",
-   "source": "Khabarhub EN",
-   "ts": 1797215099,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/04/Ashim-400x220.jpg",
-   "lang": "en",
-   "hl": "Parliament session likely within a week, says PM's adviser",
-   "en": "Parliament session likely within a week, says PM's adviser",
-   "ne": "Parliament session likely within a week, says PM's adviser",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "Government"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2919,7 +2900,7 @@
    "cat": "tech",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Skipping Meals is Not a Healthy Way to Lose Weight, Experts Advise Balanced Diet and Exercise",
@@ -11492,10 +11473,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797217286.7742496,
+   "en": "Government will convene Parliament session within a week, says PM's adviser",
+   "ne": "Government will convene Parliament session within a week, says PM's adviser",
+   "link": "https://english.khabarhub.com/2026/14/579241/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797216669,
- "pending_since": null,
+ "updated": 1797217287,
+ "pending_since": 1797217282.7954676,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
