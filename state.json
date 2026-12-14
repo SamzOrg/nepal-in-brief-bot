@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134359": 1797040881.2849207,
   "http://english.ratopati.com/story/90539/deuba-congresss-15th-general-convention-5945-votes-cast": 1797041448.4995344,
   "http://english.ratopati.com/story/90537/highest-rainfall-recorded-in-thalara-bajhang": 1797041448.4995344,
   "https://gorkhapatraonline.com/news/232378": 1797041448.4995344,
@@ -1601,7 +1600,8 @@
   "https://gorkhapatraonline.com/news/232595": 1797212450.043516,
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTEZRV0o3bXlTTzlMWFpDOWlwemdKbUNfaHJ4clVCQXVFd1dZTl9zbFVqVDJSTS1mNE82dVF5a2JvUGhJVlJmVUpJOHdkdExheGdSX1BHZXF5S09QUER5ZGZEY2YxTktpZzJCalhIWkhzcGF4RUNVZmlOcVRCM0pEOUdSWW9hSG1saFAweXlTeU9DV3g5WGVDTEpLYmc?oc=5": 1797213048.9589467,
   "http://english.ratopati.com/story/90796/the-path-to-selling-electricity-to-the-private-sector-has-been-opened-but-there-is-a-setback-in-the-license-period": 1797213048.9589467,
-  "https://english.khabarhub.com/2026/14/579238/": 1797213048.9589467
+  "https://english.khabarhub.com/2026/14/579238/": 1797213048.9589467,
+  "https://gorkhapatraonline.com/news/232605": 1797213695.0519154
  },
  "queue": [
   {
@@ -2251,29 +2251,6 @@
    "hits": 1
   },
   {
-   "title": "Q&A;: Legal reforms show the government is committed to bringing in investment",
-   "summary": "Confederation of Nepalese Industries president Birendra Raj Pandey on the infrastructure summit, the legal hurdles that remain and why the private sector is still waiting.",
-   "link": "https://kathmandupost.com/interviews/2026/12/14/q-a-legal-reforms-show-the-government-is-committed-to-bringing-in-investment",
-   "source": "Kathmandu Post",
-   "ts": 1797198051.0772748,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Q&A;: Legal reforms show the government is committed to bringing in investment",
-   "en": "Q&A;: Legal reforms show the government is committed to bringing in investment",
-   "ne": "Q&A;: Legal reforms show the government is committed to bringing in investment",
-   "imp": 3,
-   "tags": [
-    "LegalReforms",
-    "Investment",
-    "Government"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "उधारोमै उखु बेच्दै किसान",
    "summary": "यज्ञप्रसाद सापकोटाबर्दिया, मङ्सिर २८ गते । सरकारले समयमै उखुको सर्मथन मूल्य निर्धारण गर्न नसकेपछि बर्दियाका किसानले उधारोमै उखु बेच्न थालेका छन् । समयमै उखु नकाटेमा तौल घट्ने भएपछि...",
    "link": "https://gorkhapatraonline.com/news/232601",
@@ -2435,28 +2412,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796608254.203846,
-   "en": "Survey shows springs dried in 74% of 300 local government areas in Nepal",
-   "ne": "Survey shows springs dried in 74% of 300 local government areas in Nepal",
-   "link": "https://myrepublica.nagariknetwork.com/news/drying-springs-expose-gaps-in-nepals-water-planning-40-62.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
-  {
-   "ts": 1796608884.1957579,
-   "en": "Patients face medicine shortages at Bir Hospital's subsidised pharmacy",
-   "ne": "Patients face medicine shortages at Bir Hospital's subsidised pharmacy",
-   "link": "https://kathmandupost.com/health/2026/12/07/at-nepal-s-oldest-hospital-patients-queue-for-medicines-they-cannot-get",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1796608991.0008214,
    "en": "तनहुँ र चितवन जोड्ने घुमाउने पुल १२ वर्षदेखि अलपत्र, राज्यको तीन करोड खर्च",
@@ -11003,9 +10958,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797213698.7178092,
+   "en": "Kathmandu Infrastructure Summit showcases 47 projects worth Rs3.75 trillion",
+   "ne": "Kathmandu Infrastructure Summit showcases 47 projects worth Rs3.75 trillion",
+   "link": "https://kathmandupost.com/interviews/2026/12/14/q-a-legal-reforms-show-the-government-is-committed-to-bringing-in-investment",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797213057,
+ "updated": 1797213700,
  "pending_since": 1797213048.9589467,
  "fb_blocks": [
   1790350880.4125228,
