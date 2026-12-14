@@ -1622,7 +1622,10 @@
   "https://gorkhapatraonline.com/news/232625": 1797223251.7470958,
   "https://gorkhapatraonline.com/news/232624": 1797223251.7470958,
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGRSYVhWREp3UkEzOXlnY1VPWXFibWtOakxXT1FtUjFkczdkTGx2azNlNE5OaHZneUJRWmlWNWNwLVVnS0ZwZGlhdHcyZDdQV2hOTW9kRlNYaWh6ZDV0UzVuWEZ4VndLRHllbFp6RlpzMXBWRk1vSVZkS21nV0JZaW1uQmlmSm5sZF9RVC0tbGtLZUxqdW15WjM0TnBXZUFMdW9pTg?oc=5": 1797223855.3459916,
-  "http://english.ratopati.com/story/90822/bhotekoshi-flood-pain-in-saptari-51-people-missing-children-left-helpless": 1797223855.3459916
+  "http://english.ratopati.com/story/90822/bhotekoshi-flood-pain-in-saptari-51-people-missing-children-left-helpless": 1797223855.3459916,
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUF4TkQxcVhKSkkzZGJzQVMteGlHOGFkdG5RMm8wdDlkUFVaMWFoUUEtNjB5MWdjSGE4YVppY1IySHFZQUpIbmxSbHVWSm1rdDl3NDZuZnpkUjVuaUdLd25FMFVlUGVncGZwSmJUZ0pNcEtIeDRRaUhMUndVRmE3OHJlZWdKNU54SDJnZUxyTVhERnJOVWpsOG9JMA?oc=5": 1797224486.9325418,
+  "https://theannapurnaexpress.com/story/69589": 1797224486.9325418,
+  "https://gorkhapatraonline.com/news/232632": 1797224486.9325418
  },
  "queue": [
   {
@@ -3509,30 +3512,6 @@
    "hits": 1
   },
   {
-   "title": "Rain, snowfall likely in Himalayan regions as westerly winds influence Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRVlsV1JRYUtrWlJUNVR0YUdHMlNLTGtSaWJMNHBJX1pZRUttRDFUTXBWbzRLLXVObEhEVU1rbGJxYkNBeG82MmNoRDdzbk01eExLem82c3M5djhGaE5lTjlkTWNIQl9MbS1Fc0o4b3NVMW5sM2JGWmZ1Y3YwNjl3Tlh5S2t0cTVaaXNKSWdaejNHeUV0cjdCcTJLandWUGg0dmM3Q0JGV3lBQjhzc05wMVZjOUkwdWE20gFcQVVfeXFMUGFLYS1udzYyMUJFOE1oQl9md24tdWNXUm1qa2VWaHpfWWFTTUtwNDZ5RTBPSEp4MTc0dXFXZ01neHZKMXhiNE41T0hrVUcyNGktZG9Vcm04M3NoY0o?oc=5",
-   "source": "The Himalayan Times",
-   "ts": 1797222003,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Rain, snowfall likely in Himalayan regions as westerly winds influence Nepal",
-   "en": "Rain, snowfall likely in Himalayan regions as westerly winds influence Nepal",
-   "ne": "Rain, snowfall likely in Himalayan regions as westerly winds influence Nepal",
-   "imp": 3,
-   "tags": [
-    "Weather",
-    "Rain",
-    "Snowfall",
-    "Himalaya"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bibaha Panchami contributes to social harmony and national unity, says President Paudel",
    "summary": "Kathmandu, Dec 14: President Ramchandra Paudel has expressed his belief that the festival of Bibaha Panchami contributes...",
    "link": "https://risingnepaldaily.com/news/89752",
@@ -3786,6 +3765,29 @@
    "val": 3,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "बाघ राख्ने खोर अभाव: पाँच महिनामा तीन जनाको मृत्यु",
+   "summary": "चितवन समाचारदाता चितवन, मङ्सिर २८ गते । चितवनमा बाघको आक्रमणबाट पछिल्लो पाँच महिनामा तीन जनाको मृत्यु भएको छ । मानवबस्ती र सामुदायिक वनक्षेत्रमा बाघको आक्रमण बढ्दै जाँदा स्थानीयवास...",
+   "link": "https://gorkhapatraonline.com/news/232632",
+   "source": "Gorkhapatra",
+   "ts": 1797224338,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396342/conversions/Untitled-1-original.jpg",
+   "lang": "ne",
+   "hl": "बाघ राख्ने खोर अभाव: पाँच महिनामा तीन जनाको मृत्यु",
+   "en": "बाघ राख्ने खोर अभाव: पाँच महिनामा तीन जनाको मृत्यु",
+   "ne": "बाघ राख्ने खोर अभाव: पाँच महिनामा तीन जनाको मृत्यु",
+   "imp": 4,
+   "tags": [
+    "Tiger",
+    "Attack",
+    "बाघ"
+   ],
+   "cat": "society",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
@@ -12335,9 +12337,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797224493.0392187,
+   "en": "Rain and Snow Likely in Himalayan Regions as Westerly Winds Impact Nepal",
+   "ne": "Rain and Snow Likely in Himalayan Regions as Westerly Winds Impact Nepal",
+   "link": "https://thehimalayantimes.com/environment/rain-snowfall-likely-in-himalayan-regions-as-westerly-winds-influence-nepal",
+   "source": "The Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797223879,
+ "updated": 1797224494,
  "pending_since": 1797223251.7470958,
  "fb_blocks": [
   1790350880.4125228,
