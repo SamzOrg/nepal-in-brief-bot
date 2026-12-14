@@ -1808,30 +1808,6 @@
  },
  "queue": [
   {
-   "title": "Gulmi produces oranges worth over Rs 308 million",
-   "summary": "GULMI: Orange production in Gulmi district has reached 5,616 metric tonnes this year, generating an estimated revenue of Rs 308.88 million. Production has increased by 600 metric tonnes compared to last year, when the...",
-   "link": "https://english.khabarhub.com/2026/14/579358/",
-   "source": "Khabarhub EN",
-   "ts": 1797260566,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2025/12/Oranges-400x220.jpg",
-   "lang": "en",
-   "hl": "Gulmi produces oranges worth over Rs 308 million",
-   "en": "Gulmi produces oranges worth over Rs 308 million",
-   "ne": "Gulmi produces oranges worth over Rs 308 million",
-   "imp": 2,
-   "tags": [
-    "Gulmi",
-    "Oranges",
-    "Agriculture",
-    "सुन्तला"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Today's News in a Nutshell",
    "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Rajendra Lingden re-elected RPP chair for second consecutive...",
    "link": "https://english.khabarhub.com/2026/14/579266/",
@@ -2295,29 +2271,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "तत्काल उखु खरिद प्रक्रिया अघि बढाउन मन्त्री चौधरीको आग्रह",
-   "summary": "काठमाडौँ, मंसिर २८ गते । कृषि, वन तथा पर्यावरण मन्त्री गिता चौधरीले उखु किसान र चिनी उद्योगी दुवैको हितलाई ध्यानमा राख्दै उखुको मूल्य निर्धारणका लागि पहल गर्नुभएको छ।मन्त्री चौधरी,...",
-   "link": "https://gorkhapatraonline.com/news/232700",
-   "source": "Gorkhapatra",
-   "ts": 1797267574,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396448/conversions/WhatsApp-Image-2026-12-14-at-20.27.34-original.jpg",
-   "lang": "ne",
-   "hl": "तत्काल उखु खरिद प्रक्रिया अघि बढाउन मन्त्री चौधरीको आग्रह",
-   "en": "तत्काल उखु खरिद प्रक्रिया अघि बढाउन मन्त्री चौधरीको आग्रह",
-   "ne": "तत्काल उखु खरिद प्रक्रिया अघि बढाउन मन्त्री चौधरीको आग्रह",
-   "imp": 3,
-   "tags": [
-    "Sugarcane",
-    "MinisterChaudhary",
-    "उखु"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "Indian Ambassador Meets Nepal Chamber of Commerce Delegation",
@@ -11161,9 +11114,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797289854.5800247,
+   "en": "तत्काल उखु खरिद प्रक्रिया अघि बढाउन मन्त्री चौधरीको आग्रह",
+   "ne": "तत्काल उखु खरिद प्रक्रिया अघि बढाउन मन्त्री चौधरीको आग्रह",
+   "link": "https://gorkhapatraonline.com/news/232700",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797289296,
+ "updated": 1797289856,
  "pending_since": 1797288651.4190147,
  "fb_blocks": [
   1790350880.4125228,
