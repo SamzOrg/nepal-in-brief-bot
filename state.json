@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90577/toxic-gas-leak-at-pharmaceutical-factory-in-maharashtra-five-workers-die": 1797055845.3142326,
-  "https://gorkhapatraonline.com/news/232408": 1797055845.3142326,
   "https://english.khabarhub.com/2026/12/579012/": 1797056448.1750393,
   "http://english.ratopati.com/story/90579/despite-lawrensons-half-century-jersey-was-held-to-a-modest-total": 1797056448.1750393,
   "https://www.setopati.com/social/404632": 1797056448.1750393,
@@ -4067,28 +4065,6 @@
    "hits": 1
   },
   {
-   "title": "सामाजिक सुरक्षा कोषको दायरा विस्तार",
-   "summary": "सामाजिक सुरक्षा कोषको लगानीको दायरा विस्तार गर्दै सरकारले योगदानमा आधारित सामाजिक सुरक्षा ऐन संशोधन गरेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134434",
-   "source": "Ujyaalo",
-   "ts": 1797226281,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/ssf_logo_1_rhTHkgPPjz.jpg",
-   "lang": "ne",
-   "hl": "सामाजिक सुरक्षा कोषको दायरा विस्तार",
-   "en": "सामाजिक सुरक्षा कोषको दायरा विस्तार",
-   "ne": "सामाजिक सुरक्षा कोषको दायरा विस्तार",
-   "imp": 3,
-   "tags": [
-    "SocialSecurityFund",
-    "सामाजिकसुरक्षाकोष"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "स्वास्थ्य परीक्षणमा सात बालबालिकालाई मधुमेहको जोखिम",
    "summary": "सुनसरी, मङ्सिर २८ गते । धरानमा आयोजित निःशुल्क स्वास्थ्य परीक्षण तथा मधुमेह पहिचान शिविरमा सात बालबालिकाको रगतमा चिनीको मात्रा बढी पाइएको छ । परीक्षणमा थप जाँच आवश्यक देखिएका ११ बा...",
    "link": "https://gorkhapatraonline.com/news/232634",
@@ -4204,17 +4180,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796623287.9297328,
-   "en": "Three held in Dhangadhi after bottle strikes Sudurpaschim CM Bhatt",
-   "ne": "Three held in Dhangadhi after bottle strikes Sudurpaschim CM Bhatt",
-   "link": "https://thehimalayantimes.com/nepal/three-held-after-bottle-thrown-during-event-hits-sudurpaschim-chief-minister",
-   "source": "Himalayan Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796623856.2750838,
    "en": "युद्धविरामपछि पनि गजामा इसराइली आक्रमण जारी, हजारौँ परिवार कष्टकर पालमा बस्न बाध्य",
@@ -12761,9 +12726,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797228678.7816586,
+   "en": "सामाजिक सुरक्षा कोषको दायरा विस्तार, वैकल्पिक क्षेत्रमा लगानी गर्न पाइने",
+   "ne": "सामाजिक सुरक्षा कोषको दायरा विस्तार, वैकल्पिक क्षेत्रमा लगानी गर्न पाइने",
+   "link": "https://www.ujyaaloonline.com/detail/134434",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797228094,
+ "updated": 1797228679,
  "pending_since": 1797227449.4608974,
  "fb_blocks": [
   1790350880.4125228,
