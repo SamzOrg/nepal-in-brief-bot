@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/232365": 1797037846.9147556,
   "http://english.ratopati.com/story/90528/new-marketing-of-eggs-fair-prices-for-farmers-and-consumers": 1797038448.0875952,
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdW5jUXpvUnQ0dVNYZXlILWZFeEU3QkFSZUpOWV9KWjV3LVNpeDF2RFlJeGdiRWxpTzBRa1U0RzNaX3BVdENKZU1kVS1lR2N6Rl9QbnBJc0xXeVB4N0xqeXRpXzl5aFdlTGFia1ZsN3Z5V2JGTkl0VGZVM2xzczNRTkxBZnJZdjZQdjZiYkRCYVU5cWVGMmc1enlYbmF4OFNNQmRYcFpZRGRuX24yUmtKTg?oc=5": 1797038448.0875952,
   "https://english.khabarhub.com/2026/12/578973/": 1797039062.0861337,
@@ -1602,32 +1601,10 @@
   "https://gorkhapatraonline.com/news/232591": 1797210083.030869,
   "https://gorkhapatraonline.com/news/232589": 1797210083.030869,
   "https://gorkhapatraonline.com/news/232588": 1797210083.030869,
-  "https://gorkhapatraonline.com/news/232587": 1797210083.030869
+  "https://gorkhapatraonline.com/news/232587": 1797210083.030869,
+  "http://english.ratopati.com/story/90794/real-madrids-big-win-over-osasuna": 1797210651.0843565
  },
  "queue": [
-  {
-   "title": "Speaker Aryal Meets Qatari Counterpart in Doha",
-   "summary": "Doha. Speaker Dol Prasad (DP) Aryal and Speaker of Qatar's Shura Council Hassan bin Abdullah Al Ghanim held a courtesy...",
-   "link": "http://english.ratopati.com/story/90780/meeting-between-speaker-aryal-and-speaker-of-the-shura-council-of-qatar",
-   "source": "Ratopati EN",
-   "ts": 1797181397,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/954434617_29885274404442308_7503990849349672812_n_JiJkXiMYvO.webp",
-   "lang": "en",
-   "hl": "Speaker Aryal Meets Qatari Counterpart in Doha",
-   "en": "Speaker Aryal Meets Qatari Counterpart in Doha",
-   "ne": "Speaker Aryal Meets Qatari Counterpart in Doha",
-   "imp": 2,
-   "tags": [
-    "SpeakerAryal",
-    "Qatar",
-    "Doha"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "विश्वकै सबैभन्दा वृद्ध व्यक्ति क्याटरहमको ११७ वर्षको उमेरमा निधन",
    "summary": "",
@@ -2087,6 +2064,29 @@
    ],
    "cat": "health",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Real Madrid Defeats Osasuna 5-0",
+   "summary": "Madrid. Real Madrid defeated Osasuna 5-0 at the Bernabeu on Sunday after scoring four goals in the second half.Kylian Mbappe...",
+   "link": "http://english.ratopati.com/story/90794/real-madrids-big-win-over-osasuna",
+   "source": "Ratopati EN",
+   "ts": 1797210431,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/real-madirid_NtDHxr9IX7.webp",
+   "lang": "en",
+   "hl": "Real Madrid Defeats Osasuna 5-0",
+   "en": "Real Madrid Defeats Osasuna 5-0",
+   "ne": "Real Madrid Defeats Osasuna 5-0",
+   "imp": 1,
+   "tags": [
+    "RealMadrid",
+    "Osasuna",
+    "Football"
+   ],
+   "cat": "sports",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -10684,8 +10684,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1797210107,
- "pending_since": null,
+ "updated": 1797210661,
+ "pending_since": 1797210651.0843565,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
