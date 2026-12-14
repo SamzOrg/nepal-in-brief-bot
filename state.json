@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90528/new-marketing-of-eggs-fair-prices-for-farmers-and-consumers": 1797038448.0875952,
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdW5jUXpvUnQ0dVNYZXlILWZFeEU3QkFSZUpOWV9KWjV3LVNpeDF2RFlJeGdiRWxpTzBRa1U0RzNaX3BVdENKZU1kVS1lR2N6Rl9QbnBJc0xXeVB4N0xqeXRpXzl5aFdlTGFia1ZsN3Z5V2JGTkl0VGZVM2xzczNRTkxBZnJZdjZQdjZiYkRCYVU5cWVGMmc1enlYbmF4OFNNQmRYcFpZRGRuX24yUmtKTg?oc=5": 1797038448.0875952,
   "https://english.khabarhub.com/2026/12/578973/": 1797039062.0861337,
   "http://english.ratopati.com/story/90530/children-will-be-allowed-to-keep-gold-jewelry-worth-over-28000-euros-found-in-the-forest": 1797039062.0861337,
   "https://baahrakhari.com/detail/509824": 1797039062.0861337,
@@ -1602,7 +1600,9 @@
   "https://gorkhapatraonline.com/news/232589": 1797210083.030869,
   "https://gorkhapatraonline.com/news/232588": 1797210083.030869,
   "https://gorkhapatraonline.com/news/232587": 1797210083.030869,
-  "http://english.ratopati.com/story/90794/real-madrids-big-win-over-osasuna": 1797210651.0843565
+  "http://english.ratopati.com/story/90794/real-madrids-big-win-over-osasuna": 1797210651.0843565,
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSjE4X0dvbXZQcEJzV2tiSjY0Ty0xT2NXMGRFRE12YXpSTGZUQXhuem1hQTlsckdWcUhuV0xzRkdqZnBRRmNSZmNpU2dnczRNN2FsS1ZHMEVsaDRwZ1JyeHBZN3l4ZDFUQ0t1ZDNaMHg?oc=5": 1797211250.2592747,
+  "https://kathmandupost.com/sports/2026/12/14/army-dominate-as-10th-national-games-conclude-in-karnali": 1797211250.2592747
  },
  "queue": [
   {
@@ -1692,7 +1692,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 7
+   "hits": 8
   },
   {
    "title": "राष्ट्रिय एकता र सांस्कृतिक सद्भावको प्रतीक विवाह पञ्चमी : राष्ट्रपति",
@@ -2092,17 +2092,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796605864.933578,
-   "en": "U-19 Men's National One-Day Cricket Tournament Begins in Dhangadhi and Mahendranagar",
-   "ne": "U-19 Men's National One-Day Cricket Tournament Begins in Dhangadhi and Mahendranagar",
-   "link": "http://english.ratopati.com/story/89805/dream-of-a-national-jersey-amid-shortage-seeking-a-future-in-cricket",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796606474.5854383,
    "en": "Anger grows in Nepal over sluggish flood aid 100 days after deadly disaster",
@@ -10684,7 +10673,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1797210661,
+ "updated": 1797211270,
  "pending_since": 1797210651.0843565,
  "fb_blocks": [
   1790350880.4125228,
