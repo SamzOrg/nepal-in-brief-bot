@@ -1582,7 +1582,9 @@
   "http://english.ratopati.com/story/90785/vigilance-center-has-no-authority-to-enforce-rule-of-the-gun-constitutional-expert-adhikari": 1797207656.9146478,
   "https://risingnepaldaily.com/news/89731": 1797207656.9146478,
   "http://english.ratopati.com/story/90784/you-cant-put-a-bandage-on-your-elbow-when-you-need-knee-surgery-ranju-darshana": 1797207656.9146478,
-  "http://english.ratopati.com/story/90782/how-will-your-day-be-today": 1797207656.9146478
+  "http://english.ratopati.com/story/90782/how-will-your-day-be-today": 1797207656.9146478,
+  "http://english.ratopati.com/story/90788/how-much-has-the-dollar-value-reached": 1797208278.6008387,
+  "https://baahrakhari.com/detail/510006": 1797208278.6008387
  },
  "queue": [
   {
@@ -1858,29 +1860,6 @@
    "hits": 1
   },
   {
-   "title": "Constitutional Expert Raises Legal Questions Over Police Seizing Employee Mobile Phones",
-   "summary": "Kathmandu. Constitutional expert Bipin Adhikari has raised serious legal questions about the incident where Nepal Police seized mobile phones of...",
-   "link": "http://english.ratopati.com/story/90785/vigilance-center-has-no-authority-to-enforce-rule-of-the-gun-constitutional-expert-adhikari",
-   "source": "Ratopati EN",
-   "ts": 1797206220,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bipin-adhikari-1_VGGBdjd5tx.jpg",
-   "lang": "en",
-   "hl": "Constitutional Expert Raises Legal Questions Over Police Seizing Employee Mobile Phones",
-   "en": "Constitutional Expert Raises Legal Questions Over Police Seizing Employee Mobile Phones",
-   "ne": "Constitutional Expert Raises Legal Questions Over Police Seizing Employee Mobile Phones",
-   "imp": 3,
-   "tags": [
-    "Police",
-    "MobilePhones",
-    "ConstitutionalExpert"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "भिरबाट खस्छन् खाद्यान्न बोकेका खच्चड",
    "summary": "कृष्णबहादुर धामीदार्चुला, मङ्सिर २८ गते । एकातिर अग्लो पहाड, अर्कातिर गहिरो भिर, बिचमा साँघुरो र असहज घोडेटो बाटो । यही बाटो हुँदै दैनिक खाद्यान्न र उपभोग्य सामग्री बोकेर नौगाड गाउ...",
    "link": "https://gorkhapatraonline.com/news/232586",
@@ -1997,17 +1976,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796603470.560746,
-   "en": "कांग्रेस देउवा पक्षको १५औँ महाधिवेशन आजदेखि काठमाडौँको खुलामञ्चमा सुरु हुँदै",
-   "ne": "कांग्रेस देउवा पक्षको १५औँ महाधिवेशन आजदेखि काठमाडौँको खुलामञ्चमा सुरु हुँदै",
-   "link": "https://www.ujyaaloonline.com/detail/134191",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796604060.4693677,
    "en": "Nepal leftist parties' 15-member delegation begins 10-day China visit",
@@ -10609,10 +10577,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797208282.2002509,
+   "en": "Expert Bipin Adhikari Questions Legal Basis of Police Seizing 60 Phones",
+   "ne": "Expert Bipin Adhikari Questions Legal Basis of Police Seizing 60 Phones",
+   "link": "http://english.ratopati.com/story/90785/vigilance-center-has-no-authority-to-enforce-rule-of-the-gun-constitutional-expert-adhikari",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797207665,
- "pending_since": null,
+ "updated": 1797208282,
+ "pending_since": 1797208278.6008387,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
