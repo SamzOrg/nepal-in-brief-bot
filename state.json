@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/13/579153/": 1797146459.6578693,
-  "https://gorkhapatraonline.com/news/232535": 1797146459.6578693,
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1THVRLWhkNGZmZHE3M3NsZUJPLXlNcktkYjcySWRSVmtGODlOOXBUVFRpaXptb2lQaGs1MWNuU3hya1MwVzNubkhkRGxFNmxkQjVFdHVNNzAxcDQ?oc=5": 1797147073.9911435,
   "https://kathmandupost.com/sports/2026/12/13/army-close-in-on-national-games-title-with-140-gold-medals": 1797147073.9911435,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWtwd0pUSUU4Z3NDX1FhNFNWd2o1SlpVRDBhbUFRVFExTnBNOXVnQVFLT2Q5cnNzOFZidHNra0F3ZUExem80NDFKMzVieEZfMk5oR05DLTlDckxqRVJZQXIxMUVwZHFLQWx1ZDM2QkVOdDN2dmNvbzI3M1BmZnZJa2MxSzBXUXVHbTNpZGt1b042N3M?oc=5": 1797147647.0854394,
@@ -1760,7 +1758,10 @@
   "https://english.onlinekhabar.com/kathmandu-metropolis-opening-doors.html": 1797319248.7048752,
   "https://baahrakhari.com/detail/510149": 1797319248.7048752,
   "https://english.onlinekhabar.com/local-level-work-not-be-politicized.html": 1797319248.7048752,
-  "https://english.onlinekhabar.com/thori-tops-madhesh-in-loca.html": 1797319248.7048752
+  "https://english.onlinekhabar.com/thori-tops-madhesh-in-loca.html": 1797319248.7048752,
+  "https://english.onlinekhabar.com/banks-continue-to-cut-fixed-deposit-interest-rates-in-poush.html": 1797319871.3843267,
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxORUF4eWREU2VnVkczZXplM3FUajk0UUpIc0NTV3ktUTJfYVBEWm1GTDhlQVRBNFp6LXBNMW0tNkZYTDlFWks1em1JSzYyX3ZzQTRQUG1JMjdhSnIxcnhUUGtfYjlOWjBOSmpYZHRiUTczM0s5YVNBZElGT1RmTW0zRjcxUnBYVG5EMGhyd2VTb0RrTEFYdWZzZEdaMDg3UjQ?oc=5": 1797319871.3843267,
+  "https://english.khabarhub.com/2026/15/579442/": 1797319871.3843267
  },
  "queue": [
   {
@@ -4640,7 +4641,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "मध्यपहाडी लोकमार्गमा पुनः कालोपत्रेको ठेक्का",
@@ -4930,29 +4931,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Protest Held Against Inclusion of Magar Community's Surnames in Dalit List",
-   "summary": "A protest was held at Maitighar against the inclusion of Magar community's surnames in the list of surnames used by...",
-   "link": "http://english.ratopati.com/story/90949/demonstration-at-maitighar-against-inclusion-of-magar-in-dalit-surname-list",
-   "source": "Ratopati EN",
-   "ts": 1797314004,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/magar-thar-protest-14_kBMbIxcUC1.webp",
-   "lang": "en",
-   "hl": "Protest Held Against Inclusion of Magar Community's Surnames in Dalit List",
-   "en": "Protest Held Against Inclusion of Magar Community's Surnames in Dalit List",
-   "ne": "Protest Held Against Inclusion of Magar Community's Surnames in Dalit List",
-   "imp": 3,
-   "tags": [
-    "MagarCommunity",
-    "DalitList",
-    "NepalMagarAssociation"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "पोखरा सडक महोत्सवको प्रचारमा तराई झरे आयोजक",
@@ -5562,7 +5540,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "फर्स्टलुकमा 'क्याप्टेन साब', प्रदर्शनमा कहिले आउँछ?",
@@ -5814,7 +5792,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सुशील कोइराला क्यान्सर अस्पतालको निर्देशकमा डा. केसी नियुक्त",
@@ -6168,28 +6146,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796714461.636109,
-   "en": "Nepali Army's Mukesh Bahadur Pal Wins Men's 1500m Gold at Tenth National Games",
-   "ne": "Nepali Army's Mukesh Bahadur Pal Wins Men's 1500m Gold at Tenth National Games",
-   "link": "http://english.ratopati.com/story/90013/armys-mukesh-wins-gold-in-mens-1500-meter-race",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
-  {
-   "ts": 1796715069.5777874,
-   "en": "राष्ट्रपति भेट्न रवि लामिछानेसहित तीन मन्त्री शीतलनिवासमा",
-   "ne": "राष्ट्रपति भेट्न रवि लामिछानेसहित तीन मन्त्री शीतलनिवासमा",
-   "link": "https://baahrakhari.com/detail/509412",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796715659.8489146,
    "en": "Nepal opposition parties plan petition to President over delayed winter session",
@@ -14725,9 +14681,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797319875.1424546,
+   "en": "Protest held at Maitighar against Magar surnames in Dalit list",
+   "ne": "Protest held at Maitighar against Magar surnames in Dalit list",
+   "link": "http://english.ratopati.com/story/90949/demonstration-at-maitighar-against-inclusion-of-magar-in-dalit-surname-list",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797319258,
+ "updated": 1797319876,
  "pending_since": 1797319248.7048752,
  "fb_blocks": [
   1790350880.4125228,
