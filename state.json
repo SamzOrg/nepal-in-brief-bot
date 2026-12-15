@@ -1808,7 +1808,16 @@
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOME1hLXF5bVI3Yk1nMGoyMEJNaFQxUGZXLV9jV19FZjlxRDRrSkVaNVE2UEQ3LWI2RXhvWmdrQjRYNmU0anpnT2FKLUhXOW1hbW9LQ0p3a2E1LUF2Zll1NkhkNjZ6RGtCdHM3c3JBNGZBX0xDSUcxX2JOdlpibGVUTDlJZWZVdWFzdTRpc1F1SkVrSFVKMExFZjBNYzM3QQ?oc=5": 1797290462.420501,
   "https://news.google.com/rss/articles/CBMia0FVX3lxTFBodE56UHp1dWFsdGlXMXRDZ05FLXFLcHBlV0ZLWkFoMlNsOFlUem10NXZKNjRvQkNiaTIwczhhcjFaS1YweWQ0LXktaG9VTEozOUxzdnRNLVc4dEpBR1ltcFZ6ZDdHTEV0V3pV?oc=5": 1797291072.7393,
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RRkNRUG9sRFh0anIwbW8yUFhoeWtISVlwZzN2RTlFcWdUeHRrOEJwLTNmS1hUQm1iV0lTX2NCOEhjYkV6MTB2SEtZREFjUWVBYkxXd0pUdEQyeVV3Tm9HLWo0bzBWdEZ6RVhfbzNR?oc=5": 1797292249.676202,
-  "https://risingnepaldaily.com/news/89772": 1797292895.847715
+  "https://risingnepaldaily.com/news/89772": 1797292895.847715,
+  "https://baahrakhari.com/detail/510118": 1797294050.4172773,
+  "https://english.khabarhub.com/2026/15/579353/": 1797294050.4172773,
+  "https://www.setopati.com/global/europe/404855": 1797294050.4172773,
+  "https://risingnepaldaily.com/news/89774": 1797294050.4172773,
+  "https://gorkhapatraonline.com/news/232706": 1797294050.4172773,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXJ3bW90cUVwSGNObE5tUUlSVXhWSFhQVHNBM3JOci0tdzNMdHVoSldJdVFYVnA1c29LdmltX2JtZF81a25sNmdHVHJRSjRYd1laaDRfZzgwekE5TWlJR2JxSWdzNXpsTzlEdmJOZG42VmdFNHRodHNDZkJEWHJtV0pwNXlXVDBxaFNoSTNNSTE4dE5MQ3VsbTk1aWFyR1dxci0wNS1hTWNWS21jR2tyeg?oc=5": 1797294050.4172773,
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXVaT1hSVzZsLVltZksyekNUNUxpdFVDdzZRdEhISjhiSnlVenJkeEFmd2d4RWhKci02dG5GeFBJbGhLcl9RNXZlQzd2Wl9NcWVEQjdtakVvckJrVkotV29MMWJhWndjVWJXbWtTWGg5NGlFV21KVm1JaEJLTG1mWG9oUXk1dWttcDFKTUdSTkdxYmlzQnluU0pjb3ZTNG5LNXRXb2E0R0pmTXd0?oc=5": 1797294050.4172773,
+  "https://baahrakhari.com/detail/510117": 1797294050.4172773,
+  "https://risingnepaldaily.com/news/89773": 1797294050.4172773
  },
  "queue": [
   {
@@ -1926,52 +1935,6 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पोखरामा पुस दोस्रो साता सुन्तला महोत्सव",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510105",
-   "source": "Baahrakhari",
-   "ts": 1797264886,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पोखरामा पुस दोस्रो साता सुन्तला महोत्सव",
-   "en": "पोखरामा पुस दोस्रो साता सुन्तला महोत्सव",
-   "ne": "पोखरामा पुस दोस्रो साता सुन्तला महोत्सव",
-   "imp": 2,
-   "tags": [
-    "Pokhara",
-    "OrangeFestival",
-    "सुन्तला"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Top 10 News Events in Nepal",
-   "summary": "Today is Monday, Mansir 28, 2083 BS. We have presented the top 10 main news events of the day in...",
-   "link": "http://english.ratopati.com/story/90894/10-am-10-news-malaysia-case-indictment-in-court-petition-to-the-president-demanding-a-parliament-session",
-   "source": "Ratopati EN",
-   "ts": 1797264900,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cover-recovered_HtHaa6yQZN.webp",
-   "lang": "en",
-   "hl": "Top 10 News Events in Nepal",
-   "en": "Top 10 News Events in Nepal",
-   "ne": "Top 10 News Events in Nepal",
-   "imp": 2,
-   "tags": [
-    "TopNews",
-    "Nepal",
-    "YearInReview"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -2317,20 +2280,147 @@
    "val": 2,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "तीनवटा प्रदेशका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "summary": "कोसी, गण्डकी र कर्णाली प्रदेशका हिमाली भूभागका एकदुई स्थानमा हल्का वर्षा/हिमपातको सम्भावना छ । बिहानीपख उपत्यका र खोँचहरूका साथै तराई भूभागका धेरै स्थानमा हुस्सु तथा कुहिरो लाग्नेछ ।",
+   "link": "https://baahrakhari.com/detail/510118",
+   "source": "Baahrakhari",
+   "ts": 1797293769,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "तीनवटा प्रदेशका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "en": "तीनवटा प्रदेशका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "ne": "तीनवटा प्रदेशका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "imp": 2,
+   "tags": [
+    "Weather",
+    "Rain",
+    "Snowfall",
+    "मौसम"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "बाल्यकालको जिज्ञासा पछ्याउँदै बने डाक्टर, जमेका छन् बेलायतमा",
+   "summary": "उनीहरूलाई यस्तो किन भएको होला, उनीहरूको अवस्था कसरी यस्तो भयो होला- यस्ता प्रश्न उनको मनमा उठिरहन्थे।",
+   "link": "https://www.setopati.com/global/europe/404855",
+   "source": "Setopati",
+   "ts": 1797293700,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "बाल्यकालको जिज्ञासा पछ्याउँदै बने डाक्टर, जमेका छन् बेलायतमा",
+   "en": "बाल्यकालको जिज्ञासा पछ्याउँदै बने डाक्टर, जमेका छन् बेलायतमा",
+   "ne": "बाल्यकालको जिज्ञासा पछ्याउँदै बने डाक्टर, जमेका छन् बेलायतमा",
+   "imp": 1,
+   "tags": [
+    "Doctor",
+    "Biography"
+   ],
+   "cat": "society",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
+   "summary": "जनार्जन खत्री सर्लाही, मङ्सिर २९ गते । फाटेको जुत्ता सिलाएर परिवारको पेट पाल्दै आउनुभएको श्यामकिशोर राम (चमार) अहिले निक्कै खुसी हुनुहुन्छ । झुपडीमा हुर्काएको कान्छो छोरा धर्मेन्द्...",
+   "link": "https://gorkhapatraonline.com/news/232706",
+   "source": "Gorkhapatra",
+   "ts": 1797293089,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396455/conversions/444-original.jpg",
+   "lang": "ne",
+   "hl": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
+   "en": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
+   "ne": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
+   "imp": 2,
+   "tags": [
+    "Madhesh",
+    "मधेश"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "Four Nepali universities collaborate to enhance education and research quality",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXJ3bW90cUVwSGNObE5tUUlSVXhWSFhQVHNBM3JOci0tdzNMdHVoSldJdVFYVnA1c29LdmltX2JtZF81a25sNmdHVHJRSjRYd1laaDRfZzgwekE5TWlJR2JxSWdzNXpsTzlEdmJOZG42VmdFNHRodHNDZkJEWHJtV0pwNXlXVDBxaFNoSTNNSTE4dE5MQ3VsbTk1aWFyR1dxci0wNS1hTWNWS21jR2tyeg?oc=5",
+   "source": "Deshsanchar",
+   "ts": 1797284907,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Four Nepali universities collaborate to enhance education and research quality",
+   "en": "Four Nepali universities collaborate to enhance education and research quality",
+   "ne": "Four Nepali universities collaborate to enhance education and research quality",
+   "imp": 3,
+   "tags": [
+    "Universities",
+    "HigherEducation",
+    "Research"
+   ],
+   "cat": "education",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXVaT1hSVzZsLVltZksyekNUNUxpdFVDdzZRdEhISjhiSnlVenJkeEFmd2d4RWhKci02dG5GeFBJbGhLcl9RNXZlQzd2Wl9NcWVEQjdtakVvckJrVkotV29MMWJhWndjVWJXbWtTWGg5NGlFV21KVm1JaEJLTG1mWG9oUXk1dWttcDFKTUdSTkdxYmlzQnluU0pjb3ZTNG5LNXRXb2E0R0pmTXd0?oc=5",
+   "source": "NepYork",
+   "ts": 1797271911,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
+   "en": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
+   "ne": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
+   "imp": 2,
+   "tags": [
+    "USEmbassy",
+    "GoldImport",
+    "Customs"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Fog disturbs flights as cold grips Tarai",
+   "summary": "By A Staff Reporter,Kathmandu, Dec. 15: Dense fog and falling temperatures have increased cold conditions across the Tar...",
+   "link": "https://risingnepaldaily.com/news/89773",
+   "source": "Rising Nepal",
+   "ts": 1797292898,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Fog disturbs flights as cold grips Tarai",
+   "en": "Fog disturbs flights as cold grips Tarai",
+   "ne": "Fog disturbs flights as cold grips Tarai",
+   "imp": 3,
+   "tags": [
+    "Fog",
+    "Flights",
+    "Tarai",
+    "हुस्सु"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796688654.7616189,
-   "en": "Nepal Defeats Uganda by 66 Runs in Cricket World Cup Qualifier Play-off",
-   "ne": "Nepal Defeats Uganda by 66 Runs in Cricket World Cup Qualifier Play-off",
-   "link": "https://chimpreports.com/chimp-sport-ogwang-demands-quick-response-after-nepal-defeat/",
-   "source": "ChimpReports",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796689251.5324802,
    "en": "Indian Envoy Meets Nepal Chief Secretary in Kathmandu",
@@ -10877,10 +10967,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797294056.8796885,
+   "en": "तेस्रो मुलुकका नागरिकको अनधिकृत प्रवेश रोक्न झापाका सीमा नाकामा निगरानी",
+   "ne": "तेस्रो मुलुकका नागरिकको अनधिकृत प्रवेश रोक्न झापाका सीमा नाकामा निगरानी",
+   "link": "https://baahrakhari.com/detail/510117",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797293462,
- "pending_since": 1797292249.676202,
+ "updated": 1797294058,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
