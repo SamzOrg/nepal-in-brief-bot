@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89723": 1797155455.8644679,
-  "https://thehimalayantimes.com/nepal/bajura-villages-turn-quiet-as-youths-leave-for-jobs-in-india": 1797156079.304411,
-  "https://gorkhapatraonline.com/news/232548": 1797156079.304411,
-  "https://www.setopati.com/social/404740": 1797156079.304411,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEd5bkcwR292X0NBTDVreEMyTEc5dXFLUWlSbmVMb1RUdXg5THRlWEs5cnZhMTZtYW5JT3VPZ01QTkJ4R1BZbTVycXdKMkFmVy0xa0dBZ0d1WVRsTGtGM0Fsb1NRQUl5NXdXcm9nbm5LOG13aUtySmhSbnZJajBSMnRibUVqakJjSnVBZHQxR1QtS2RrbVhzdTIwWks2Y1VMZFR5Q2F3V0M1SDFLOG9Z?oc=5": 1797156079.304411,
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxObm04U0xCREJPVllaM0VnaVluVHUtZXJTLVYyR0xMVjVfd3IweXFoSk1XWUctNHhLSWpCSFMtNWxLYzhuV1F0eGV1eWFvQkdveUxRUFFYeTByOEhYS1pDLXMwOHEyUFlkOFVUMHJ0bldJY09lSC1oSHBSc01xblRUcmZYYThSMTdtUU5LOVhod0VZOWVVQmlRN2NvYjlrdUw4SXE0?oc=5": 1797156079.304411,
-  "https://theannapurnaexpress.com/story/69572": 1797156079.304411,
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tdXRBU28tX3NzcnJmaUJUX2lSZ1AzSk9Lb1Q4d3cwSThCWS1feFlUb196bDRFUWlvS2h0djVMal9remxXc1hfQ0k5eGdNM1hzVVFsWTVnSERZZDI0amkwbzVR?oc=5": 1797156079.304411,
   "https://news.google.com/rss/articles/CBMidkFVX3lxTE50dnl0RElKUTI0Q1F3Q21RVUVVMVNXdVpmZFJfNDFNaDdrLUstRUk2QU5MUEFKel9WUEZhb09VeE53Z190dmR0OE1aVG1JS2VWYTI0WDRRNGRSUVFqdEFsSF94UDlKM09FelBzWVRyUjdSMWVpNEE?oc=5": 1797156646.8475428,
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjbGhDRGFrSzRhRk1YdWtNLWlZQ3JVZmxKaHd5OVZwODV2dFh6eDYwNHRGOUhxMHlnNGZTXzRpWTBsV2pvdGJuLTQxOGpGZzFlMGwwc1c4SHJOZnRZYkNXMVVPb0ttNDJmbVBLM1czOA?oc=5": 1797156646.8475428,
   "https://english.khabarhub.com/2026/13/579179/": 1797157247.814076,
@@ -1756,7 +1748,12 @@
   "https://baahrakhari.com/detail/510168": 1797327656.4423614,
   "https://www.setopati.com/kinmel/banking/404890": 1797328255.7687573,
   "https://gorkhapatraonline.com/news/232779": 1797328255.7687573,
-  "http://english.ratopati.com/story/90991/the-rationale-for-the-national-defense-university-should-be-seriously-reviewed-ramesh-prasai": 1797328255.7687573
+  "http://english.ratopati.com/story/90991/the-rationale-for-the-national-defense-university-should-be-seriously-reviewed-ramesh-prasai": 1797328255.7687573,
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ab0IzeTE2ODdQeWUweDRLcDg2bVdzOWh1aVBxWVNxQmRLOXhzLTJtOWh2SXBIOVFza3JVOGcyU1JUbnRDSTh1WF8wQlhQNldubFNZcmdUaXdCSW9pSXZVdU10NnA2cTd1NDZiN1JrLTRQNUg4RVEwd1RHZXI?oc=5": 1797328892.4916692,
+  "https://baahrakhari.com/detail/510173": 1797328892.4916692,
+  "https://english.khabarhub.com/2026/15/579483/": 1797328892.4916692,
+  "http://english.ratopati.com/story/90996/govinda-kcs-movement-is-being-run-by-a-foreign-agency-sunil-sharma": 1797328892.4916692,
+  "https://kathmandupost.com/world/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast": 1797328892.4916692
  },
  "queue": [
   {
@@ -1848,52 +1845,6 @@
    ],
    "cat": "politics",
    "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Iran Claims Six Oil Tankers Hit Mines, Ablaze in Strait of Hormuz",
-   "summary": "Iran claims that three more oil tankers exploded and caught fire after hitting sea mines in the Strait of Hormuz,...",
-   "link": "http://english.ratopati.com/story/90911/three-more-oil-tankers-catch-fire-in-strait-of-hormuz-iran-claims-they-hit-sea-mines",
-   "source": "Ratopati EN",
-   "ts": 1797299910,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/harmuz2_KDvRDUbnp7.webp",
-   "lang": "en",
-   "hl": "Iran Claims Six Oil Tankers Hit Mines, Ablaze in Strait of Hormuz",
-   "en": "Iran Claims Six Oil Tankers Hit Mines, Ablaze in Strait of Hormuz",
-   "ne": "Iran Claims Six Oil Tankers Hit Mines, Ablaze in Strait of Hormuz",
-   "imp": 1,
-   "tags": [
-    "Iran",
-    "OilTanker",
-    "StraitOfHormuz"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पठन संस्कृतिमा बालसाहित्य",
-   "summary": "पुस्तक पढ्ने बानी हराउँदै गएकामा चिन्ता व्यक्त गर्दै विद्यालय, विश्वविद्यालय, साहित्यिक संस्था र विभिन्न बौद्धिक मञ्चमा पठन संस्कृतिको विकास गर्नुपर्ने विषयमा चर्चा हुन्छ । पुस्तक...",
-   "link": "https://www.gorkhapatraonline.com/news/232722",
-   "source": "Gorkhapatra",
-   "ts": 1797299898,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396472/conversions/234-original.jpg",
-   "lang": "ne",
-   "hl": "पठन संस्कृतिमा बालसाहित्य",
-   "en": "पठन संस्कृतिमा बालसाहित्य",
-   "ne": "पठन संस्कृतिमा बालसाहित्य",
-   "imp": 2,
-   "tags": [
-    "ChildrenLiterature",
-    "ReadingCulture",
-    "Nepal"
-   ],
-   "cat": "culture",
-   "val": 2,
    "teaser": false,
    "hits": 2
   },
@@ -3977,29 +3928,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "प्राइम कमर्सियल बैंकको सेयर कारोबार फुकुवा, यसकारण परेको थियो निलम्बनमा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510144",
-   "source": "Baahrakhari",
-   "ts": 1797315769,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "प्राइम कमर्सियल बैंकको सेयर कारोबार फुकुवा, यसकारण परेको थियो निलम्बनमा",
-   "en": "प्राइम कमर्सियल बैंकको सेयर कारोबार फुकुवा, यसकारण परेको थियो निलम्बनमा",
-   "ne": "प्राइम कमर्सियल बैंकको सेयर कारोबार फुकुवा, यसकारण परेको थियो निलम्बनमा",
-   "imp": 3,
-   "tags": [
-    "PrimeCommercialBank",
-    "ShareMarket",
-    "NEPSE"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "US Government Agencies Targeted by AI-Powered Cyberattacks",
@@ -6465,31 +6393,31 @@
    "val": 2,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+   "summary": "Rescue teams have yet to reach the miners or establish contact with them, as debris, toxic gases and damaged ventilation slow efforts at the West Bengal mine.",
+   "link": "https://kathmandupost.com/world/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast",
+   "source": "Kathmandu Post",
+   "ts": 1797314493.4604714,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+   "en": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+   "ne": "No contact with at least 50 miners trapped in India coal mine 36 hours after blast",
+   "imp": 1,
+   "tags": [
+    "CoalMine",
+    "India"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796723456.3866043,
-   "en": "भारतको तेलंगाना राज्यमा निपाह भाइरसको आशंकामा दुईजनाको मृत्यु",
-   "ne": "भारतको तेलंगाना राज्यमा निपाह भाइरसको आशंकामा दुईजनाको मृत्यु",
-   "link": "https://baahrakhari.com/detail/509446",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
-  {
-   "ts": 1796724091.6197336,
-   "en": "Three arrested in India over alleged Rs 10.73 billion embezzlement at Dharan's Baraha Savings and Credit Cooperative",
-   "ne": "Three arrested in India over alleged Rs 10.73 billion embezzlement at Dharan's Baraha Savings and Credit Cooperative",
-   "link": "https://english.khabarhub.com/2026/08/578462/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796724666.2873328,
    "en": "India's Adani Group to Invest $10.8 Billion in Telangana AI Data Centres",
@@ -15014,9 +14942,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797328897.5150924,
+   "en": "नेप्सेद्वारा प्राइम कमर्सियल बैंकको सेयर कारोबार फुकुवा",
+   "ne": "नेप्सेद्वारा प्राइम कमर्सियल बैंकको सेयर कारोबार फुकुवा",
+   "link": "https://baahrakhari.com/detail/510144",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797328265,
+ "updated": 1797328899,
  "pending_since": 1797328255.7687573,
  "fb_blocks": [
   1790350880.4125228,
