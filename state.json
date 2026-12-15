@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/510002": 1797184891.1800125,
   "https://gorkhapatraonline.com/news/232585": 1797185451.0336137,
   "https://baahrakhari.com/detail/510001": 1797185451.0336137,
   "https://gorkhapatraonline.com/news/232584": 1797185451.0336137,
@@ -1729,7 +1728,14 @@
   "https://gorkhapatraonline.com/news/232813": 1797355251.1345885,
   "https://gorkhapatraonline.com/news/232812": 1797355251.1345885,
   "https://gorkhapatraonline.com/news/232811": 1797355251.1345885,
-  "https://gorkhapatraonline.com/news/232810": 1797355251.1345885
+  "https://gorkhapatraonline.com/news/232810": 1797355251.1345885,
+  "https://gorkhapatraonline.com/news/232820": 1797357699.9471266,
+  "https://baahrakhari.com/detail/510218": 1797357699.9471266,
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XbVRnd1RpdVZRYXhvVnFIQkJkQkxyaHJLRnhHWGFNTjVfMjhWYXBUU0h0WHhCZ3E3dmRXLVd4TDVnWmNnczZuWmY1V0NYdVhQdzA0V3d1T3NwQjlzaTBnWi1hUm5Qdw?oc=5": 1797357699.9471266,
+  "https://gorkhapatraonline.com/news/232818": 1797357699.9471266,
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdE4xVGVPaG9RNklVQ2NsVl9HbEZuTVVmQXVZR04wWGh0MWNrQUpobmd3ODJXWGZ0RUxwZ2k2dm9DYXoxaG12Q3hpR0dUWFZBTGZCbW1sVEJQUVJjNmdlSnlQMS1UcU15eHBvSm11d0d1dFNqUkRQM2pwSHZUN2oyNzdneWNqMUNuRjVuQ29NVzJtNVNwN3VDUkN1UXBlWWpGcDRpU2hlMFJOcXpERWhDOEZqMy1hdC1Z?oc=5": 1797357699.9471266,
+  "https://gorkhapatraonline.com/news/232819": 1797357699.9471266,
+  "https://gorkhapatraonline.com/news/232817": 1797357699.9471266
  },
  "queue": [
   {
@@ -1820,28 +1826,6 @@
    "val": 1,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "लगातार तेस्राे काराेबार दिन घट्याे शेयर बजार",
-   "summary": "आज होटल तथा पर्यटन, जलविद्युत्, लगानी र व्यापार बाहेक सबै समूह ओरालाे लागेकाे छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134475",
-   "source": "Ujyaalo",
-   "ts": 1797328353,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/share_index_nepse_3jHwbN2Fgr.jpg",
-   "lang": "ne",
-   "hl": "लगातार तेस्राे काराेबार दिन घट्याे शेयर बजार",
-   "en": "लगातार तेस्राे काराेबार दिन घट्याे शेयर बजार",
-   "ne": "लगातार तेस्राे काराेबार दिन घट्याे शेयर बजार",
-   "imp": 2,
-   "tags": [
-    "शेयरबजार",
-    "गिरावट"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "टानमा सहमतिमा नेतृत्व छनोट प्रयास, केशव पाण्डेको उम्मेदवारी घोषणा",
@@ -3578,7 +3562,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Four-month average inflation reaches 6.19%, four times higher than a year ago",
@@ -3709,6 +3693,119 @@
    ],
    "cat": "society",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "रास्वपाद्वारा 'क्यान्डिडेट क्लब हेल्प डेस्क' सञ्चालनमा",
+   "summary": "काठमाडौँ, मङ्सिर २९ गते । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) क्यान्डिडेट क्लबमा आवेदन दिनेहरूको सहायताका लागि 'हेल्प डेस्क' सञ्चालनमा ल्याएको छ ।रास्वपाले आज सूचना जारी गर्दै क्य...",
+   "link": "https://gorkhapatraonline.com/news/232820",
+   "source": "Gorkhapatra",
+   "ts": 1797357564,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396607/conversions/1669122979_rsp-1200x560-original.jpg",
+   "lang": "ne",
+   "hl": "रास्वपाद्वारा 'क्यान्डिडेट क्लब हेल्प डेस्क' सञ्चालनमा",
+   "en": "रास्वपाद्वारा 'क्यान्डिडेट क्लब हेल्प डेस्क' सञ्चालनमा",
+   "ne": "रास्वपाद्वारा 'क्यान्डिडेट क्लब हेल्प डेस्क' सञ्चालनमा",
+   "imp": 3,
+   "tags": [
+    "RSP",
+    "CandidateClub",
+    "रास्वपा"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "साहित्यकार डा. पुडासैनीको कविताकृति 'आगोको झरी' प्रकाशित",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510218",
+   "source": "Baahrakhari",
+   "ts": 1797355640,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "साहित्यकार डा. पुडासैनीको कविताकृति 'आगोको झरी' प्रकाशित",
+   "en": "साहित्यकार डा. पुडासैनीको कविताकृति 'आगोको झरी' प्रकाशित",
+   "ne": "साहित्यकार डा. पुडासैनीको कविताकृति 'आगोको झरी' प्रकाशित",
+   "imp": 2,
+   "tags": [
+    "Literature",
+    "Pudasaini",
+    "कविता"
+   ],
+   "cat": "culture",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Tag",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XbVRnd1RpdVZRYXhvVnFIQkJkQkxyaHJLRnhHWGFNTjVfMjhWYXBUU0h0WHhCZ3E3dmRXLVd4TDVnWmNnczZuWmY1V0NYdVhQdzA0V3d1T3NwQjlzaTBnWi1hUm5Qdw?oc=5",
+   "source": "myRepublica",
+   "ts": 1797347909,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Tag",
+   "en": "Tag",
+   "ne": "Tag",
+   "imp": 1,
+   "tags": [
+    "Tag"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "१२ वर्षीया किशोरीले जन्माइन् बच्चा, एक जना पक्राउ",
+   "summary": "राजकुमार भट्टराई खोटाङ, मङ्सिर २९ गते । खोटाङमा कक्षा ६ मा पढ्दै गर्नुभएकी १२ वर्षकी किशोरीले बच्चा जन्माउनुभएको छ । खोटाङको हलेसी तुवाचुङ नगरपालिकाकी १२ वर्षीया किशोरीले जिल्ला अस...",
+   "link": "https://gorkhapatraonline.com/news/232818",
+   "source": "Gorkhapatra",
+   "ts": 1797356268,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396605/conversions/pakrau-original.jpg",
+   "lang": "ne",
+   "hl": "१२ वर्षीया किशोरीले जन्माइन् बच्चा, एक जना पक्राउ",
+   "en": "१२ वर्षीया किशोरीले जन्माइन् बच्चा, एक जना पक्राउ",
+   "ne": "१२ वर्षीया किशोरीले जन्माइन् बच्चा, एक जना पक्राउ",
+   "imp": 4,
+   "tags": [
+    "Minor",
+    "Arrest",
+    "अपराध"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "नवलपुरको कावासोतीबाट जग्गाधनी पुर्जा वितरण सुरु",
+   "summary": "बोमलाल गिरीनवलपुर, मंसिर २९ गते । नवलपुरको कावासोती नगरपालिका-३ का भूमिहीन, दलित तथा सुकुम्बासी परिवारलाई जग्गाधनी पुर्जा वितरण गरिएको छ। वडामा भूमिहीन दलित तथा सुकुम्बासीका रूपमा...",
+   "link": "https://gorkhapatraonline.com/news/232817",
+   "source": "Gorkhapatra",
+   "ts": 1797355421,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396604/conversions/IMG_6797-original.jpg",
+   "lang": "ne",
+   "hl": "नवलपुरको कावासोतीबाट जग्गाधनी पुर्जा वितरण सुरु",
+   "en": "नवलपुरको कावासोतीबाट जग्गाधनी पुर्जा वितरण सुरु",
+   "ne": "नवलपुरको कावासोतीबाट जग्गाधनी पुर्जा वितरण सुरु",
+   "imp": 2,
+   "tags": [
+    "Nawalpur",
+    "LandOwnership",
+    "नवलपुर"
+   ],
+   "cat": "society",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -12229,8 +12326,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1797357057,
- "pending_since": 1797355883.6468453,
+ "updated": 1797357704,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
