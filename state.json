@@ -2312,43 +2312,9 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTE1cExaempmNGRkX2UtTGxBYmhzSURCb3lNYzhuQTg2YnNkdnoxZ0lzSEYwVHc4dVVZamx3MEJqU1dsR1FQczhhYjNTRlp5b1Jfa29EUG11MXMxMkJOZlFwOWVoWmVQWmZHdHRYeFhWRGtkOVBnLUhxTi1NaDBKd0FOQ0pzQkM2NURrNnRtTzdEYUNuR3lhaw?oc=5",
-   "source": "News On AIR",
-   "ts": 1797359995,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
-   "en": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
-   "ne": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
-   "imp": 4,
-   "tags": [
-    "IMF",
-    "Nepal",
-    "FloodRelief"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796770251.4570076,
-   "en": "U.S. Adds Four Nepali Nationals to 'Worst of the Worst' List, Bringing Total to 16",
-   "ne": "U.S. Adds Four Nepali Nationals to 'Worst of the Worst' List, Bringing Total to 16",
-   "link": "https://nepyork.com/2026/12/08/u-s-adds-four-nepali-nationals-to-worst-of-the-worst-list-bringing-total-to-16/",
-   "source": "NepYork",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1796770890.5470483,
    "en": "भारतीय मन्त्री नितिन गडकरी पूर्वाधार सम्मेलनमा सहभागी हुन काठमाडौँ आइपुगे",
@@ -10862,9 +10828,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797375690.5474713,
+   "en": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
+   "ne": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
+   "link": "https://newsonair.gov.in/imf-approves-105bn-fund-for-nepal-as-relief-amid-devastating-floods/",
+   "source": "News On AIR",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797375051,
+ "updated": 1797375692,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
