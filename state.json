@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVzVZQ3AxblBqYXFyVVJCM01ZeVozUDUxU3UwM1ZseFU2YS1UT3BtTXVVdGV0WU1jbUw1clN4ekdTWEhwY0VwZnhySDVubVF5N2czX2tjTHpYZmdXUmI2LTl3T2ViV090SUdrYy1feUVQX3NETHF2WGkzQlUxbDlqa1NhZzZteEh4dXlnMmVIR1MtNGlfUEItMmhSU3pyNmdYVUZXekpHaVJNWXVRWlVrUC1LZExULWJ5NE5UdDJ6S1M3VV9EM0E1aXFGUURXX0E?oc=5": 1797149444.9702973,
-  "https://gorkhapatraonline.com/news/232540": 1797149444.9702973,
   "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QR1NWS01vWFNhaElwWk5lMjliUElYNGRDVGFzOHBoNG13MlVJM0gzZ1lWaGRIRjlRZmh5bklPbnl0dU9TQU9WemVLYlJ2SU9SUXBZX19KODNlQ3lnclVSVkZKcWRma1JuZ2ppSDZ5dlloRUdM?oc=5": 1797150045.0895634,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOczdjM0NMSFc5VWhfRWNZczhnbFdJTnl1UmhLSjRTYnR3eXlMT0tJWjZUTklpQ0tQUXNOOE1mMGZhQUVIWk9UWk1uR3IxT09IbGZIQ19zRkZWVjlaSEt6UDVsWUpFTWtmTTA3eXpCLUNldS1qOUNtcWhFS2FVRVhXemExcnhnTE1jbm50cnpQTTNDTGFkRnZ0Qk1IbUJMYTRDa2l4eVF4Zw?oc=5": 1797150045.0895634,
   "https://www.setopati.com/art/art-activity/404724": 1797150045.0895634,
@@ -1761,7 +1759,10 @@
   "https://english.onlinekhabar.com/ctevt-diploma-add-exam-medical-studies.html": 1797321047.586577,
   "https://baahrakhari.com/detail/510155": 1797321047.586577,
   "https://gorkhapatraonline.com/news/232769": 1797321047.586577,
-  "https://baahrakhari.com/detail/510154": 1797321047.586577
+  "https://baahrakhari.com/detail/510154": 1797321047.586577,
+  "https://english.onlinekhabar.com/beni-bazaar-protection-project-moves-forward-after-flood-damage.html": 1797322249.6281042,
+  "https://risingnepaldaily.com/news/89804": 1797322249.6281042,
+  "https://risingnepaldaily.com/news/89805": 1797322249.6281042
  },
  "queue": [
   {
@@ -1808,28 +1809,6 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
-   "summary": "जनार्जन खत्री सर्लाही, मङ्सिर २९ गते । फाटेको जुत्ता सिलाएर परिवारको पेट पाल्दै आउनुभएको श्यामकिशोर राम (चमार) अहिले निक्कै खुसी हुनुहुन्छ । झुपडीमा हुर्काएको कान्छो छोरा धर्मेन्द्...",
-   "link": "https://gorkhapatraonline.com/news/232706",
-   "source": "Gorkhapatra",
-   "ts": 1797293089,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396455/conversions/444-original.jpg",
-   "lang": "ne",
-   "hl": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
-   "en": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
-   "ne": "धर्मेन्द्रको उपलब्धि मधेश प्रदेशकै सान",
-   "imp": 2,
-   "tags": [
-    "Madhesh",
-    "मधेश"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -4553,29 +4532,6 @@
    "hits": 3
   },
   {
-   "title": "Commercial Banks' Interest Rates Decline in Poush",
-   "summary": "Kathmandu. The interest rate of commercial banks for the month of Poush 2083 is still seen in a declining trend....",
-   "link": "http://english.ratopati.com/story/90935/banks-cut-interest-rates-in-december-as-well",
-   "source": "Ratopati EN",
-   "ts": 1797310600,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bank-interest-rate_U2wrRn7z31.jpg",
-   "lang": "en",
-   "hl": "Commercial Banks' Interest Rates Decline in Poush",
-   "en": "Commercial Banks' Interest Rates Decline in Poush",
-   "ne": "Commercial Banks' Interest Rates Decline in Poush",
-   "imp": 3,
-   "tags": [
-    "CommercialBanks",
-    "InterestRate",
-    "Poush"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "मध्यपहाडी लोकमार्गमा पुनः कालोपत्रेको ठेक्का",
    "summary": "राजकुमार भट्टराई खोटाङ, मङ्सिर २९ गते । मध्यपहाडी लोकमार्ग अन्तर्गत चखेवाभन्ज्याङ-सेखुवा सडक कालोपत्रेको प्रक्रिया पुनः अघि बढेको छ । मध्य मध्यपहाडी लोकमार्ग अन्तर्गत भोजपुर-दिक्ते...",
    "link": "https://gorkhapatraonline.com/news/232748",
@@ -6469,17 +6425,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796716888.7879162,
-   "en": "Pedestrian dies after being hit by motorcycle in Kalanki, Kathmandu",
-   "ne": "Pedestrian dies after being hit by motorcycle in Kalanki, Kathmandu",
-   "link": "https://english.khabarhub.com/2026/08/578455/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796717462.196071,
    "en": "Deuba faction drops Hindu state and monarchy from Nepali Congress proposal",
@@ -15026,9 +14971,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797322255.8045459,
+   "en": "Commercial Banks' Interest Rates Decline in Poush 2083",
+   "ne": "Commercial Banks' Interest Rates Decline in Poush 2083",
+   "link": "http://english.ratopati.com/story/90935/banks-cut-interest-rates-in-december-as-well",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797321693,
+ "updated": 1797322256,
  "pending_since": 1797321686.675869,
  "fb_blocks": [
   1790350880.4125228,
