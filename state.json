@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdWViaTVRNld4ODgzQWpjM0F1b2tRWUF6V2d5a0JhM05OWGlYc01vUzA4aGtiTmdEUWlUa3k0NS1JaGE4MEpGbkZiTUNRc3FQUGl6Mkg4MTlYM3pEWk1fYVN0cmJ6SmcyTC1Zd1FkajRWT2lyZUZTczZxdS1QMGN6RHd4UjdlVEgtdjFQRFdTcjlKR2hheFZzb2xYM0dtNlVtMncyUTJEMEd4VGR2dU80ZVo5VE16X0Jxd0kzc1hwM215eFo3ZVpiSzZR?oc=5": 1797167454.2871501,
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZTFzcmxfemF3RWhkWkM0YXRZOEgwdXdRb05tYjRmTlI1YkhKSVNCakhUbXZBa3JRNU9zOW52VXBOUVRUX0xhdjdWSmpFM0FUTXM4akEwUklLM00tRmtXNnFma0VFMldnWC1zbnlHUnRmLW9COXMtajRFeGNOZFNqVnpmMjNMRGc5MXotXzczVUd0c0xxcDQ1UWFQMFpmRkhsdWhCSTZsdGlkNlB0SUhNVVYyTF8wZlE?oc=5": 1797167454.2871501,
   "https://english.khabarhub.com/2026/13/579199/": 1797168051.4942796,
   "https://baahrakhari.com/detail/509987": 1797168051.4942796,
   "http://english.ratopati.com/story/90767/whos-on-genjis-playlist-from-psycho-to-sajjan-and-sushant": 1797168051.4942796,
@@ -1735,7 +1733,11 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLU1ONk1qdEZZMHV0X2ozMDU0NWdjV1VkNkJZdUluTEx1am9jY1RIdVU1aTNKX2xlUHRVbWMxdnUzZHBqTTRTTmFKbm9qWVhMUjg3S2pnT2JxRmxTX3ROc1lHVXlITk5wN0piWDcwTnBHcF80Umhsbm4wNldob2ZPS183c29JUkUzVjc0TV9ESVpFUTJVbkxXMFpaTkJ4UmM5U3psMDE0RXF4bXpVMGtTd010TWZKVWpfQWUxWVRLejFGbTlvR3hZTFN4NUJNZw?oc=5": 1797339055.7456589,
   "https://baahrakhari.com/detail/510200": 1797339055.7456589,
   "https://www.setopati.com/kinmel/medical/404911": 1797339055.7456589,
-  "https://www.setopati.com/kinmel/information-technology/404912": 1797339055.7456589
+  "https://www.setopati.com/kinmel/information-technology/404912": 1797339055.7456589,
+  "https://www.gorkhapatraonline.com/news/232797": 1797340267.9996777,
+  "https://www.gorkhapatraonline.com/news/232796": 1797340267.9996777,
+  "https://www.gorkhapatraonline.com/news/232795": 1797340267.9996777,
+  "https://www.gorkhapatraonline.com/news/232794": 1797340267.9996777
  },
  "queue": [
   {
@@ -1758,29 +1760,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "गाउँपालिका अध्यक्षको पारिश्रमिक विपन्नलाई",
-   "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर २९ गते । गुल्मीको मदाने गाउँपालिकाका अध्यक्ष महेन्द्रबहादुर कुँवरले आफूले राज्यबाट पाउने सेवा सुविधाको रकम पालिकाभित्रका विपन्नलाई प्रदान गर्दै आउनुभएको...",
-   "link": "https://gorkhapatraonline.com/news/232755",
-   "source": "Gorkhapatra",
-   "ts": 1797311336,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396510/conversions/mahendra-kuwar-help-1-original.jpg",
-   "lang": "ne",
-   "hl": "गाउँपालिका अध्यक्षको पारिश्रमिक विपन्नलाई",
-   "en": "गाउँपालिका अध्यक्षको पारिश्रमिक विपन्नलाई",
-   "ne": "गाउँपालिका अध्यक्षको पारिश्रमिक विपन्नलाई",
-   "imp": 2,
-   "tags": [
-    "RuralMunicipality",
-    "Chairperson",
-    "विपन्न"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -4002,29 +3981,6 @@
    "hits": 1
   },
   {
-   "title": "Sudan's army bombs RSF military headquarters in Nyala",
-   "summary": "Sudan's army has bombed the military headquarters of the paramilitary Rapid Support Forces (RSF) in Nyala, a senior army source told Al Jazeera.At least 150 RSF members were killed in the attack on Tuesday, the source...",
-   "link": "https://theannapurnaexpress.com/story/69619",
-   "source": "Annapurna Express",
-   "ts": 1797311454.124667,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Sudan's army bombs RSF military headquarters in Nyala",
-   "en": "Sudan's army bombs RSF military headquarters in Nyala",
-   "ne": "Sudan's army bombs RSF military headquarters in Nyala",
-   "imp": 1,
-   "tags": [
-    "Sudan",
-    "RSF",
-    "Nyala"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "प्रतिरक्षा विश्वविद्यालय विधेयक दफावार छलफलका लागि बनाइयो उपसमिति",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510166",
@@ -5922,30 +5878,6 @@
    "hits": 1
   },
   {
-   "title": "लोडर क्रेनको ठक्करबाट नौ वर्षीय बालकको मृत्यु, चालक पक्राउ",
-   "summary": "यादवराज पुरी रौतहट, मङ्सिर २९ गते । रौतहटको गरुडा नगरपालिका-४ स्थित श्रीराम चिनी मिल गेट अगाडि लोडरको ठक्करबाट नौ वर्षीय बालकको मृत्यु भएको छ ।गौर-चन्द्रनिगाहपुर सडकखण्डमा सोमबार अ...",
-   "link": "https://gorkhapatraonline.com/news/232796",
-   "source": "Gorkhapatra",
-   "ts": 1797338000,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396578/conversions/child-death-original.jpg",
-   "lang": "ne",
-   "hl": "लोडर क्रेनको ठक्करबाट नौ वर्षीय बालकको मृत्यु, चालक पक्राउ",
-   "en": "लोडर क्रेनको ठक्करबाट नौ वर्षीय बालकको मृत्यु, चालक पक्राउ",
-   "ne": "लोडर क्रेनको ठक्करबाट नौ वर्षीय बालकको मृत्यु, चालक पक्राउ",
-   "imp": 4,
-   "tags": [
-    "Accident",
-    "ChildDeath",
-    "Palpa",
-    "दुर्घटना"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "How JiriHealth Is Building Nepal's Nutrition Ecosystem, From Sports Supplements to Everyday Foods",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMi0tbjV2NDJfSmtNdkZNbHBUUk9YZ0J2TFBiUGdBRlVkVlVGaEpFWWdQZktDTjcyV1BqMDFUMFJKSmxFbE9oSmdsUzhtaTIzR1VrMlRFZ1ZOYnJWXzl5eVYwZzJibVJDT3BXTjUzTFJXMWxYLVl1UUFybnFZeGZGRV9wRlVBcU5JV3ZwbGxvcU1WSExiYXpDbjNUQVAxVXFJTVFGeFVYWUJxZUNUR3NOYWx1enptbWxqaUxwby1DRFZxUGtvRG4tSDN1R2IwYlNwZTdlUlpTU3ctOTV1d3pUYUdVYjBQSlRyaURfTXVlQno?oc=5",
@@ -5989,7 +5921,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
@@ -6081,7 +6013,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सुर्खेतमा दसौँ मिर्गौला प्रत्यारोपण सफल",
@@ -6104,7 +6036,7 @@
    "cat": "health",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "यांगो ग्रुपको प्रभाव प्रतिवेदन सार्वजनिक",
@@ -6154,28 +6086,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796734920.943041,
-   "en": "खुश्बु ओलीले राप्रपा सहमत प्रदेश र स्थानीय तहको निर्वाचन एकैपटक गर्ने घोषणा",
-   "ne": "खुश्बु ओलीले राप्रपा सहमत प्रदेश र स्थानीय तहको निर्वाचन एकैपटक गर्ने घोषणा",
-   "link": "https://www.setopati.com/politics/404306",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1796735454.060048,
-   "en": "प्रधानमन्त्रीको अध्यक्षतामा राष्ट्रिय विकास प्राधिकरण गठन गरिने",
-   "ne": "प्रधानमन्त्रीको अध्यक्षतामा राष्ट्रिय विकास प्राधिकरण गठन गरिने",
-   "link": "https://www.setopati.com/politics/404304",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796736063.2229352,
    "en": "UAE Pledges $5 Million in Aid for Nepal Flood Victims in Rasuwa",
@@ -14678,9 +14588,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1797340273.4936364,
+   "en": "रौतहट गरुडा नगरपालिका-४ मा २७ वर्षीय नवीन यादव चलाएको लोडर क्रेनले नौ वर्षीय बालकको मृत्यु, चालक पक्राउ",
+   "ne": "रौतहट गरुडा नगरपालिका-४ मा २७ वर्षीय नवीन यादव चलाएको लोडर क्रेनले नौ वर्षीय बालकको मृत्यु, चालक पक्राउ",
+   "link": "https://gorkhapatraonline.com/news/232796",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": true,
+   "cat": "crime"
   }
  ],
- "updated": 1797339708,
+ "updated": 1797340275,
  "pending_since": 1797339687.157744,
  "fb_blocks": [
   1790350880.4125228,
