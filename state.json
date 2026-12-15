@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90674/education-minister-pokharel-urges-dr-kc-to-break-hunger-strike-and-adopt-the-path-of-cooperation": 1797126049.652306,
   "https://gorkhapatraonline.com/news/232481": 1797127279.8389442,
   "https://gorkhapatraonline.com/news/232480": 1797127279.8389442,
   "https://baahrakhari.com/detail/509901": 1797127279.8389442,
@@ -1817,7 +1816,8 @@
   "https://kathmandupost.com/editorial/2026/12/14/prioritise-institutional-accountability-over-regressive-policies-targeting-women-s-autonomy": 1797298280.9726987,
   "https://gorkhapatraonline.com/news/232713": 1797298280.9726987,
   "https://kathmandupost.com/columns/2026/12/14/why-birgunj-needs-to-be-seen-as-a-city-not-just-a-customs-point": 1797298280.9726987,
-  "https://gorkhapatraonline.com/news/232712": 1797298280.9726987
+  "https://gorkhapatraonline.com/news/232712": 1797298280.9726987,
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeVAxU1dLNUhGV0RyN1BHcTlsNVJOdFNwelF3bkhqcW5US2MxeW8ybFlGZ25iSnVfSFRtOFRLbnF1S0p6azREN0NTRUY0UU93VUVPd0VmWmZMa19jOUlRN0xfZjBrQjBLMkwxdlJDMmlZbFNnVm96RmllMHpEVUtVQV9zSnVJTEpMMTRJTFd3UlNOcml2Q3VmOF84WW52SmhCaUlsLWRjZWlpRG56ZGN0b2sxNHE0ZWw5YVdBdTNEV2hTWHJIS2c?oc=5": 1797298850.6624339
  },
  "queue": [
   {
@@ -1839,29 +1839,6 @@
    ],
    "cat": "crime",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मिसाइल आपूर्तिका लागि अमेरिकालाई दबाब दिन जी-२० सहयोगीलाई जेलेन्स्कीको आग्रह",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510111",
-   "source": "Baahrakhari",
-   "ts": 1797269501,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "मिसाइल आपूर्तिका लागि अमेरिकालाई दबाब दिन जी-२० सहयोगीलाई जेलेन्स्कीको आग्रह",
-   "en": "मिसाइल आपूर्तिका लागि अमेरिकालाई दबाब दिन जी-२० सहयोगीलाई जेलेन्स्कीको आग्रह",
-   "ne": "मिसाइल आपूर्तिका लागि अमेरिकालाई दबाब दिन जी-२० सहयोगीलाई जेलेन्स्कीको आग्रह",
-   "imp": 1,
-   "tags": [
-    "Zelenskyy",
-    "G20",
-    "USA"
-   ],
-   "cat": "world",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11479,10 +11456,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797298856.7659848,
+   "en": "Namibia and Nepal secure wins in CWC Qualifier Play-off",
+   "ne": "Namibia and Nepal secure wins in CWC Qualifier Play-off",
+   "link": "https://www.cityairnews.com/content/namibia-nepal-register-comprehensive-wins-to-strengthen-positions-in-cwc-qualifier-play-off",
+   "source": "Cityairnews",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797298298,
- "pending_since": null,
+ "updated": 1797298858,
+ "pending_since": 1797298850.6624339,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
