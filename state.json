@@ -4539,29 +4539,6 @@
    "hits": 1
   },
   {
-   "title": "WhatsApp exchanges reveal ties between Malaysian envoy and businessman accused of defrauding Nepali workers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZzdiZzl5QTRZYjluejRQa3JmdUJIRkluQWdaRGk5RWVaZnRjSU05WWJGcER1X0t5djRCa1R0bkF0VFIwdk93X1ByWEZFMi1hZWN6V040dlV6MHExQnpzc0NEMWIzVjV1cHJaVTNIcmxDeVlRc1JkY3FFNG4zbmlwbGJ0djlMcEl3bTFHR1BjYWdzeElDWE1BeGF1VExWVUZ4ZG83ZlNfOGlvWmV2ZTFES21BdE9PaG9sOTNQbUROVXVnOHVueFNBYTFaQWZUUl9Rd29UZHFOT2Mtem1iRUxkTnZvd2Y2dEVX?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1797311732,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "WhatsApp exchanges reveal ties between Malaysian envoy and businessman accused of defrauding Nepali workers",
-   "en": "WhatsApp exchanges reveal ties between Malaysian envoy and businessman accused of defrauding Nepali workers",
-   "ne": "WhatsApp exchanges reveal ties between Malaysian envoy and businessman accused of defrauding Nepali workers",
-   "imp": 3,
-   "tags": [
-    "WhatsApp",
-    "MigrantWorkers",
-    "Malaysia"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "गाउँपालिका अध्यक्षको पारिश्रमिक विपन्नलाई",
    "summary": "तिलाचन पाण्डेगुल्मी, मङ्सिर २९ गते । गुल्मीको मदाने गाउँपालिकाका अध्यक्ष महेन्द्रबहादुर कुँवरले आफूले राज्यबाट पाउने सेवा सुविधाको रकम पालिकाभित्रका विपन्नलाई प्रदान गर्दै आउनुभएको...",
    "link": "https://gorkhapatraonline.com/news/232755",
@@ -5463,17 +5440,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796711473.6777153,
-   "en": "Three arrested with brown sugar in Sunsari, 6.86 g seized",
-   "ne": "Three arrested with brown sugar in Sunsari, 6.86 g seized",
-   "link": "http://english.ratopati.com/story/90001/three-arrested-with-drugs-from-sunsari",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796712058.0549963,
    "en": "Former Minister Shraddha Shrestha Appointed Nepal Tourism Board CEO for Four Years",
@@ -14009,10 +13975,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797316305.5199192,
+   "en": "WhatsApp exchanges reveal ties between Malaysian envoy and businessman accused of defrauding Nepali workers",
+   "ne": "WhatsApp exchanges reveal ties between Malaysian envoy and businessman accused of defrauding Nepali workers",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZzdiZzl5QTRZYjluejRQa3JmdUJIRkluQWdaRGk5RWVaZnRjSU05WWJGcER1X0t5djRCa1R0bkF0VFIwdk93X1ByWEZFMi1hZWN6V040dlV6MHExQnpzc0NEMWIzVjV1cHJaVTNIcmxDeVlRc1JkY3FFNG4zbmlwbGJ0djlMcEl3bTFHR1BjYWdzeElDWE1BeGF1VExWVUZ4ZG83ZlNfOGlvWmV2ZTFES21BdE9PaG9sOTNQbUROVXVnOHVueFNBYTFaQWZUUl9Rd29UZHFOT2Mtem1iRUxkTnZvd2Y2dEVX?oc=5",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797316273,
- "pending_since": null,
+ "updated": 1797316305,
+ "pending_since": 1797316302.6088507,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
