@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/404689": 1797129064.7340622,
-  "http://english.ratopati.com/story/90682/t-20-cricket-series-nepal-a-team-playing-against-bahrain-for-title": 1797129064.7340622,
-  "https://risingnepaldaily.com/news/89703": 1797129064.7340622,
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWlJDRjlZbnJGb054RVlaa1dmbkRpVjRESFNfclBmWjZEcXpodTZNWlB5czAzMjkwdkJRaWxOazFPdWNWeC1RT3NEamZjRm5POHgxV21aaV9lcFhYbDFRVkVldlVCTVZtWkhZdk4xUmpnYlgyZjFzYUJkam5mYUJGblhWVmJQUXMzSGVPaEIwc3Jaek4wTkMyYWZSX244b01tQlhSQjBaekRDRnNhOFUwNXVQSTJYdm5CNm9uUUhkUHZsRnRoX3c?oc=5": 1797129651.448838,
   "http://english.ratopati.com/story/90683/letter-to-nepali-society": 1797129651.448838,
   "https://gorkhapatraonline.com/news/232488": 1797129651.448838,
@@ -1825,7 +1822,11 @@
   "https://gorkhapatraonline.com/news/232722": 1797301253.599657,
   "https://gorkhapatraonline.com/news/232721": 1797301253.599657,
   "https://gorkhapatraonline.com/news/232720": 1797301253.599657,
-  "https://gorkhapatraonline.com/news/232719": 1797301253.599657
+  "https://gorkhapatraonline.com/news/232719": 1797301253.599657,
+  "https://english.khabarhub.com/2026/15/579407/": 1797301871.2701993,
+  "https://www.ujyaaloonline.com/detail/134458": 1797301871.2701993,
+  "http://english.ratopati.com/story/90915/president-to-hold-talks-with-opposition-party-leaders-today": 1797301871.2701993,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUm1EOG1KX2hxZG84b1NMUFA3aHdXSjRqOTQ4S21jMGxFaEM0RmJ2aGNTWjFta2dta3NhT0pTd1VrNmZERlFCcDZDSnlzS2llRDBQTmdJckVJOW94V2laOFVKbVZDeVB6dVMzdFc2OHB4eWdFaEJkMl82SGFHNmM?oc=5": 1797301871.2701993
  },
  "queue": [
   {
@@ -2883,29 +2884,6 @@
    "hits": 1
   },
   {
-   "title": "Timure Health Post Operates Temporarily After Flood Damage",
-   "summary": "Rasauwa. The Timure Health Post, damaged by the Bhote Koshi flood, has been temporarily established and brought into operation.The temporary...",
-   "link": "http://english.ratopati.com/story/90912/flood-damaged-timure-health-post-operational",
-   "source": "Ratopati EN",
-   "ts": 1797300123,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/timure_mfaddcjgds.webp",
-   "lang": "en",
-   "hl": "Timure Health Post Operates Temporarily After Flood Damage",
-   "en": "Timure Health Post Operates Temporarily After Flood Damage",
-   "ne": "Timure Health Post Operates Temporarily After Flood Damage",
-   "imp": 3,
-   "tags": [
-    "Timure",
-    "HealthPost",
-    "Flood"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "3 kg cocaine, New Year's Eve delivery to Mumbai: Maharashtra cop held in Nepal",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVTlWRE8xX1YxZ29SLVhkbTNuNG5GTzl5OG1WdDlGeWRmaWdOVGhMdG1fRGVuU1VBaDRMRmoxN3VCZ29PYjljOEpuYTJSbFltZjRPZjlVN2oxeFRFaS1pWHpBcko1TFdPZlR2NlZOQVluUjN4SVFsNnlvVTZ4bjV5NjYwOVJPMDBsRmdqeDNqLXhaemtEcTZtXy1UMk1Pa3BGaWxvckoxTVRlS3dNOUQ4NjFGRElBd9IBvAFBVV95cUxQZWdLT2JNT3owUXNDYWFkckN5Uy1sbFQ1RGxNdlctbmEyQzJLUzE3M0lvdjF1aVU4bFhTaThFWno4OXNsbkYyVVI1LXBNTndFQVBORzBsSXBmTXRGd2FCZ2pvX2U3cEh3bVh1SkhIbDNoQUh5U1YzeUJRblB6N1lRZy1fa0FQWU5pNjUtTUNCOHR3TGZQZFF4NVBtVmZoVmNrbURpdkJYWmhSdGlSQkxBZ3E4c2hCODg0VTdiZA?oc=5",
@@ -2995,7 +2973,7 @@
    "cat": "world",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सङ्क्रमणकालीन न्यायको अभ्यास",
@@ -3250,28 +3228,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796696463.2080781,
-   "en": "Nepal aims to be IT hub but lacks modern data protection law, current privacy act caps fines at Rs30,000",
-   "ne": "Nepal aims to be IT hub but lacks modern data protection law, current privacy act caps fines at Rs30,000",
-   "link": "https://kathmandupost.com/columns/2026/12/07/nepal-s-digital-ambitions-need-a-modern-data-protection-law",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "tech"
-  },
-  {
-   "ts": 1796697069.1792052,
-   "en": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
-   "ne": "स्वास्थ्य बिमा : तीन वर्षमा १९ लाखले नवीकरण गरेनन्, सेवा प्रवाहमै समस्या",
-   "link": "https://baahrakhari.com/detail/509362",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1796697656.6714108,
    "en": "PM Balen Shah Pledges to End Menstruation Discrimination on 8th Dignified Menstruation Day",
@@ -11796,9 +11752,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797301876.0162563,
+   "en": "Timure Health Post Operates Temporarily After Flood Damage in Rasauwa",
+   "ne": "Timure Health Post Operates Temporarily After Flood Damage in Rasauwa",
+   "link": "http://english.ratopati.com/story/90912/flood-damaged-timure-health-post-operational",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797301265,
+ "updated": 1797301877,
  "pending_since": 1797301253.599657,
  "fb_blocks": [
   1790350880.4125228,
