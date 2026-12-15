@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90689/three-games-will-be-held-today-at-the-dashain-national-games-the-conclusion-will-also-be-today": 1797132663.479208,
-  "https://theannapurnaexpress.com/story/69548": 1797132663.479208,
-  "https://www.ujyaaloonline.com/detail/134397": 1797132663.479208,
   "https://gorkhapatraonline.com/news/232496": 1797133249.702167,
   "https://english.khabarhub.com/2026/13/579110/": 1797133850.2460594,
   "http://english.ratopati.com/story/90690/police-seize-mobile-phones-of-two-dozen-ministry-employees-on-instructions-from-infrastructure-development-minister": 1797133850.2460594,
@@ -1802,7 +1799,10 @@
   "http://english.ratopati.com/story/90920/indigenous-leader-raoni-an-activist-for-amazon-rainforest-conservation-dies": 1797304251.4673805,
   "http://english.ratopati.com/story/90921/complete-end-to-6-year-ban-import-of-kerau-chhokda-and-pepper-allowed-conditions-still-on-betel-nut": 1797304850.8530867,
   "https://english.khabarhub.com/2026/15/579411/": 1797304850.8530867,
-  "https://risingnepaldaily.com/news/89787": 1797304850.8530867
+  "https://risingnepaldaily.com/news/89787": 1797304850.8530867,
+  "http://english.ratopati.com/story/90924/the-tradition-of-raising-local-breeds-of-cattle-is-disappearing": 1797305468.9460716,
+  "http://english.ratopati.com/story/90923/dhenung-and-sunpani-villages-plunged-into-mourning-after-ghiring-bus-accident": 1797305468.9460716,
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTSkRPdVhYTGpYdC1SaF90Y25lR2NZYUFfczZkX0ZucURGSk9oLU4tWnpMTFBZUkRkWE1CbFhTSVlqVzZSTHI5bDhrT2FZbGJXbjN4S2RfdzhQbkdqQnlMZWV3cEZDbnpBMWl4ZzBRNXQ?oc=5": 1797305468.9460716
  },
  "queue": [
   {
@@ -2857,7 +2857,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गुनासो सुन्ने अधिकारीको विवरण तीन दिनभित्र अद्यावधिक गर्न निर्देशन",
@@ -3016,7 +3016,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "No Collective Decision to Increase Internet Prices in Nepal- ISPAN",
@@ -3494,29 +3494,6 @@
    "hits": 1
   },
   {
-   "title": "National Child Rights Council Urges Ban on Unauthorized Persons in Childcare Facilities",
-   "summary": "Kathmandu. The National Child Rights Council has urged all concerned bodies to prohibit unauthorized persons and non-Nepali citizens from residing...",
-   "link": "http://english.ratopati.com/story/90914/council-urges-zero-tolerance-in-child-protection",
-   "source": "Ratopati EN",
-   "ts": 1797301304,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bal-adikar-parisad_fmsb8cfbpe_P6b0OcbI7b.webp",
-   "lang": "en",
-   "hl": "National Child Rights Council Urges Ban on Unauthorized Persons in Childcare Facilities",
-   "en": "National Child Rights Council Urges Ban on Unauthorized Persons in Childcare Facilities",
-   "ne": "National Child Rights Council Urges Ban on Unauthorized Persons in Childcare Facilities",
-   "imp": 4,
-   "tags": [
-    "ChildRights",
-    "Ban",
-    "UnauthorizedPersons"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Indigenous Leader Raoni Metuktire Dies at 94",
    "summary": "Brazil. Brazil's indigenous leader Raoni Metuktire, who has been struggling for decades for the conservation of the Amazon rainforest and...",
    "link": "http://english.ratopati.com/story/90920/indigenous-leader-raoni-an-activist-for-amazon-rainforest-conservation-dies",
@@ -3563,28 +3540,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796700064.909705,
-   "en": "APF says Rohingya entry rumours at Nepal border are misleading, workers are Indian seasonal laborers",
-   "ne": "APF says Rohingya entry rumours at Nepal border are misleading, workers are Indian seasonal laborers",
-   "link": "https://risingnepaldaily.com/news/89512",
-   "source": "The Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
-  {
-   "ts": 1796700666.8640382,
-   "en": "Women in Susta struggle for decades without citizenship despite defending Nepal",
-   "ne": "Women in Susta struggle for decades without citizenship despite defending Nepal",
-   "link": "https://asianews.network/they-stood-by-their-families-and-defended-their-land-in-nepals-susta-yet-they-remain-without-citizenship/",
-   "source": "Asia News Network",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796701255.8679929,
    "en": "Rabies confirmed in stray dogs in Bajhang's Chainpur market after biting incidents",
@@ -12109,9 +12064,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797305472.8565054,
+   "en": "National Child Rights Council Urges Ban on Unauthorized Persons in Childcare Facilities",
+   "ne": "National Child Rights Council Urges Ban on Unauthorized Persons in Childcare Facilities",
+   "link": "http://english.ratopati.com/story/90914/council-urges-zero-tolerance-in-child-protection",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797304862,
+ "updated": 1797305473,
  "pending_since": 1797304251.4673805,
  "fb_blocks": [
   1790350880.4125228,
