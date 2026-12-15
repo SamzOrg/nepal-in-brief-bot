@@ -1801,7 +1801,8 @@
   "https://www.ujyaaloonline.com/detail/134458": 1797301871.2701993,
   "http://english.ratopati.com/story/90915/president-to-hold-talks-with-opposition-party-leaders-today": 1797301871.2701993,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iUm1EOG1KX2hxZG84b1NMUFA3aHdXSjRqOTQ4S21jMGxFaEM0RmJ2aGNTWjFta2dta3NhT0pTd1VrNmZERlFCcDZDSnlzS2llRDBQTmdJckVJOW94V2laOFVKbVZDeVB6dVMzdFc2OHB4eWdFaEJkMl82SGFHNmM?oc=5": 1797301871.2701993,
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTlwX25zNm03TlJCSkY4M2RMRWNvVm1ia25BUnVOcGFpaUlfS1Rwd0w1cVZVTUp2cjJ3bmFrakZweWNGb2J2b3Z4WkZMRkpZakpYd2FfZkNIYU90bXR2OFppYTZYRXowZ1QyWDdscndYUnFfcDhYdnFrbUZYWEs5QlgyT3FmNk4yeFpUNW5FYi1hUEtsZFY3bkg5QXNJQVZRWE9JMHdUUEFQNVQ5Q3ZGSHJ4d2prM2YxWXFyM0lCZG9TWmdXUklzZzB3?oc=5": 1797302452.0915732
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTlwX25zNm03TlJCSkY4M2RMRWNvVm1ia25BUnVOcGFpaUlfS1Rwd0w1cVZVTUp2cjJ3bmFrakZweWNGb2J2b3Z4WkZMRkpZakpYd2FfZkNIYU90bXR2OFppYTZYRXowZ1QyWDdscndYUnFfcDhYdnFrbUZYWEs5QlgyT3FmNk4yeFpUNW5FYi1hUEtsZFY3bkg5QXNJQVZRWE9JMHdUUEFQNVQ5Q3ZGSHJ4d2prM2YxWXFyM0lCZG9TWmdXUklzZzB3?oc=5": 1797302452.0915732,
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1UmdnTzRLOXBkYkxaVmFlZWZhTU9nRm15S0FzcG1kRXU4cXVTYlJjUTNLVmg0RFRfWVhIVFhmakpzam9UZWNLUmZqTGlVYnlfVDBOei01dC00RWFtQ3pQczZzNzdqWmF4ZXUzaE5WZHA?oc=5": 1797303049.5115817
  },
  "queue": [
   {
@@ -3180,17 +3181,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796697656.6714108,
-   "en": "PM Balen Shah Pledges to End Menstruation Discrimination on 8th Dignified Menstruation Day",
-   "ne": "PM Balen Shah Pledges to End Menstruation Discrimination on 8th Dignified Menstruation Day",
-   "link": "http://english.ratopati.com/story/89973/government-committed-to-ending-discrimination-and-misconceptions-in-the-name-of-menstruation-prime-minister-shah",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796698250.3842537,
    "en": "Bhote Koshi Flood Victims Await Official Recognition and Insurance in Rasuwa",
@@ -11726,9 +11716,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797303073.631634,
+   "en": "Nepal flash floods sweep away houses",
+   "ne": "Nepal flash floods sweep away houses",
+   "link": "https://www.newagebd.net/post/south-asia/317567/articlelist/156",
+   "source": "New Age BD",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797302455,
+ "updated": 1797303073,
  "pending_since": 1797301253.599657,
  "fb_blocks": [
   1790350880.4125228,
