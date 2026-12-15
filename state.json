@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90687/dashain-national-games-departmental-teams-dominate-medals-tally": 1797132049.8724453,
-  "https://kathmandupost.com/national/2026/12/13/student-leader-ends-hunger-strike-after-deal-on-geta-health-sciences-university": 1797132049.8724453,
-  "https://risingnepaldaily.com/news/89704": 1797132049.8724453,
   "http://english.ratopati.com/story/90689/three-games-will-be-held-today-at-the-dashain-national-games-the-conclusion-will-also-be-today": 1797132663.479208,
   "https://theannapurnaexpress.com/story/69548": 1797132663.479208,
   "https://www.ujyaaloonline.com/detail/134397": 1797132663.479208,
@@ -1802,7 +1799,10 @@
   "http://english.ratopati.com/story/90914/council-urges-zero-tolerance-in-child-protection": 1797303685.43946,
   "https://kathmandupost.com/world/2026/12/15/trump-signs-trade-deal-with-india-tariff-details-pending": 1797304251.4673805,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rMGxtQ2l4VWNhVUN2ZXlrcjluRk9zQzAtd2Q3RURMY1h4TGdJc2JTQVBQcVBfaFljUFIzakhzUGVvd3JUNlY5RW1SNXhBRzBqTW51YWU3YkhCVFdlbnVRVmhxbkJSemlMUzVXM0pqTmxHZ3MwU3dXQQ?oc=5": 1797304251.4673805,
-  "http://english.ratopati.com/story/90920/indigenous-leader-raoni-an-activist-for-amazon-rainforest-conservation-dies": 1797304251.4673805
+  "http://english.ratopati.com/story/90920/indigenous-leader-raoni-an-activist-for-amazon-rainforest-conservation-dies": 1797304251.4673805,
+  "http://english.ratopati.com/story/90921/complete-end-to-6-year-ban-import-of-kerau-chhokda-and-pepper-allowed-conditions-still-on-betel-nut": 1797304850.8530867,
+  "https://english.khabarhub.com/2026/15/579411/": 1797304850.8530867,
+  "https://risingnepaldaily.com/news/89787": 1797304850.8530867
  },
  "queue": [
   {
@@ -3221,7 +3221,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "पारो प्रयोगको जोखिम",
@@ -3354,29 +3354,6 @@
    ],
    "cat": "culture",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Former Gurkha Soldiers Continue Fight for Equal Pension and Citizenship Rights",
-   "summary": "London. When former Gurkha soldier Gyanraj Rai broke his hunger strike in London in 2013, an agreement was reached in...",
-   "link": "http://english.ratopati.com/story/90917/three-decades-of-gorkha-movement-waiting-for-equal-pensions-in-london-citizenship-in-kathmandu",
-   "source": "Ratopati EN",
-   "ts": 1797302870,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/uk_lh232dgQGZ.webp",
-   "lang": "en",
-   "hl": "Former Gurkha Soldiers Continue Fight for Equal Pension and Citizenship Rights",
-   "en": "Former Gurkha Soldiers Continue Fight for Equal Pension and Citizenship Rights",
-   "ne": "Former Gurkha Soldiers Continue Fight for Equal Pension and Citizenship Rights",
-   "imp": 4,
-   "tags": [
-    "Gurkha",
-    "Pension",
-    "Citizenship"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3561,20 +3538,31 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Serbia struggles after deadly blast",
+   "summary": "Belgrade, Dec. 15: Serbia on Monday grappled with the aftermath of a massive weekend blast at an explosives factory outs...",
+   "link": "https://risingnepaldaily.com/news/89787",
+   "source": "Rising Nepal",
+   "ts": 1797304282,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Serbia struggles after deadly blast",
+   "en": "Serbia struggles after deadly blast",
+   "ne": "Serbia struggles after deadly blast",
+   "imp": 1,
+   "tags": [
+    "Serbia",
+    "Blast"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796699461.327657,
-   "en": "PM's political adviser Asim Shah defends new ordinances to accelerate development",
-   "ne": "PM's political adviser Asim Shah defends new ordinances to accelerate development",
-   "link": "https://english.khabarhub.com/2026/08/578408/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796700064.909705,
    "en": "APF says Rohingya entry rumours at Nepal border are misleading, workers are Indian seasonal laborers",
@@ -12110,9 +12098,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797304861.961304,
+   "en": "Former Gurkha Soldiers Continue Decades-Long Fight for Equal Pensions in London",
+   "ne": "Former Gurkha Soldiers Continue Decades-Long Fight for Equal Pensions in London",
+   "link": "http://english.ratopati.com/story/90917/three-decades-of-gorkha-movement-waiting-for-equal-pensions-in-london-citizenship-in-kathmandu",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797304274,
+ "updated": 1797304862,
  "pending_since": 1797304251.4673805,
  "fb_blocks": [
   1790350880.4125228,
