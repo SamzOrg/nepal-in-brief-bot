@@ -1785,7 +1785,9 @@
   "http://english.ratopati.com/story/90928/rpp-central-member-pathak-gets-second-popular-vote": 1797310248.449343,
   "https://gorkhapatraonline.com/news/232745": 1797310248.449343,
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4bnQxd3N2YmZYb3M4YWdvMXdtdW9GTkZqZ2hZWTNZSGFpSFVjblpMWGtrZE5RcC1VdTdJZE9SRlpKZGlCbHFMNXh0RjNDOVkyU0NtRUF3?oc=5": 1797310882.3924189,
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWhhRHNiazB0YWFJTVNYV0tZeEdGcjYyNk14WUdXaDg3dHVPT1RsX3lFdmN5M3N5ZjhnV1ViRmxLejJhOVVIS29BOW9WdWRxYkdlNmlOYXBlQzBpTjRyYW1sa3I0amxvNklaZVd3QzJiNDYwWjhiZUJKakxRaXJzRVo3THBJaGg5MkJFSVphZ3pQV0Z6Wl9ockU2ZThtWjR3NE82bw?oc=5": 1797310882.3924189
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdWhhRHNiazB0YWFJTVNYV0tZeEdGcjYyNk14WUdXaDg3dHVPT1RsX3lFdmN5M3N5ZjhnV1ViRmxLejJhOVVIS29BOW9WdWRxYkdlNmlOYXBlQzBpTjRyYW1sa3I0amxvNklaZVd3QzJiNDYwWjhiZUJKakxRaXJzRVo3THBJaGg5MkJFSVphZ3pQV0Z6Wl9ockU2ZThtWjR3NE82bw?oc=5": 1797310882.3924189,
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRWlub0Y0eHJFeTBFV2VhaDdIUnJ0Ml9GSXBJVW91a0d2a0JiYkVuUTBGYkFKWDRXeExqdlNkdnZIdEU1WkxWa3dicTR0V2VsRENpcXRQMDZNbFBxazMydGdNV0k1alNGOVcwajRDdldvSC1FSGMya1NRNXdRMXpBbTdSb2lVTlEwVUpqelphcjYtaXNUVHBYYTZfUUtSbWtU?oc=5": 1797311448.276011,
+  "http://english.ratopati.com/story/90936/notice-to-submit-claims-for-those-missing-in-the-suwa-bhotekoshi-floods": 1797311448.276011
  },
  "queue": [
   {
@@ -4479,7 +4481,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "How officials and businesspeople allegedly enabled Rs 2.17 billion Malaysia medical fraud",
@@ -4753,17 +4755,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796706099.4443562,
-   "en": "275 Arrested for Drug Offenses in Kailali Over Five Months",
-   "ne": "275 Arrested for Drug Offenses in Kailali Over Five Months",
-   "link": "http://english.ratopati.com/story/89993/drug-situation-in-kailali-alarming-275-people-arrested-168-cases-filed-in-less-than-five-months",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796706670.0622964,
    "en": "Nepal's New Generation: An Opportunity and a Test for India",
@@ -13299,9 +13290,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797311458.1747122,
+   "en": "National Disaster Authority urges claims for 34 Nepali and 2 Dutch missing persons in Rasuwa-Bhotekoshi flood within 7 days",
+   "ne": "National Disaster Authority urges claims for 34 Nepali and 2 Dutch missing persons in Rasuwa-Bhotekoshi flood within 7 days",
+   "link": "http://english.ratopati.com/story/90936/notice-to-submit-claims-for-those-missing-in-the-suwa-bhotekoshi-floods",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797310889,
+ "updated": 1797311459,
  "pending_since": 1797310248.449343,
  "fb_blocks": [
   1790350880.4125228,
