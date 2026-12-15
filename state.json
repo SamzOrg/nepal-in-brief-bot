@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/232486": 1797128446.3186865,
-  "https://english.khabarhub.com/2026/13/579054/": 1797128446.3186865,
-  "https://risingnepaldaily.com/news/89702": 1797128446.3186865,
   "https://www.setopati.com/social/404689": 1797129064.7340622,
   "http://english.ratopati.com/story/90682/t-20-cricket-series-nepal-a-team-playing-against-bahrain-for-title": 1797129064.7340622,
   "https://risingnepaldaily.com/news/89703": 1797129064.7340622,
@@ -1821,7 +1818,14 @@
   "http://english.ratopati.com/story/90909/who-is-stopping-the-selection-process-for-the-speaker-of-bagmati": 1797300652.85117,
   "https://www.gorkhapatraonline.com/news/232721": 1797300652.85117,
   "https://www.gorkhapatraonline.com/news/232720": 1797300652.85117,
-  "https://www.gorkhapatraonline.com/news/232719": 1797300652.85117
+  "https://www.gorkhapatraonline.com/news/232719": 1797300652.85117,
+  "https://english.khabarhub.com/2026/15/579355/": 1797301253.599657,
+  "https://gorkhapatraonline.com/news/232724": 1797301253.599657,
+  "https://gorkhapatraonline.com/news/232723": 1797301253.599657,
+  "https://gorkhapatraonline.com/news/232722": 1797301253.599657,
+  "https://gorkhapatraonline.com/news/232721": 1797301253.599657,
+  "https://gorkhapatraonline.com/news/232720": 1797301253.599657,
+  "https://gorkhapatraonline.com/news/232719": 1797301253.599657
  },
  "queue": [
   {
@@ -1912,29 +1916,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcXVaT1hSVzZsLVltZksyekNUNUxpdFVDdzZRdEhISjhiSnlVenJkeEFmd2d4RWhKci02dG5GeFBJbGhLcl9RNXZlQzd2Wl9NcWVEQjdtakVvckJrVkotV29MMWJhWndjVWJXbWtTWGg5NGlFV21KVm1JaEJLTG1mWG9oUXk1dWttcDFKTUdSTkdxYmlzQnluU0pjb3ZTNG5LNXRXb2E0R0pmTXd0?oc=5",
-   "source": "NepYork",
-   "ts": 1797271911,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
-   "en": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
-   "ne": "U.S. Embassy Warns Americans About Nepal's Strict Gold and Silver Import Rules",
-   "imp": 2,
-   "tags": [
-    "USEmbassy",
-    "GoldImport",
-    "Customs"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2876,7 +2857,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Traditional oil presses disappearing from villages",
@@ -2971,29 +2952,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal's Open Border, Unresolved Security Risks",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmRmcmxzeFFyRnZjMGVDaGRPRks5NjlBQnU2WHdCakt5Q1ZpeTFQdGpfY05FdWcyQmpIOHBjTVRuSXRWSGdtWDRhWjg2cTktNy1KUUVlbHQxQWswVW9VLUFXalQyRlVnWEoyQVRBVjRBN0JlVDNEa20xbDZLLUtxSU9IV0tLc3VtaXpROUYtdFhDNzU2Nk5GRHZTVmNYbUhn?oc=5",
-   "source": "myRepublica",
-   "ts": 1797296677,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's Open Border, Unresolved Security Risks",
-   "en": "Nepal's Open Border, Unresolved Security Risks",
-   "ne": "Nepal's Open Border, Unresolved Security Risks",
-   "imp": 3,
-   "tags": [
-    "OpenBorder",
-    "Security",
-    "IndiaNepal"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal Telecom Faces Router Shortage as Fiber Demand Peaks",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTi1FT1RERDNDa2VBQlY2ZjBFZVFScXFSbjcza3hyWVkxZG9yUnRGRUgwT3ZFU3pMSFFtUmQ2cUZTNlh6cEJWS1Bycmlhdnh1UnhjdXJZLWQ4Uy1OR09ELTVVdF9BZmVLTURjRjhxY2xqS0tteHhTaGo0cnBIUmFTQktHY2xKZGdyankxV3lsVnN0T29hTnJ0ejNULWJvaG1vZ29rQmRQdw?oc=5",
@@ -3060,7 +3018,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "EC urges people to register names in voter roll",
@@ -3173,7 +3131,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Improve Lives Of Valley Denizens",
@@ -3242,7 +3200,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आजको राशिफल",
@@ -3265,7 +3223,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "११३ वर्ष अघिको गोर्खापत्र",
@@ -3288,21 +3246,10 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1796695853.409337,
-   "en": "Kanchanpur farmers struggle as Mahakali irrigation canals run dry",
-   "ne": "Kanchanpur farmers struggle as Mahakali irrigation canals run dry",
-   "link": "https://kathmandupost.com/national/2026/12/08/mahakali-irrigation-canals-run-dry-as-wheat-crops-need-water",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796696463.2080781,
    "en": "Nepal aims to be IT hub but lacks modern data protection law, current privacy act caps fines at Rs30,000",
@@ -11838,10 +11785,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797301264.230773,
+   "en": "Nepal-India Joint Working Group Holds 14th Meeting in August 2026 Amid Open Border Security Concerns",
+   "ne": "Nepal-India Joint Working Group Holds 14th Meeting in August 2026 Amid Open Border Security Concerns",
+   "link": "https://myrepublica.nagariknetwork.com/news/nepals-open-border-unresolved-security-risks-25-17.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797300666,
- "pending_since": null,
+ "updated": 1797301265,
+ "pending_since": 1797301253.599657,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
