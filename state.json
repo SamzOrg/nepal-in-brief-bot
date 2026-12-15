@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GdlRTQkZaRzVsYjlVeENvYkNCSDJ1c2gxbGFqajRyOHllX1FQQktXMDJHdkxRbUtyZ0JhY19ZdmItelZYS2hvTzl3NnJaTTVC?oc=5": 1797203450.0613253,
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ka1EtSlUtbEZaa0E5UkNZRzN1MExMS1puNHdzbUpmX0g4TmRuTDRZUm5tWk9LdmJaRFFrZ0tRam9OMVhrTzBTVkxTTnZIeWRNVkJjVnhvQ3FEaTYtdGlzZzEza2xKYkJsWUNkYmQ4bjNiV1k?oc=5": 1797204051.874811,
   "https://news.google.com/rss/articles/CBMingFBVV95cUxPQlQydVA5TTAwQUVWbVZGVTBmSE54aVRRTGN3VU5LMGFwbzFLVFZqZWQybWRRTWVwMGRTcFVyazY1U3lleFJhMzZfOUtmcWExRWgzc29CdzE3VDhHQ01SUU1aT3VsanlPamJyeFkwdmZfdnRiRHhhZXJZS21KcTlLM0E0ajdFT1VRci1sS0trRi04X0ZDUnp0ODZFLW9QZw?oc=5": 1797204051.874811,
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1xQzhwNldvVWRKaW9uTlI1NW5xU052bXltRWdiSTdodWRXYk9ZMk1jcjFkb0swb3FPMHpwREZyRE5MZ0NuSU9ndG96ZW51UDZoWER0NjFNa3BtaUJRU1lKdS1qY2NHOV9CT3N4bFRNMFJGZw?oc=5": 1797205255.0638974,
@@ -1981,28 +1980,6 @@
    "hits": 1
   },
   {
-   "title": "DDC claims to be financially recovering; launching its products in Pokhara next month",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT2NLYVJucUZuVElsc01fbTF5NVVhN0JFdHRlalgxck56RFNodkdFX1p1Nmx6S21xTFRVaGFFdDI4VmxFajVUUURHb2I3MnlSSHRvV04tZXc4eHN1YWdMTnBURWpUNXcySk1kMjFvcTh6VHc4SHRGVUVqcVc0MF9rVi1LMUkwU3Ffd0drR3ROY1NNd1pkU3dYUEhKc3NCRDc0cm5HMGVjeGRjR3lGRXFqWGUwMDQ1VGNRcERPVlJpSldYTzFTYVFkOW5B?oc=5",
-   "source": "myRepublica",
-   "ts": 1797351254,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "DDC claims to be financially recovering; launching its products in Pokhara next month",
-   "en": "DDC claims to be financially recovering; launching its products in Pokhara next month",
-   "ne": "DDC claims to be financially recovering; launching its products in Pokhara next month",
-   "imp": 3,
-   "tags": [
-    "PlaneCrash",
-    "Himalayas"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "बुधबार दिउँसो मन्त्रीपरिषद् बैठक बस्ने",
    "summary": "गोरखापत्र अनलाइनकाठमाडौं, मंसिर २९ गते । मन्त्रीपरिषद्को बैठक बुधबार दिउँसो बस्ने भएको छ। सिंहदरबारस्थित प्रधानमन्त्री तथा मन्त्रीपरिषद्को कार्यालयमा दिउँसो १२ः१५ बजे बैठक बस्ने प्...",
    "link": "https://gorkhapatraonline.com/news/232815",
@@ -2315,17 +2292,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796770890.5470483,
-   "en": "भारतीय मन्त्री नितिन गडकरी पूर्वाधार सम्मेलनमा सहभागी हुन काठमाडौँ आइपुगे",
-   "ne": "भारतीय मन्त्री नितिन गडकरी पूर्वाधार सम्मेलनमा सहभागी हुन काठमाडौँ आइपुगे",
-   "link": "https://www.gorkhapatraonline.com/news/231992",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796771452.86767,
    "en": "Paddy production rises in Mahottari with output projected at 141,000 tonnes",
@@ -10839,9 +10805,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797376254.9976218,
+   "en": "DDC to launch Pokhara production within a month, claims financial recovery",
+   "ne": "DDC to launch Pokhara production within a month, claims financial recovery",
+   "link": "https://myrepublica.nagariknetwork.com/news/ddc-claims-to-be-financially-recovering-launching-its-products-in-pokhara-n-55-41.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797375692,
+ "updated": 1797376255,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
