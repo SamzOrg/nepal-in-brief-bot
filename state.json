@@ -2274,29 +2274,6 @@
    "hits": 1
   },
   {
-   "title": "Chitwan Tigress That Killed a Man Dies During Treatment",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYzA4MzlYV1NRd3VETkVVSk1KLVZteHF2SHVFZUpLYVkwdlVFYlVSSElBaGJ1VXI0b0FMV250dVZfU3JSQ25zM2ZBdGlnUGxfR1JBSlYyblJROE1RZWc4aUFfcGJnVldyTXJOQ05qeG16clRHdFhJdXlnbEdhRm9BYVVRUndheXdOQ1ZmY1BselZIMkpJdlcyN2dxcno0cEdkT1Jtb3VZNWtCV2czRkpYQ2FNdw?oc=5",
-   "source": "Nature World News",
-   "ts": 1797275261,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Chitwan Tigress That Killed a Man Dies During Treatment",
-   "en": "Chitwan Tigress That Killed a Man Dies During Treatment",
-   "ne": "Chitwan Tigress That Killed a Man Dies During Treatment",
-   "imp": 3,
-   "tags": [
-    "Chitwan",
-    "Tiger",
-    "Wildlife"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal Study Finds Boys Recognize Menstrual Harms but Rarely Speak Out",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2R1WHBsaTZ5VkZUM0FyN2NpMEV1NXN0VTBSRmxNemU5U0pTMWVJaXJRTERGYXdDbmJaQlVxNm1GSDJ4LWJLMHpUUnMxamhYbEQxV0ZqSlkyOHozeEpYOTZxTjBCMGdIUksyOHNoY2RYYzlLcFY0VWoxelVlT0ZvdWVuY19kSHlBbmg4dG92U3hJNHlNS2ZUZExR?oc=5",
@@ -2343,17 +2320,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796688097.0872726,
-   "en": "UK Revokes Buckinghamshire New University License, Nepali Students Safe",
-   "ne": "UK Revokes Buckinghamshire New University License, Nepali Students Safe",
-   "link": "http://english.ratopati.com/story/89957/nepali-students-at-buckinghamshire-new-university-do-not-have-to-leave-the-university-immediately",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "education"
-  },
   {
    "ts": 1796688654.7616189,
    "en": "Nepal Defeats Uganda by 66 Runs in Cricket World Cup Qualifier Play-off",
@@ -10900,9 +10866,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797293461.8139129,
+   "en": "Chitwan Tigress That Killed Man in Madi Dies During Treatment",
+   "ne": "Chitwan Tigress That Killed Man in Madi Dies During Treatment",
+   "link": "https://www.natureworldnews.com/articles/74448/20261214/chitwan-tigress-that-killed-man-dies-during-treatment.htm",
+   "source": "Nature World News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797292901,
+ "updated": 1797293462,
  "pending_since": 1797292249.676202,
  "fb_blocks": [
   1790350880.4125228,
