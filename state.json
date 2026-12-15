@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1THVRLWhkNGZmZHE3M3NsZUJPLXlNcktkYjcySWRSVmtGODlOOXBUVFRpaXptb2lQaGs1MWNuU3hya1MwVzNubkhkRGxFNmxkQjVFdHVNNzAxcDQ?oc=5": 1797147073.9911435,
-  "https://kathmandupost.com/sports/2026/12/13/army-close-in-on-national-games-title-with-140-gold-medals": 1797147073.9911435,
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVWtwd0pUSUU4Z3NDX1FhNFNWd2o1SlpVRDBhbUFRVFExTnBNOXVnQVFLT2Q5cnNzOFZidHNra0F3ZUExem80NDFKMzVieEZfMk5oR05DLTlDckxqRVJZQXIxMUVwZHFLQWx1ZDM2QkVOdDN2dmNvbzI3M1BmZnZJa2MxSzBXUXVHbTNpZGt1b042N3M?oc=5": 1797147647.0854394,
-  "http://english.ratopati.com/story/90736/agenda-for-petition-to-convene-parliament-session-set": 1797147647.0854394,
-  "https://theannapurnaexpress.com/story/69567": 1797147647.0854394,
   "https://baahrakhari.com/detail/509943": 1797148246.9713027,
   "https://english.onlinekhabar.com/opposition-parties-finalise-agenda-for-petition-seeking-special-parliamentary-session.html": 1797148246.9713027,
   "https://www.ujyaaloonline.com/detail/134408": 1797148246.9713027,
@@ -1761,7 +1756,11 @@
   "https://english.onlinekhabar.com/thori-tops-madhesh-in-loca.html": 1797319248.7048752,
   "https://english.onlinekhabar.com/banks-continue-to-cut-fixed-deposit-interest-rates-in-poush.html": 1797319871.3843267,
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxORUF4eWREU2VnVkczZXplM3FUajk0UUpIc0NTV3ktUTJfYVBEWm1GTDhlQVRBNFp6LXBNMW0tNkZYTDlFWks1em1JSzYyX3ZzQTRQUG1JMjdhSnIxcnhUUGtfYjlOWjBOSmpYZHRiUTczM0s5YVNBZElGT1RmTW0zRjcxUnBYVG5EMGhyd2VTb0RrTEFYdWZzZEdaMDg3UjQ?oc=5": 1797319871.3843267,
-  "https://english.khabarhub.com/2026/15/579442/": 1797319871.3843267
+  "https://english.khabarhub.com/2026/15/579442/": 1797319871.3843267,
+  "http://english.ratopati.com/story/90973/gyanendra-garlands-rajendra-who-was-re-elected-as-rpp-chairman": 1797320454.246058,
+  "https://english.onlinekhabar.com/timure-health-post-resumes-services.html": 1797320454.246058,
+  "https://kathmandupost.com/national/2026/12/15/president-calls-opposition-leaders-for-talks-on-parliament-session": 1797320454.246058,
+  "https://english.onlinekhabar.com/slow-rescue-india-coal-mine-blast.html": 1797320454.246058
  },
  "queue": [
   {
@@ -3704,7 +3703,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Nepal task force wants new fund to pay for monkey-damage claims",
@@ -5749,29 +5748,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Ends Seven-Year Import Ban on Peas and Dates",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSU5BZ1FLZC05ci1sMUV2aWlHWHNlYUdXckRRREZuTURta2l1X1pUc2FOMkxSRUh6NHFFUXpzQ2NjQXpZaDBzUm8zUzdwZTlBNHNSWWZ6MFVVcHBIUktydmNIWTRMdWF3ajR3SkJaQWZXelF2QkFZQjdneW1hQQ?oc=5",
-   "source": "The Avenue Mail",
-   "ts": 1797318255,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Ends Seven-Year Import Ban on Peas and Dates",
-   "en": "Nepal Ends Seven-Year Import Ban on Peas and Dates",
-   "ne": "Nepal Ends Seven-Year Import Ban on Peas and Dates",
-   "imp": 3,
-   "tags": [
-    "ImportBan",
-    "Commerce",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Free press prerequisite for democracy: Speaker Aryal",
    "summary": "Kathmandu, Dec 15: Speaker Dol Prasad Aryal said the Press Council Nepal should be provided institutional independence a...",
    "link": "https://risingnepaldaily.com/news/89803",
@@ -6140,6 +6116,29 @@
     "Gaur"
    ],
    "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Extreme heat and toxic gases slow rescue efforts after India coal mine blast",
+   "summary": "Kathmandu, December 15 Rescue operations at a coal mine in India's West Bengal state have been hampered by toxic gases and extreme heat following a deadly explosion, with 57 workers feared trapped underground. Rescuers...",
+   "link": "https://english.onlinekhabar.com/slow-rescue-india-coal-mine-blast.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1797320254,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/coal-mine-india-1024x683.jpg",
+   "lang": "en",
+   "hl": "Extreme heat and toxic gases slow rescue efforts after India coal mine blast",
+   "en": "Extreme heat and toxic gases slow rescue efforts after India coal mine blast",
+   "ne": "Extreme heat and toxic gases slow rescue efforts after India coal mine blast",
+   "imp": 1,
+   "tags": [
+    "CoalMine",
+    "India",
+    "Heat"
+   ],
+   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -14692,9 +14691,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797320460.467631,
+   "en": "Nepal Fully Lifts Seven-Year Import Ban on Peas, Dried Dates, and Pepper",
+   "ne": "Nepal Fully Lifts Seven-Year Import Ban on Peas, Dried Dates, and Pepper",
+   "link": "https://avenuemail.in/nepal-ends-seven-year-import-ban-on-peas-and-dates/",
+   "source": "The Avenue Mail",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797319876,
+ "updated": 1797320461,
  "pending_since": 1797319248.7048752,
  "fb_blocks": [
   1790350880.4125228,
