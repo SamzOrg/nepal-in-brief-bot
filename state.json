@@ -1748,7 +1748,11 @@
   "http://english.ratopati.com/story/90949/demonstration-at-maitighar-against-inclusion-of-magar-in-dalit-surname-list": 1797316267.8052602,
   "https://baahrakhari.com/detail/510142": 1797316267.8052602,
   "http://english.ratopati.com/story/90948/colombia-breaks-diplomatic-relations-with-cuba-and-nicaragua": 1797316267.8052602,
-  "http://english.ratopati.com/story/90947/snowfall-in-upper-sankhuwasabha-normal-life-affected": 1797316267.8052602
+  "http://english.ratopati.com/story/90947/snowfall-in-upper-sankhuwasabha-normal-life-affected": 1797316267.8052602,
+  "https://www.setopati.com/art/art-activity/404870": 1797316849.2160842,
+  "https://risingnepaldaily.com/news/89797": 1797316849.2160842,
+  "https://kathmandupost.com/world/2026/12/15/rescue-teams-struggle-to-reach-50-workers-trapped-in-indian-coal-mine": 1797316849.2160842,
+  "http://english.ratopati.com/story/90957/indias-minister-of-state-for-civil-aviation-makes-emergency-landing-after-technical-problem-on-plane": 1797316849.2160842
  },
  "queue": [
   {
@@ -3080,7 +3084,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "लगानी आकर्षणको मञ्च",
@@ -3691,7 +3695,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal task force wants new fund to pay for monkey-damage claims",
@@ -5393,29 +5397,6 @@
    "hits": 1
   },
   {
-   "title": "संखुवासभाको माथिल्लो क्षेत्रमा हिमपात",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510142",
-   "source": "Baahrakhari",
-   "ts": 1797314748,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "संखुवासभाको माथिल्लो क्षेत्रमा हिमपात",
-   "en": "संखुवासभाको माथिल्लो क्षेत्रमा हिमपात",
-   "ne": "संखुवासभाको माथिल्लो क्षेत्रमा हिमपात",
-   "imp": 3,
-   "tags": [
-    "Sankhuwasabha",
-    "Snowfall",
-    "हिमपात"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Colombia Cuts Diplomatic Ties with Cuba and Nicaragua, Orders Diplomats to Leave",
    "summary": "Colombia. Colombia has formally ended diplomatic relations with Cuba and Nicaragua and ordered diplomats from the two countries to leave...",
    "link": "http://english.ratopati.com/story/90948/colombia-breaks-diplomatic-relations-with-cuba-and-nicaragua",
@@ -5435,6 +5416,28 @@
    ],
    "cat": "world",
    "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Indian Minister's Flight Makes Emergency Landing Due to Technical Issues",
+   "summary": "New Delhi. The aircraft carrying India's Union Minister of State for Civil Aviation, Muralidhar Mohol, made an emergency landing due...",
+   "link": "http://english.ratopati.com/story/90957/indias-minister-of-state-for-civil-aviation-makes-emergency-landing-after-technical-problem-on-plane",
+   "source": "Ratopati EN",
+   "ts": 1797316375,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/murli-1797314876_bWSWpH9fcm.webp",
+   "lang": "en",
+   "hl": "Indian Minister's Flight Makes Emergency Landing Due to Technical Issues",
+   "en": "Indian Minister's Flight Makes Emergency Landing Due to Technical Issues",
+   "ne": "Indian Minister's Flight Makes Emergency Landing Due to Technical Issues",
+   "imp": 1,
+   "tags": [
+    "India",
+    "EmergencyLanding"
+   ],
+   "cat": "world",
+   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -13986,9 +13989,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797316858.7313097,
+   "en": "संखुवासभाको माथिल्लो क्षेत्रमा हिमपात, जनजीवन प्रभावित",
+   "ne": "संखुवासभाको माथिल्लो क्षेत्रमा हिमपात, जनजीवन प्रभावित",
+   "link": "https://baahrakhari.com/detail/510142",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797316305,
+ "updated": 1797316860,
  "pending_since": 1797316302.6088507,
  "fb_blocks": [
   1790350880.4125228,
