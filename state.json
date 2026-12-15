@@ -1837,52 +1837,6 @@
    "hits": 1
   },
   {
-   "title": "कहिले हल महिनौँ खाली, कहिले खचाखच सिनेमा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510061",
-   "source": "Baahrakhari",
-   "ts": 1797314823,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कहिले हल महिनौँ खाली, कहिले खचाखच सिनेमा",
-   "en": "कहिले हल महिनौँ खाली, कहिले खचाखच सिनेमा",
-   "ne": "कहिले हल महिनौँ खाली, कहिले खचाखच सिनेमा",
-   "imp": 1,
-   "tags": [
-    "Cinema",
-    "MovieHall",
-    "चलचित्र"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Colombia Cuts Diplomatic Ties with Cuba and Nicaragua, Orders Diplomats to Leave",
-   "summary": "Colombia. Colombia has formally ended diplomatic relations with Cuba and Nicaragua and ordered diplomats from the two countries to leave...",
-   "link": "http://english.ratopati.com/story/90948/colombia-breaks-diplomatic-relations-with-cuba-and-nicaragua",
-   "source": "Ratopati EN",
-   "ts": 1797314764,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/image_RBvdnyooWk.webp",
-   "lang": "en",
-   "hl": "Colombia Cuts Diplomatic Ties with Cuba and Nicaragua, Orders Diplomats to Leave",
-   "en": "Colombia Cuts Diplomatic Ties with Cuba and Nicaragua, Orders Diplomats to Leave",
-   "ne": "Colombia Cuts Diplomatic Ties with Cuba and Nicaragua, Orders Diplomats to Leave",
-   "imp": 1,
-   "tags": [
-    "Colombia",
-    "Cuba",
-    "Nicaragua"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Indian Minister's Flight Makes Emergency Landing Due to Technical Issues",
    "summary": "New Delhi. The aircraft carrying India's Union Minister of State for Civil Aviation, Muralidhar Mohol, made an emergency landing due...",
    "link": "http://english.ratopati.com/story/90957/indias-minister-of-state-for-civil-aviation-makes-emergency-landing-after-technical-problem-on-plane",
@@ -5309,29 +5263,6 @@
    "hits": 2
   },
   {
-   "title": "पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510203",
-   "source": "Baahrakhari",
-   "ts": 1797338714,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
-   "en": "पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
-   "ne": "पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
-   "imp": 3,
-   "tags": [
-    "TatopaniBorder",
-    "ChinaTrade",
-    "तातोपानी"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "Tiger numbers nearly triple in a decade at Shuklaphanta, raising fears of human-wildlife conflict",
    "summary": "The tiger population in the national park has reached 50, with increasingly frequent sightings near settlements raising concerns about residents' safety and the risk of conflict.",
    "link": "https://kathmandupost.com/gen-z-view/2026/12/15/tiger-numbers-nearly-triple-in-a-decade-at-shuklaphanta-raising-fears-of-human-wildlife-conflict",
@@ -5780,28 +5711,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796738497.2246945,
-   "en": "प्यूठानमा आगो ताप्ने क्रममा जलेर २० वर्षीय युवक साहिल सुनारको मृत्यु",
-   "ne": "प्यूठानमा आगो ताप्ने क्रममा जलेर २० वर्षीय युवक साहिल सुनारको मृत्यु",
-   "link": "https://www.setopati.com/social/404308",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
-  {
-   "ts": 1796739053.229043,
-   "en": "पूर्वसांसद भट्टचनलाई पुर्पक्षका लागि थुनामा राख्न उच्च अदालत पाटनको आदेश",
-   "ne": "पूर्वसांसद भट्टचनलाई पुर्पक्षका लागि थुनामा राख्न उच्च अदालत पाटनको आदेश",
-   "link": "https://baahrakhari.com/detail/509475",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796739656.8936691,
    "en": "रसुवा बाढीपछि चार खण्डमा वैज्ञानिक अध्ययन, पूर्वाधार डिजाइनमा लिडार र ड्रोन प्रयोग",
@@ -14304,9 +14213,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797343863.1526678,
+   "en": "नेपाल-चीन सहमतिमा पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
+   "ne": "नेपाल-चीन सहमतिमा पुसमा दुई साताका लागि तातोपानी नाका खुल्ने",
+   "link": "https://baahrakhari.com/detail/510203",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797343322,
+ "updated": 1797343864,
  "pending_since": 1797342060.2705011,
  "fb_blocks": [
   1790350880.4125228,
