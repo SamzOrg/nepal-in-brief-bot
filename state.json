@@ -1742,7 +1742,9 @@
   "https://baahrakhari.com/detail/510253": 1797400890.31225,
   "http://english.ratopati.com/story/91077/putin-in-favor-of-peace-deal-zelensky-not-interested-trump": 1797400890.31225,
   "https://gorkhapatraonline.com/news/232866": 1797400890.31225,
-  "http://english.ratopati.com/story/91076/paper-coupons-removed-to-prevent-misuse-of-government-vehicles-and-fuel": 1797400890.31225
+  "http://english.ratopati.com/story/91076/paper-coupons-removed-to-prevent-misuse-of-government-vehicles-and-fuel": 1797400890.31225,
+  "https://www.ujyaaloonline.com/detail/134500": 1797401456.998126,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9lWEdTMXYwVUNoT3JJTDMtdlpnTW1iS29xTkp2aE8wdkt2S2QyY1luTDZWY0M4aUFnUDktbUkyUEJkRDdSUVoxUWl5NV84cG5WY0NLdTQxbHI?oc=5": 1797401456.998126
  },
  "queue": [
   {
@@ -4180,28 +4182,6 @@
    "hits": 1
   },
   {
-   "title": "ऊर्जामा सबै देशको पहुँच सुनिश्चित गर्न चिनियाँ राष्ट्रपति सीको प्रस्ताव",
-   "summary": "चिनियाँ राष्ट्रपति सी जिनपिङले विश्वव्यापी ऊर्जा सहकार्यलाई थप बलियो बनाउन चीन सबै देशसँग मिलेर काम गर्न तयार रहेको बताउनुभएको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134492",
-   "source": "Ujyaalo",
-   "ts": 1797394495,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/XI+JINPING-G20+SUMMIT-16-1797394453.jpg",
-   "lang": "ne",
-   "hl": "ऊर्जामा सबै देशको पहुँच सुनिश्चित गर्न चिनियाँ राष्ट्रपति सीको प्रस्ताव",
-   "en": "ऊर्जामा सबै देशको पहुँच सुनिश्चित गर्न चिनियाँ राष्ट्रपति सीको प्रस्ताव",
-   "ne": "ऊर्जामा सबै देशको पहुँच सुनिश्चित गर्न चिनियाँ राष्ट्रपति सीको प्रस्ताव",
-   "imp": 3,
-   "tags": [
-    "EnergyAccess",
-    "China"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Malaysia to respond after envoy's messages surface in Nepal case",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVkFSYU9BeEY0TXQwRnp1cnpPd1JZeElQeEoxMGFRb1l2RklRdURLTjROWFc5WGtIRndVYnkxRE5Vd2tvcHB4R2tLV1pDbjVhMm9QdlJ4aWdSZ0xlMzFxdE9jSERvV2x5NVpHaE5pZm1tSDM3RmZFbEIzWFRmY281dlotblZxTFNPU01OX1NjcFNJYzYzWkFZUjJOajNHWTYyS0hMUHhfY1luYkhsWlpmMldTX1JFUWlXNGhUNkdMZE41THM?oc=5",
@@ -4804,7 +4784,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Mustang pays Rs. 9 million to ease human-wildlife conflict",
@@ -13821,10 +13801,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797401464.2515688,
+   "en": "जी-२० शिखर सम्मेलनमा चिनियाँ राष्ट्रपति सीद्वारा ऊर्जा सहकार्यका चार प्रस्ताव प्रस्तुत",
+   "ne": "जी-२० शिखर सम्मेलनमा चिनियाँ राष्ट्रपति सीद्वारा ऊर्जा सहकार्यका चार प्रस्ताव प्रस्तुत",
+   "link": "https://www.ujyaaloonline.com/detail/134492",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797400903,
- "pending_since": null,
+ "updated": 1797401465,
+ "pending_since": 1797401456.998126,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
