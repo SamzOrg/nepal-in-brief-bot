@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/14/579324/": 1797245455.2918882,
-  "https://gorkhapatraonline.com/news/232666": 1797245455.2918882,
   "https://english.onlinekhabar.com/deuba-faction-challenges-thapa.html": 1797246090.285558,
   "https://gorkhapatraonline.com/news/232669": 1797246090.285558,
   "https://baahrakhari.com/detail/510074": 1797246090.285558,
@@ -1712,7 +1710,30 @@
   "https://www.setopati.com/kinmel/economy/404975": 1797415851.6963995,
   "https://www.setopati.com/kinmel/medical/404981": 1797416452.7494597,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IZUJlaGNodndKNUF6bDQ0ME1UM2RuV3hJbmcwd1o1UVlXc3pNSUtidmk1eE5BRG45UHNHVEVqcEhPOGZ6NUQ5N283bEhOSTE0bDBub3NxUWdFRkYyTDRLNlZUT1czc3lpZ3ZwSmJKSTc4UHFTeFVuVXdJSzV2dw?oc=5": 1797416452.7494597,
-  "https://gorkhapatraonline.com/news/232889": 1797417074.606472
+  "https://gorkhapatraonline.com/news/232889": 1797417074.606472,
+  "https://www.setopati.com/politics/404985": 1797418265.8519595,
+  "https://thehimalayantimes.com/nepal/govt-fixes-sugarcane-price-at-rs-650-per-quintal": 1797418265.8519595,
+  "http://english.ratopati.com/story/91150/99-mobile-phones-belonging-to-employees-are-being-forensically-examined-at-police-headquarters": 1797418265.8519595,
+  "https://gorkhapatraonline.com/news/232895": 1797418265.8519595,
+  "http://english.ratopati.com/story/91152/parliament-secretariat-issues-notice-regarding-the-december-28-session-of-the-house-of-representatives": 1797418265.8519595,
+  "https://baahrakhari.com/detail/510300": 1797418265.8519595,
+  "https://www.setopati.com/social/404984": 1797418265.8519595,
+  "https://www.ujyaaloonline.com/detail/134510": 1797418265.8519595,
+  "https://thehimalayantimes.com/nepal/man-arrested-19-years-after-double-murder-in-rautahat": 1797418265.8519595,
+  "https://kathmandupost.com/world/2026/12/16/britain-to-make-all-households-pay-150-pounds-a-year-for-bbc": 1797418265.8519595,
+  "https://gorkhapatraonline.com/news/232893": 1797418265.8519595,
+  "http://english.ratopati.com/story/91151/7-killed-over-20-injured-in-road-accident-in-pakistan": 1797418265.8519595,
+  "https://baahrakhari.com/detail/510299": 1797418265.8519595,
+  "https://www.setopati.com/literature/404982": 1797418265.8519595,
+  "https://gorkhapatraonline.com/news/232892": 1797418265.8519595,
+  "http://english.ratopati.com/story/91149/opposition-clarifies-after-criticism-mounts-we-filed-the-petition-after-a-compelling-situation-arose": 1797418265.8519595,
+  "https://baahrakhari.com/detail/510298": 1797418265.8519595,
+  "https://gorkhapatraonline.com/news/232891": 1797418265.8519595,
+  "http://english.ratopati.com/story/91148/far-western-government-stuck-in-budget-crunch-development-expenditure-down-237-percent-in-five-months": 1797418265.8519595,
+  "https://baahrakhari.com/detail/510297": 1797418265.8519595,
+  "https://gorkhapatraonline.com/news/232890": 1797418265.8519595,
+  "https://baahrakhari.com/detail/510296": 1797418265.8519595,
+  "https://gorkhapatraonline.com/news/232888": 1797418265.8519595
  },
  "queue": [
   {
@@ -1808,28 +1829,6 @@
    "hits": 1
   },
   {
-   "title": "Essence Of Winter",
-   "summary": "According to the Gregorian calendar, the winter season in the Northern Hemisphere falls between December and March but i...",
-   "link": "https://risingnepaldaily.com/news/89834",
-   "source": "Rising Nepal",
-   "ts": 1797389401,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Essence Of Winter",
-   "en": "Essence Of Winter",
-   "ne": "Essence Of Winter",
-   "imp": 1,
-   "tags": [
-    "Winter",
-    "Essence"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विघटित संसद्, थुनिएका नेता र दरबारको कथा",
    "summary": "त्यस दिनका बारेमा गिरिजाप्रसाद कोइरालाले 'आफ्नो पुस्तक आफ्नै कुरा' मा लेखेका छन् । बीपी कोइरालासहितका नेताहरूलाई गिरफ्तार गरेका दिन गिरिजाप्रसाद कोइराला विराटनगरबाट काठमाडौँ आइपुगेका थिए । तरुण दलको सम्मेलन कस्तो...",
    "link": "https://baahrakhari.com/detail/510234",
@@ -1852,51 +1851,6 @@
    "hits": 1
   },
   {
-   "title": "स्थानीय सरकारको सफलता",
-   "summary": "स्थानीय सरकार आमनागरिकसँग सिधै जोडिएको सरकार हो । आमनागरिकले दैनिक प्रत्यक्ष अनुभव गर्ने पहिलो सरकार पनि यही भएकाले यसको क्रियाशीलता सबैभन्दा महत्वपूर्ण हुन्छ । स्थानीय सरकारले राम...",
-   "link": "https://gorkhapatraonline.com/news/232842",
-   "source": "Gorkhapatra",
-   "ts": 1797388909,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396631/conversions/sampadakiya-nnew-original.jpg",
-   "lang": "ne",
-   "hl": "स्थानीय सरकारको सफलता",
-   "en": "स्थानीय सरकारको सफलता",
-   "ne": "स्थानीय सरकारको सफलता",
-   "imp": 2,
-   "tags": [
-    "LocalGovernment",
-    "स्थानीयसरकार"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सदानन्द लिखित 'रिजालको सृष्टि रिजालको दृष्टि' सार्वजनिक",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510232",
-   "source": "Baahrakhari",
-   "ts": 1797388995,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सदानन्द लिखित 'रिजालको सृष्टि रिजालको दृष्टि' सार्वजनिक",
-   "en": "सदानन्द लिखित 'रिजालको सृष्टि रिजालको दृष्टि' सार्वजनिक",
-   "ne": "सदानन्द लिखित 'रिजालको सृष्टि रिजालको दृष्टि' सार्वजनिक",
-   "imp": 2,
-   "tags": [
-    "SadanandaRijal",
-    "BookRelease",
-    "पुस्तक"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Baglung District Recommends Shifting Three Polling Stations and Renaming 16",
    "summary": "Baglung. Three polling stations out of 107 polling stations in Baglung district have been recommended for relocation and 16 polling...",
    "link": "http://english.ratopati.com/story/91049/recommendation-to-relocate-three-polling-stations-and-amend-the-names-of-16-polling-stations-in-baglung",
@@ -1915,29 +1869,6 @@
     "PollingStation"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Government Plans AI Data Center in Himalayas Amid Environmental Concerns",
-   "summary": "Kathmandu. The government's plan to build an 'Artificial Intelligence (AI) Data Center' at a cost of approximately 50 billion rupees...",
-   "link": "http://english.ratopati.com/story/91048/50-billion-ai-data-center-in-the-himalayas-a-technological-leap-or-an-invitation-to-environmental-disaster",
-   "source": "Ratopati EN",
-   "ts": 1797389015,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/data-centre_4EBKu5bpUh.webp",
-   "lang": "en",
-   "hl": "Government Plans AI Data Center in Himalayas Amid Environmental Concerns",
-   "en": "Government Plans AI Data Center in Himalayas Amid Environmental Concerns",
-   "ne": "Government Plans AI Data Center in Himalayas Amid Environmental Concerns",
-   "imp": 3,
-   "tags": [
-    "AIDataCenter",
-    "Himalayas",
-    "Environment"
-   ],
-   "cat": "tech",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4406,29 +4337,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Police Seize 107 Phones From Civil Servants: 5 outlets compared",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGxGUEtSeU9nWG5MMHRYSTk5bHdYMXdfc2FfUW1sUlRCSDU5blN4RnRKMEM5VEQtWUN6RjBJeWZQVVR4OHZXcUhjV29BMVlpYVhDRHluRGlKYjEtRW01VFZ1UFJrUVhsRmRNNjY3ZWNoVGd2WXdEZWxNZnI4SG1iblFGZUg1eTNVWTBNZHRnTjFmVmpNaEFTck5OZUlxbUZiT0kwT3o4SDlBbk9SbVJ1TlRwazdNeW4xTmdjQ0dmSWE?oc=5",
-   "source": "NewsCord",
-   "ts": 1797402358,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Police Seize 107 Phones From Civil Servants: 5 outlets compared",
-   "en": "Nepal Police Seize 107 Phones From Civil Servants: 5 outlets compared",
-   "ne": "Nepal Police Seize 107 Phones From Civil Servants: 5 outlets compared",
-   "imp": 3,
-   "tags": [
-    "NepalPolice",
-    "MobilePhones",
-    "CivilServants"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "संसद्को विशेष अधिवेशनको औचित्य प्रतिपक्षीले पुष्टि गर्नुपर्छ- रवि लामिछाने",
    "summary": "सत्तारूढ राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा) का सभापति रवि लामिछानेले संसद्को विशेष अधिवेशन आह्वान गर्नुको औचित्य प्रतिपक्षी दलहरूले पुष्टि गर्नुपर्ने बताएका छन्।",
    "link": "https://www.setopati.com/politics/404958",
@@ -6185,6 +6093,423 @@
    ],
    "cat": "politics",
    "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "केराको थामबाट समाग्री निर्माण गर्दै युवा",
+   "summary": "यज्ञप्रसाद सापकोटाबर्दिया, पुस १ गते । बर्दियामा युवाहरूले बारीमा खेर गइरहेको केराको थामबाट निकालिएको रेसाबाट कपडा लगायत सामग्री निर्माण गर्न थालेका छन् । खेर गइरहेको केराको थामलाई...",
+   "link": "https://gorkhapatraonline.com/news/232895",
+   "source": "Gorkhapatra",
+   "ts": 1797418157,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396712/conversions/resha-1-original.jpg",
+   "lang": "ne",
+   "hl": "केराको थामबाट समाग्री निर्माण गर्दै युवा",
+   "en": "केराको थामबाट समाग्री निर्माण गर्दै युवा",
+   "ne": "केराको थामबाट समाग्री निर्माण गर्दै युवा",
+   "imp": 2,
+   "tags": [
+    "Kerak",
+    "YouthInitiative"
+   ],
+   "cat": "culture",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Federal Parliament Secretariat Issues Urgent Notice for MPs to Attend December 23 Session",
+   "summary": "Kathmandu. The Federal Parliament Secretariat has issued an 'Extremely Urgent Notice' in the name of the MPs to attend the...",
+   "link": "http://english.ratopati.com/story/91152/parliament-secretariat-issues-notice-regarding-the-december-28-session-of-the-house-of-representatives",
+   "source": "Ratopati EN",
+   "ts": 1797418126,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/sansad-sachiwalaya_qzq1ooy2ir_OAVCQSbv1p.jpg",
+   "lang": "en",
+   "hl": "Federal Parliament Secretariat Issues Urgent Notice for MPs to Attend December 23 Session",
+   "en": "Federal Parliament Secretariat Issues Urgent Notice for MPs to Attend December 23 Session",
+   "ne": "Federal Parliament Secretariat Issues Urgent Notice for MPs to Attend December 23 Session",
+   "imp": 3,
+   "tags": [
+    "Parliament",
+    "SessionNotice"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "प्रतिनिधिसभाको अधिवेशन आह्वानपछि सभामुखले गरे संविधानविद्सँग छलफल",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510300",
+   "source": "Baahrakhari",
+   "ts": 1797418107,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "प्रतिनिधिसभाको अधिवेशन आह्वानपछि सभामुखले गरे संविधानविद्सँग छलफल",
+   "en": "प्रतिनिधिसभाको अधिवेशन आह्वानपछि सभामुखले गरे संविधानविद्सँग छलफल",
+   "ne": "प्रतिनिधिसभाको अधिवेशन आह्वानपछि सभामुखले गरे संविधानविद्सँग छलफल",
+   "imp": 3,
+   "tags": [
+    "Speaker",
+    "Constitution"
+   ],
+   "cat": "politics",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "निजामती कर्मचारीको मोबाइल कब्जा प्रकरण सर्वोच्च प्रवेश, सरकारलाई छलफलमा बोलाउन आदेश",
+   "summary": "सरकारको उक्त कदमविरूद्ध अधिवक्ता बाबुराम अर्यालले दायर गरेको रिटमा सर्वोच्च अदालतले अन्तरिम आदेश जारी गर्ने वा नगर्ने विषयमा छलफल गर्न दुवै पक्षलाई बोलाएको छ।",
+   "link": "https://www.setopati.com/social/404984",
+   "source": "Setopati",
+   "ts": 1797417785,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "निजामती कर्मचारीको मोबाइल कब्जा प्रकरण सर्वोच्च प्रवेश, सरकारलाई छलफलमा बोलाउन आदेश",
+   "en": "निजामती कर्मचारीको मोबाइल कब्जा प्रकरण सर्वोच्च प्रवेश, सरकारलाई छलफलमा बोलाउन आदेश",
+   "ne": "निजामती कर्मचारीको मोबाइल कब्जा प्रकरण सर्वोच्च प्रवेश, सरकारलाई छलफलमा बोलाउन आदेश",
+   "imp": 3,
+   "tags": [
+    "SupremeCourt",
+    "MobileSeizure"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 2
+  },
+  {
+   "title": "शेयर बजार सामान्य बढ्याे, ३ अर्ब ४२ कराेडकाे काराेबार",
+   "summary": "लगातार ३ कारोबार दिन घटेको शेयर बजार आज सामान्य बढेको छ ।",
+   "link": "https://www.ujyaaloonline.com/detail/134510",
+   "source": "Ujyaalo",
+   "ts": 1797417154,
+   "weight": 2,
+   "img": "https://www.ujyaaloonline.com/uploads/posts/share_index_nepse_3jHwbN2Fgr.jpg",
+   "lang": "ne",
+   "hl": "शेयर बजार सामान्य बढ्याे, ३ अर्ब ४२ कराेडकाे काराेबार",
+   "en": "शेयर बजार सामान्य बढ्याे, ३ अर्ब ४२ कराेडकाे काराेबार",
+   "ne": "शेयर बजार सामान्य बढ्याे, ३ अर्ब ४२ कराेडकाे काराेबार",
+   "imp": 2,
+   "tags": [
+    "StockMarket",
+    "ShareMarket"
+   ],
+   "cat": "economy",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Man arrested 19 years after double murder in Rautahat",
+   "summary": "Key Takeaways: Police have arrested a man wanted in a 2007 double murder case The suspect had allegedly been on the run for nearly 19 years Two men were shot dead in what is no...",
+   "link": "https://thehimalayantimes.com/nepal/man-arrested-19-years-after-double-murder-in-rautahat",
+   "source": "Himalayan Times",
+   "ts": 1797416753,
+   "weight": 3,
+   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/16/52305.jpg",
+   "lang": "en",
+   "hl": "Man arrested 19 years after double murder in Rautahat",
+   "en": "Man arrested 19 years after double murder in Rautahat",
+   "ne": "Man arrested 19 years after double murder in Rautahat",
+   "imp": 3,
+   "tags": [
+    "Rautahat",
+    "DoubleMurder"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Britain to make all households pay 150 pounds a year for BBC",
+   "summary": "The £150 levy on every household from 2028 will replace the current £180 annual licence fee required by those watching any live broadcast on any channel or using the BBC iPlayer streaming platform.",
+   "link": "https://kathmandupost.com/world/2026/12/16/britain-to-make-all-households-pay-150-pounds-a-year-for-bbc",
+   "source": "Kathmandu Post",
+   "ts": 1797403866.788289,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Britain to make all households pay 150 pounds a year for BBC",
+   "en": "Britain to make all households pay 150 pounds a year for BBC",
+   "ne": "Britain to make all households pay 150 pounds a year for BBC",
+   "imp": 1,
+   "tags": [
+    "BBC",
+    "UKPolicy"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "चीनद्वारा विश्वव्यापी ऊर्जा सहकार्य सुदृढ गर्न चार प्रस्ताव प्रस्तुत",
+   "summary": "मियामी, पुस १ गते । चीनका राष्ट्रपति सी चिनफिङले विश्वव्यापी ऊर्जा सहकार्यलाई निरन्तर सुदृढ बनाउन चीन सबै पक्षसँग मिलेर काम गर्न तयार रहेको बताउनुभएको छ । अमेरिकाको मियामीमा जारी ज...",
+   "link": "https://gorkhapatraonline.com/news/232893",
+   "source": "Gorkhapatra",
+   "ts": 1797418022,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396709/conversions/XI-original.jpg",
+   "lang": "ne",
+   "hl": "चीनद्वारा विश्वव्यापी ऊर्जा सहकार्य सुदृढ गर्न चार प्रस्ताव प्रस्तुत",
+   "en": "चीनद्वारा विश्वव्यापी ऊर्जा सहकार्य सुदृढ गर्न चार प्रस्ताव प्रस्तुत",
+   "ne": "चीनद्वारा विश्वव्यापी ऊर्जा सहकार्य सुदृढ गर्न चार प्रस्ताव प्रस्तुत",
+   "imp": 2,
+   "tags": [
+    "China",
+    "EnergyCooperation"
+   ],
+   "cat": "tech",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Seven Dead, Over 20 Injured in Pakistan Bus Accident",
+   "summary": "Islamabad. Police have stated that at least seven people died and more than 20 were injured when a passenger bus...",
+   "link": "http://english.ratopati.com/story/91151/7-killed-over-20-injured-in-road-accident-in-pakistan",
+   "source": "Ratopati EN",
+   "ts": 1797417895,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/pakistan-map_rNnsOe0siF.png",
+   "lang": "en",
+   "hl": "Seven Dead, Over 20 Injured in Pakistan Bus Accident",
+   "en": "Seven Dead, Over 20 Injured in Pakistan Bus Accident",
+   "ne": "Seven Dead, Over 20 Injured in Pakistan Bus Accident",
+   "imp": 2,
+   "tags": [
+    "Pakistan",
+    "BusAccident"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "अनुस्मृति!",
+   "summary": "मैले पत्र पल्टाएँ। पत्रमा जम्मा एक शब्द थियो, 'धोकेबाज'। म त्यो शब्द पढ्नासाथ सालिक भएँ, एकतमास त्यो शब्द हेर्दै त्यहीँ उभिएर जमिरहेँ। यो सब बिपनामै भइरहेको छ, मलाई पत्यारै लागेन।",
+   "link": "https://www.setopati.com/literature/404982",
+   "source": "Setopati",
+   "ts": 1797416040,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "अनुस्मृति!",
+   "en": "अनुस्मृति!",
+   "ne": "अनुस्मृति!",
+   "imp": 1,
+   "tags": [
+    "Reminder"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "जी-२० सम्मेलनमा भ्रष्टाचार नभएको राष्ट्रपति ट्रम्पको स्पष्टीकरण",
+   "summary": "मियामी, अमेरिका, पुस १ गते । अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले फ्लोरिडास्थित आफ्नै गल्फ रिसोर्टमा जी-२० शिखर सम्मेलन आयोजना गर्ने निर्णयमा कुनै भ्रष्टाचार वा व्यक्तिगत स्वार्थ नर...",
+   "link": "https://gorkhapatraonline.com/news/232892",
+   "source": "Gorkhapatra",
+   "ts": 1797417360,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396707/conversions/TRUMP-original.jpg",
+   "lang": "ne",
+   "hl": "जी-२० सम्मेलनमा भ्रष्टाचार नभएको राष्ट्रपति ट्रम्पको स्पष्टीकरण",
+   "en": "जी-२० सम्मेलनमा भ्रष्टाचार नभएको राष्ट्रपति ट्रम्पको स्पष्टीकरण",
+   "ne": "जी-२० सम्मेलनमा भ्रष्टाचार नभएको राष्ट्रपति ट्रम्पको स्पष्टीकरण",
+   "imp": 2,
+   "tags": [
+    "G20",
+    "Trump"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Opposition Parties Explain Compelled House Session Summons",
+   "summary": "Kathmandu. Opposition parties in parliament have clarified that they had to resort to a compelled summons for the convening of...",
+   "link": "http://english.ratopati.com/story/91149/opposition-clarifies-after-criticism-mounts-we-filed-the-petition-after-a-compelling-situation-arose",
+   "source": "Ratopati EN",
+   "ts": 1797416527,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/bipakshi_AMlRiqk8D2.webp",
+   "lang": "en",
+   "hl": "Opposition Parties Explain Compelled House Session Summons",
+   "en": "Opposition Parties Explain Compelled House Session Summons",
+   "ne": "Opposition Parties Explain Compelled House Session Summons",
+   "imp": 3,
+   "tags": [
+    "Opposition",
+    "HouseSession"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "इजरायलमा आइजेनकोटको उदयले पश्चिम एसियामा जगाएको आशा र आशंका",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510298",
+   "source": "Baahrakhari",
+   "ts": 1797417690,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "इजरायलमा आइजेनकोटको उदयले पश्चिम एसियामा जगाएको आशा र आशंका",
+   "en": "इजरायलमा आइजेनकोटको उदयले पश्चिम एसियामा जगाएको आशा र आशंका",
+   "ne": "इजरायलमा आइजेनकोटको उदयले पश्चिम एसियामा जगाएको आशा र आशंका",
+   "imp": 2,
+   "tags": [
+    "Israel",
+    "WestAsia"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "५१ जनाको निःशुल्क आँखा शल्यक्रिया",
+   "summary": "गोकुल भुजेलभोजपुर, मङ्सिर २३ गते । भोजपुरको दक्षिणी हतुवागढी गाउँपालिकामा सञ्चालित दुई दिने निःशुल्क आँखा शल्यक्रिया शिविरमा ५१ जनाको निःशुल्क आँखाको शल्यक्रिया गरिएको छ । नेपाल ने...",
+   "link": "https://gorkhapatraonline.com/news/232891",
+   "source": "Gorkhapatra",
+   "ts": 1797417006,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396706/conversions/IMG-Akhaaa-original.jpg",
+   "lang": "ne",
+   "hl": "५१ जनाको निःशुल्क आँखा शल्यक्रिया",
+   "en": "५१ जनाको निःशुल्क आँखा शल्यक्रिया",
+   "ne": "५१ जनाको निःशुल्क आँखा शल्यक्रिया",
+   "imp": 3,
+   "tags": [
+    "EyeSurgery",
+    "Free"
+   ],
+   "cat": "health",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Far-Western Province Government Spends Only 6.59% of Budget in Five Months",
+   "summary": "Dhangadhi. The Far-Western Province government, which has been mired in controversy from budget formulation to its passage, has also shown...",
+   "link": "http://english.ratopati.com/story/91148/far-western-government-stuck-in-budget-crunch-development-expenditure-down-237-percent-in-five-months",
+   "source": "Ratopati EN",
+   "ts": 1797416135,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/sudur-sarkar-bikash-kharcha_GUillJBr0g.webp",
+   "lang": "en",
+   "hl": "Far-Western Province Government Spends Only 6.59% of Budget in Five Months",
+   "en": "Far-Western Province Government Spends Only 6.59% of Budget in Five Months",
+   "ne": "Far-Western Province Government Spends Only 6.59% of Budget in Five Months",
+   "imp": 3,
+   "tags": [
+    "FarWestern",
+    "BudgetSpending"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "आईपीएल अक्सन : सिद्धार्थ जुन महँगा अनक्याप्ड खेलाडी",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510297",
+   "source": "Baahrakhari",
+   "ts": 1797417522,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "आईपीएल अक्सन : सिद्धार्थ जुन महँगा अनक्याप्ड खेलाडी",
+   "en": "आईपीएल अक्सन : सिद्धार्थ जुन महँगा अनक्याप्ड खेलाडी",
+   "ne": "आईपीएल अक्सन : सिद्धार्थ जुन महँगा अनक्याप्ड खेलाडी",
+   "imp": 2,
+   "tags": [
+    "IPL",
+    "Auction"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "गम्भीर घाइतेको हवाई उद्धार",
+   "summary": "नवराज नेपालीबागलुङ, पुस १ गते । बागलुङको निसीखोला गाउँपालिका-४ झिवाखोलास्थित फर्निचर उद्योगमा काम गर्ने क्रममा काठ काट्ने उपकरण भाँचिँदा गम्भीर घाइते भएका कामदारको हवाई उद्धार गरिए...",
+   "link": "https://gorkhapatraonline.com/news/232890",
+   "source": "Gorkhapatra",
+   "ts": 1797416690,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396704/conversions/1000094826-(1)-original.jpg",
+   "lang": "ne",
+   "hl": "गम्भीर घाइतेको हवाई उद्धार",
+   "en": "गम्भीर घाइतेको हवाई उद्धार",
+   "ne": "गम्भीर घाइतेको हवाई उद्धार",
+   "imp": 3,
+   "tags": [
+    "AirRescue",
+    "Injured"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "परराष्ट्रले गर्‍यो विदेशस्थित नेपाली नियोग रहेका सहरहरूलाई चार समूहमा वर्गीकरण",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510296",
+   "source": "Baahrakhari",
+   "ts": 1797417313,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "परराष्ट्रले गर्‍यो विदेशस्थित नेपाली नियोग रहेका सहरहरूलाई चार समूहमा वर्गीकरण",
+   "en": "परराष्ट्रले गर्‍यो विदेशस्थित नेपाली नियोग रहेका सहरहरूलाई चार समूहमा वर्गीकरण",
+   "ne": "परराष्ट्रले गर्‍यो विदेशस्थित नेपाली नियोग रहेका सहरहरूलाई चार समूहमा वर्गीकरण",
+   "imp": 2,
+   "tags": [
+    "Diaspora",
+    "Classification"
+   ],
+   "cat": "politics",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "पोखराको पर्यटनमा सहकार्य गर्छौँ: फ्रान्सेली राजदूत इन्जा",
+   "summary": "कास्की समाचारदाताकास्की, पुस १ गते । नेपालका लागि फ्रान्सका राजदूत फ्रान्स्वाज पुइग-इन्जाले पोखराको प्राकृतिक सौन्दर्य र आतिथ्यले आफू प्रभावित भएको बताउनुभएको छ । पोखरा महानगरपालिक...",
+   "link": "https://gorkhapatraonline.com/news/232888",
+   "source": "Gorkhapatra",
+   "ts": 1797415949,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396699/conversions/pokhara-news1-original.jpg",
+   "lang": "ne",
+   "hl": "पोखराको पर्यटनमा सहकार्य गर्छौँ: फ्रान्सेली राजदूत इन्जा",
+   "en": "पोखराको पर्यटनमा सहकार्य गर्छौँ: फ्रान्सेली राजदूत इन्जा",
+   "ne": "पोखराको पर्यटनमा सहकार्य गर्छौँ: फ्रान्सेली राजदूत इन्जा",
+   "imp": 2,
+   "tags": [
+    "Pokhara",
+    "FrenchAmbassador"
+   ],
+   "cat": "world",
+   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -14769,10 +15094,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797418285.5477467,
+   "en": "Nepal Police Seize 107 Phones From Civil Servants: 5 outlets compared",
+   "ne": "Nepal Police Seize 107 Phones From Civil Servants: 5 outlets compared",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVGxGUEtSeU9nWG5MMHRYSTk5bHdYMXdfc2FfUW1sUlRCSDU5blN4RnRKMEM5VEQtWUN6RjBJeWZQVVR4OHZXcUhjV29BMVlpYVhDRHluRGlKYjEtRW01VFZ1UFJrUVhsRmRNNjY3ZWNoVGd2WXdEZWxNZnI4SG1iblFGZUg1eTNVWTBNZHRnTjFmVmpNaEFTck5OZUlxbUZiT0kwT3o4SDlBbk9SbVJ1TlRwazdNeW4xTmdjQ0dmSWE?oc=5",
+   "source": "NewsCord",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797417669,
- "pending_since": 1797416452.7494597,
+ "updated": 1797418285,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
