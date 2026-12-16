@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEhlTnE5X2tVazFqWklvRmFGRW1oQ1ZqZWZJMkE4VEVlUl9hUy15SE10dG5HWHltbmtVRWdROF9pWU1yQlFwQW9LdlR2TXRmQTJlX3c5TC15RVZQSDU4SW44VWFoazZ6cVRzdVY2SjBxc0JIZUcxbXVYNEtCZ21ndzluOG92SFZHZmxnbzV5VFdpM0Q5NE85cEFSeFRPTmJXc05OanBsWEpGQQ?oc=5": 1797264091.3886318,
   "https://risingnepaldaily.com/news/89771": 1797264654.1266317,
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa05xRVZZZEtwSWozVnVVaXBnekQ5RG5ScnFKLUpRSFMxWTREcHdrbUxOV2czbFd3QkZPcUc0TFhIVEp4T3EyYXEzWU5pX092dmQ4NXVRYi05MDZ2Njg2NElJVDRoTi00T09kNVVZZDRxbjhJa1NzRVl1WFB0TG9iSVZwLTVwSUxJS2ZaS2ppR3BaYTdYZXc?oc=5": 1797264654.1266317,
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeTFqSVJCSnlqZ1o5YnVKZk1zUHdtTnhaTmRnZXdVMS1Td2FSem5lUDVlcnNnZVlHWnFuTjg0MHRyNDR6bjN4MDc2VjE0UWVqcDJKZkZKcjJOTmRRdW5TLUVXYkVzb3k0VG1hRF9qU0NwWVlVUFlwTkRLM3dNMWFWVGs4S2NUQVJ2YXJmc3lCTmdTUnNwakYyYzFUUnk?oc=5": 1797265250.0872443,
@@ -1695,7 +1694,9 @@
   "https://baahrakhari.com/detail/510335": 1797436889.483084,
   "https://english.khabarhub.com/2026/16/579641/": 1797436889.483084,
   "https://baahrakhari.com/detail/510334": 1797436889.483084,
-  "https://baahrakhari.com/detail/510333": 1797436889.483084
+  "https://baahrakhari.com/detail/510333": 1797436889.483084,
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWhWMjhmZWpiM2dUTHptMGxZZUo5c3RoeEt0WG1XLVVGNHFOQS00ZU01aXNHS2MzNXNZWVJRVWg0MS1nbGtPN2oxSnV4Mkp6UmNFQ1F6cTQ5QWtGcjhWVkV3YkxYdDN5NmVIa2gxNUJRcHRWSUxJM3psQXhtaFptdHh5NzR4alZqeEFHTnhEMHhUUkJUYWg0?oc=5": 1797437451.92113,
+  "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood": 1797437451.92113
  },
  "queue": [
   {
@@ -1812,30 +1813,6 @@
    "hits": 1
   },
   {
-   "title": "Cold wave hits daily wage workers hard in Madhesh, Lumbini",
-   "summary": "Key Takeaways: Cold wave conditions continue across parts of Madhesh and Lumbini Daily wage workers are among the most affected groups Hospitals have reported an increase in co...",
-   "link": "https://thehimalayantimes.com/nepal/cold-wave-hits-daily-wage-workers-hard-in-madhesh-lumbini",
-   "source": "Himalayan Times",
-   "ts": 1797408566,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/16/52301.jpg",
-   "lang": "en",
-   "hl": "Cold wave hits daily wage workers hard in Madhesh, Lumbini",
-   "en": "Cold wave hits daily wage workers hard in Madhesh, Lumbini",
-   "ne": "Cold wave hits daily wage workers hard in Madhesh, Lumbini",
-   "imp": 3,
-   "tags": [
-    "ColdWave",
-    "Madhesh",
-    "Lumbini",
-    "शीतलहर"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "संयुक्त राष्ट्रसंघ महासचिव चयनमा शक्ति राष्ट्रबीच विवाद, अन्तरिम नेतृत्वको सम्भावना",
    "summary": "राष्ट्रसंघको ८१ वर्षको इतिहासमा महासचिव चयनको यो प्रतिस्पर्धालाई सबैभन्दा विवादास्पद प्रतिस्पर्धामध्ये एक मानिएको छ।",
    "link": "https://www.setopati.com/social/404944",
@@ -1899,29 +1876,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Thirteen Arrested with Narcotics in Various Locations",
-   "summary": "Kathmandu. Police on regular patrol have arrested 13 people with narcotics from various places in the country.According to the Central...",
-   "link": "http://english.ratopati.com/story/91123/13-people-arrested-with-drugs",
-   "source": "Ratopati EN",
-   "ts": 1797408320,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/large-group-arrest-jail_rtGCODXQ5L.jpg",
-   "lang": "en",
-   "hl": "Thirteen Arrested with Narcotics in Various Locations",
-   "en": "Thirteen Arrested with Narcotics in Various Locations",
-   "ne": "Thirteen Arrested with Narcotics in Various Locations",
-   "imp": 3,
-   "tags": [
-    "Narcotics",
-    "Arrest",
-    "Crime"
-   ],
-   "cat": "crime",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -4517,28 +4471,6 @@
    "hits": 1
   },
   {
-   "title": "लगानी सम्मेलन सकियो, देशकै ठूला लगानीकर्ता मध्येका शंकर अग्रवाल किन छन् अझै थुनामा?",
-   "summary": "हामीले लगानी भित्र्याउन प्रयास गर्नैपर्छ। सम्मेलन पनि गर्नुपर्छ। तर हेक्का राख्नुपर्छ- सम्मेलनले लगानीको निम्तो मात्र दिन्छ। लगानी गर्ने भरोसा त राज्यको व्यवहार र अदालतले सम्पादन गर्ने न्यायको गुणस्तरले दिन्छ।",
-   "link": "https://www.setopati.com/opinion/404994",
-   "source": "Setopati",
-   "ts": 1797429720,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "लगानी सम्मेलन सकियो, देशकै ठूला लगानीकर्ता मध्येका शंकर अग्रवाल किन छन् अझै थुनामा?",
-   "en": "लगानी सम्मेलन सकियो, देशकै ठूला लगानीकर्ता मध्येका शंकर अग्रवाल किन छन् अझै थुनामा?",
-   "ne": "लगानी सम्मेलन सकियो, देशकै ठूला लगानीकर्ता मध्येका शंकर अग्रवाल किन छन् अझै थुनामा?",
-   "imp": 3,
-   "tags": [
-    "InvestmentConference",
-    "ShankarAggarwal"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Trump says 'there's no corruption from me'",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSTZhUW0ya2M1OS1JT2M4bkhQamJ2QWdodURHcG4tV3ktNmlRZnhGM1cxSXdOYXlac0VuTlFGX1QyR0VIRmZPSU9zY1Z5WlVTQlFiVUVOcDNnMUp2WWx5em9UMjg5eFZqRERLbjN0dGkzZ0FpVlZmZ1BBd284X1RHSjNVa0NtV1VvSnhjUlMzVi1VaHNHSXdISnVR?oc=5",
@@ -5074,20 +5006,32 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Flood takes husband, accident takes away mother's livelihood",
+   "summary": "With her husband missing in Bhotekoshi flood and a leg injury keeping her from work, Dropati Kumari Sada struggles to feed her three children, pay rent and send them to school.",
+   "link": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood",
+   "source": "Kathmandu Post",
+   "ts": 1797423052.8158545,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Flood takes husband, accident takes away mother's livelihood",
+   "en": "Flood takes husband, accident takes away mother's livelihood",
+   "ne": "Flood takes husband, accident takes away mother's livelihood",
+   "imp": 3,
+   "tags": [
+    "Flood",
+    "Accident",
+    "Mother"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": true,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796832102.0053182,
-   "en": "दशौँ राष्ट्रिय खेलकुद: भारोत्तोलनमा एपीएफका पारसलाई स्वर्ण, दुई कीर्तिमान",
-   "ne": "दशौँ राष्ट्रिय खेलकुद: भारोत्तोलनमा एपीएफका पारसलाई स्वर्ण, दुई कीर्तिमान",
-   "link": "https://baahrakhari.com/detail/509606",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796832666.085874,
    "en": "Bangladesh urges Nepal to sign real-time water data-sharing plan",
@@ -13678,10 +13622,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797437458.9912825,
+   "en": "छैटौं पूर्वाधार सम्मेलन समाप्त, शंकर अग्रवाल थुनामा; समूहको लगानी १ खर्ब, १२,००० रोजगारी",
+   "ne": "छैटौं पूर्वाधार सम्मेलन समाप्त, शंकर अग्रवाल थुनामा; समूहको लगानी १ खर्ब, १२,००० रोजगारी",
+   "link": "https://www.setopati.com/opinion/404994",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797436897,
- "pending_since": null,
+ "updated": 1797437460,
+ "pending_since": 1797437451.92113,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
