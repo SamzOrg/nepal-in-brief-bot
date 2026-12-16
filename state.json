@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/14/579286/": 1797232851.8075824,
-  "https://english.khabarhub.com/2026/14/579282/": 1797232851.8075824,
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHQ4a1NzZDlZamlSUzBMWTVsLVhDV0JLbXk2Zy1ldlVkSndGaW9ncjRFLUlxamRsV1ZESjE0empIVUUxZVltTDRQVnNickFUTUZaVmE5NjVGRE9NT05EdV9TcHBSTWNuMkllTE40ZkExdEgwOGQ1dTRxVW1FWG1sWEpHRmgzQjVQczVMc1JkTng0dHBHS0FDTTJ3?oc=5": 1797232851.8075824,
-  "https://gorkhapatraonline.com/news/232649": 1797232851.8075824,
   "https://www.setopati.com/politics/404798": 1797233469.7015078,
   "https://english.onlinekhabar.com/4-injured-in-accident-in-gulmi.html": 1797233469.7015078,
   "http://english.ratopati.com/story/90841/50-stolen-motorcycles-handed-over-to-owners": 1797233469.7015078,
@@ -1760,7 +1756,10 @@
   "https://baahrakhari.com/detail/510266": 1797405059.3370082,
   "https://www.setopati.com/social/404951": 1797405059.3370082,
   "http://english.ratopati.com/story/91099/actor-robert-downey-jr-honored-on-the-hollywood-walk-of-fame-did-push-ups-on-stage": 1797405059.3370082,
-  "https://baahrakhari.com/detail/510265": 1797405059.3370082
+  "https://baahrakhari.com/detail/510265": 1797405059.3370082,
+  "http://english.ratopati.com/story/91106/council-of-ministers-meeting-begins": 1797405653.5498934,
+  "https://english.onlinekhabar.com/intern-doctors-stage-protest-demanding-fair-remuneration-and-better-working-conditions.html": 1797405653.5498934,
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kV2JqNTBiLXVYcmdnWlo3VjBIQ3lQa2VwMjlqVU0weWNJTGxFc3ZCQjlNRG83OVgxNDA5dXhSeWJlWVpMZHlzbGxPQ0Y4dU5ScE5hN2dTNEF0aFY3N21FQzFuUWdFY2xaWU4xWTFkQllMM2hlV0hVR1JCaWVnUQ?oc=5": 1797405653.5498934
  },
  "queue": [
   {
@@ -5967,29 +5966,6 @@
     "शीतलहर"
    ],
    "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Anoushka Shankar urges Nepal to end elephant exploitation ahead of Chitwan festival",
-   "summary": "Kathmandu, December 16 Internationally acclaimed sitarist and composer Anoushka Shankar has urged Nepal to end the exploitation of captive elephants in the country's tourism industry, including at the Chitwan Elephant...",
-   "link": "https://english.onlinekhabar.com/anoushka-shankar-end-elephant-abuse.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797404967,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Elephant-protecting-baby-elephant-1024x576.png",
-   "lang": "en",
-   "hl": "Anoushka Shankar urges Nepal to end elephant exploitation ahead of Chitwan festival",
-   "en": "Anoushka Shankar urges Nepal to end elephant exploitation ahead of Chitwan festival",
-   "ne": "Anoushka Shankar urges Nepal to end elephant exploitation ahead of Chitwan festival",
-   "imp": 3,
-   "tags": [
-    "AnoushkaShankar",
-    "Chitwan",
-    "Elephant"
-   ],
-   "cat": "culture",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -14737,10 +14713,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1797405660.9955177,
+   "en": "Anoushka Shankar Urges Nepal Tourism Minister To End Elephant Exploitation",
+   "ne": "Anoushka Shankar Urges Nepal Tourism Minister To End Elephant Exploitation",
+   "link": "https://english.onlinekhabar.com/anoushka-shankar-end-elephant-abuse.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1797405070,
- "pending_since": null,
+ "updated": 1797405663,
+ "pending_since": 1797405653.5498934,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
