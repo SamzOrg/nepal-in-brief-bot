@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90811/winter-session-of-parliament-to-begin-within-a-week-asim-shah": 1797219073.876782,
-  "https://www.ujyaaloonline.com/detail/134426": 1797219073.876782,
-  "https://kathmandupost.com/national/2026/12/14/poor-visibility-grounds-flights-at-most-airports-across-nepal": 1797219073.876782,
   "https://baahrakhari.com/detail/510024": 1797219658.7901425,
   "https://theannapurnaexpress.com/story/69581": 1797219658.7901425,
   "https://theannapurnaexpress.com/story/69580": 1797219658.7901425,
@@ -1709,7 +1706,8 @@
   "https://theannapurnaexpress.com/story/69637": 1797391868.2410977,
   "https://theannapurnaexpress.com/story/69636": 1797391868.2410977,
   "https://theannapurnaexpress.com/story/69635": 1797391868.2410977,
-  "https://kathmandupost.com/money/2026/12/16/how-nepalis-working-abroad-can-invest-in-nepal-s-stock-market": 1797391868.2410977
+  "https://kathmandupost.com/money/2026/12/16/how-nepalis-working-abroad-can-invest-in-nepal-s-stock-market": 1797391868.2410977,
+  "https://risingnepaldaily.com/news/89845": 1797392446.2788224
  },
  "queue": [
   {
@@ -2626,28 +2624,6 @@
     "Pacers"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2dSVGJIOC1WbXBhZ2pZT0Z2Q1ZNanN5Z0czeUp0TmdIalNXLWViczQ5eF8yVGxpd1dtUWljNGNsaXZDeFJkQklnc1Zxbnl2SmFZUFdlSHphZUJtU0Nra1dLYUVibU9nS3dxUWhrbmtsb1RUTmZXTFl6TXpEQ00yRmZ4VFVJa05lNzRQOU4zWGJPUHBaYmJPalphQTZNNVkzYW1JUU9uN1BSQlI3T0hMdkJwMkw5cGhBWk1ia0hR?oc=5",
-   "source": "Hamro Patro",
-   "ts": 1797382659,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
-   "en": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
-   "ne": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
-   "imp": 3,
-   "tags": [
-    "TigerAttacks",
-    "Conservation"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3686,17 +3662,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796787069.2336097,
-   "en": "Ram Maya Budha wins women's 1,500m gold at 10th National Games in Karnali",
-   "ne": "Ram Maya Budha wins women's 1,500m gold at 10th National Games in Karnali",
-   "link": "https://kathmandupost.com/sports/2026/12/09/karnali-s-sporting-promise-shines-in-ram-maya-budha-s-gold-medal",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796787655.6210427,
    "en": "Nepal Proposes Rs 50 Billion AI Data Center and IT City Projects",
@@ -12276,9 +12241,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797392454.3575711,
+   "en": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
+   "ne": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
+   "link": "https://www.hamropatro.com/en/news/detail/1797382751629885046-tiger-attacks-increase-in-nepal-amidst-conservation-success",
+   "source": "Hamro Patro",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797391874,
+ "updated": 1797392454,
  "pending_since": 1797391259.5173097,
  "fb_blocks": [
   1790350880.4125228,
