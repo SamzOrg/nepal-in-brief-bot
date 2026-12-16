@@ -1706,7 +1706,8 @@
   "http://english.ratopati.com/story/91182/un-fund-raising-more-resources-to-address-humanitarian-crises": 1797429056.5502112,
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyd3JFYzdDOGxRQ0lQTmVtT0Nnc3VsQ2xYWTVMS1RCRVZLNnltdXB4SnNnOHlUQ3RkMUtfdy0yNDA5TE5FS2JSd0ZiWjR4ZHJj0gFWQVVfeXFMUGczcE0wbVprUm52Um9PSWJQeG55dG54NS1IS2JRZGMyYjRtdVExdC16TVhCbHlBNVBHb1JpbkpZVFRsR1ZlZmNndnlxM1U3RmdFXzU0NXc?oc=5": 1797430250.655901,
   "https://theannapurnaexpress.com/story/69662": 1797430250.655901,
-  "https://theannapurnaexpress.com/story/69661": 1797430250.655901
+  "https://theannapurnaexpress.com/story/69661": 1797430250.655901,
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxON05fUnFxNy0ta3JESUF1a1hCN0pCVjFleFVKMlVidHp3bjBzUUM0UjNKTGprY3lnZmJCbjQwM2w1cHMtcFJNOXZxYktKZFA5Mi1nb09tc0hSUGpaSVVlMkNldEpQTDIzZWZubjRfeUpSNnN2bVlFb0tiYm1WNnpVMmUwMXVaVHNpU1o1SkhNTQ?oc=5": 1797430360.1990986
  },
  "queue": [
   {
@@ -4117,29 +4118,6 @@
    "hits": 1
   },
   {
-   "title": "US envoys arrive in Belarus for second day of major prisoner swap",
-   "summary": "US envoys Jared Kushner and Steve Witkoff arrived in Belarus on Wednesday for the second day of a large-scale prisoner exchange between Ukraine and Russia that they helped broker, Reuters reported. A plane carrying the...",
-   "link": "https://theannapurnaexpress.com/story/69651",
-   "source": "Annapurna Express",
-   "ts": 1797401453.079186,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "US envoys arrive in Belarus for second day of major prisoner swap",
-   "en": "US envoys arrive in Belarus for second day of major prisoner swap",
-   "ne": "US envoys arrive in Belarus for second day of major prisoner swap",
-   "imp": 1,
-   "tags": [
-    "USA",
-    "Belarus",
-    "PrisonerSwap"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Govt says winter session preparations were underway before President's summons",
    "summary": "Kathmandu, December 16 Government spokesperson Sasmit Pokharel has said preparations were underway to summon Parliament for its winter session when President Ram Chandra Paudel called a session following a petition by...",
    "link": "https://english.onlinekhabar.com/winter-session-prep-underway-president.html",
@@ -5047,30 +5025,6 @@
     "शिक्षा"
    ],
    "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Inflation Rises to 6.08% in Kartik Amidst Economic Shifts",
-   "summary": "Kathmandu. Exactly one year ago, in Kartik of fiscal year 2082/83, the annual point-wise consumer inflation had dropped to 1.11...",
-   "link": "http://english.ratopati.com/story/91159/inflation-of-111-percent-surges-above-6-percent-in-a-single-year-a-blow-to-monetary-policy-target",
-   "source": "Ratopati EN",
-   "ts": 1797420016,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/nepal-rastra-bank_yf3aBoOqeu.jpg",
-   "lang": "en",
-   "hl": "Inflation Rises to 6.08% in Kartik Amidst Economic Shifts",
-   "en": "Inflation Rises to 6.08% in Kartik Amidst Economic Shifts",
-   "ne": "Inflation Rises to 6.08% in Kartik Amidst Economic Shifts",
-   "imp": 4,
-   "tags": [
-    "Inflation",
-    "Economy",
-    "NRB",
-    "महँगी"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6079,17 +6033,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796825460.9373298,
-   "en": "Nepal needs to build disaster-resilient infrastructure: PM Balen Shah",
-   "ne": "Nepal needs to build disaster-resilient infrastructure: PM Balen Shah",
-   "link": "https://www.business-standard.com/world-news/nepal-needs-to-build-disaster-resilient-infrastructure-pm-balen-shah-126120900585_1.html",
-   "source": "Business Standard",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796826061.2868185,
    "en": "UML Koshi Province Chair Ghanshyam Khatiwada asks CM Hikmat Kumar Karki to resign in letter, Biratnagar Dec 9",
@@ -14669,9 +14612,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797430367.4266512,
+   "en": "Inflation hits 6.08% in Kathmandu's Kartik 2083/84, up 4.97 pts year-on-year",
+   "ne": "Inflation hits 6.08% in Kathmandu's Kartik 2083/84, up 4.97 pts year-on-year",
+   "link": "http://english.ratopati.com/story/91159/inflation-of-111-percent-surges-above-6-percent-in-a-single-year-a-blow-to-monetary-policy-target",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797430277,
+ "updated": 1797430368,
  "pending_since": 1797429056.5502112,
  "fb_blocks": [
   1790350880.4125228,
