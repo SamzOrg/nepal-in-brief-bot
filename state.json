@@ -1851,29 +1851,6 @@
    "hits": 1
   },
   {
-   "title": "जी-२० सम्मेलनबाट ट्रम्पले उठाए व्यावसायिक फाइदा, पानीदेखि खानासम्म लगाए 'चार्ज'",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510263",
-   "source": "Baahrakhari",
-   "ts": 1797403112,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जी-२० सम्मेलनबाट ट्रम्पले उठाए व्यावसायिक फाइदा, पानीदेखि खानासम्म लगाए 'चार्ज'",
-   "en": "जी-२० सम्मेलनबाट ट्रम्पले उठाए व्यावसायिक फाइदा, पानीदेखि खानासम्म लगाए 'चार्ज'",
-   "ne": "जी-२० सम्मेलनबाट ट्रम्पले उठाए व्यावसायिक फाइदा, पानीदेखि खानासम्म लगाए 'चार्ज'",
-   "imp": 1,
-   "tags": [
-    "DonaldTrump",
-    "G20Summit",
-    "USPolitics"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "श्रद्धाले थालिन् 'डियर काव्या'को छायांकन",
    "summary": "निर्देशक प्रसाईंका अनुसार फिल्मको छायांकन तालिका नेपालगञ्जमा २५ दिनको रहनेछ। त्यसपछि नेपालगञ्जबाहिरका विभिन्न स्थानमा छायांकन गरिनेछ।",
    "link": "https://www.setopati.com/art/art-activity/404949",
@@ -1916,29 +1893,6 @@
    ],
    "cat": "politics",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कांग्रेसका जिल्ला नेतृत्व सहमतिमै चयन गरिँदै",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510262",
-   "source": "Baahrakhari",
-   "ts": 1797402783,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कांग्रेसका जिल्ला नेतृत्व सहमतिमै चयन गरिँदै",
-   "en": "कांग्रेसका जिल्ला नेतृत्व सहमतिमै चयन गरिँदै",
-   "ne": "कांग्रेसका जिल्ला नेतृत्व सहमतिमै चयन गरिँदै",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "DistrictLeadership",
-    "कांग्रेस"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2632,27 +2586,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzOEZuMXl3VnVkR2ZZOFNkTnY4WUtqUkdzMnFSdDFfcW9ySHpIWEVid2ZZdlB1WjF3Z0JjV3BKeXgzY1JkRmZBOE9rbjIzTEZmTl9JT29UTUswaEJ1Mjl5OVFQS01WeExGSk55VkxVSQ?oc=5",
-   "source": "myRepublica",
-   "ts": 1797402823,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 6
   },
   {
    "title": "Meter Readers Protest Against NEA for Wage System Change",
@@ -5117,29 +5050,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Election Commission Urges Voter Registration and Updates Ahead of Polls",
-   "summary": "Kathmandu. While preparations are underway to announce the election date, the Election Commission has intensified its efforts to register voter...",
-   "link": "http://english.ratopati.com/story/91181/commission-urges-to-update-voter-list",
-   "source": "Ratopati EN",
-   "ts": 1797425270,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/election-comission_TKFZ5b7xYS.jpg",
-   "lang": "en",
-   "hl": "Election Commission Urges Voter Registration and Updates Ahead of Polls",
-   "en": "Election Commission Urges Voter Registration and Updates Ahead of Polls",
-   "ne": "Election Commission Urges Voter Registration and Updates Ahead of Polls",
-   "imp": 3,
-   "tags": [
-    "ElectionCommission",
-    "VoterRegistration",
-    "Election"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "प्रतिनिधिसभा अधिवेशनमा उपस्थित हुन सांसदका नाममा संसद् सचिवालयको सूचना",
@@ -14633,10 +14543,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797432078.2763019,
+   "en": "Election Commission Urges Voter Registration and Updates Ahead of Polls",
+   "ne": "Election Commission Urges Voter Registration and Updates Ahead of Polls",
+   "link": "http://english.ratopati.com/story/91181/commission-urges-to-update-voter-list",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797431499,
- "pending_since": null,
+ "updated": 1797432078,
+ "pending_since": 1797432051.9201293,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
