@@ -1732,32 +1732,10 @@
   "https://baahrakhari.com/detail/510228": 1797388658.6064527,
   "https://risingnepaldaily.com/news/89828": 1797388658.6064527,
   "http://english.ratopati.com/story/91042/9-people-arrested-for-driving-under-the-influence-of-drugs-in-chitwan": 1797388658.6064527,
-  "http://english.ratopati.com/story/91041/construction-of-a-short-distance-road-to-connect-remote-kailash-to-the-highway-begins": 1797388658.6064527
+  "http://english.ratopati.com/story/91041/construction-of-a-short-distance-road-to-connect-remote-kailash-to-the-highway-begins": 1797388658.6064527,
+  "https://english.khabarhub.com/2026/16/579552/": 1797389449.522957
  },
  "queue": [
-  {
-   "title": "आईपीएल छोडेर पीएसएलमा खेलाडी आकर्षित हुँदा भारत-पाकिस्तानको वैमनश्यता बढ्यो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510219",
-   "source": "Baahrakhari",
-   "ts": 1797360180,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "आईपीएल छोडेर पीएसएलमा खेलाडी आकर्षित हुँदा भारत-पाकिस्तानको वैमनश्यता बढ्यो",
-   "en": "आईपीएल छोडेर पीएसएलमा खेलाडी आकर्षित हुँदा भारत-पाकिस्तानको वैमनश्यता बढ्यो",
-   "ne": "आईपीएल छोडेर पीएसएलमा खेलाडी आकर्षित हुँदा भारत-पाकिस्तानको वैमनश्यता बढ्यो",
-   "imp": 2,
-   "tags": [
-    "IPL",
-    "PSL",
-    "IndiaPakistanRivalry"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "pg2-nepal - News Today | First with the news",
    "summary": "",
@@ -3184,7 +3162,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "वृद्ध अवस्थाका खुसी",
@@ -3250,30 +3228,6 @@
     "Trade"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "५ महिने सरकारी खर्च आम्दानी विवरण- राजस्व १८ प्रतिशतले बढ्यो, पुँजीगत खर्च अति कम",
-   "summary": "राजस्व संकलनमा सुधार देखिए पनि सरकारी खर्चको अवस्था भने त्यसअनुसार बढ्न सकेको छैन।",
-   "link": "https://www.setopati.com/kinmel/economy/404931",
-   "source": "Setopati",
-   "ts": 1797387240,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "५ महिने सरकारी खर्च आम्दानी विवरण- राजस्व १८ प्रतिशतले बढ्यो, पुँजीगत खर्च अति कम",
-   "en": "५ महिने सरकारी खर्च आम्दानी विवरण- राजस्व १८ प्रतिशतले बढ्यो, पुँजीगत खर्च अति कम",
-   "ne": "५ महिने सरकारी खर्च आम्दानी विवरण- राजस्व १८ प्रतिशतले बढ्यो, पुँजीगत खर्च अति कम",
-   "imp": 4,
-   "tags": [
-    "Revenue",
-    "GovernmentSpending",
-    "Economy",
-    "राजस्व"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3464,17 +3418,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796784056.9908574,
-   "en": "Railways approve weekly train service between Nepal and India for convenience of pilgrims & tourists",
-   "ne": "Railways approve weekly train service between Nepal and India for convenience of pilgrims & tourists",
-   "link": "https://newsonair.gov.in/railways-approve-weekly-train-service-between-nepal-and-india-for-convenience-of-pilgrims-tourists/",
-   "source": "News On AIR",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796784653.725133,
    "en": "PM Balendra Shah's reform agenda faces credibility crisis after Gen Z protests",
@@ -12054,9 +11997,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797389457.654941,
+   "en": "चालु आर्थिक वर्षको ५ महिनामा राजस्व १८ प्रतिशतले बढ्यो, पुँजीगत खर्च १० प्रतिशत पनि भएन",
+   "ne": "चालु आर्थिक वर्षको ५ महिनामा राजस्व १८ प्रतिशतले बढ्यो, पुँजीगत खर्च १० प्रतिशत पनि भएन",
+   "link": "https://www.setopati.com/kinmel/economy/404931",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797388859,
+ "updated": 1797389459,
  "pending_since": 1797388850.2691667,
  "fb_blocks": [
   1790350880.4125228,
