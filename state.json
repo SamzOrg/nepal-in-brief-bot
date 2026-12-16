@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/90799/rpp-general-convention-delegates-line-up-since-morning-to-vote": 1797214260.3088822,
   "https://english.khabarhub.com/2026/14/579206/": 1797214852.7074044,
   "https://www.setopati.com/sports/cricket/404776": 1797214852.7074044,
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSlYxZUhuOVV0QktsNFMwcm1xWFJCLUVVakhHdVBrWG0wZm15MS0zTUJLS2k4S2hLZ2djUjNydzMzVFJCNGxsNGw0QzhmZDVqRTJaenBJbEZtQVNyNXR4LXQ1Y0x1N0FiTmVYRm1yNjZ0UHhqWFkyc194Tzk2X3pKNnhoazVNV21RakNXb1B2NlpKa2llTmNRYTBHTUhkVFNJVWs5ZmNianM5ay03STFQZHBDMlM?oc=5": 1797214852.7074044,
@@ -1734,7 +1733,9 @@
   "https://www.ujyaaloonline.com/detail/134489": 1797386485.2170372,
   "http://english.ratopati.com/story/91040/kerkis-excellent-performance-manchester-city-wins-5-0": 1797386485.2170372,
   "https://www.ujyaaloonline.com/detail/134490": 1797387048.547439,
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnFZYXpJU0Rpbl96ckU4Sm1TeVlrVUhPY3RYbG5BX2d2TDRuM21ITUtmbF9pWHM2U0ZhUnEzQmNzWTN2azFfM3pXUlN6akhUM2lTU0tSWkR0cGVMbHdtMmFKY3JSYTFlZUVQbkFfZVVEekdmTDRwZm1ERm1FempkVnUtSzlQNU5pSEhDa2pWT1lQTjlxaVpncA?oc=5": 1797387048.547439
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnFZYXpJU0Rpbl96ckU4Sm1TeVlrVUhPY3RYbG5BX2d2TDRuM21ITUtmbF9pWHM2U0ZhUnEzQmNzWTN2azFfM3pXUlN6akhUM2lTU0tSWkR0cGVMbHdtMmFKY3JSYTFlZUVQbkFfZVVEekdmTDRwZm1ERm1FempkVnUtSzlQNU5pSEhDa2pWT1lQTjlxaVpncA?oc=5": 1797387048.547439,
+  "https://english.khabarhub.com/2026/16/579507/": 1797387648.4300377,
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oenNCWFFMSlZhNThDX1ZYN1hxcU93MGVTUE9ESUlxcHY1Z3pwMkxhNmhJb1ZrLXRYNHZKYkZBNGo2aS1PbWpzSTVKWkJFalRZaXk0VkV6YTlvUjhvaXc?oc=5": 1797387648.4300377
  },
  "queue": [
   {
@@ -3099,17 +3100,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796782253.3730106,
-   "en": "Parties split on RSP proposal for simultaneous provincial and local polls in Nepal",
-   "ne": "Parties split on RSP proposal for simultaneous provincial and local polls in Nepal",
-   "link": "https://english.onlinekhabar.com/thapa-rsp-act-on-promise.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796782855.5151088,
    "en": "Bagmati Province Govt Struggles with Slow Spending and Infighting",
@@ -11678,9 +11668,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797387671.6150553,
+   "en": "Flash flood in mountainous region of Rasuwa, Nepal, washes away villages and infrastructure, kills 8",
+   "ne": "Flash flood in mountainous region of Rasuwa, Nepal, washes away villages and infrastructure, kills 8",
+   "link": "https://www.straitstimes.com/videos/6404065980112",
+   "source": "The Straits Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797387055,
+ "updated": 1797387672,
  "pending_since": 1797386485.2170372,
  "fb_blocks": [
   1790350880.4125228,
