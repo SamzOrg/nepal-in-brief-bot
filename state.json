@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/232605": 1797213695.0519154,
   "http://english.ratopati.com/story/90799/rpp-general-convention-delegates-line-up-since-morning-to-vote": 1797214260.3088822,
   "https://english.khabarhub.com/2026/14/579206/": 1797214852.7074044,
   "https://www.setopati.com/sports/cricket/404776": 1797214852.7074044,
@@ -1733,7 +1732,9 @@
   "https://gorkhapatraonline.com/news/232833": 1797385850.027945,
   "https://gorkhapatraonline.com/news/232830": 1797385850.027945,
   "https://www.ujyaaloonline.com/detail/134489": 1797386485.2170372,
-  "http://english.ratopati.com/story/91040/kerkis-excellent-performance-manchester-city-wins-5-0": 1797386485.2170372
+  "http://english.ratopati.com/story/91040/kerkis-excellent-performance-manchester-city-wins-5-0": 1797386485.2170372,
+  "https://www.ujyaaloonline.com/detail/134490": 1797387048.547439,
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnFZYXpJU0Rpbl96ckU4Sm1TeVlrVUhPY3RYbG5BX2d2TDRuM21ITUtmbF9pWHM2U0ZhUnEzQmNzWTN2azFfM3pXUlN6akhUM2lTU0tSWkR0cGVMbHdtMmFKY3JSYTFlZUVQbkFfZVVEekdmTDRwZm1ERm1FempkVnUtSzlQNU5pSEhDa2pWT1lQTjlxaVpncA?oc=5": 1797387048.547439
  },
  "queue": [
   {
@@ -2855,28 +2856,6 @@
    "hits": 1
   },
   {
-   "title": "हिन्दुत्वको राजनीतिमा भाजपाको एकाधिकारमा चुनौती दिँदै विपक्षी दल",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510220",
-   "source": "Baahrakhari",
-   "ts": 1797384058,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "हिन्दुत्वको राजनीतिमा भाजपाको एकाधिकारमा चुनौती दिँदै विपक्षी दल",
-   "en": "हिन्दुत्वको राजनीतिमा भाजपाको एकाधिकारमा चुनौती दिँदै विपक्षी दल",
-   "ne": "हिन्दुत्वको राजनीतिमा भाजपाको एकाधिकारमा चुनौती दिँदै विपक्षी दल",
-   "imp": 3,
-   "tags": [
-    "Hindutva",
-    "BJP"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "We are a society which typically normalises sexual assault and rape",
    "summary": "Society mobilises only when a victim is dead, a child or 'pure' enough. The Madonna-whore dichotomy, victim-blaming and policies like the hotel consent rule keep sexual violence normalised.",
    "link": "https://kathmandupost.com/columns/2026/12/15/we-are-a-society-which-typically-normalises-sexual-assault-and-rape",
@@ -3094,20 +3073,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "News of this Nepali man's death came. His body from the UAE never did",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONnFZYXpJU0Rpbl96ckU4Sm1TeVlrVUhPY3RYbG5BX2d2TDRuM21ITUtmbF9pWHM2U0ZhUnEzQmNzWTN2azFfM3pXUlN6akhUM2lTU0tSWkR0cGVMbHdtMmFKY3JSYTFlZUVQbkFfZVVEekdmTDRwZm1ERm1FempkVnUtSzlQNU5pSEhDa2pWT1lQTjlxaVpncA?oc=5",
+   "source": "Asia News Network",
+   "ts": 1797386855,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "News of this Nepali man's death came. His body from the UAE never did",
+   "en": "News of this Nepali man's death came. His body from the UAE never did",
+   "ne": "News of this Nepali man's death came. His body from the UAE never did",
+   "imp": 3,
+   "tags": [
+    "UAE",
+    "MigrantWorker",
+    "वैदेशिकरोजगार"
+   ],
+   "cat": "society",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796781688.0006542,
-   "en": "Nepal issues five ordinances to ease investment ahead of infrastructure summit",
-   "ne": "Nepal issues five ordinances to ease investment ahead of infrastructure summit",
-   "link": "https://kathmandupost.com/money/2026/12/09/nepal-eases-investment-rules-targeting-infrastructure-summit",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796782253.3730106,
    "en": "Parties split on RSP proposal for simultaneous provincial and local polls in Nepal",
@@ -11676,9 +11667,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797387053.8993254,
+   "en": "भारतको उत्तर प्रदेशमा भाजपाको हिन्दुत्व राजनीतिलाई चुनौती दिन विपक्षी दलका नेताहरूको धार्मिक केन्द्रमा सक्रियता",
+   "ne": "भारतको उत्तर प्रदेशमा भाजपाको हिन्दुत्व राजनीतिलाई चुनौती दिन विपक्षी दलका नेताहरूको धार्मिक केन्द्रमा सक्रियता",
+   "link": "https://baahrakhari.com/detail/510220",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797386491,
+ "updated": 1797387055,
  "pending_since": 1797386485.2170372,
  "fb_blocks": [
   1790350880.4125228,
