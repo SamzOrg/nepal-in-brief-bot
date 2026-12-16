@@ -1703,7 +1703,12 @@
   "https://gorkhapatraonline.com/news/232831": 1797382883.7317092,
   "http://english.ratopati.com/story/91031/cabinet-meeting-to-be-held-today": 1797382883.7317092,
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS2V5ME1qUTB0RUUwQVdkSkJUV1dXZ1Zzc19laFJwaS1CSjl3VTVzV3BmODRxczhZbEhoakJucGNKUUdSMy0yc1VTWGVPcWJTZnFpNnZUVGo3QTc0R2NMOFhVdzF0NmZTZ09UWDRaMWZQSUR5MmJ6dzQ3SVJlMlBWTFMwVl9odGtKZEh2aUpkajBtZUJjMk1YdWFHWko3OUlPZ2ItRDZSSDBET2Y3WlFzQmxQMlRmSkJXZkUwVWJfcnY5d2NGaFE?oc=5": 1797382883.7317092,
-  "https://kathmandupost.com/politics/2026/12/16/parallel-house-proceedings-loom-as-president-summons-special-session": 1797382883.7317092
+  "https://kathmandupost.com/politics/2026/12/16/parallel-house-proceedings-loom-as-president-summons-special-session": 1797382883.7317092,
+  "https://baahrakhari.com/detail/510225": 1797383450.7958186,
+  "http://english.ratopati.com/story/91032/human-wildlife-conflict-is-increasing-in-the-buffer-zone-as-tiger-numbers-increase": 1797383450.7958186,
+  "https://kathmandupost.com/editorial/2026/12/16/honour-the-gen-z-agreement": 1797383450.7958186,
+  "https://kathmandupost.com/national/2026/12/16/nepal-moves-to-send-workers-to-japan-under-new-skills-development-scheme": 1797383450.7958186,
+  "https://kathmandupost.com/health/2026/12/16/as-nipah-spreads-in-india-nepal-s-outbreak-preparedness-comes-under-scrutiny": 1797383450.7958186
  },
  "queue": [
   {
@@ -1951,29 +1956,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "Weather Forecast: Snowfall and Rain Expected in Himalayan Regions",
-   "summary": "Kathmandu. Due to the partial influence of the westerly wind, there is a possibility of generally cloudy weather in the...",
-   "link": "http://english.ratopati.com/story/91030/partial-influence-of-westerly-winds-persists-light-rain-and-snowfall-likely-in-these-five-provinces-today",
-   "source": "Ratopati EN",
-   "ts": 1797381343,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/himpat-mustang-1_yFdLjlyqe1.webp",
-   "lang": "en",
-   "hl": "Weather Forecast: Snowfall and Rain Expected in Himalayan Regions",
-   "en": "Weather Forecast: Snowfall and Rain Expected in Himalayan Regions",
-   "ne": "Weather Forecast: Snowfall and Rain Expected in Himalayan Regions",
-   "imp": 3,
-   "tags": [
-    "Weather",
-    "Himalaya",
-    "Snowfall"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Nepal floods: Family of missing Mumbai doctor Milind Chitley awaits miracle",
@@ -2266,17 +2248,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796778087.6674569,
-   "en": "Nepal's government allocates just over 11% of budget to education as public hospitals face medicine shortages and long queues",
-   "ne": "Nepal's government allocates just over 11% of budget to education as public hospitals face medicine shortages and long queues",
-   "link": "https://kathmandupost.com/editorial/2026/12/08/the-government-must-strengthen-public-health-and-education-services",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796778655.1703722,
    "en": "Nepal floods: PM Modi speaks to Balendra Shah, offers humanitarian assistance",
@@ -10845,9 +10816,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797383462.6428823,
+   "en": "Westerly wind brings rain and snow to Himalayan regions",
+   "ne": "Westerly wind brings rain and snow to Himalayan regions",
+   "link": "http://english.ratopati.com/story/91030/partial-influence-of-westerly-winds-persists-light-rain-and-snowfall-likely-in-these-five-provinces-today",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797382899,
+ "updated": 1797383463,
  "pending_since": 1797382883.7317092,
  "fb_blocks": [
   1790350880.4125228,
