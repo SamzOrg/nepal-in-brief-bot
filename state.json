@@ -1731,7 +1731,9 @@
   "https://gorkhapatraonline.com/news/232836": 1797385850.027945,
   "http://english.ratopati.com/story/91036/national-id-card-required-to-avail-health-insurance-services-from-today": 1797385850.027945,
   "https://gorkhapatraonline.com/news/232833": 1797385850.027945,
-  "https://gorkhapatraonline.com/news/232830": 1797385850.027945
+  "https://gorkhapatraonline.com/news/232830": 1797385850.027945,
+  "https://www.ujyaaloonline.com/detail/134489": 1797386485.2170372,
+  "http://english.ratopati.com/story/91040/kerkis-excellent-performance-manchester-city-wins-5-0": 1797386485.2170372
  },
  "queue": [
   {
@@ -1866,7 +1868,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Kathmandu records minimum temperature of 4°C today",
@@ -2359,29 +2361,6 @@
    ],
    "cat": "disaster",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Lingden's Second Innings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVG9pT3RZOEJrQ1BhLUdObXBnbHZfR2prenQ1azlKLTFYSms5UmhTUFhzQ3FJZ0FvVnZYN0xMV0ZYS0lyNUNoMUs1TXp5QW1tekMzcWhMbjBidFJ3NmJjRk9EM0dFWFZ6VExvbDZ1Z1FkVWtpNHoyQ003anN4Y3R6T19aeE8?oc=5",
-   "source": "myRepublica",
-   "ts": 1797380327,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Lingden's Second Innings",
-   "en": "Lingden's Second Innings",
-   "ne": "Lingden's Second Innings",
-   "imp": 3,
-   "tags": [
-    "Lingden",
-    "RPP",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -3092,20 +3071,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Manchester City Defeats Bradford City 5-0 to Reach Carabao Cup Semifinals",
+   "summary": "Manchester. French midfielder Ryan Cherki created opportunities for three goals, after which Manchester City defeated Bradford City by 5-0 goals....",
+   "link": "http://english.ratopati.com/story/91040/kerkis-excellent-performance-manchester-city-wins-5-0",
+   "source": "Ratopati EN",
+   "ts": 1797386286,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/image-1_tCE15KgV1R.webp",
+   "lang": "en",
+   "hl": "Manchester City Defeats Bradford City 5-0 to Reach Carabao Cup Semifinals",
+   "en": "Manchester City Defeats Bradford City 5-0 to Reach Carabao Cup Semifinals",
+   "ne": "Manchester City Defeats Bradford City 5-0 to Reach Carabao Cup Semifinals",
+   "imp": 1,
+   "tags": [
+    "ManchesterCity",
+    "CarabaoCup",
+    "Football"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796781052.3062687,
-   "en": "देउवा पक्षको महाधिवेशन- मतदानका लागि १५० भोटिङ मेसिन तयार",
-   "ne": "देउवा पक्षको महाधिवेशन- मतदानका लागि १५० भोटिङ मेसिन तयार",
-   "link": "https://www.setopati.com/social/404323",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796781688.0006542,
    "en": "Nepal issues five ordinances to ease investment ahead of infrastructure summit",
@@ -11674,10 +11665,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797386490.7554142,
+   "en": "Rajendra Lingden re-elected RPP chairman in Nepal, beating Gyanendra Bahadur Shahi by 801 votes",
+   "ne": "Rajendra Lingden re-elected RPP chairman in Nepal, beating Gyanendra Bahadur Shahi by 801 votes",
+   "link": "https://myrepublica.nagariknetwork.com/news/lingdens-second-innings-60-54.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797385867,
- "pending_since": null,
+ "updated": 1797386491,
+ "pending_since": 1797386485.2170372,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
