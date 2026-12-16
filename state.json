@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcGRSYVhWREp3UkEzOXlnY1VPWXFibWtOakxXT1FtUjFkczdkTGx2azNlNE5OaHZneUJRWmlWNWNwLVVnS0ZwZGlhdHcyZDdQV2hOTW9kRlNYaWh6ZDV0UzVuWEZ4VndLRHllbFp6RlpzMXBWRk1vSVZkS21nV0JZaW1uQmlmSm5sZF9RVC0tbGtLZUxqdW15WjM0TnBXZUFMdW9pTg?oc=5": 1797223855.3459916,
-  "http://english.ratopati.com/story/90822/bhotekoshi-flood-pain-in-saptari-51-people-missing-children-left-helpless": 1797223855.3459916,
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUF4TkQxcVhKSkkzZGJzQVMteGlHOGFkdG5RMm8wdDlkUFVaMWFoUUEtNjB5MWdjSGE4YVppY1IySHFZQUpIbmxSbHVWSm1rdDl3NDZuZnpkUjVuaUdLd25FMFVlUGVncGZwSmJUZ0pNcEtIeDRRaUhMUndVRmE3OHJlZWdKNU54SDJnZUxyTVhERnJOVWpsOG9JMA?oc=5": 1797224486.9325418,
   "https://theannapurnaexpress.com/story/69589": 1797224486.9325418,
   "https://gorkhapatraonline.com/news/232632": 1797224486.9325418,
@@ -1736,7 +1734,11 @@
   "https://gorkhapatraonline.com/news/232854": 1797396649.2263923,
   "http://english.ratopati.com/story/91063/leap-in-revenue-collection-revenue-collected-in-mangsir-was-rs-1878-billion-more-than-the-target": 1797396649.2263923,
   "https://baahrakhari.com/detail/510243": 1797396649.2263923,
-  "https://gorkhapatraonline.com/news/232853": 1797396649.2263923
+  "https://gorkhapatraonline.com/news/232853": 1797396649.2263923,
+  "https://thehimalayantimes.com/nepal/766kg-gold-seized-from-four-chinese-women-at-pokhara-airport": 1797397286.6958668,
+  "https://www.setopati.com/social/404942": 1797397286.6958668,
+  "https://english.khabarhub.com/2026/16/579580/": 1797397286.6958668,
+  "https://english.khabarhub.com/2026/16/579556/": 1797397286.6958668
  },
  "queue": [
   {
@@ -4149,7 +4151,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "फैलिन थाल्यो झिप्रा देउरालीको पहिरो",
@@ -4636,29 +4638,6 @@
    "hits": 1
   },
   {
-   "title": "Social Security Fund Expands Investment Scope and Worker Coverage",
-   "summary": "Krishna Adhikari is the Deputy Executive Director of the Social Security Fund. He has been involved in the fund since...",
-   "link": "http://english.ratopati.com/story/91067/we-are-studying-the-possibility-of-providing-social-security-benefits-even-when-unemployed",
-   "source": "Ratopati EN",
-   "ts": 1797396434,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ka_dKM31vtW36.webp",
-   "lang": "en",
-   "hl": "Social Security Fund Expands Investment Scope and Worker Coverage",
-   "en": "Social Security Fund Expands Investment Scope and Worker Coverage",
-   "ne": "Social Security Fund Expands Investment Scope and Worker Coverage",
-   "imp": 3,
-   "tags": [
-    "SocialSecurityFund",
-    "Investment",
-    "Workers"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "बसन्तपुरमा मनाइयो राष्ट्रिय झण्डा दिवस",
    "summary": "राष्ट्रिय धरोहर संरक्षण प्रतिष्ठान नेपालको आयोजनामा विभिन्न क्षेत्रका व्यक्तित्वहरूको उपस्थितिमा राष्ट्रिय झण्डा बोकेर दिवस मनाइएको हो।",
    "link": "https://www.setopati.com/social/404940",
@@ -4912,17 +4891,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796791851.5532975,
-   "en": "Opposition Parties Urge Speaker DP Aryal to Convene Parliament",
-   "ne": "Opposition Parties Urge Speaker DP Aryal to Convene Parliament",
-   "link": "http://english.ratopati.com/story/90115/opposition-party-leaders-meet-speaker-dp-aryal",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796792488.4746187,
    "en": "Civil servants to contribute part of monthly salary to disaster relief fund",
@@ -13502,10 +13470,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797397292.2319431,
+   "en": "Nepal's Social Security Fund Expands Investment Scope and Worker Coverage",
+   "ne": "Nepal's Social Security Fund Expands Investment Scope and Worker Coverage",
+   "link": "http://english.ratopati.com/story/91067/we-are-studying-the-possibility-of-providing-social-security-benefits-even-when-unemployed",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797396665,
- "pending_since": null,
+ "updated": 1797397292,
+ "pending_since": 1797397286.6958668,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
