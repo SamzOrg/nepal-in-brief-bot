@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeUF4TkQxcVhKSkkzZGJzQVMteGlHOGFkdG5RMm8wdDlkUFVaMWFoUUEtNjB5MWdjSGE4YVppY1IySHFZQUpIbmxSbHVWSm1rdDl3NDZuZnpkUjVuaUdLd25FMFVlUGVncGZwSmJUZ0pNcEtIeDRRaUhMUndVRmE3OHJlZWdKNU54SDJnZUxyTVhERnJOVWpsOG9JMA?oc=5": 1797224486.9325418,
-  "https://theannapurnaexpress.com/story/69589": 1797224486.9325418,
-  "https://gorkhapatraonline.com/news/232632": 1797224486.9325418,
   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTFhIT2Fjd3dQM3ZITkRxLWVRcTBqOHN0dzJWV0ZtaGlIM0ZkWnBobmF2MVBEVUdpN1R5TE5GU2puMEhWMnhDWkpoSS1fdGUwLVZpTG1lb0JuY2NRWVI5UlhKQmFkek84TFUwODFGNURYdXg1bmhGbkNFMUp6TlQtYmtsMDlRRUd0azI3eUxZTXBOdWtnUV9yLWU5b20xWUp2Tl8zeV85NWFjbTFuRGpSU3EySzUwWGpReHMzaHJNZGF4MEVsU1pOajEtMktxTTB3NkpvMC0zdVd2cEMxakppQlpwaEJiUHM3NHQ4?oc=5": 1797225056.3891773,
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcUFKVFNDSkpzU2haZzJNaWJmS0xrVlYwWnNLSWFETXNiRGFnX2hUckw4NmlaMkItRnZSdnRtTndiYmMtcVE4QjlYMFRLLVc5Wk45d3BscjhPRl9IRzFSZlVrV0k2bWVlZnV0cEJ5ZVRyNUdZTUdCVk15UWZoU1NPalV1Rmd1X0Myakt3b05RMWtZWUY3UHV4d1pxMA?oc=5": 1797225056.3891773,
   "https://www.ujyaaloonline.com/detail/134431": 1797225056.3891773,
@@ -1738,7 +1735,8 @@
   "https://thehimalayantimes.com/nepal/766kg-gold-seized-from-four-chinese-women-at-pokhara-airport": 1797397286.6958668,
   "https://www.setopati.com/social/404942": 1797397286.6958668,
   "https://english.khabarhub.com/2026/16/579580/": 1797397286.6958668,
-  "https://english.khabarhub.com/2026/16/579556/": 1797397286.6958668
+  "https://english.khabarhub.com/2026/16/579556/": 1797397286.6958668,
+  "https://kathmandupost.com/world/2026/12/16/g20-takeaways-a-win-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai": 1797397853.7027283
  },
  "queue": [
   {
@@ -4752,29 +4750,6 @@
    "hits": 1
   },
   {
-   "title": "Dr Govinda KC's health deteriorates as he continues hunger strike in Bardibas",
-   "summary": "Kathmandu, December 16 The health condition of Dr Govinda KC, who has been on a hunger strike in Bardibas since December 11, has become increasingly critical. KC, who began his fast-unto-death at the Bardibas Chamber of...",
-   "link": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797395446,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Dr-Govind-KC-1024x576-1.jpg",
-   "lang": "en",
-   "hl": "Dr Govinda KC's health deteriorates as he continues hunger strike in Bardibas",
-   "en": "Dr Govinda KC's health deteriorates as he continues hunger strike in Bardibas",
-   "ne": "Dr Govinda KC's health deteriorates as he continues hunger strike in Bardibas",
-   "imp": 3,
-   "tags": [
-    "DrGovindaKC",
-    "HungerStrike",
-    "Bardibas"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपथ्यलाई मेलबर्नमा भव्य स्वागत",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510245",
@@ -4888,20 +4863,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+   "summary": "In a video address on Monday, Putin defended Russia's military campaign in Ukraine, denied it was an invasion and cast himself as ready for peace.",
+   "link": "https://kathmandupost.com/world/2026/12/16/g20-takeaways-a-win-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai",
+   "source": "Kathmandu Post",
+   "ts": 1797383454.4566493,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+   "en": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+   "ne": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI",
+   "imp": 1,
+   "tags": [
+    "G20",
+    "Russia",
+    "XiJinping"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796792488.4746187,
-   "en": "Civil servants to contribute part of monthly salary to disaster relief fund",
-   "ne": "Civil servants to contribute part of monthly salary to disaster relief fund",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONlhEak5RQVN1LTg4b0VVMWpDRThNVjZTLVgyRlotZ1p0aGFoY0R1dmx3M0d1UUxxdlBRZnNCVVlfbzNBZmlieVdIZlBaRTNQZUdBYmZQeTh3cE85VUlYQ1EtXzFuajdaa1pHRS03TWE4Zk1rMVpVZUlHbUVwcGc3UHFyeVBHSHZ6Y19HZjVVSmZoSGU4cV9QR0F5MXFTSmJSY0hIdm9GZXpYTHhmb0UzempZenBESUtXc0E1LTc0SVJ2S1pibHpjWGhlZ2c3RU9PWXJ3cmZtUXA4UVpH?oc=5",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796793055.0457938,
    "en": "दशौं राष्ट्रिय खेलकुद: १० हजार मिटर दौडमा राजन रोकायाले जिते स्वर्ण",
@@ -13481,9 +13468,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797397861.993783,
+   "en": "Dr Govinda KC's Health Critical on Hunger Strike in Bardibas",
+   "ne": "Dr Govinda KC's Health Critical on Hunger Strike in Bardibas",
+   "link": "https://english.onlinekhabar.com/govinda-kc-health-deteriorates.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797397292,
+ "updated": 1797397862,
  "pending_since": 1797397286.6958668,
  "fb_blocks": [
   1790350880.4125228,
