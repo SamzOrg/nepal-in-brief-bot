@@ -1724,7 +1724,9 @@
   "https://gorkhapatraonline.com/news/232821": 1797379292.0622792,
   "https://risingnepaldaily.com/news/89819": 1797379292.0622792,
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOENzb2xjRW1XcmtTTEVNemZzRXZKcUwtN3UxT1JMNTJPcXJkZWlYS0FOc0JaSkN0dFZpM1Nqc3VQdV9BbG9tZjVUbDY2OHZtZkF6MV9Sc280Ylc3RHVQSlJoOG1xNno1d1V5dEMya29CSmUwRjFzNURETWhqMVhkM0h4RGYwYUdocW1WMzNPenJDdmRZdTZTUkhKWVrSAaABQVVfeXFMUGw3S0ZiekI5OEhVWG5SRmNtQzdIS0RCS3ZGVjMyLU1mSVZIdnkycWZQdnVyd3FLb2VJblpRb1Rrc0RHaS0tUnUtNUt1VW55WUcwRXlmVkFUSE5MNFJiRFZ0cUNKLVdiTDROTDBKY3NVQjJ3NllzWmhzMVk4NndVRTB3NUpib1gwYmc0bkdNX3FtUlZJSk9HT09YWVN2ZU0yeQ?oc=5": 1797379292.0622792,
-  "https://risingnepaldaily.com/news/89818": 1797379292.0622792
+  "https://risingnepaldaily.com/news/89818": 1797379292.0622792,
+  "https://english.khabarhub.com/2026/16/579431/": 1797380454.414302,
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX0NjaEtjcHZ2VkRVdFZmQzBPc2V5UU9SV1VyWDJSUlJZOXJjR3djYXltcjlGZkJwUzFtdlRqRkJCcVpWTng0TXFfN0xVQWJ2cTE1UDRteENRR3MtZkEtYVR6bXRTRk1Mem93S0dsSlhsOXZPNUc3ZTZrWW1qWlhrTHh3?oc=5": 1797380454.414302
  },
  "queue": [
   {
@@ -1790,28 +1792,6 @@
     "MunicipalCouncil"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सङ्घीयता र समाजवादको लागि अग्रगामी मोर्चा : उपेन्द्र यादव",
-   "summary": "जीवछ यादवसिरहा, मङ्सिर २९ गते । अग्रगामी मोर्चाको नेता जनता समाजवादी पार्टी नेपालका अध्यक्ष उपेन्द्र यादवले सङ्घीयता र समाजवादको जग बलियो बनाउन अग्रगामी मोर्चा गठन भएको बताउनु भएको...",
-   "link": "https://gorkhapatraonline.com/news/232813",
-   "source": "Gorkhapatra",
-   "ts": 1797353901,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396600/conversions/unnamed-original.jpg",
-   "lang": "ne",
-   "hl": "सङ्घीयता र समाजवादको लागि अग्रगामी मोर्चा : उपेन्द्र यादव",
-   "en": "सङ्घीयता र समाजवादको लागि अग्रगामी मोर्चा : उपेन्द्र यादव",
-   "ne": "सङ्घीयता र समाजवादको लागि अग्रगामी मोर्चा : उपेन्द्र यादव",
-   "imp": 3,
-   "tags": [
-    "IndianCitizen",
-    "UnopenedFunds"
-   ],
-   "cat": "crime",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -10556,9 +10536,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797380462.2901769,
+   "en": "सङ्घीयता र समाजवादको जग बलियो बनाउन अग्रगामी मोर्चा गठन भएको उपेन्द्र यादवको भनाइ",
+   "ne": "सङ्घीयता र समाजवादको जग बलियो बनाउन अग्रगामी मोर्चा गठन भएको उपेन्द्र यादवको भनाइ",
+   "link": "https://gorkhapatraonline.com/news/232813",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797379866,
+ "updated": 1797380464,
  "pending_since": 1797379858.462158,
  "fb_blocks": [
   1790350880.4125228,
