@@ -2070,28 +2070,6 @@
    "hits": 1
   },
   {
-   "title": "परराष्ट्रमन्त्री खनाल र सिरियाका मन्त्रीबीच टेलिफोन वार्ता",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510444",
-   "source": "Baahrakhari",
-   "ts": 1797520320,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "परराष्ट्रमन्त्री खनाल र सिरियाका मन्त्रीबीच टेलिफोन वार्ता",
-   "en": "परराष्ट्रमन्त्री खनाल र सिरियाका मन्त्रीबीच टेलिफोन वार्ता",
-   "ne": "परराष्ट्रमन्त्री खनाल र सिरियाका मन्त्रीबीच टेलिफोन वार्ता",
-   "imp": 2,
-   "tags": [
-    "Khanal",
-    "SyriaTalk"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Man found dead in stream in Lamjung",
    "summary": "LAMJUNG: A 56-year-old man was found dead in Dhopsekhola in Rainas Municipality-6 of Lamjung district on Thursday. The deceased has been identified as Jagat Chiluwal, a resident of Dhamilikuwa in the same municipality,...",
    "link": "https://english.khabarhub.com/2026/17/579783/",
@@ -2230,29 +2208,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510452",
-   "source": "Baahrakhari",
-   "ts": 1797527876,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
-   "en": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
-   "ne": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
-   "imp": 3,
-   "tags": [
-    "CyberCrime",
-    "Police",
-    "Kathmandu"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "पोखरामा अन्तरकलेज तथा क्याम्पसस्तरीय क्रिकेट प्रतियोगिता हुने",
@@ -11064,9 +11019,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797549653.8304772,
+   "en": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
+   "ne": "सामाजिक सञ्जालमा महिलाको चरित्रहत्या गर्ने चारजना पक्राउ",
+   "link": "https://baahrakhari.com/detail/510452",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797549079,
+ "updated": 1797549655,
  "pending_since": 1797549074.6140368,
  "fb_blocks": [
   1790350880.4125228,
