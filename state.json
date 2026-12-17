@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ab0IzeTE2ODdQeWUweDRLcDg2bVdzOWh1aVBxWVNxQmRLOXhzLTJtOWh2SXBIOVFza3JVOGcyU1JUbnRDSTh1WF8wQlhQNldubFNZcmdUaXdCSW9pSXZVdU10NnA2cTd1NDZiN1JrLTRQNUg4RVEwd1RHZXI?oc=5": 1797328892.4916692,
-  "https://baahrakhari.com/detail/510173": 1797328892.4916692,
-  "https://english.khabarhub.com/2026/15/579483/": 1797328892.4916692,
-  "http://english.ratopati.com/story/90996/govinda-kcs-movement-is-being-run-by-a-foreign-agency-sunil-sharma": 1797328892.4916692,
-  "https://kathmandupost.com/world/2026/12/15/no-contact-with-at-least-50-miners-trapped-in-india-coal-mine-36-hours-after-blast": 1797328892.4916692,
   "http://english.ratopati.com/story/91000/antos-explosive-century-kuwait-defeats-uae": 1797329457.5959237,
   "http://english.ratopati.com/story/90999/a-society-that-asks-ai-about-illnesses-before-doctors": 1797329457.5959237,
   "https://english.khabarhub.com/2026/15/579479/": 1797329457.5959237,
@@ -1896,7 +1891,12 @@
   "https://gorkhapatraonline.com/news/233014": 1797500449.8475869,
   "https://www.ujyaaloonline.com/detail/134541": 1797501062.3805568,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFN4X2pfaTFnXzlxS3F1ekx0cnNBYzBvWkFROHoxWl9FTWhndTBSU2xnVW9XQ01sY1YwZFBxRXMtUEs3b29ZR0RTWFBNVXh3a0JzWHlzSWZRRERTa2ZlcGFhOE40eHl0cVlQM0VIQWNONXpxNVQ4M2hRajc1VUZoTmRMZGQ2M2hvMTliNE9BbTF2SUhvaGRsT09LVlNkY3dpMTg1T2VCVQ?oc=5": 1797501062.3805568,
-  "https://gorkhapatraonline.com/news/233018": 1797501062.3805568
+  "https://gorkhapatraonline.com/news/233018": 1797501062.3805568,
+  "https://baahrakhari.com/detail/510402": 1797501695.3084176,
+  "http://english.ratopati.com/story/91300/icc-world-cup-qualifiers-playoff-italy-defeated-by-kuwait": 1797501695.3084176,
+  "https://risingnepaldaily.com/news/89888": 1797501695.3084176,
+  "http://english.ratopati.com/story/91299/digital-monitoring-in-complaint-management-hello-government-becoming-an-integrated-system": 1797501695.3084176,
+  "https://kathmandupost.com/world/2026/12/17/eight-killed-dozens-wounded-in-russian-strikes-on-ukraine-s-zaporizhzhia-kharkiv": 1797501695.3084176
  },
  "queue": [
   {
@@ -1941,50 +1941,6 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कर, शुल्क र दस्तुर बुझाउन पुस मसान्तसम्मको समय",
-   "summary": "अर्थ मन्त्रालयले यस्तो सुविधा उपयोग गर्न पाउने म्याद २०८३ पुस मसान्तसम्म पुर्‍याएको छ।",
-   "link": "https://www.setopati.com/kinmel/economy/405011",
-   "source": "Setopati",
-   "ts": 1797472850,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "कर, शुल्क र दस्तुर बुझाउन पुस मसान्तसम्मको समय",
-   "en": "कर, शुल्क र दस्तुर बुझाउन पुस मसान्तसम्मको समय",
-   "ne": "कर, शुल्क र दस्तुर बुझाउन पुस मसान्तसम्मको समय",
-   "imp": 3,
-   "tags": [
-    "Tax",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "सडक मर्मत",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510349",
-   "source": "Baahrakhari",
-   "ts": 1797472590,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सडक मर्मत",
-   "en": "सडक मर्मत",
-   "ne": "सडक मर्मत",
-   "imp": 2,
-   "tags": [
-    "RoadRepair",
-    "सडक"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -4454,7 +4410,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "राष्ट्रसंघीय महासचिव चयनमा गतिरोध कायमै, दोस्रोपटक नेतृत्व रिक्त हुने जोखिम",
@@ -4911,29 +4867,6 @@
     "Diplomacy"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "A century of ODIs awaits Rohit Paudel in Kirtipur",
-   "summary": "Five years after travelling to Oman with no expectation of playing, 24-year-old Rohit Kumar Paudel steps onto the Kirtipur turf against Namibia on Friday to become the first Nepali to play 100 One-Day Internationals.",
-   "link": "https://kathmandupost.com/cricket/2026/12/17/a-century-of-odis-awaits-rohit-paudel-in-kirtipur",
-   "source": "Kathmandu Post",
-   "ts": 1797477667.0116642,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "A century of ODIs awaits Rohit Paudel in Kirtipur",
-   "en": "A century of ODIs awaits Rohit Paudel in Kirtipur",
-   "ne": "A century of ODIs awaits Rohit Paudel in Kirtipur",
-   "imp": 3,
-   "tags": [
-    "RohitPaudel",
-    "Cricket",
-    "ODI"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6515,20 +6448,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+   "summary": "A child was among those killed as Russian strikes hit residential areas in Zaporizhzhia and Kharkiv, setting an apartment block ablaze.",
+   "link": "https://kathmandupost.com/world/2026/12/17/eight-killed-dozens-wounded-in-russian-strikes-on-ukraine-s-zaporizhzhia-kharkiv",
+   "source": "Kathmandu Post",
+   "ts": 1797487296.2762506,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+   "en": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+   "ne": "Eight killed, dozens wounded in Russian strikes on Ukraine's Zaporizhzhia, Kharkiv",
+   "imp": 1,
+   "tags": [
+    "Ukraine",
+    "Russia",
+    "Zaporizhzhia"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796896890.407487,
-   "en": "आङ्देम्बेले संसद्को हिउँदे अधिवेशन नबोलाएमा राष्ट्रपतिसमक्ष समावेदन दिने घोषणा",
-   "ne": "आङ्देम्बेले संसद्को हिउँदे अधिवेशन नबोलाएमा राष्ट्रपतिसमक्ष समावेदन दिने घोषणा",
-   "link": "https://www.setopati.com/politics/404481",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796897474.425997,
    "en": "Tribhuvan University to assess academic level of teachers in its 1,053 affiliated campuses",
@@ -15141,9 +15086,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797501700.8037915,
+   "en": "Rohit Paudel to become Nepal's first cricketer to play 100 ODIs in Kirtipur vs Namibia",
+   "ne": "Rohit Paudel to become Nepal's first cricketer to play 100 ODIs in Kirtipur vs Namibia",
+   "link": "https://kathmandupost.com/cricket/2026/12/17/a-century-of-odis-awaits-rohit-paudel-in-kirtipur",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797501067,
+ "updated": 1797501702,
  "pending_since": 1797500374.68891,
  "fb_blocks": [
   1790350880.4125228,
