@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQnBQQ2xwc1BwWTN3LVNxT2xpN1ZMLXJPRTcyMlNORzk0ZXk1aVFoQ2QzblFMd3RUVDZ1N0hpMkhzRTFiUnpIWjdDbmE2aDZNVjY3VkdGbDlfcG9lSHVPZV85c2xaUGlxWjN1Z3JzNERLREZsQjJkeEp5OUZzei1vZFZ1cDdOUFhHQnZCdlZHZTVFZ2c3d1p3aHVleWNqZkhFdGc?oc=5": 1797335455.7553437,
-  "https://baahrakhari.com/detail/510195": 1797335455.7553437,
-  "https://gorkhapatraonline.com/news/232792": 1797335455.7553437,
-  "https://www.ujyaaloonline.com/detail/134479": 1797335455.7553437,
-  "https://www.ujyaaloonline.com/detail/134478": 1797335455.7553437,
   "https://www.setopati.com/kinmel/banking/404910": 1797336093.76788,
   "https://www.gorkhapatraonline.com/news/232792": 1797336093.76788,
   "https://www.gorkhapatraonline.com/news/232789": 1797336093.76788,
@@ -1946,7 +1941,11 @@
   "https://gorkhapatraonline.com/news/233034": 1797507652.4295862,
   "https://www.setopati.com/kinmel/medical/405074": 1797507652.4295862,
   "http://english.ratopati.com/story/91317/makawanpur-players-train-for-womens-gold-cup": 1797507652.4295862,
-  "https://gorkhapatraonline.com/news/233033": 1797507652.4295862
+  "https://gorkhapatraonline.com/news/233033": 1797507652.4295862,
+  "https://baahrakhari.com/detail/510421": 1797508262.3255217,
+  "https://www.ujyaaloonline.com/detail/134547": 1797508262.3255217,
+  "https://english.onlinekhabar.com/deuba-faction-refuses-ec-decision.html": 1797508262.3255217,
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd1pMWmx4N09GeHZCXzRnb05XVkgyLUJPemlXNWRYV09KZDRITHlaMDczeUp5U3hOY1NNdTNGZ3JCYjljVzlBNGdRZW5yRkRuUG1iaXVrNGRaWkhPRFVfalgwREtsUWUtdWsyYWVaM1RDQ1AzU1NIRzBhZ25OSVJpc1huNWt6VmhJZkVBeGNKRjl4blU?oc=5": 1797508262.3255217
  },
  "queue": [
   {
@@ -1995,29 +1994,6 @@
    "hits": 1
   },
   {
-   "title": "कस्ता छन् बुधबार लाभांश घोषणा गरेका यी ३ कम्पनी?",
-   "summary": "धेरैलाई कुनै कम्पनीले लाभांश घोषणा गरेपछि सेयर किन्न मन लाग्न सक्छ। तर लाभांशको लोभमा लगानी गर्नुअघि कम्पनीको कमाइ, खराब कर्जा र अहिलेको सेयर मूल्य पनि हेर्नुपर्छ। यी तीन लघुवित्तको वित्तीय अवस्थाले लगानीकर्तालाई के...",
-   "link": "https://www.setopati.com/kinmel/banking/404992",
-   "source": "Setopati",
-   "ts": 1797479023,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "कस्ता छन् बुधबार लाभांश घोषणा गरेका यी ३ कम्पनी?",
-   "en": "कस्ता छन् बुधबार लाभांश घोषणा गरेका यी ३ कम्पनी?",
-   "ne": "कस्ता छन् बुधबार लाभांश घोषणा गरेका यी ३ कम्पनी?",
-   "imp": 3,
-   "tags": [
-    "Dividend",
-    "StockMarket",
-    "लाभांश"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "FIFA Peace Prize Postponed for Revision Amidst Controversy",
    "summary": "Doha. Following controversy, the FIFA Peace Prize will not be awarded this year and preparations are underway to revise it...",
    "link": "http://english.ratopati.com/story/91227/fifa-peace-prize-being-revised-after-controversy-will-not-be-awarded-this-year",
@@ -2038,52 +2014,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित मगर भाषा",
-   "summary": "",
-   "link": "https://gorkhapatraonline.com/news/232963",
-   "source": "Gorkhapatra",
-   "ts": 1797479286,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396795/conversions/6-original.jpg",
-   "lang": "ne",
-   "hl": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित मगर भाषा",
-   "en": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित मगर भाषा",
-   "ne": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित मगर भाषा",
-   "imp": 2,
-   "tags": [
-    "Gorkhapatra",
-    "MagarLanguage",
-    "सञ्चार"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "एकल महिलाका लागि घर",
-   "summary": "जुम्ला समाचारदाताजुम्ला, पुस २ गते । तिला गाउँपालिका-८, जुम्लाकोटकी ५१ वर्षीय नौसेरी बस्नेतको घर स्थानीय सरकारले निर्माण गरिदिने भएको छ । श्रीमान्को निधनपछि दुई अपाङ्गता भएका छोरास...",
-   "link": "https://gorkhapatraonline.com/news/232962",
-   "source": "Gorkhapatra",
-   "ts": 1797478904,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396794/conversions/photo-jumlakot-1024x768-original.jpg",
-   "lang": "ne",
-   "hl": "एकल महिलाका लागि घर",
-   "en": "एकल महिलाका लागि घर",
-   "ne": "एकल महिलाका लागि घर",
-   "imp": 2,
-   "tags": [
-    "SingleWomen",
-    "Housing",
-    "एक्लमहिला"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "बुद्धमूर्ति मर्मत गरिँदै",
@@ -3673,7 +3603,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Recall envoy from Nepal for probe, says ex-MP",
@@ -3740,29 +3670,6 @@
    ],
    "cat": "society",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Police hunt foreigners running fraud and gambling rackets",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV01XVFplWjY5ZXVTdXBmUmFOZVBBbXZ4NFEtRkN4Ul9LM2t5ZWhmYnd6OXR3aTR1Y294dTg2R0p0dm1xbjdOcnNRZllDUEYtN0NETzEwY0dqVlM1VGpZUXRtWGVnSDh5TE5IY2tza2pzcmpoeFEzVXZqWURqUDFibXduVlp0bXpHUDlXT21NSnhCb1FxSHF0OFlVS1BQZW1wYTJZMTRUOExXcjhaWlVRUWdPeUVtYXM?oc=5",
-   "source": "myRepublica",
-   "ts": 1797479100,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police hunt foreigners running fraud and gambling rackets",
-   "en": "Police hunt foreigners running fraud and gambling rackets",
-   "ne": "Police hunt foreigners running fraud and gambling rackets",
-   "imp": 2,
-   "tags": [
-    "Police",
-    "Fraud",
-    "Gambling"
-   ],
-   "cat": "crime",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -6776,29 +6683,6 @@
    "hits": 2
   },
   {
-   "title": "मुलुकलाई प्रतिक्रान्तिको दिशातर्फ धकेलिँदैछः नेत्रविक्रम चन्द",
-   "summary": "",
-   "link": "https://www.setopati.com/politics/405078",
-   "source": "Setopati",
-   "ts": 1797507197,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "मुलुकलाई प्रतिक्रान्तिको दिशातर्फ धकेलिँदैछः नेत्रविक्रम चन्द",
-   "en": "मुलुकलाई प्रतिक्रान्तिको दिशातर्फ धकेलिँदैछः नेत्रविक्रम चन्द",
-   "ne": "मुलुकलाई प्रतिक्रान्तिको दिशातर्फ धकेलिँदैछः नेत्रविक्रम चन्द",
-   "imp": 3,
-   "tags": [
-    "NetraVikramChand",
-    "Biplav",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Rajendrakrishna Shrestha Announces Candidacy for Tanahun District President of Nepali Congress",
    "summary": "Pokhara. Rajendrakrishna Shrestha has announced his candidacy for the post of District President for the 15th District Convention of Nepali...",
    "link": "http://english.ratopati.com/story/91321/rajendra-announces-panel-for-tanahun-congress-leadership",
@@ -6984,17 +6868,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796902857.5446582,
-   "en": "Deuba Faction Elects Shashank Koirala President Amidst Nepali Congress Internal Split",
-   "ne": "Deuba Faction Elects Shashank Koirala President Amidst Nepali Congress Internal Split",
-   "link": "http://english.ratopati.com/story/90330/will-deuba-congress-carry-the-hindu-agenda",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796903463.467312,
    "en": "Nepal Posts 11% Rise in Tourism Receipts in First Nine Months of 2026",
@@ -15607,10 +15480,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797508265.9733903,
+   "en": "मुलुकलाई प्रतिक्रान्तिको दिशातर्फ धकेलिँदैछः नेत्रविक्रम चन्द",
+   "ne": "मुलुकलाई प्रतिक्रान्तिको दिशातर्फ धकेलिँदैछः नेत्रविक्रम चन्द",
+   "link": "https://www.setopati.com/politics/405078",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797507662,
- "pending_since": null,
+ "updated": 1797508267,
+ "pending_since": 1797508262.3255217,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
