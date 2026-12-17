@@ -1783,7 +1783,14 @@
   "https://www.gorkhapatraonline.com/news/232953": 1797478272.6969154,
   "https://www.gorkhapatraonline.com/news/232952": 1797478272.6969154,
   "https://www.gorkhapatraonline.com/news/232951": 1797478272.6969154,
-  "https://www.gorkhapatraonline.com/news/232950": 1797478272.6969154
+  "https://www.gorkhapatraonline.com/news/232950": 1797478272.6969154,
+  "http://english.ratopati.com/story/91224/what-did-prime-minister-shah-say-about-the-attack-on-nepali-peacekeepers-in-syria": 1797478847.7573247,
+  "https://www.setopati.com/social/405018": 1797478847.7573247,
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNGhtNnRUUWdlbmxWUW9jVGhSTFdpd1NlMFFtQjlBQmlGUDNsWW4tczBraXFtQ216RDM4d0M3TDhKaUUtakljYWMtMGhKcGg0RDlXM2YtVHNhelNuQjFUU3hRTDhsMU1XRVUtOVV1QmdXZHBydFpIQU1CN2NMbXY4MDF2THNmWkZqNVhXQmhyQVpoYllYb2dRc3JwdmQyanUySUlGMEoyM0xaUnVzc1NaeHVxN3UwdVhoRkZFNkZ1Z2E3bUpnVEhDdFBNRzVzclF2?oc=5": 1797478847.7573247,
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUGJCa0dkOFJVV0RldXpRVW80aTdjUWlXWXJObVkwcXNSejYySW9PbXZLczY4U2Q1TF9MTkgyQUZCV2hRNDFZZ1d4NDZZUlZVYnNldjFBVkRBLTB5QXpaa1FvNUh1akpSaF9Cci0tMGE5WWFfV21qTlJpWFpqcWlYT3JmTWl6T2NIOUx5Y0ZwUGVSeEJLcUY2RUJ5NTJhb1drdnJvQzFCblR6SW9mbWN3NDROU3JTRmEyaGd0UUlqc1diUQ?oc=5": 1797478847.7573247,
+  "https://kathmandupost.com/national/2026/12/17/lamichhane-calls-for-impartial-probe-into-attack-on-nepali-peacekeepers": 1797478847.7573247,
+  "https://gorkhapatraonline.com/news/232961": 1797478847.7573247,
+  "https://baahrakhari.com/detail/510356": 1797478847.7573247
  },
  "queue": [
   {
@@ -3588,41 +3595,30 @@
    "hits": 1
   },
   {
-   "title": "Nepal Electricity Authority Urges Adherence to 'Right of Way' and Safety Distances for Power Infrastructure",
-   "summary": "Kathmandu. The Nepal Electricity Authority has urged to construct infrastructure only by adhering to the 'right of way' and safe...",
-   "link": "http://english.ratopati.com/story/91215/are-you-building-a-house-under-a-power-line-nea-sets-safe-distance-and-right-of-way",
-   "source": "Ratopati EN",
-   "ts": 1797475982,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bijuli_imuKEiQbxj.jpg",
-   "lang": "en",
-   "hl": "Nepal Electricity Authority Urges Adherence to 'Right of Way' and Safety Distances for Power Infrastructure",
-   "en": "Nepal Electricity Authority Urges Adherence to 'Right of Way' and Safety Distances for Power Infrastructure",
-   "ne": "Nepal Electricity Authority Urges Adherence to 'Right of Way' and Safety Distances for Power Infrastructure",
+   "title": "बूढीगण्डकी बाढीपीडितलाई सहयोग",
+   "summary": "गोरखा, पुस २ गते । उत्तरी गोरखाको धार्चे गाउँपालिकाका बूढीगण्डकी बाढीबाट प्रभावित ७४ बढी घरपरिवारलाई राहत सामग्री प्रदान गरिएको छ । धार्चे गाउँपालिकाको समन्वयमा नेपाल रेडक्रस सोसाइ...",
+   "link": "https://gorkhapatraonline.com/news/232961",
+   "source": "Gorkhapatra",
+   "ts": 1797478744,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/396792/conversions/sahayog-original.jpg",
+   "lang": "ne",
+   "hl": "बूढीगण्डकी बाढीपीडितलाई सहयोग",
+   "en": "बूढीगण्डकी बाढीपीडितलाई सहयोग",
+   "ne": "बूढीगण्डकी बाढीपीडितलाई सहयोग",
    "imp": 3,
    "tags": [
-    "NEA",
-    "Electricity",
-    "Safety"
+    "Budhigandaki",
+    "Flood",
+    "बाढीपीडित"
    ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
+   "cat": "disaster",
+   "val": 1,
+   "teaser": true,
    "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796873482.015438,
-   "en": "Indian Minister Nitin Gadkari speaks at Nepal Infrastructure Summit in Kathmandu",
-   "ne": "Indian Minister Nitin Gadkari speaks at Nepal Infrastructure Summit in Kathmandu",
-   "link": "https://kathmandupost.com/money/2026/12/10/nepal-seeks-to-reassure-private-sector-through-legal-reforms",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796874054.3237712,
    "en": "Probe links Geta medical college MBBS seat allocation to political pressure on official",
@@ -12235,9 +12231,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797478852.8320735,
+   "en": "Nepal Electricity Authority Urges Safe Distances from Power Lines",
+   "ne": "Nepal Electricity Authority Urges Safe Distances from Power Lines",
+   "link": "http://english.ratopati.com/story/91215/are-you-building-a-house-under-a-power-line-nea-sets-safe-distance-and-right-of-way",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797478278,
+ "updated": 1797478853,
  "pending_since": 1797478272.6969154,
  "fb_blocks": [
   1790350880.4125228,
