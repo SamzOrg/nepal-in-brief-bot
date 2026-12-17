@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXRzMm5OUkhlQ3lIeVJUbGFMNFJZSnhVNkxyR2c0V21jazk1UWU5d1Vtc0d2bzlpOXM4c0hXMHpCd29LeWwxeXJXemxneV9XWTJIUzdUM1k1WXFHRGptbUFYOWNLUWZBdjlsZzJmdVVwSmJuTV9FY21GSGhsMmpCcEhZZHAzb1ROSGJ3ZDZRQmxVLWVBXzVrbTBpZUlVSll4ejJ0T2IyQmJQUVFxY1pBc25zUk00UGRPTUJ0aUln?oc=5": 1797307284.2338448,
   "https://www.ujyaaloonline.com/detail/134461": 1797307853.1404243,
   "https://www.setopati.com/social/404866": 1797307853.1404243,
   "https://baahrakhari.com/detail/510133": 1797307853.1404243,
@@ -1799,7 +1798,8 @@
   "https://gorkhapatraonline.com/news/232962": 1797480082.6954684,
   "http://english.ratopati.com/story/91222/two-arrested-for-selling-fake-watches-for-rs-15000": 1797480082.6954684,
   "https://gorkhapatraonline.com/news/232959": 1797480082.6954684,
-  "https://gorkhapatraonline.com/news/232957": 1797480082.6954684
+  "https://gorkhapatraonline.com/news/232957": 1797480082.6954684,
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd2RNU0I5Y21UNW43U0RsTXVUWFhjd0ZyWGJDZl9hTlZYNVlyT1YyQUc5OFJ3NF9ZekxRUGJxeUlqd29keWdDZ0cySnNVOVRCcnppRFhwTUNlNnZ1ZWhjQV9IZ1J5bzdzZm1oeTRSRFlsdXBfdl9CVTByUVM4SXdTa2I3cHc0a2hBR0hXTXM0bjd4cVNXeF9lR2d4MG0xaXE4NENUWDkzVjNBZ0ZoQlYzemJsY9IBuAFBVV95cUxPMElDb0tKbFZPYUFFbTJ2RXNmR1h5aU9mdWZqeEVWUEFyVFE5TTluMHZ0MWwxMnRpS2xkWmU2MEY2ZktMc0U4TDFtVGhvcDRac1JlS2F2M1k3b0plOVlxb1hTN3RPVkhXVWczZmtHQk9kZ045MTlfaG5aX0czMG4wTHZmT2xWVVFHVWdMVlhNSmZZX0hKWWFrZGNZNFM5SUFPbDJGUk9QYVdIcnNZZ21YN0ROMGpUak9r?oc=5": 1797480648.43438
  },
  "queue": [
   {
@@ -3649,29 +3649,6 @@
    "hits": 1
   },
   {
-   "title": "All hydro projects to get RCOD extension",
-   "summary": "By A Staff Reporter, Kathmandu, Dec. 17: The Nepal Electricity Authority (NEA) has decided to extend the Required Commer...",
-   "link": "https://risingnepaldaily.com/news/89873",
-   "source": "Rising Nepal",
-   "ts": 1797479162,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "All hydro projects to get RCOD extension",
-   "en": "All hydro projects to get RCOD extension",
-   "ne": "All hydro projects to get RCOD extension",
-   "imp": 4,
-   "tags": [
-    "HydroPower",
-    "RCOD",
-    "Electricity"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "कस्ता छन् बुधबार लाभांश घोषणा गरेका यी ३ कम्पनी?",
    "summary": "धेरैलाई कुनै कम्पनीले लाभांश घोषणा गरेपछि सेयर किन्न मन लाग्न सक्छ। तर लाभांशको लोभमा लगानी गर्नुअघि कम्पनीको कमाइ, खराब कर्जा र अहिलेको सेयर मूल्य पनि हेर्नुपर्छ। यी तीन लघुवित्तको वित्तीय अवस्थाले लगानीकर्तालाई के...",
    "link": "https://www.setopati.com/kinmel/banking/404992",
@@ -3994,17 +3971,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796875288.3375518,
-   "en": "नेपालको पूर्वाधारमा ह्याम मोडलको चर्चा, पाँच आयोजना प्रस्तावित",
-   "ne": "नेपालको पूर्वाधारमा ह्याम मोडलको चर्चा, पाँच आयोजना प्रस्तावित",
-   "link": "https://baahrakhari.com/detail/509628",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796875855.8502457,
    "en": "Five arrested in Bara and Jhapa with marijuana and brown heroin",
@@ -12617,10 +12583,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797480654.3460155,
+   "en": "NEA extends RCOD for all hydro projects under construction in Nepal",
+   "ne": "NEA extends RCOD for all hydro projects under construction in Nepal",
+   "link": "https://risingnepaldaily.com/news/89873",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797480089,
- "pending_since": null,
+ "updated": 1797480657,
+ "pending_since": 1797480648.43438,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
