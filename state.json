@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1UmdnTzRLOXBkYkxaVmFlZWZhTU9nRm15S0FzcG1kRXU4cXVTYlJjUTNLVmg0RFRfWVhIVFhmakpzam9UZWNLUmZqTGlVYnlfVDBOei01dC00RWFtQ3pQczZzNzdqWmF4ZXUzaE5WZHA?oc=5": 1797303049.5115817,
   "https://gorkhapatraonline.com/news/232727": 1797303685.43946,
   "https://risingnepaldaily.com/news/89786": 1797303685.43946,
   "https://baahrakhari.com/detail/510126": 1797303685.43946,
@@ -1778,7 +1777,11 @@
   "http://english.ratopati.com/story/91209/application-form-for-class-12-exam-opens": 1797475572.6404157,
   "https://www.setopati.com/social/405012": 1797475572.6404157,
   "http://english.ratopati.com/story/91208/warning-of-action-after-increasing-trend-of-dumping-garbage-and-construction-materials-on-the-banks-of-bagmati-river": 1797475572.6404157,
-  "http://english.ratopati.com/story/91207/national-identity-card-department-seeks-computer-engineer": 1797475572.6404157
+  "http://english.ratopati.com/story/91207/national-identity-card-department-seeks-computer-engineer": 1797475572.6404157,
+  "http://english.ratopati.com/story/91214/syria-and-turkey-condemn-death-of-nepali-peacekeeper-nepal-demands-accountability": 1797475856.9586499,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OX1FERWVqRzJQc2xRNENCemlmQ3QzVGFiZUxlcTRhbG9paS1Kb19SOTloM21TNTVncjQtRkcyeGtoTDl0RDBBUF9MTXo3U0ZzZlB4SlBfMVU?oc=5": 1797475856.9586499,
+  "https://english.khabarhub.com/2026/17/579672/": 1797475856.9586499,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxONklfZVF1QTBsNzlVSEFXUm9uU1dXNzJkMnc4VUNVMER5NWdZNW0zd1RxMkUzbzROUkRhaEpueGtwbm5oVm9GRFJDRHZoX3NlNWhWd01TTkplMDBOSjBFRDZPaDRyU0ZaOHhtOE9ERUdYOGl1UTd3VnhVZTFLOVdTR09WSEV6UjIweEZDSGtzVkkybnNNZGtBUkhwRlQ4MHdCQ1c4ZVpkZ3NVN1hTN2tXRVZyb3UwcDZUSEpFdzBDTjR0T1E3dkttWWFn?oc=5": 1797475856.9586499
  },
  "queue": [
   {
@@ -3309,29 +3312,6 @@
    "hits": 1
   },
   {
-   "title": "पाल्पाका गाउँबाट हराउँदै कुँडुले घर",
-   "summary": "बान्की मिलाएर छाएको छानो। ढुङ्गा र माटोको गारो, काठले टमक्क मिलाएका घरले कुनै समय पाल्पाका ग्रामीण बस्तीको पहिचान दिलाउँथे।",
-   "link": "https://www.setopati.com/social/405012",
-   "source": "Setopati",
-   "ts": 1797473549,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "पाल्पाका गाउँबाट हराउँदै कुँडुले घर",
-   "en": "पाल्पाका गाउँबाट हराउँदै कुँडुले घर",
-   "ne": "पाल्पाका गाउँबाट हराउँदै कुँडुले घर",
-   "imp": 4,
-   "tags": [
-    "Landslide",
-    "Palpa",
-    "Displacement"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Action Against Dumping in Bagmati River Banks",
    "summary": "Kathmandu. Action will be taken against those who dump waste and construction materials on the banks of the Bagmati River...",
    "link": "http://english.ratopati.com/story/91208/warning-of-action-after-increasing-trend-of-dumping-garbage-and-construction-materials-on-the-banks-of-bagmati-river",
@@ -3373,6 +3353,29 @@
    ],
    "cat": "tech",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Two killed, three injured in mixer truck-car collision in Siraha",
+   "summary": "SIRAHA: Two people were killed and three others injured when a mixer truck collided with a car near Bagaha in Karjanha Municipality-11, Siraha. According to Siraha Superintendent of Police (SP) Basudev Pathak, the...",
+   "link": "https://english.khabarhub.com/2026/17/579672/",
+   "source": "Khabarhub EN",
+   "ts": 1797475776,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2024/10/Khabar-Hub-News_Accident_1200px-630X-px-Final_2021.01.21-Upload-e1748330914908-400x220.webp",
+   "lang": "en",
+   "hl": "Two killed, three injured in mixer truck-car collision in Siraha",
+   "en": "Two killed, three injured in mixer truck-car collision in Siraha",
+   "ne": "Two killed, three injured in mixer truck-car collision in Siraha",
+   "imp": 4,
+   "tags": [
+    "RoadAccident",
+    "Siraha",
+    "सवारीदुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -11990,10 +11993,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797475866.603982,
+   "en": "पाल्पाका निस्दी-पूर्वखोलाका बस्तीहरूमा कुँडुले घरहरू अब मात्र १०-१२ बाँचिरहेका, ३०-भन्दा बढी थिईँन थोरैमा घटे",
+   "ne": "पाल्पाका निस्दी-पूर्वखोलाका बस्तीहरूमा कुँडुले घरहरू अब मात्र १०-१२ बाँचिरहेका, ३०-भन्दा बढी थिईँन थोरैमा घटे",
+   "link": "https://www.setopati.com/social/405012",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797475587,
- "pending_since": null,
+ "updated": 1797475868,
+ "pending_since": 1797475856.9586499,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
