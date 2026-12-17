@@ -1915,7 +1915,8 @@
   "https://baahrakhari.com/detail/510392": 1797500374.68891,
   "https://www.setopati.com/politics/405057": 1797500374.68891,
   "http://english.ratopati.com/story/91292/the-main-foundation-of-the-current-political-crisis-is-the-economy": 1797500374.68891,
-  "https://www.setopati.com/social/405056": 1797500374.68891
+  "https://www.setopati.com/social/405056": 1797500374.68891,
+  "https://gorkhapatraonline.com/news/233014": 1797500449.8475869
  },
  "queue": [
   {
@@ -6511,7 +6512,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Tag",
@@ -6556,29 +6557,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "स्वास्थ्य बिग्रिएपछि डा. केसीलाई हेलिकप्टरबाट ल्याइयो काठमाडौं",
-   "summary": "",
-   "link": "https://www.setopati.com/social/405058",
-   "source": "Setopati",
-   "ts": 1797499937,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "स्वास्थ्य बिग्रिएपछि डा. केसीलाई हेलिकप्टरबाट ल्याइयो काठमाडौं",
-   "en": "स्वास्थ्य बिग्रिएपछि डा. केसीलाई हेलिकप्टरबाट ल्याइयो काठमाडौं",
-   "ne": "स्वास्थ्य बिग्रिएपछि डा. केसीलाई हेलिकप्टरबाट ल्याइयो काठमाडौं",
-   "imp": 3,
-   "tags": [
-    "GovindaKC",
-    "Kathmandu",
-    "HelicopterRescue"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Philippines Vice President Sara Duterte Convicted in Impeachment Trial",
@@ -15296,9 +15274,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797500458.0608258,
+   "en": "स्वास्थ्य बिग्रिएपछि बर्दिवासबाट डा. गोविन्द केसी हेलिकप्टरमार्फत काठमाडौं ल्याइयो",
+   "ne": "स्वास्थ्य बिग्रिएपछि बर्दिवासबाट डा. गोविन्द केसी हेलिकप्टरमार्फत काठमाडौं ल्याइयो",
+   "link": "https://www.setopati.com/social/405058",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797500394,
+ "updated": 1797500460,
  "pending_since": 1797500374.68891,
  "fb_blocks": [
   1790350880.4125228,
