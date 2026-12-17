@@ -2047,28 +2047,6 @@
    "hits": 1
   },
   {
-   "title": "Innovation Ministry's initiatives gain momentum",
-   "summary": "KATHMANDU: The government has accelerated its programmes in science, technology and innovation, focusing on linking research with production, entrepreneurship and practical applications. According to the ministry's...",
-   "link": "https://english.khabarhub.com/2026/17/579771/",
-   "source": "Khabarhub EN",
-   "ts": 1797519491,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/06/Mahabir-Pun-400x220.jpg",
-   "lang": "en",
-   "hl": "Innovation Ministry's initiatives gain momentum",
-   "en": "Innovation Ministry's initiatives gain momentum",
-   "ne": "Innovation Ministry's initiatives gain momentum",
-   "imp": 2,
-   "tags": [
-    "InnovationMinistry",
-    "Nepal"
-   ],
-   "cat": "tech",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Today's News in a Nutshell",
    "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Govt steps up reconstruction and resettlement plans for Rasuwa...",
    "link": "https://english.khabarhub.com/2026/17/579743/",
@@ -2434,29 +2412,6 @@
     "गुल्मी"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "विचौलियामा सक्रिय रहेको आरोपमा पाँच जना पक्राउ",
-   "summary": "सरिता दाहाल हेटौंडा, पुस २ गते । जग्गा कारोवारलगायतको विषयमा मालपोत कार्यालय परिसरमै बसेर विचौलिया गरेको आरोपमा जिल्ला प्रहरी कार्यालय मकवानपुरले ५ जनालाई नियन्त्रणमा लिएको छ ।मालप...",
-   "link": "https://gorkhapatraonline.com/news/233063",
-   "source": "Gorkhapatra",
-   "ts": 1797528898,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396942/conversions/pakrau-original.jpg",
-   "lang": "ne",
-   "hl": "विचौलियामा सक्रिय रहेको आरोपमा पाँच जना पक्राउ",
-   "en": "विचौलियामा सक्रिय रहेको आरोपमा पाँच जना पक्राउ",
-   "ne": "विचौलियामा सक्रिय रहेको आरोपमा पाँच जना पक्राउ",
-   "imp": 3,
-   "tags": [
-    "Middleman",
-    "Arrest",
-    "प्रहरी"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 2
@@ -11177,10 +11132,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797548497.348336,
+   "en": "मकवानपुरको मालपोत कार्यालय परिसरबाट विचौलियाको आरोपमा ५ जना पक्राउ",
+   "ne": "मकवानपुरको मालपोत कार्यालय परिसरबाट विचौलियाको आरोपमा ५ जना पक्राउ",
+   "link": "https://gorkhapatraonline.com/news/233063",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797547863,
- "pending_since": 1797547279.2354488,
+ "updated": 1797548499,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
