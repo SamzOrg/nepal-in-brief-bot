@@ -1781,7 +1781,8 @@
   "http://english.ratopati.com/story/91214/syria-and-turkey-condemn-death-of-nepali-peacekeeper-nepal-demands-accountability": 1797475856.9586499,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OX1FERWVqRzJQc2xRNENCemlmQ3QzVGFiZUxlcTRhbG9paS1Kb19SOTloM21TNTVncjQtRkcyeGtoTDl0RDBBUF9MTXo3U0ZzZlB4SlBfMVU?oc=5": 1797475856.9586499,
   "https://english.khabarhub.com/2026/17/579672/": 1797475856.9586499,
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxONklfZVF1QTBsNzlVSEFXUm9uU1dXNzJkMnc4VUNVMER5NWdZNW0zd1RxMkUzbzROUkRhaEpueGtwbm5oVm9GRFJDRHZoX3NlNWhWd01TTkplMDBOSjBFRDZPaDRyU0ZaOHhtOE9ERUdYOGl1UTd3VnhVZTFLOVdTR09WSEV6UjIweEZDSGtzVkkybnNNZGtBUkhwRlQ4MHdCQ1c4ZVpkZ3NVN1hTN2tXRVZyb3UwcDZUSEpFdzBDTjR0T1E3dkttWWFn?oc=5": 1797475856.9586499
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxONklfZVF1QTBsNzlVSEFXUm9uU1dXNzJkMnc4VUNVMER5NWdZNW0zd1RxMkUzbzROUkRhaEpueGtwbm5oVm9GRFJDRHZoX3NlNWhWd01TTkplMDBOSjBFRDZPaDRyU0ZaOHhtOE9ERUdYOGl1UTd3VnhVZTFLOVdTR09WSEV6UjIweEZDSGtzVkkybnNNZGtBUkhwRlQ4MHdCQ1c4ZVpkZ3NVN1hTN2tXRVZyb3UwcDZUSEpFdzBDTjR0T1E3dkttWWFn?oc=5": 1797475856.9586499,
+  "https://baahrakhari.com/detail/510353": 1797476482.7166727
  },
  "queue": [
   {
@@ -3132,7 +3133,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पीएसजीलाई इन्टरकन्टिनेन्टल कपको उपाधि",
@@ -3355,43 +3356,9 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Two killed, three injured in mixer truck-car collision in Siraha",
-   "summary": "SIRAHA: Two people were killed and three others injured when a mixer truck collided with a car near Bagaha in Karjanha Municipality-11, Siraha. According to Siraha Superintendent of Police (SP) Basudev Pathak, the...",
-   "link": "https://english.khabarhub.com/2026/17/579672/",
-   "source": "Khabarhub EN",
-   "ts": 1797475776,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2024/10/Khabar-Hub-News_Accident_1200px-630X-px-Final_2021.01.21-Upload-e1748330914908-400x220.webp",
-   "lang": "en",
-   "hl": "Two killed, three injured in mixer truck-car collision in Siraha",
-   "en": "Two killed, three injured in mixer truck-car collision in Siraha",
-   "ne": "Two killed, three injured in mixer truck-car collision in Siraha",
-   "imp": 4,
-   "tags": [
-    "RoadAccident",
-    "Siraha",
-    "सवारीदुर्घटना"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796871072.6046221,
-   "en": "Army sweep second-day athletics golds; Police claim table tennis team double",
-   "ne": "Army sweep second-day athletics golds; Police claim table tennis team double",
-   "link": "https://risingnepaldaily.com/news/89578",
-   "source": "Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1796871688.1578119,
    "en": "नेपाल पूर्वाधार सम्मेलनमा विभिन्न परियोजनामा झण्डै एकसय कम्पनीको चासो",
@@ -12004,9 +11971,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797476490.3704753,
+   "en": "Two Killed, Three Injured in Mixer Truck-Car Collision in Siraha",
+   "ne": "Two Killed, Three Injured in Mixer Truck-Car Collision in Siraha",
+   "link": "https://english.khabarhub.com/2026/17/579672/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797475868,
+ "updated": 1797476491,
  "pending_since": 1797475856.9586499,
  "fb_blocks": [
   1790350880.4125228,
