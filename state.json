@@ -2012,7 +2012,8 @@
   "https://www.gorkhapatraonline.com/news/233061": 1797541869.5357213,
   "https://www.gorkhapatraonline.com/news/233060": 1797541869.5357213,
   "https://www.gorkhapatraonline.com/news/233059": 1797541869.5357213,
-  "https://www.gorkhapatraonline.com/news/233057": 1797541869.5357213
+  "https://www.gorkhapatraonline.com/news/233057": 1797541869.5357213,
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnSXBmT1FWNDVpdmtHUjFPVFJfaUEwa2ZkdVZJX21qb0ZnUVN4d0doc3lQQXduT1JKRkMwZWVWNDF1anZUVllMa0lLdHVwcTJNUFo2bXZTemk2RmpVNnRERjlFUW82SGstbXhZ?oc=5": 1797542456.9584417
  },
  "queue": [
   {
@@ -2077,28 +2078,6 @@
     "Bus"
    ],
    "cat": "crime",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कोसीका दुई मन्त्रीको राजीनामा स्वीकृत",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510435",
-   "source": "Baahrakhari",
-   "ts": 1797513594,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कोसीका दुई मन्त्रीको राजीनामा स्वीकृत",
-   "en": "कोसीका दुई मन्त्रीको राजीनामा स्वीकृत",
-   "ne": "कोसीका दुई मन्त्रीको राजीनामा स्वीकृत",
-   "imp": 3,
-   "tags": [
-    "KoshiResignations",
-    "ProvincialPolitics"
-   ],
-   "cat": "politics",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -2715,7 +2694,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 7
+   "hits": 8
   },
   {
    "title": "पोखरामा अन्तरकलेज तथा क्याम्पसस्तरीय क्रिकेट प्रतियोगिता हुने",
@@ -11577,8 +11556,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1797541876,
- "pending_since": 1797541869.5357213,
+ "updated": 1797542459,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
