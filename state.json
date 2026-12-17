@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNzg2cUcyV1liSkxPYjI1a05lVkwzaWJHRkh1bjZsMHpmMHg1Q1NGbDFCWUhVZHF5dFVkY05kNXFtQ1A4ZzVRTWExZ0hTcUJwUkFuMnhNeUpRNzV1MFpubFM3LUxZSWl2MUJIMXotTkYxSzYtY1MtcHR0MElZTmdvU1hDSkIzMjgtVENVTkR3Tjg1WUJwOXpNMDZWTHIxY3lzQm5JX1p2M1o2cERCeWc4V2hHRkJ4bDdTX1FiZThBckRkZXM4Wnc1RDBOejN2YUk?oc=5": 1797327071.1712446,
   "https://english.khabarhub.com/2026/15/579473/": 1797327656.4423614,
   "https://www.setopati.com/art/bollywood/404887": 1797327656.4423614,
   "https://www.ujyaaloonline.com/detail/134474": 1797327656.4423614,
@@ -1968,29 +1967,6 @@
     "राजस्व"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Even Nepal's top cyclist had to fight just to race in Karnali",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXdJN0dFTjBOR1hZdWRfWGlwZFNVME10QS03WnMwZnVHTEJ2UG9yQk1UcmxzQWNXd2wtckR2VXc4bUJsblhkY1cwUUVGWDNLVVpmcWNHX1YwSjZEdTh5VmF1cFQwWkVuVVNsZ2VfTEJjdS1ZaVNQM1NTaXNYNVBSNy1zWUV5LVBsdXQ3QlJVbThQY19xM2QyUWJBTzFVQ2wwdnV0TGs3QTQ?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1797470594,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Even Nepal's top cyclist had to fight just to race in Karnali",
-   "en": "Even Nepal's top cyclist had to fight just to race in Karnali",
-   "ne": "Even Nepal's top cyclist had to fight just to race in Karnali",
-   "imp": 2,
-   "tags": [
-    "Cyclist",
-    "Karnali",
-    "Sports"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -6403,30 +6379,6 @@
     "Election"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Federal Government Policy Delay Hinders Long-Term Resettlement of Flood Victims",
-   "summary": "Nuwakot. The main obstacle to the long-term resettlement of families displaced by losing land and property due to the Bhote...",
-   "link": "http://english.ratopati.com/story/91290/federal-government-hinders-long-term-rehabilitation-of-flood-victims-mayor-shrestha",
-   "source": "Ratopati EN",
-   "ts": 1797498953,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rajan-shrestha_bk7thfUXZQ.webp",
-   "lang": "en",
-   "hl": "Federal Government Policy Delay Hinders Long-Term Resettlement of Flood Victims",
-   "en": "Federal Government Policy Delay Hinders Long-Term Resettlement of Flood Victims",
-   "ne": "Federal Government Policy Delay Hinders Long-Term Resettlement of Flood Victims",
-   "imp": 4,
-   "tags": [
-    "FloodVictims",
-    "GovernmentPolicy",
-    "Resettlement",
-    "बाढी"
-   ],
-   "cat": "disaster",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -15045,9 +14997,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797499879.9168708,
+   "en": "Federal Policy Delay Stalls Bhote Koshi Flood Victims' Resettlement in Nuwakot",
+   "ne": "Federal Policy Delay Stalls Bhote Koshi Flood Victims' Resettlement in Nuwakot",
+   "link": "http://english.ratopati.com/story/91290/federal-government-hinders-long-term-rehabilitation-of-flood-victims-mayor-shrestha",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797499261,
+ "updated": 1797499880,
  "pending_since": 1797498669.5278661,
  "fb_blocks": [
   1790350880.4125228,
