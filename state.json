@@ -1806,7 +1806,9 @@
   "https://gorkhapatraonline.com/news/232968": 1797481870.0141273,
   "http://english.ratopati.com/story/91229/five-parliamentary-committees-are-meeting-today-what-topics-will-be-discussed-in-which-committee": 1797481870.0141273,
   "https://gorkhapatraonline.com/news/232967": 1797481870.0141273,
-  "https://gorkhapatraonline.com/news/232966": 1797481870.0141273
+  "https://gorkhapatraonline.com/news/232966": 1797481870.0141273,
+  "https://english.khabarhub.com/2026/17/579684/": 1797482448.432211,
+  "http://english.ratopati.com/story/91236/11th-round-of-voting-for-the-election-of-the-secretary-general-of-the-united-nations": 1797482448.432211
  },
  "queue": [
   {
@@ -2369,29 +2371,6 @@
    "hits": 1
   },
   {
-   "title": "Eight months in office, government yet to complete ambassadorial appointments",
-   "summary": "Even after Wednesday nominations of nine ambassadors, Nepali missions in Australia, Saudi Arabia and Malaysia remain vacant.",
-   "link": "https://kathmandupost.com/national/2026/12/17/eight-months-in-office-government-yet-to-complete-ambassadorial-appointments",
-   "source": "Kathmandu Post",
-   "ts": 1797457246.0620136,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Eight months in office, government yet to complete ambassadorial appointments",
-   "en": "Eight months in office, government yet to complete ambassadorial appointments",
-   "ne": "Eight months in office, government yet to complete ambassadorial appointments",
-   "imp": 3,
-   "tags": [
-    "Government",
-    "Ambassadors",
-    "Appointments"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "डलरको भाउ बढ्यो, युरो र पाउन्ड घटे",
    "summary": "नेपाल राष्ट्र बैंकले बिहीबारका लागि विदेशी मुद्राको विनिमयदर निर्धारण गरेको छ।",
    "link": "https://www.setopati.com/kinmel/banking/405008",
@@ -2797,7 +2776,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एनभिडिया प्रमुख हुआङले थप विदेशी महिलासँग यौन सम्बन्ध रहेको स्वीकारेको दाबी",
@@ -4110,7 +4089,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कोइलावासमा चहलपहल बढ्दै",
@@ -4319,17 +4298,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796877086.2216942,
-   "en": "Woman found dead in Kathmandu hotel room, man detained",
-   "ne": "Woman found dead in Kathmandu hotel room, man detained",
-   "link": "https://kathmandupost.com/valley/2026/12/10/woman-found-dead-in-kathmandu-hotel-man-detained",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796877655.0142927,
    "en": "Nepal Government Prioritizes Kathmandu-Chitwan-Pokhara-Butwal Expressway",
@@ -12942,10 +12910,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797482453.0650353,
+   "en": "Nepal govt yet to complete ambassadorial appointments after eight months in office",
+   "ne": "Nepal govt yet to complete ambassadorial appointments after eight months in office",
+   "link": "https://kathmandupost.com/national/2026/12/17/eight-months-in-office-government-yet-to-complete-ambassadorial-appointments",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797481878,
- "pending_since": null,
+ "updated": 1797482454,
+ "pending_since": 1797482448.432211,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
