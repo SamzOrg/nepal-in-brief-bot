@@ -1850,7 +1850,13 @@
   "http://english.ratopati.com/story/91268/waterfowl-enjoying-themselves-in-ghodaghodi-lake": 1797493847.7924511,
   "https://english.onlinekhabar.com/lalitpur-metropolitan-city-begins-providing-land-services-through-ward-offices.html": 1797493847.7924511,
   "https://www.setopati.com/politics/405040": 1797493847.7924511,
-  "https://www.setopati.com/kinmel/others/405039": 1797493847.7924511
+  "https://www.setopati.com/kinmel/others/405039": 1797493847.7924511,
+  "https://english.onlinekhabar.com/2-arrested-for-alleged-cryptocurrency-transactions-worth-rs-145-99-million.html": 1797494487.3399258,
+  "https://english.onlinekhabar.com/sc-postpones-lamichhane-case-hearing.html": 1797494487.3399258,
+  "https://www.setopati.com/social/405044": 1797494487.3399258,
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeElfazhyOGhUMWtpQ0p6aTB0SFdfOElfLWQwSDRmbW5mYTd1MkotTzNzdXlHRFBpY2YzOWdkd05WZGgzOFpUcW1hTkZEb1lmcnNlTkpZZTFuQVRiZVRwY2lKNlVYVl9iY2tDNXBUVnptb2pnOWRPeFFtUVBpVFNvZGZUbWl3N2tnT3FaUE1XNVBNcEM2VUxDRTQzUE9SanVCZzlWTGt0empBVXFnWjdxT0wtV0U?oc=5": 1797494487.3399258,
+  "http://english.ratopati.com/story/91283/death-toll-in-coal-mine-explosion-reaches-33": 1797494487.3399258,
+  "https://english.onlinekhabar.com/apf-beat-army-to-win.html": 1797494487.3399258
  },
  "queue": [
   {
@@ -3562,52 +3568,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "10th edition of the Annapurna Post Corporate Badminton Tournament begins (With photos)",
-   "summary": "The 10th edition of the Annapurna Post Corporate Badminton Tournament began on Wednesday at the National Sports Council's covered hall in Tripureshwor, Kathmandu.Minister for Education and Sports Sasmit Pokharel...",
-   "link": "https://theannapurnaexpress.com/story/69666",
-   "source": "Annapurna Express",
-   "ts": 1797465684.0969198,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "10th edition of the Annapurna Post Corporate Badminton Tournament begins (With photos)",
-   "en": "10th edition of the Annapurna Post Corporate Badminton Tournament begins (With photos)",
-   "ne": "10th edition of the Annapurna Post Corporate Badminton Tournament begins (With photos)",
-   "imp": 2,
-   "tags": [
-    "Badminton",
-    "AnnapurnaPost",
-    "Tournament"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Birgunj appoint Chetan Ghimire as head coach",
-   "summary": "The former Nepal Police Club player has also served as an assistant coach for the national men's team.",
-   "link": "https://kathmandupost.com/football/2026/12/17/birgunj-appoints-chetan-ghimire-as-head-coach",
-   "source": "Kathmandu Post",
-   "ts": 1797465683.77728,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Birgunj appoint Chetan Ghimire as head coach",
-   "en": "Birgunj appoint Chetan Ghimire as head coach",
-   "ne": "Birgunj appoint Chetan Ghimire as head coach",
-   "imp": 2,
-   "tags": [
-    "ChetanGhimire",
-    "Birgunj",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "FIFA Peace Prize Postponed for Revision Amidst Controversy",
@@ -6113,7 +6073,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "आमाको काख नपाएको छोरा र दाइको काँधमा उभिएको जीवन!",
@@ -6482,20 +6442,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Eastern India Coal Mine Explosion Death Toll Reaches 33, Over 20 Still Missing",
+   "summary": "India. The death toll in the explosion in the eastern Indian Chinakuri coal mine has reached 33 as of Thursday....",
+   "link": "http://english.ratopati.com/story/91283/death-toll-in-coal-mine-explosion-reaches-33",
+   "source": "Ratopati EN",
+   "ts": 1797494312,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/image-56_nykyflnqee_ka9iGuBEFn.webp",
+   "lang": "en",
+   "hl": "Eastern India Coal Mine Explosion Death Toll Reaches 33, Over 20 Still Missing",
+   "en": "Eastern India Coal Mine Explosion Death Toll Reaches 33, Over 20 Still Missing",
+   "ne": "Eastern India Coal Mine Explosion Death Toll Reaches 33, Over 20 Still Missing",
+   "imp": 1,
+   "tags": [
+    "CoalMine",
+    "EasternIndia",
+    "Explosion"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796889079.1646748,
-   "en": "सुदूरपश्चिमका यी तीन जिल्लामा भइरहेको छ हल्का वर्षा र हिमपात",
-   "ne": "सुदूरपश्चिमका यी तीन जिल्लामा भइरहेको छ हल्का वर्षा र हिमपात",
-   "link": "https://baahrakhari.com/detail/509652",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1796889687.7211528,
    "en": "SC Orders Return of Land Confiscated in Panchayat Era",
@@ -15108,10 +15080,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797494493.8298542,
+   "en": "APF beat Army by 7 runs to win PM Cup women's cricket title for eighth time",
+   "ne": "APF beat Army by 7 runs to win PM Cup women's cricket title for eighth time",
+   "link": "https://english.onlinekhabar.com/apf-beat-army-to-win.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797493859,
- "pending_since": null,
+ "updated": 1797494494,
+ "pending_since": 1797494487.3399258,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
