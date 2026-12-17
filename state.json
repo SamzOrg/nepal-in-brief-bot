@@ -2071,30 +2071,6 @@
    "hits": 2
   },
   {
-   "title": "7-member Bangladesh parliamentary delegation heads to Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZQkRiZXoxS3pJc1FOQ19rZ2U3bnh0Tnk2ZzZsaEdvVzBuN0NYNU5MOU41cUZWbmxrejZWLTAwM2xOMk5vRExKa29zUXlWek9CSWpkOWRqT3VrSkF4M2c?oc=5",
-   "source": "Jagonews24",
-   "ts": 1797516667,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "7-member Bangladesh parliamentary delegation heads to Nepal",
-   "en": "7-member Bangladesh parliamentary delegation heads to Nepal",
-   "ne": "7-member Bangladesh parliamentary delegation heads to Nepal",
-   "imp": 2,
-   "tags": [
-    "Bangladesh",
-    "ParliamentaryDelegation",
-    "Nepal",
-    "Diplomacy"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "सुनचाँदी कारोबारबारे प्रकाशित समाचार भ्रामक : हिमालयन बुलियन कम्पनी",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510443",
@@ -2133,29 +2109,6 @@
     "KoshiProvince"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "India, Nepal Explore Ways To Strengthen Knowledge Partnership",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWUk5Yk5FMGRid2NaUnhOWFBDbHpGemlyUkpsQUxSR0lyNTBrWU9IWWY0eTBIZlEtbzd0d1otTm8weTY2d1Y5ZGlocC1wb0NsdXJFcHNkT0dJbEJSQ3dqdVN5SFo0Vmo2LTlPSGlWbGVQUzNYc0pUOHpvUlVmejVoMVU4dHlxUWJtWW5BTlZWRmljcmlYTUE?oc=5",
-   "source": "DD India",
-   "ts": 1797516756,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India, Nepal Explore Ways To Strengthen Knowledge Partnership",
-   "en": "India, Nepal Explore Ways To Strengthen Knowledge Partnership",
-   "ne": "India, Nepal Explore Ways To Strengthen Knowledge Partnership",
-   "imp": 2,
-   "tags": [
-    "KnowledgePartnership",
-    "India",
-    "Nepal"
-   ],
-   "cat": "tech",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -2638,30 +2591,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRmdHTTNZeS1sck95Yzh0X0FzdEJIWldGVlZfTXlhdHdtNTdteE9WRWp4S0dHWWcyeHY3ZDhhanhJTmlvc3QwckJQRW9nOWI2Y1lXbmVKYnFyeGY0LXJTamlVN01YOW5LQUFVQkhGc0VmUDFyemF3bzhyYUNQN3NxUlg0MUZSNllIdmNlLXEwbW1XT1ByRG5uOGpCMGNocEtwTUxtdWsybVJVSkhqTXpwc2laY1FfQy1KSUtqaVlucl9nbTJaTzN1OTNxdERobHVNM29GcWlfQ0wzbUNuZW5qeQ?oc=5",
-   "source": "The Times of India",
-   "ts": 1797529380,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
-   "en": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
-   "ne": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
-   "imp": 4,
-   "tags": [
-    "Nepal",
-    "India",
-    "Defense",
-    "Security"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "भक्तपुर नगरपालिकाको ७७ औँ स्थापना दिवस सम्पन्न",
@@ -11426,9 +11355,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797546052.284853,
+   "en": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
+   "ne": "Nepal, India hold bilateral talks to strengthen defence and security cooperation",
+   "link": "https://timesofindia.indiatimes.com/india/nepal-india-hold-bilateral-talks-to-strengthen-defence-and-security-cooperation/articleshow/136829626.cms",
+   "source": "The Times of India",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797545462,
+ "updated": 1797546053,
  "pending_since": 1797544262.438807,
  "fb_blocks": [
   1790350880.4125228,
