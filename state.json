@@ -1988,7 +1988,8 @@
   "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlX3BjYklsZWwzTVpKTVBWbkhOZ2QzVlFrOU8yOTJ1NU1MeEhkbUpER3poOElwUkxjcU1hUGxEMFgyQTd3TUJheUhqNjV2V1kxZ0QwdVZrZUZOcGIzeW9NZjA2cW9nVy00VkVGbkl3NA?oc=5": 1797524462.3288226,
   "https://english.khabarhub.com/2026/17/579783/": 1797524462.3288226,
   "https://risingnepaldaily.com/news/89892": 1797524987.45247,
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTROYjFOU0Q0cE9xY3hTWWRfZVhFeGRjV1hZOHE0MTNOUFpkX2lWWi1YR0N6T0JudkVlckswTl9DbjBtenZnWXg5QlZGX1l5cnNWTWJmVFZiYkFDNkhsMndiRTZtREVmTW9nc040R0xxb2V6OHBVNkpUTENpWGZaV0FabWkzQlZoSHVEWU5SRTAzaDktbFQ3VUxPY09Yckw5NnZYOTBfaHk2QzhwUkgyZUNiNUtzdEZ6bGRMb0hpYjB5NFFlVmpENg?oc=5": 1797524987.45247
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQTROYjFOU0Q0cE9xY3hTWWRfZVhFeGRjV1hZOHE0MTNOUFpkX2lWWi1YR0N6T0JudkVlckswTl9DbjBtenZnWXg5QlZGX1l5cnNWTWJmVFZiYkFDNkhsMndiRTZtREVmTW9nc040R0xxb2V6OHBVNkpUTENpWGZaV0FabWkzQlZoSHVEWU5SRTAzaDktbFQ3VUxPY09Yckw5NnZYOTBfaHk2QzhwUkgyZUNiNUtzdEZ6bGRMb0hpYjB5NFFlVmpENg?oc=5": 1797524987.45247,
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc2NoX1Y2OVNsdWE5N1gteFNEeThqRFZfTXMwVEQ1V1JNRU1CUW9DdVp6TUVaMFBPSDBLd3BhcTBhTzNRVUlSb3RpUExqRV8xTWx4dlFJbmM2U3djbW52UDU2c1VnS0RGamthWmVacmh3cUp0dy0wUVdQdERVV2tfNjlYSUtaSTZ2VTM4aQ?oc=5": 1797525080.2454953
  },
  "queue": [
   {
@@ -4747,7 +4748,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 5
+   "hits": 6
   },
   {
    "title": "78 Nepali Soldiers Killed, 77 Disabled During 68 Years of UN Peacekeeping Operations",
@@ -5055,29 +5056,6 @@
     "Wagle"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "१ लाख ५३ हजार सुझाव समेटेर नयाँ पाठ्यक्रम प्रारूप तयार, कार्यदलले बुझायो प्रतिवेदन",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510445",
-   "source": "Baahrakhari",
-   "ts": 1797521312,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "१ लाख ५३ हजार सुझाव समेटेर नयाँ पाठ्यक्रम प्रारूप तयार, कार्यदलले बुझायो प्रतिवेदन",
-   "en": "१ लाख ५३ हजार सुझाव समेटेर नयाँ पाठ्यक्रम प्रारूप तयार, कार्यदलले बुझायो प्रतिवेदन",
-   "ne": "१ लाख ५३ हजार सुझाव समेटेर नयाँ पाठ्यक्रम प्रारूप तयार, कार्यदलले बुझायो प्रतिवेदन",
-   "imp": 3,
-   "tags": [
-    "Curriculum",
-    "EducationReform",
-    "नेपाल"
-   ],
-   "cat": "education",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -13763,9 +13741,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1797525085.3234715,
+   "en": "शिक्षामन्त्री सस्मित पोखरेललाई १ लाख ५३ हजार सुझाव सहित नयाँ राष्ट्रिय पाठ्यक्रम प्रारूपको प्रतिवेदन पेश",
+   "ne": "शिक्षामन्त्री सस्मित पोखरेललाई १ लाख ५३ हजार सुझाव सहित नयाँ राष्ट्रिय पाठ्यक्रम प्रारूपको प्रतिवेदन पेश",
+   "link": "https://baahrakhari.com/detail/510445",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1797524991,
+ "updated": 1797525087,
  "pending_since": 1797523314.2710748,
  "fb_blocks": [
   1790350880.4125228,
