@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UUVg3MGdTclJfUXo1dEZ5OTI3bDIxcWRRdS10Smt3VlNUSmFnYTg5STdPS1NoOWh4R19SeGd1S3k5aDdHdWVCOHJtR0otY2xPVzRYaDJRT2w?oc=5": 1797376853.9405792,
-  "https://english.khabarhub.com/2026/16/579515/": 1797376853.9405792,
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeXhCUG1KWUhOSUVxMkctS2didVllT2VKZmNUNDF4ajEzS0o4Q1BYb0N3ZHVGcFZhQmNGN2U0cnJ1eHpzWHpMal83bzVSeEtKRndLVDBkeWZJVUlEZFhGcExZQlpCbTU3dkkzVmlWWVRfWlJGZFhuT3dTYmJxb2lsZzdEbFBUc1pmR3N3UXpLaE0tMDR1QzRNMG1LZTRabjFza19KVDhoYVhUbGNLeVBPR1l4QUJpZExC?oc=5": 1797379292.0622792,
   "https://gorkhapatraonline.com/news/232821": 1797379292.0622792,
   "https://risingnepaldaily.com/news/89819": 1797379292.0622792,
@@ -2093,29 +2091,6 @@
    "hits": 1
   },
   {
-   "title": "Wild Elephants Invade Settlements in Jhapa, Residents Stay Vigilant",
-   "summary": "Jhapa. Due to the continuous influx of wild elephants into settlements, Manu Tamang of Buddhashanti Rural Municipality-3 is forced to...",
-   "link": "http://english.ratopati.com/story/91346/staying-up-all-night-to-chase-the-elephant",
-   "source": "Ratopati EN",
-   "ts": 1797524841,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/wild-elephant_iO8UimIzQa.webp",
-   "lang": "en",
-   "hl": "Wild Elephants Invade Settlements in Jhapa, Residents Stay Vigilant",
-   "en": "Wild Elephants Invade Settlements in Jhapa, Residents Stay Vigilant",
-   "ne": "Wild Elephants Invade Settlements in Jhapa, Residents Stay Vigilant",
-   "imp": 3,
-   "tags": [
-    "Jhapa",
-    "WildElephants",
-    "JhapaNews"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "थन्डरबोल्ट्स कप २०२६ प्रारम्भ, विजेतालाई ५ लाख पुरस्कार",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510447",
@@ -2374,17 +2349,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796944861.8322299,
-   "en": "आइइएमआइएसमा विद्यार्थीको दोहोरो विवरण हटाउँदा वार्षिक ८० करोडभन्दा बढी बचत हुने",
-   "ne": "आइइएमआइएसमा विद्यार्थीको दोहोरो विवरण हटाउँदा वार्षिक ८० करोडभन्दा बढी बचत हुने",
-   "link": "https://gorkhapatraonline.com/news/232237",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "education"
-  },
   {
    "ts": 1796945475.4453669,
    "en": "वीर अस्पतालको मनोसामाजिक परामर्शदाता परीक्षामा दुवै दृष्टिविहीन उम्मेदवार सफल",
@@ -11030,9 +10994,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797550268.1428542,
+   "en": "Wild Elephants Invade Settlements Across Jhapa District, Residents Stay Awake All Night",
+   "ne": "Wild Elephants Invade Settlements Across Jhapa District, Residents Stay Awake All Night",
+   "link": "http://english.ratopati.com/story/91346/staying-up-all-night-to-chase-the-elephant",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797549655,
+ "updated": 1797550268,
  "pending_since": 1797549074.6140368,
  "fb_blocks": [
   1790350880.4125228,
