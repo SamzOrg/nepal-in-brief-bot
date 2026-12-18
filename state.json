@@ -2007,32 +2007,12 @@
   "https://gorkhapatraonline.com/news/233084": 1797558666.5847204,
   "https://gorkhapatraonline.com/news/233083": 1797558666.5847204,
   "https://gorkhapatraonline.com/news/233082": 1797558666.5847204,
-  "https://gorkhapatraonline.com/news/233081": 1797558666.5847204
+  "https://gorkhapatraonline.com/news/233081": 1797558666.5847204,
+  "https://www.ujyaaloonline.com/detail/134556": 1797559282.113541,
+  "https://english.khabarhub.com/2026/18/579829/": 1797559282.113541,
+  "https://kathmandupost.com/national/2026/12/18/nepal-presses-israel-for-answers-over-peacekeepers-deaths": 1797559282.113541
  },
  "queue": [
-  {
-   "title": "नगरकोटको पर्यटन प्रवर्धनमा पूर्वाधार र प्रचारप्रसारको अभाव",
-   "summary": "सरोज ढुङ्गेल भक्तपुर, पुस २ गते । काभ्रेपलाञ्चोक, भक्तपुर र काठमाडौँ जिल्लाको संगमस्थलका रुपमा रहेको नगरकोटको पर्यटन विकासका लागि तीनवटै जिल्लाबिच सहकार्य र एकीकृत योजना आवश्यक रहे...",
-   "link": "https://gorkhapatraonline.com/news/233066",
-   "source": "Gorkhapatra",
-   "ts": 1797529890,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396945/conversions/IMG-20261217-WA0040-original.jpg",
-   "lang": "ne",
-   "hl": "नगरकोटको पर्यटन प्रवर्धनमा पूर्वाधार र प्रचारप्रसारको अभाव",
-   "en": "नगरकोटको पर्यटन प्रवर्धनमा पूर्वाधार र प्रचारप्रसारको अभाव",
-   "ne": "नगरकोटको पर्यटन प्रवर्धनमा पूर्वाधार र प्रचारप्रसारको अभाव",
-   "imp": 2,
-   "tags": [
-    "Nagarkot",
-    "Tourism",
-    "पर्यटन"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "Nepal, Massimo Cappuccio, Nepal: Tengboche monastery, Massimo Cappuccio",
    "summary": "",
@@ -2763,28 +2743,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal's Unfulfilled Healthcare Promise",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW1ocXMwZ1hhN0paY2VvYXNqaThSYllHSUdsTkdzV2lCdy1ER0E0THgwcmo4TlFsUThjUWItZVZzcURua1d3Z3dleXJtVk9ESHIxTFNfUGc0S0ZfYlJOUm1IdjBBTVJHbEQ1WnJRcENrUXdfVE9oSEJydG9IcUdEWWM2TEFxUlZMNUs4SzJNWmtibURxT1RR?oc=5",
-   "source": "myRepublica",
-   "ts": 1797553233,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's Unfulfilled Healthcare Promise",
-   "en": "Nepal's Unfulfilled Healthcare Promise",
-   "ne": "Nepal's Unfulfilled Healthcare Promise",
-   "imp": 3,
-   "tags": [
-    "Healthcare",
-    "Promise"
-   ],
-   "cat": "health",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "डाँडाखेत-राहुघाट प्रसारण लाइन अन्तिम चरणमा",
    "summary": "आयोजनाको पहिलो म्याद सन् २०२५ जुलाई १६ सम्म थियो। दोस्रोपटक नोभेम्बर १६ र तेस्रोपटक २०२६ अगस्ट १६ सम्म म्याद थपिएको थियो। पछिल्लोपटक सम्झौताको म्याद आगामी जनवरीसम्म थपिएको छ।",
    "link": "https://www.setopati.com/kinmel/medical/405095",
@@ -2977,6 +2935,29 @@
    ],
    "cat": "culture",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal presses Israel for answers over peacekeepers' deaths",
+   "summary": "Foreign Minister Khanal is considering travel to Tel Aviv as former officials urge Kathmandu to push harder than it did after an earlier strike in Lebanon.",
+   "link": "https://kathmandupost.com/national/2026/12/18/nepal-presses-israel-for-answers-over-peacekeepers-deaths",
+   "source": "Kathmandu Post",
+   "ts": 1797544882.6437347,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal presses Israel for answers over peacekeepers' deaths",
+   "en": "Nepal presses Israel for answers over peacekeepers' deaths",
+   "ne": "Nepal presses Israel for answers over peacekeepers' deaths",
+   "imp": 3,
+   "tags": [
+    "Nepal",
+    "Israel",
+    "Peacekeepers"
+   ],
+   "cat": "politics",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -11594,10 +11575,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797559288.5673163,
+   "en": "High Medical Costs Push 500,000 Nepalis Into Poverty Every Year",
+   "ne": "High Medical Costs Push 500,000 Nepalis Into Poverty Every Year",
+   "link": "https://myrepublica.nagariknetwork.com/news/nepals-unfulfilled-healthcare-promise-82-40.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797558677,
- "pending_since": null,
+ "updated": 1797559289,
+ "pending_since": 1797559282.113541,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
