@@ -2054,7 +2054,10 @@
   "http://english.ratopati.com/story/91383/nepali-peacekeepers-exchange-in-the-central-african-republic": 1797568292.7284489,
   "https://gorkhapatraonline.com/news/233110": 1797568292.7284489,
   "http://english.ratopati.com/story/91382/goods-worth-rs-7-billion-imported-from-kailali-customs-exports-limited-to-rs-290-million": 1797568292.7284489,
-  "https://gorkhapatraonline.com/news/233109": 1797568292.7284489
+  "https://gorkhapatraonline.com/news/233109": 1797568292.7284489,
+  "https://gorkhapatraonline.com/news/233118": 1797568847.7906756,
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1aLWVNUkxoTGVPSE52RXFaeFU3ZWVrOXdhejFOY3prLVVFOGpVc0J2a2NtNHBJcjRwZGVn?oc=5": 1797568847.7906756,
+  "https://kathmandupost.com/art-culture/2026/12/18/atif-aslam-arrives-in-kathmandu-ahead-of-itahari-concert": 1797568847.7906756
  },
  "queue": [
   {
@@ -4759,29 +4762,6 @@
    "hits": 1
   },
   {
-   "title": "इन्डोनेसियाका स्वास्थ्यमन्त्री काठमाडौंमा, स्वास्थ्य सहकार्यबारे छलफल हुने",
-   "summary": "इन्डोनेसियाका स्वास्थ्यमन्त्री बुडी गुनडी सादिकिन नेपालको औपचारिक भ्रमणका क्रममा शुक्रबार काठमाडौं आइपुगेका छन्।",
-   "link": "https://www.setopati.com/social/405106",
-   "source": "Setopati",
-   "ts": 1797567171,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "इन्डोनेसियाका स्वास्थ्यमन्त्री काठमाडौंमा, स्वास्थ्य सहकार्यबारे छलफल हुने",
-   "en": "इन्डोनेसियाका स्वास्थ्यमन्त्री काठमाडौंमा, स्वास्थ्य सहकार्यबारे छलफल हुने",
-   "ne": "इन्डोनेसियाका स्वास्थ्यमन्त्री काठमाडौंमा, स्वास्थ्य सहकार्यबारे छलफल हुने",
-   "imp": 3,
-   "tags": [
-    "HealthMinister",
-    "Indonesia",
-    "Kathmandu"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Rabi Lamichhane States He is Not Seeking Ministerial or Top Government Positions",
    "summary": "Pokhara. Rastriya Swatantra Party (RSP) Chairman Rabi Lamichhane has stated that he is not in the race for positions such...",
    "link": "http://english.ratopati.com/story/91386/no-desire-to-hang-photos-in-singha-durbar-lamichhane",
@@ -4848,7 +4828,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepali Peacekeepers Exchange in Central African Republic",
@@ -13532,9 +13512,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797568852.080947,
+   "en": "इन्डोनेसियाका स्वास्थ्यमन्त्री सादिकिन काठमाडौंमा, स्वास्थ्य सहकार्यबारे छलफल हुने",
+   "ne": "इन्डोनेसियाका स्वास्थ्यमन्त्री सादिकिन काठमाडौंमा, स्वास्थ्य सहकार्यबारे छलफल हुने",
+   "link": "https://www.setopati.com/social/405106",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797568303,
+ "updated": 1797568854,
  "pending_since": 1797568292.7284489,
  "fb_blocks": [
   1790350880.4125228,
