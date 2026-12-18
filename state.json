@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/232887": 1797415288.9849055,
-  "https://gorkhapatraonline.com/news/232886": 1797415288.9849055,
-  "http://english.ratopati.com/story/91145/voting-begins-to-elect-uml-koshis-party-leader": 1797415288.9849055,
-  "https://kathmandupost.com/money/2026/12/16/government-scraps-vat-on-monthly-household-electricity-consumption-up-to-150-units": 1797415288.9849055,
   "https://english.khabarhub.com/2026/16/579624/": 1797415851.6963995,
   "https://risingnepaldaily.com/news/89853": 1797415851.6963995,
   "https://www.setopati.com/politics/404980": 1797415851.6963995,
@@ -2106,7 +2102,10 @@
   "http://english.ratopati.com/story/91454/vikrams-dream-of-building-a-house-was-left-unfinished-after-returning-from-the-peacekeeping-force": 1797586859.5154757,
   "https://english.onlinekhabar.com/nea-meter-readers-stage-protest-demanding-equal-benefits-and-job-security.html": 1797586859.5154757,
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxNX1NDZ0JuM0x3aV9xUWd5OWI0YmJRd1cxQnpXZHNBY3ZhYVdja2h5VTdxOWJTXzBFNHhDcE5ZOEV6a2prRzZoVVpvaEotcmh1NFUxUWpaVUZfVkR0X0NkMURldnpXNDZwUzg1Z21sTEcwSlFoWlJxVjRiYVoyX0ltb05LNUVkdlRNV3hiUWxxaVQtM0dIZTV6SXdBT3lWOERnV2xyLVNXZG1JZkwzanFmN3Vn?oc=5": 1797587466.4978306,
-  "https://english.khabarhub.com/2026/18/579899/": 1797587466.4978306
+  "https://english.khabarhub.com/2026/18/579899/": 1797587466.4978306,
+  "https://baahrakhari.com/detail/510517": 1797588093.173153,
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjBTZ0ozM0ZZcEN1WmNaNlV2Z05TVXpQcnVWV0ZsQ2dPcmtfQXlYclJrU0ljTl9pbDRkWjFrZ0JRNDFxaGpOZ08wSHUybDkyaXpOa1VXUUJRUTlONEI5QTJIRXNrX196OUFFalIxeHA0SFVBOG9FRkItbEhhbTAzWHQwSmlTSU9vbWFNcWdVSW9YN0M2UVFfeXNHT1JsRnQ0c29LRWRiNWxfSlNzQVhRb25IT053a0dCdllDcA?oc=5": 1797588093.173153,
+  "https://kathmandupost.com/world/2026/12/18/death-toll-in-india-coal-mine-blast-rises-to-42-as-rescue-hopes-fade": 1797588093.173153
  },
  "queue": [
   {
@@ -2150,29 +2149,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Kiwi on the scent of man-eating tiger with planned Nepal quest",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMkdDdXFqdlhtSXZMd1RySTVYQ1k2RWhDbkhMenc4VmpsVjlKTXRrc0ZDaTFqODVzZ1R3X2JreXdyWDVoODZWMWRvLVlOZ2hlcVBHQU9PMUUycjVGUG5qWGkzaTRERTlnTk1qd2FaWE5HLU5mOVBMZHVpa0I3bS05UmVIVV91SDgxR2tTU2hzVzhUd2tlSXAwV1lqWm85MWdnWlNpR09waFBJR1I2dzR5aGFqTjhrQndiM2ZXUVRkUHo5RElLTEpZUDgxaG0?oc=5",
-   "source": "NZ Herald",
-   "ts": 1797559259,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Kiwi on the scent of man-eating tiger with planned Nepal quest",
-   "en": "Kiwi on the scent of man-eating tiger with planned Nepal quest",
-   "ne": "Kiwi on the scent of man-eating tiger with planned Nepal quest",
-   "imp": 1,
-   "tags": [
-    "Kiwi",
-    "Tiger",
-    "Nepal"
-   ],
-   "cat": "world",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2352,50 +2328,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "धरानको पुरानो बजारमा सिद्रा व्यापारको छुट्टै पहिचान",
-   "summary": "सुनसरी, पुस ३ गते । धरानको पुरानो बजारस्थित माछाभौडी गल्ली पुस्तौँदेखि हुँदै आएको सिद्रा व्यापारका लागि परिचित छ । पुर्खाले सुरु गरेको यस व्यवसायलाई नयाँ पुस्ताले पनि निरन्तरता दिँ...",
-   "link": "https://gorkhapatraonline.com/news/233079",
-   "source": "Gorkhapatra",
-   "ts": 1797558971,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396959/conversions/1734318220_sidra-machha-original.jpg",
-   "lang": "ne",
-   "hl": "धरानको पुरानो बजारमा सिद्रा व्यापारको छुट्टै पहिचान",
-   "en": "धरानको पुरानो बजारमा सिद्रा व्यापारको छुट्टै पहिचान",
-   "ne": "धरानको पुरानो बजारमा सिद्रा व्यापारको छुट्टै पहिचान",
-   "imp": 2,
-   "tags": [
-    "Dharan",
-    "Culture"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "स्वैच्छिक श्रम आप्रवासन",
-   "summary": "अन्तर्राष्ट्रिय आप्रवास दिवसले विश्वभर छरिएर रहेका आप्रवासी श्रमिकको अधिकार, सुरक्षा, सम्मान र उनीहरूको योगदानको स्मरण गराउँछ । नेपालको सन्दर्भमा आप्रवासन कुनै ऐच्छिक चयन मात्र नरह...",
-   "link": "https://gorkhapatraonline.com/news/233087",
-   "source": "Gorkhapatra",
-   "ts": 1797558966,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396968/conversions/Untitled-1-original.jpg",
-   "lang": "ne",
-   "hl": "स्वैच्छिक श्रम आप्रवासन",
-   "en": "स्वैच्छिक श्रम आप्रवासन",
-   "ne": "स्वैच्छिक श्रम आप्रवासन",
-   "imp": 2,
-   "tags": [
-    "Migration",
-    "Labor"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "India mine blast death toll hits 33",
@@ -4670,7 +4602,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "US Administration Prepares Potential Military Action Against Cuba",
@@ -6520,29 +6452,6 @@
    "hits": 1
   },
   {
-   "title": "पहिलो घरका लागि ४० वर्षे कर्जा कार्यान्वयनमा आएपछि धेरैमा उत्साह",
-   "summary": "तर लामो अवधिको यो सुविधासँगै ब्याजदर, आम्दानी र नीतिगत जोखिमबारे पनि ख्याल राख्न विज्ञहरूको सुझाव छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134576",
-   "source": "Ujyaalo",
-   "ts": 1797585301,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/nepali_origin_house_zhM4TiVxDP.JPG",
-   "lang": "ne",
-   "hl": "पहिलो घरका लागि ४० वर्षे कर्जा कार्यान्वयनमा आएपछि धेरैमा उत्साह",
-   "en": "पहिलो घरका लागि ४० वर्षे कर्जा कार्यान्वयनमा आएपछि धेरैमा उत्साह",
-   "ne": "पहिलो घरका लागि ४० वर्षे कर्जा कार्यान्वयनमा आएपछि धेरैमा उत्साह",
-   "imp": 3,
-   "tags": [
-    "HomeLoan",
-    "Banking",
-    "कर्जा"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "कांग्रेसका सल्यान निवर्तमान उपसभापति रास्वपा प्रवेश",
    "summary": "'मेरिटका आधारमा मूल्यांकन भएन,' उनले भने, 'नेताहरूको मनपरी हेरी बसिरहन मन लागेन।'",
    "link": "https://www.setopati.com/politics/405146",
@@ -6679,20 +6588,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Death toll in India coal mine blast rises to 42 as rescue hopes fade",
+   "summary": "Rescuers face toxic gases, damaged ventilation and the risk of further explosions as they struggle to reach workers still trapped underground.",
+   "link": "https://kathmandupost.com/world/2026/12/18/death-toll-in-india-coal-mine-blast-rises-to-42-as-rescue-hopes-fade",
+   "source": "Kathmandu Post",
+   "ts": 1797573694.151378,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Death toll in India coal mine blast rises to 42 as rescue hopes fade",
+   "en": "Death toll in India coal mine blast rises to 42 as rescue hopes fade",
+   "ne": "Death toll in India coal mine blast rises to 42 as rescue hopes fade",
+   "imp": 1,
+   "tags": [
+    "India",
+    "CoalMine",
+    "Accident"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1796982686.9245188,
-   "en": "Internal Revenue Department Approves Rs 2.80 Billion Out of Rs 34.88 Billion Tax Claims",
-   "ne": "Internal Revenue Department Approves Rs 2.80 Billion Out of Rs 34.88 Billion Tax Claims",
-   "link": "http://english.ratopati.com/story/90451/tax-refund-claim-of-3488-billion-rupees-at-the-internal-revenue-department-only-280-billion-rupees-approved",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796983302.6735122,
    "en": "15-bed hospital comes into operation in Bhojpur",
@@ -15305,9 +15226,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797588099.39676,
+   "en": "पहिलो घर खरिदका लागि ४० वर्षे आवासीय घर कर्जा कार्यान्वयनमा",
+   "ne": "पहिलो घर खरिदका लागि ४० वर्षे आवासीय घर कर्जा कार्यान्वयनमा",
+   "link": "https://www.ujyaaloonline.com/detail/134576",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797587469,
+ "updated": 1797588100,
  "pending_since": 1797587466.4978306,
  "fb_blocks": [
   1790350880.4125228,
