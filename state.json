@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/16/579507/": 1797387648.4300377,
-  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oenNCWFFMSlZhNThDX1ZYN1hxcU93MGVTUE9ESUlxcHY1Z3pwMkxhNmhJb1ZrLXRYNHZKYkZBNGo2aS1PbWpzSTVKWkJFalRZaXk0VkV6YTlvUjhvaXc?oc=5": 1797387648.4300377,
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZjhTUDVuUWlXcElfU3FUaVl6eTV6RjE5cXVRR01aSnYzLUtmODU3ZExSQmtvak93NmlLTHFpaDJZeV9mOHRtY1ZCSW9LMjE4?oc=5": 1797388267.5062084,
   "https://risingnepaldaily.com/news/89832": 1797388267.5062084,
   "https://risingnepaldaily.com/news/89831": 1797388267.5062084,
@@ -2014,7 +2012,8 @@
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjdXaTNOR0M2WllyTnpvcFo1RnVHbWhraWQtVU9sMzcxSTFoMzFHSFluTHltVEhsUmtHeF9hQWJhcUFIM2YycWEwOXg0VDlSN2hvREpIQ0xvNGw3bG5xNTdqVE8zOW9CVmN0ajAwdEpVVHJTYlIxdy1tSUdFRkFGNG1WNURkbUxDalZlRXBvU2UwelVmdGR3Wm8taEJTdXBEZXlWMmJXd2E3UXNCbGhtMkdnZjdJcWs0RkNpZHA0Z9IBxAFBVV95cUxNdTdkTzRSVkxmTVJCbFJrak5tbkFpNXMxVmM0bWJrNXFEWlZDd21vQTlCb2h5T3JNdDlqRXlNSzZSbnVIdFV5aWdiVGloLXJNbkxPWkFsOU5jN0NrYU04Y0ljNlctLVFHR0VVUjI1MXpZZVEzLUg4MVNocElyWC1NdnNOampNOEdDdDlRZko0VTd6RFZ5RE1DOWM2U1k4LWdZTlZmS3ZTMllKblF1bEswN1lybzE3ZWMyNUlSUnpWS2RIdHFW?oc=5": 1797559871.1804154,
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0xrb0lxdmZtM1lsSU5yR1FxNDJ0NEpVUWxDal8tQ2JwcThTcXFTVVVKWmR6QWotUGN6SEg5RVg0OVRjSDBUTk1vaTI2RlBhVXprTUxrMFBIZ0xBdnNtNzhEeGV0Y19wVndYTGNPZTctX09VZEM2Y3N5YjJyblZHV09IYlJlSFBmVXhPeUtTSlB1N2FqVFJGdk5ScC1vUGdtZjl0MWRfNDcyVFlEVEFR?oc=5": 1797559871.1804154,
   "https://kathmandupost.com/national/2026/12/18/human-skeletal-remains-found-at-15-sites-during-flood-cleanup": 1797559871.1804154,
-  "https://kathmandupost.com/national/2026/12/18/veteran-madhesh-leader-mahantha-thakur-dies-at-83": 1797559871.1804154
+  "https://kathmandupost.com/national/2026/12/18/veteran-madhesh-leader-mahantha-thakur-dies-at-83": 1797559871.1804154,
+  "https://english.khabarhub.com/2026/18/579794/": 1797560482.9111598
  },
  "queue": [
   {
@@ -2941,43 +2940,9 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Nepal presses Israel for answers over peacekeepers' deaths",
-   "summary": "Foreign Minister Khanal is considering travel to Tel Aviv as former officials urge Kathmandu to push harder than it did after an earlier strike in Lebanon.",
-   "link": "https://kathmandupost.com/national/2026/12/18/nepal-presses-israel-for-answers-over-peacekeepers-deaths",
-   "source": "Kathmandu Post",
-   "ts": 1797544882.6437347,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal presses Israel for answers over peacekeepers' deaths",
-   "en": "Nepal presses Israel for answers over peacekeepers' deaths",
-   "ne": "Nepal presses Israel for answers over peacekeepers' deaths",
-   "imp": 3,
-   "tags": [
-    "Nepal",
-    "Israel",
-    "Peacekeepers"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1796955653.6895614,
-   "en": "नेपाल पूर्वाधार सम्मेलन २०२६ को समापनमा पाँच ठुला परियोजनामा हस्ताक्षर",
-   "ne": "नेपाल पूर्वाधार सम्मेलन २०२६ को समापनमा पाँच ठुला परियोजनामा हस्ताक्षर",
-   "link": "https://gorkhapatraonline.com/news/232245",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1796956272.1688225,
    "en": "China stays noncommittal on reopening Tatopani border crossing despite Nepal's push",
@@ -11579,9 +11544,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797560500.3148415,
+   "en": "Nepal Foreign Minister considers Tel Aviv visit after Israeli strike kills 4 peacekeepers in Syria",
+   "ne": "Nepal Foreign Minister considers Tel Aviv visit after Israeli strike kills 4 peacekeepers in Syria",
+   "link": "https://kathmandupost.com/national/2026/12/18/nepal-presses-israel-for-answers-over-peacekeepers-deaths",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797559878,
+ "updated": 1797560501,
  "pending_since": 1797559282.113541,
  "fb_blocks": [
   1790350880.4125228,
