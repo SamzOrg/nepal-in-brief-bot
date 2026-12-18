@@ -2142,7 +2142,8 @@
   "https://www.setopati.com/art/bollywood/405174": 1797597081.0893154,
   "https://gorkhapatraonline.com/news/233170": 1797597081.0893154,
   "https://gorkhapatraonline.com/news/233169": 1797597081.0893154,
-  "https://gorkhapatraonline.com/news/233168": 1797597081.0893154
+  "https://gorkhapatraonline.com/news/233168": 1797597081.0893154,
+  "https://english.khabarhub.com/2026/18/579914/": 1797597134.3938746
  },
  "queue": [
   {
@@ -4195,29 +4196,6 @@
     "आमा"
    ],
    "cat": "culture",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Four-year-old waits for mother who will never return",
-   "summary": "Ranju Ale Magar was killed in an Israeli attack on a UN post in Syria, leaving behind a young son, a husband working in Malaysia and grieving in-laws.",
-   "link": "https://kathmandupost.com/national/2026/12/18/four-year-old-waits-for-mother-who-will-never-return",
-   "source": "Kathmandu Post",
-   "ts": 1797568303.72079,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Four-year-old waits for mother who will never return",
-   "en": "Four-year-old waits for mother who will never return",
-   "ne": "Four-year-old waits for mother who will never return",
-   "imp": 2,
-   "tags": [
-    "Feature",
-    "Family",
-    "Syria"
-   ],
-   "cat": "society",
    "val": 1,
    "teaser": true,
    "hits": 1
@@ -6557,29 +6535,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Koshi Province Chief Minister Faces Cabinet Expansion Challenges",
-   "summary": "Biratnagar. Amidst political competition with KP Sharma Oli, Chief Minister of Koshi Province Hikmat Kumar Karki has become the leader...",
-   "link": "http://english.ratopati.com/story/91460/discussions-to-increase-the-number-of-ministries-and-the-council-of-ministers-queues-for-becoming-ministers-of-state",
-   "source": "Ratopati EN",
-   "ts": 1797593580,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hikmat-karki_yDNL2qcop4.jpg",
-   "lang": "en",
-   "hl": "Koshi Province Chief Minister Faces Cabinet Expansion Challenges",
-   "en": "Koshi Province Chief Minister Faces Cabinet Expansion Challenges",
-   "ne": "Koshi Province Chief Minister Faces Cabinet Expansion Challenges",
-   "imp": 3,
-   "tags": [
-    "KoshiProvince",
-    "CabinetExpansion",
-    "ChiefMinister"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "अब नागरिकका गुनासो सम्बोधन गर्न १५ दिन भित्र सम्बोधन हुनैपर्ने",
@@ -15608,10 +15563,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797597145.6659017,
+   "en": "Koshi CM Hikmat Kumar Karki Faces Cabinet Expansion Challenges",
+   "ne": "Koshi CM Hikmat Kumar Karki Faces Cabinet Expansion Challenges",
+   "link": "http://english.ratopati.com/story/91460/discussions-to-increase-the-number-of-ministries-and-the-council-of-ministers-queues-for-becoming-ministers-of-state",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797597094,
- "pending_since": null,
+ "updated": 1797597146,
+ "pending_since": 1797597134.3938746,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
