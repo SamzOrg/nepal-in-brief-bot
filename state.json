@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/world/2026/12/16/g20-takeaways-a-win-for-russia-a-warm-welcome-for-xi-and-little-progress-on-ai": 1797397853.7027283,
-  "https://english.khabarhub.com/2026/16/579577/": 1797398447.8623774,
-  "https://gorkhapatraonline.com/news/232861": 1797398447.8623774,
-  "https://www.ujyaaloonline.com/detail/134495": 1797398447.8623774,
   "http://english.ratopati.com/story/91074/the-price-of-gold-has-increased-moderately-what-is-the-trading-price-today": 1797399071.6732283,
   "https://baahrakhari.com/detail/510247": 1797399071.6732283,
   "http://english.ratopati.com/story/91075/national-policy-dialogue-begins-on-the-future-of-microfinance-in-nepal": 1797399071.6732283,
@@ -2055,7 +2051,14 @@
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGlVQ2JfWkh2UXV0SVVLNUM2ckNJWUlGS2o3WUVLQlN3SWdtX1BVaURLVHdEdHJwWlN5ejZYSGFSY3JaMFI1RE1iZjVwNHZvZUxIRVRqTG1nX0hhenpPTG5iLWgydEQ3Um95MGxQOUlGZW0tSXE0cmdvYW1xM3VwREF3ZG1ibFBjelNwd0U2emdEZFZ3U3pkdEVucDNyUU0?oc=5": 1797570648.9904802,
   "https://english.onlinekhabar.com/khanal-to-leave-for-israel.html": 1797570648.9904802,
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MejlaV3dGcGs1TTR2b2QxeDd6ZmU3b0VrTU9ISHp6cGZTNkZpNGJNdmdBYmJ1bTh6Y0Z5azJLT2lseTAyN2ttNGNkNDF2LU91ZVZUbHdidUdtc2s?oc=5": 1797570648.9904802,
-  "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html": 1797570648.9904802
+  "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html": 1797570648.9904802,
+  "https://www.ujyaaloonline.com/detail/134564": 1797571251.0829253,
+  "https://risingnepaldaily.com/news/89916": 1797571251.0829253,
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPdzhwM2dEVFVoOENoY3FMeWhnbHdLRmE2ZTQ2RnlxZU1hV2dsMHplWVowRDBaS296aTAwR2FDRzRoUFY5X1N6UkNpeDZDeEMxYm5RUVo4OU53QlBYbG5aSnVMUU9mU1lFZjI3ZnN0Nkw5OXdSa1F0Ug?oc=5": 1797571251.0829253,
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT09ZX0R0ZDA2TjZ0X3ZJdTZwOFQzT0ZUMnVOdHJmYVRTbjNtaXVGeHpJWXJ2ZnlEZVFtN3BhM05TWmZpUjUxUzJrNkd4cktUZWJEWkx4c0JDZmUwVHk0ZHJ2RWxSekUzNWFSWGxGdjJoTkVzczZjMzJReHUzbEY0WnZhOTRqa0lILWc?oc=5": 1797571251.0829253,
+  "http://english.ratopati.com/story/91399/mahant-thakurs-life-was-spent-in-struggle": 1797571251.0829253,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CLXRsQUJmTTRKNDUwaTdiSTFNTTV0NVpDVEFNRVZqc1ctbnM5eXhaMDBwNVJhbmtoZXNUckRzZVdka1YtZlZLbnhqSmRTRE1MRWR1d1JSNA?oc=5": 1797571251.0829253,
+  "https://thehimalayantimes.com/nepal/mahantha-thakur-prominent-voice-of-madhes-rights-dies-at-87": 1797571251.0829253
  },
  "queue": [
   {
@@ -4988,7 +4991,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Smart Parking Launched in Front of Lalitpur Metropolitan City",
@@ -5107,17 +5110,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796965852.7899873,
-   "en": "तुलसीपुरमा महिलालाई बलात्कार गरेको आरोपमा २३ वर्षीय नरेन्द्र बडुवाल पक्राउ",
-   "ne": "तुलसीपुरमा महिलालाई बलात्कार गरेको आरोपमा २३ वर्षीय नरेन्द्र बडुवाल पक्राउ",
-   "link": "https://www.setopati.com/social/404554",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1796966457.9578927,
    "en": "Balendra Shah's climate appeal contrasts with Nijgadh airport plans",
@@ -13719,9 +13711,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797571256.3879032,
+   "en": "Veteran Madhes leader and National Assembly member Mahantha Thakur dies at 87",
+   "ne": "Veteran Madhes leader and National Assembly member Mahantha Thakur dies at 87",
+   "link": "https://thehimalayantimes.com/nepal/mahantha-thakur-prominent-voice-of-madhes-rights-dies-at-87",
+   "source": "Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797570655,
+ "updated": 1797571257,
  "pending_since": 1797570648.9904802,
  "fb_blocks": [
   1790350880.4125228,
