@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUd3WG8tZUdLdUJIUUlMdmNWUXV4cVN1RTFmNWlZVEk4cTZGVXBNNlVJTmNGeWM2eHZ3NDRRRkl5dS1wNVFzdWpad1FoVkxJTzZtWkdtVmE0dzc3VGx0S2l1dnFjYUtWaWtXNkVJUDVMandkWGdfSjlaTy1KRk1nVTVSOW5OeGpwdXIzejZGQl9pdU9lV1RHQ083QUpzeV9saDU3MFQySXNyUkh4ZXlOVE1aWFQyYVdRQ3ZV?oc=5": 1797427266.9491408,
-  "https://www.setopati.com/social/404998": 1797427266.9491408,
-  "https://gorkhapatraonline.com/news/232910": 1797427266.9491408,
-  "https://theannapurnaexpress.com/story/69656": 1797427873.5679371,
-  "https://theannapurnaexpress.com/story/69655": 1797427873.5679371,
-  "https://theannapurnaexpress.com/story/69653": 1797427873.5679371,
   "https://gorkhapatraonline.com/news/232911": 1797428452.540394,
   "https://english.khabarhub.com/2026/16/579636/": 1797428452.540394,
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkE0ak1Va3NBcHhRRnpKY3BucDQtWjVUWVkzYzR1RkJZaFluZk1QVnZVdzJOVk5pS2NHYVdGenFFQVN2Q2tEbTA2ZVhjcDhhTEtEclpqTzVDaGw5a3JUTlA0NjdMQ3h4c04xalBWbjJXcnZ0MlBQMkt5VFNjUFlaejR6cFJpREVuWHE4TmlWLWpZVlNYRXE4RGlhSHNyTnVDU0JZ?oc=5": 1797428452.540394,
@@ -2154,7 +2148,8 @@
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZV9KSWo5R0xpVlJyUUdRNl9QMTFyOWhpZl9PWURMYWgtcHdsRXltcWNIbV9Md0FUVmVYUmY2RDJ0NWlOSWRqd0NhMGw1ZUlLNDZJLTZRWUtzUE1WNDZ6Zk5XYmRZMEw0RjJUanNIUXQ0bFd5Z24zNzVQeUozX1FnSjZvd18tMkRlRnIzU0Rma0toUkxub0lZa0lELTJtMWs?oc=5": 1797600058.6495774,
   "https://theannapurnaexpress.com/story/69721": 1797600058.6495774,
   "https://kathmandupost.com/national/2026/12/18/khanal-heads-to-syria-and-israel-after-deadly-attack-on-nepali-peacekeepers": 1797600058.6495774,
-  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOajBuWG5feElzWnN4TExpc2VtOFlXRHNPQnNTZ0FrcHFrMG1UYmtlRXNJbEVVcWVEY2dNUkFiejR2NUhuLUxuYVQ4R09wQVVFbkt3YTE4U3VZTVRhRWNQdEJpZjFwM3pwakhIQWR6N3JzcjhzeHhMcmRuSVNyMFJrQ3RuVTZWaFlzRW9xeXBvSTBqTWNvM0paQTdUZjhoZm9ueWpfZ05OMDIxa3g1M1o1WHlXZW94WWtSVVJ2M2c2ZkpQMk9oVG9ZQUx1X0dEYjRRTzBPUHE4cXFXOG9XcFdTLVF2VmdKdV9iNzFjYW90c084dmpZc2FaTGJn0gH_AUFVX3lxTE8tSXpVZTBGdnMxNlk2ZXdxck1vdVF3MHVEbFhPMlVTQ21Jc2w2RWphNmxBMkVjZkExVTNmWWYwVFJUVkx0TFQzU3dlUXlsTmZBYl9yQkJXR1JtSTE1Mmd5aGtmN3dFazhvdkRabHNiQmY4Qi1lMGxjZFFZUHZ6R0pjME9TWV9tQlNDUXhrY1hkU3FLR2FycndxQi1IUWtmRjRtNGNMaW9JQ3ljbWdLbXBpTXpYUEVpb253NlpHWWduTEdDOGp2QTE5TjJWeHpBLUJOZTZJVWZXY0QyalZBV0VPTk81NE1Fa3IzNk96YjdkMm9hdkJqU2owaUpOT3Z2dw?oc=5": 1797600058.6495774
+  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOajBuWG5feElzWnN4TExpc2VtOFlXRHNPQnNTZ0FrcHFrMG1UYmtlRXNJbEVVcWVEY2dNUkFiejR2NUhuLUxuYVQ4R09wQVVFbkt3YTE4U3VZTVRhRWNQdEJpZjFwM3pwakhIQWR6N3JzcjhzeHhMcmRuSVNyMFJrQ3RuVTZWaFlzRW9xeXBvSTBqTWNvM0paQTdUZjhoZm9ueWpfZ05OMDIxa3g1M1o1WHlXZW94WWtSVVJ2M2c2ZkpQMk9oVG9ZQUx1X0dEYjRRTzBPUHE4cXFXOG9XcFdTLVF2VmdKdV9iNzFjYW90c084dmpZc2FaTGJn0gH_AUFVX3lxTE8tSXpVZTBGdnMxNlk2ZXdxck1vdVF3MHVEbFhPMlVTQ21Jc2w2RWphNmxBMkVjZkExVTNmWWYwVFJUVkx0TFQzU3dlUXlsTmZBYl9yQkJXR1JtSTE1Mmd5aGtmN3dFazhvdkRabHNiQmY4Qi1lMGxjZFFZUHZ6R0pjME9TWV9tQlNDUXhrY1hkU3FLR2FycndxQi1IUWtmRjRtNGNMaW9JQ3ljbWdLbXBpTXpYUEVpb253NlpHWWduTEdDOGp2QTE5TjJWeHpBLUJOZTZJVWZXY0QyalZBV0VPTk81NE1Fa3IzNk96YjdkMm9hdkJqU2owaUpOT3Z2dw?oc=5": 1797600058.6495774,
+  "http://english.ratopati.com/story/91487/sacrifice-of-99-nepali-security-personnel-in-a-peacekeeping-mission-will-there-be-a-fair-investigation-into-the-incident": 1797600681.0047603
  },
  "queue": [
   {
@@ -2179,50 +2174,6 @@
    "val": 3,
    "teaser": false,
    "hits": 6
-  },
-  {
-   "title": "13 years on, 400kV transmission corridor nears full operation",
-   "summary": "Key Takeaways: Second circuit expected to begin operation within 15 days Project nearing full operation nearly 13 years after construction began Transmission corridor has a cap...",
-   "link": "https://thehimalayantimes.com/nepal/13-years-on-400kv-transmission-corridor-nears-full-operation",
-   "source": "Himalayan Times",
-   "ts": 1797571619,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/18/52339.jpg",
-   "lang": "en",
-   "hl": "13 years on, 400kV transmission corridor nears full operation",
-   "en": "13 years on, 400kV transmission corridor nears full operation",
-   "ne": "13 years on, 400kV transmission corridor nears full operation",
-   "imp": 2,
-   "tags": [
-    "400kV",
-    "Transmission"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "हरियाणवीसहित पाँच भाषामा 'स्टेज' ओटिटीमा रिलिज भयो 'लालीबजार'",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510478",
-   "source": "Baahrakhari",
-   "ts": 1797571534,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "हरियाणवीसहित पाँच भाषामा 'स्टेज' ओटिटीमा रिलिज भयो 'लालीबजार'",
-   "en": "हरियाणवीसहित पाँच भाषामा 'स्टेज' ओटिटीमा रिलिज भयो 'लालीबजार'",
-   "ne": "हरियाणवीसहित पाँच भाषामा 'स्टेज' ओटिटीमा रिलिज भयो 'लालीबजार'",
-   "imp": 1,
-   "tags": [
-    "Lalibazar",
-    "StageRelease"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "जलेका भवनको प्रबलीकरण",
@@ -6967,17 +6918,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796995875.7878041,
-   "en": "नेपाल बार एसोसिएशनद्वारा ४० बुँदे धनगढी घोषणापत्र जारी",
-   "ne": "नेपाल बार एसोसिएशनद्वारा ४० बुँदे धनगढी घोषणापत्र जारी",
-   "link": "https://www.ujyaaloonline.com/detail/134350",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796996466.2096498,
    "en": "Nepali PM Balendra Shah's Uncertainty Over BRI Puts Planned China Visit in Doubt",
@@ -15590,9 +15530,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797600686.945371,
+   "en": "Four Nepali UN peacekeepers killed and 11 injured in Israeli projectile attack in Syria's Golan Heights",
+   "ne": "Four Nepali UN peacekeepers killed and 11 injured in Israeli projectile attack in Syria's Golan Heights",
+   "link": "http://english.ratopati.com/story/91487/sacrifice-of-99-nepali-security-personnel-in-a-peacekeeping-mission-will-there-be-a-fair-investigation-into-the-incident",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1797600066,
+ "updated": 1797600687,
  "pending_since": 1797600058.6495774,
  "fb_blocks": [
   1790350880.4125228,
