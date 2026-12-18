@@ -2129,7 +2129,12 @@
   "https://baahrakhari.com/detail/510522": 1797591711.2099845,
   "https://gorkhapatraonline.com/news/233157": 1797591711.2099845,
   "https://www.setopati.com/politics/405128": 1797591711.2099845,
-  "https://gorkhapatraonline.com/news/233156": 1797591711.2099845
+  "https://gorkhapatraonline.com/news/233156": 1797591711.2099845,
+  "https://www.setopati.com/politics/405162": 1797592249.9517438,
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0NveFFSaWtSSHpvTTJHZE56aUhhYzctRWZLbVhKamxXcEJZenVsV0o3QUtVam1YRTBoNmpGWHBOV2FfcE9BU0xLZGJoaDg0TE0zdUExU3VNRVZzS2ZDUjdwVk1Xd2gzSzkxUkVBUDlKMVQ2TExMc29hTEZ4U3BxZ2YyYlRBTVZkVDZEZVVEUGd6UW1CYnFYM29HYWcydGFnX2NUVElEYzY5UXUyWm5tLXZsekZ4cUNPaWVweVNlYnk?oc=5": 1797592249.9517438,
+  "http://english.ratopati.com/story/91470/congress-conventions-held-in-11-districts-who-became-the-president": 1797592249.9517438,
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOGMydURpN3V6OG5tempIREV4YlV0VFB4ZjBrR1o1OGMxT2dwcXZJUGtkVTZQZG96TXFEdUlKcDRsdjhHZXg1Y1l3Zjg4eERhcXp5S2VZdDZSWE4xclNhREFKWlFhQ3RoSmRJdk14WllCZ0Vsclk0MllYbG1uVHdMM3JIQTA?oc=5": 1797592249.9517438,
+  "https://kathmandupost.com/sudurpaschim-province/2026/12/18/nepali-soldier-killed-in-syria-had-spoken-to-family-hours-before-his-death": 1797592249.9517438
  },
  "queue": [
   {
@@ -2246,28 +2251,6 @@
    "hits": 1
   },
   {
-   "title": "Three new polling stations proposed in Makwanpur",
-   "summary": "By Our Correspondent,Makwanpur, Dec. 18: The District Polling Station and Polling Centre Recommendation Committee has re...",
-   "link": "https://risingnepaldaily.com/news/89910",
-   "source": "Rising Nepal",
-   "ts": 1797563330,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Three new polling stations proposed in Makwanpur",
-   "en": "Three new polling stations proposed in Makwanpur",
-   "ne": "Three new polling stations proposed in Makwanpur",
-   "imp": 2,
-   "tags": [
-    "PollingStations",
-    "Makwanpur"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "वर्षमान नेतृत्वको चारदलीय कम्युनिस्ट टोली स्वदेश फिर्ता",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510466",
@@ -2334,75 +2317,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "एउटा शब्दको लडाइँ, पाँच सय अर्ब डलरको सवाल",
-   "summary": "ट्याक्स जस्टिस नेटवर्कको 'स्टेट अफ ट्याक्स जस्टिस, २०२६' प्रतिवेदनअनुसार सीमापार कर दुरुपयोगका कारण विश्वले वार्षिक ५८३ अर्ब अमेरिकी डलर गुमाइरहेको छ",
-   "link": "https://baahrakhari.com/detail/510465",
-   "source": "Baahrakhari",
-   "ts": 1797563371,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एउटा शब्दको लडाइँ, पाँच सय अर्ब डलरको सवाल",
-   "en": "एउटा शब्दको लडाइँ, पाँच सय अर्ब डलरको सवाल",
-   "ne": "एउटा शब्दको लडाइँ, पाँच सय अर्ब डलरको सवाल",
-   "imp": 3,
-   "tags": [
-    "WordWar",
-    "500Billion",
-    "Stake"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "संस्कृत विद्यालयमा विद्यार्थीको आकर्षण, पूर्वाधारको अभाव",
-   "summary": "हेटौंडा, पुस ३ गते । सर्लाही घर भएका अमन लुइटेल मकवानपुरको संस्कृत विद्यालयमा कक्षा ७ पढ्नुहुन्छ । अमनसँगै पढ्नुहुन्छ काभ्रेपलाञ्चोक घर भएका मन्दीप हुमागाईं । उहाँहरू बिच घनिष्ट मि...",
-   "link": "https://gorkhapatraonline.com/news/233099",
-   "source": "Gorkhapatra",
-   "ts": 1797562921,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/396983/conversions/Saskrit-School-(2)-original.jpg",
-   "lang": "ne",
-   "hl": "संस्कृत विद्यालयमा विद्यार्थीको आकर्षण, पूर्वाधारको अभाव",
-   "en": "संस्कृत विद्यालयमा विद्यार्थीको आकर्षण, पूर्वाधारको अभाव",
-   "ne": "संस्कृत विद्यालयमा विद्यार्थीको आकर्षण, पूर्वाधारको अभाव",
-   "imp": 2,
-   "tags": [
-    "SanskritSchool",
-    "StudentAttraction",
-    "Infrastructure"
-   ],
-   "cat": "education",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "आयोगको निर्णयपछि देउवा समूहको पदाधिकारी बैठक जारी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510475",
-   "source": "Baahrakhari",
-   "ts": 1797563262,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "आयोगको निर्णयपछि देउवा समूहको पदाधिकारी बैठक जारी",
-   "en": "आयोगको निर्णयपछि देउवा समूहको पदाधिकारी बैठक जारी",
-   "ne": "आयोगको निर्णयपछि देउवा समूहको पदाधिकारी बैठक जारी",
-   "imp": 2,
-   "tags": [
-    "Deuba",
-    "NepaliCongress",
-    "बैठक"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "पश्चिम बंगालको कोइला खानीमा विस्फोट हुँदा मृत्यु हुनेको संख्या ३६ पुग्यो",
@@ -6492,7 +6406,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "लागुऔषध दुर्व्यसन नियन्त्रणमा सामूहिक प्रयास आवश्यक: महानिरीक्षक केसी",
@@ -6536,7 +6450,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "मंसिरमा मात्रै ९७ हजारले लिए वैदेशिक रोजगारीका लागि श्रम स्वीकृति",
@@ -6668,7 +6582,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गगन थापा र शशांक एक हुने दिन आउँछ : बस्नेत",
@@ -6711,28 +6625,6 @@
    ],
    "cat": "health",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Supreme Court Rules Both Wives Entitled to Equal Share of Pension",
-   "summary": "Kathmandu. The Supreme Court has interpreted that both wives legally entitled to family pension after the death of a government...",
-   "link": "http://english.ratopati.com/story/91468/supreme-court-rules-that-social-security-and-pension-rights-of-another-legal-wife-will-not-be-affected-if-a-desired-person-is-designated",
-   "source": "Ratopati EN",
-   "ts": 1797591101,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/supreme-court_KO9WPWYDRm.jpg",
-   "lang": "en",
-   "hl": "Supreme Court Rules Both Wives Entitled to Equal Share of Pension",
-   "en": "Supreme Court Rules Both Wives Entitled to Equal Share of Pension",
-   "ne": "Supreme Court Rules Both Wives Entitled to Equal Share of Pension",
-   "imp": 4,
-   "tags": [
-    "SupremeCourt",
-    "PensionEquality"
-   ],
-   "cat": "law",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -15614,9 +15506,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797592255.5400736,
+   "en": "Supreme Court Rules Both Wives Entitled to Equal Share of Pension",
+   "ne": "Supreme Court Rules Both Wives Entitled to Equal Share of Pension",
+   "link": "http://english.ratopati.com/story/91468/supreme-court-rules-that-social-security-and-pension-rights-of-another-legal-wife-will-not-be-affected-if-a-desired-person-is-designated",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "law"
   }
  ],
- "updated": 1797591720,
+ "updated": 1797592256,
  "pending_since": 1797591711.2099845,
  "fb_blocks": [
   1790350880.4125228,
