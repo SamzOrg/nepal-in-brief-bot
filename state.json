@@ -2019,7 +2019,10 @@
   "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUFJrUjBNRWJZYVhRM3h5aUtLQUlMdnlFQkNnYXluN1o4NGltNnhVQk52VFg2bjBWMTI3NDY0Y1JLMW85d0VYTVhSZHFhQVVnb2o4RXRZbGU2VGM?oc=5": 1797551454.7041433,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PYUZRb0RpZ1o2OC1DREtxdFBLb2w5T3ZFS2NLdUdDN3hiaDhUVVUzVEVpV0xmZDc2aHZrb0JpQ1FlWEhFUmE3SnNJU0Vmc1ZWNUVwYkd5eVRqRVhxUWE2TDZNNEpGVTBZV1lxdkozektSVC1CczNxeW80enNZZw?oc=5": 1797551454.7041433,
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nbWdhM3pVSFYxZWRmMDFsVWJFeDZXZ1pDX29KdVVWTE90enhDZHd3dzZfMkgwN1NUUWhnS0NWUFJGSXVxcUQ1UFlNSHNObkw2Y0VxY0JB?oc=5": 1797552098.930131,
-  "https://risingnepaldaily.com/news/89894": 1797552098.930131
+  "https://risingnepaldaily.com/news/89894": 1797552098.930131,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cW5TX2lraTZpZGlWcGN0RWVET2U5OUpyQ2Nhck1Xa0VBd1doQi1uSG1LTHl6N0F3anlpcFBQNUJRTHMwUnJiOXdPRS0zcmFD?oc=5": 1797552648.8832648,
+  "https://risingnepaldaily.com/news/89895": 1797552648.8832648,
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtSEQybWJQX25McEhkY0VMZ2M4ZEMxYW9ZcUU1QmVDa213U3NLdFE4Yy1IODBKa1FheHk3elY2SFVzOGs4cHhtdk44WFN1RW5qVzhPd3U4bVUxT00?oc=5": 1797552648.8832648
  },
  "queue": [
   {
@@ -2041,29 +2044,6 @@
     "मृत्यु"
    ],
    "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "थन्डरबोल्ट्स कप २०२६ प्रारम्भ, विजेतालाई ५ लाख पुरस्कार",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510447",
-   "source": "Baahrakhari",
-   "ts": 1797523312,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "थन्डरबोल्ट्स कप २०२६ प्रारम्भ, विजेतालाई ५ लाख पुरस्कार",
-   "en": "थन्डरबोल्ट्स कप २०२६ प्रारम्भ, विजेतालाई ५ लाख पुरस्कार",
-   "ne": "थन्डरबोल्ट्स कप २०२६ प्रारम्भ, विजेतालाई ५ लाख पुरस्कार",
-   "imp": 2,
-   "tags": [
-    "ThunderboltsCup",
-    "Cricket",
-    "खेलकुद"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2229,7 +2209,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Tourism Board names new CEO",
@@ -2255,17 +2235,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796947305.6291575,
-   "en": "Nepal's opposition parties issue ultimatum to government",
-   "ne": "Nepal's opposition parties issue ultimatum to government",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelV5d3EwUmUyUXdZTC1lcnpMT1BISl9nYzRtc3dzNTBJUFdFeUxWNWdORzhZeEs2WFdrUi1RaS1UQnJlNXlUSFNPdHN4N0F4X1VGdHo0b3Y3YmNIamREWllTTllCdXlmWWp0dmVlM3NfRFMyOTZNUmd1d1dJbS0wM3EzQThpdzRWek9EQXh4cTRYMzRwZlhlYkE2Nnd0a2_SAaQBQVVfeXFMUG5ZZ25IM19tcEFWeFBTemk1d0NsV2pRMkxaZkRNQ2tmVjJ0OVNnQ0prUFFIZDB5NnFrUVNZQmJtSkMzMVNqcGc4R3RjREVjdmR0QS1TNUZVWi05cXRrUFlhOWd3UFFZRVVwaXRxZzhQQkRsbHBFalJZN2JrOEtUc21GVW5wN1dEUDVWVFBacmduLS1OYTBtUk1sNWtyWEJ0TEk3UGc?oc=5",
-   "source": "MillenniumPost",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1796947853.6345885,
    "en": "भोटेकोसी-त्रिशूली करिडोर जोखिम थेग्ने गरी पुनर्निर्माण गरिने: ऊर्जा मन्त्री श्रेष्ठ",
@@ -10913,7 +10882,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1797552108,
+ "updated": 1797552651,
  "pending_since": 1797552098.930131,
  "fb_blocks": [
   1790350880.4125228,
