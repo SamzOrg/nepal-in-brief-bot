@@ -2049,7 +2049,13 @@
   "http://english.ratopati.com/story/91390/we-are-trying-to-reach-the-main-smuggler-of-22-kg-gold-ssp-khadka": 1797570118.9273517,
   "https://gorkhapatraonline.com/news/233119": 1797570118.9273517,
   "http://english.ratopati.com/story/91381/khijichandeshwori-airport-is-turning-into-a-wasteland-residents-of-three-districts-are-suffering": 1797570118.9273517,
-  "https://gorkhapatraonline.com/news/233114": 1797570118.9273517
+  "https://gorkhapatraonline.com/news/233114": 1797570118.9273517,
+  "https://www.setopati.com/social/405112": 1797570648.9904802,
+  "https://risingnepaldaily.com/news/89915": 1797570648.9904802,
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGlVQ2JfWkh2UXV0SVVLNUM2ckNJWUlGS2o3WUVLQlN3SWdtX1BVaURLVHdEdHJwWlN5ejZYSGFSY3JaMFI1RE1iZjVwNHZvZUxIRVRqTG1nX0hhenpPTG5iLWgydEQ3Um95MGxQOUlGZW0tSXE0cmdvYW1xM3VwREF3ZG1ibFBjelNwd0U2emdEZFZ3U3pkdEVucDNyUU0?oc=5": 1797570648.9904802,
+  "https://english.onlinekhabar.com/khanal-to-leave-for-israel.html": 1797570648.9904802,
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MejlaV3dGcGs1TTR2b2QxeDd6ZmU3b0VrTU9ISHp6cGZTNkZpNGJNdmdBYmJ1bTh6Y0Z5azJLT2lseTAyN2ttNGNkNDF2LU91ZVZUbHdidUdtc2s?oc=5": 1797570648.9904802,
+  "https://english.onlinekhabar.com/holiday-today-over-thakurs-death.html": 1797570648.9904802
  },
  "queue": [
   {
@@ -2072,7 +2078,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "Nepal Tourism Board names new CEO",
@@ -2183,28 +2189,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ET0N1NzlCbi1GdUtmNjBDNzVKWUVJdGpEQW00OEpfNVRuR1ZKcGRmRndzMWx5bmMwR0d6UmFMWWZQTHlHZEYtYnJJb09TcDZuaGw1RzZIX2FsSzNNemVUQVpOSzdNNG5rSzVJ?oc=5",
-   "source": "myRepublica",
-   "ts": 1797541829,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag",
-    "Misc"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 9
   },
   {
    "title": "'हेलो सरकार' प्रति बढ्यो जनविश्वास",
@@ -4890,29 +4874,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Police Recover 21.75 Kg Gold, Three Chinese Nationals Detained",
-   "summary": "Police recovered 21 kg 750 grams of gold from Mathillo Bhangal in Budhanilkantha Municipality-2, Kathmandu. Three Chinese nationals arrested with...",
-   "link": "http://english.ratopati.com/story/91390/we-are-trying-to-reach-the-main-smuggler-of-22-kg-gold-ssp-khadka",
-   "source": "Ratopati EN",
-   "ts": 1797569850,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/santosh-khadka-829-2083-1_cFxvWzRhee.webp",
-   "lang": "en",
-   "hl": "Police Recover 21.75 Kg Gold, Three Chinese Nationals Detained",
-   "en": "Police Recover 21.75 Kg Gold, Three Chinese Nationals Detained",
-   "ne": "Police Recover 21.75 Kg Gold, Three Chinese Nationals Detained",
-   "imp": 3,
-   "tags": [
-    "GoldSmuggling",
-    "Police",
-    "सुनतस्करी"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "नेपाली शान्ति सैनिक मारिएको विरोधमा इसरायली दूतावासअगाडि प्रदर्शन",
@@ -13747,10 +13708,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797570654.240858,
+   "en": "Police Recover 21.75 Kg Gold in Kathmandu and Detain Three Chinese Nationals",
+   "ne": "Police Recover 21.75 Kg Gold in Kathmandu and Detain Three Chinese Nationals",
+   "link": "http://english.ratopati.com/story/91390/we-are-trying-to-reach-the-main-smuggler-of-22-kg-gold-ssp-khadka",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797570126,
- "pending_since": null,
+ "updated": 1797570655,
+ "pending_since": 1797570648.9904802,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
