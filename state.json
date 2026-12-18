@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89845": 1797392446.2788224,
   "https://gorkhapatraonline.com/news/232848": 1797393049.6754503,
   "https://www.setopati.com/social/404936": 1797393049.6754503,
   "https://risingnepaldaily.com/news/89846": 1797393049.6754503,
@@ -2045,7 +2044,11 @@
   "https://gorkhapatraonline.com/news/233099": 1797564680.4443774,
   "http://english.ratopati.com/story/91367/prime-minister-shah-pays-tribute-to-mahant-thakur": 1797564680.4443774,
   "https://baahrakhari.com/detail/510464": 1797564680.4443774,
-  "https://gorkhapatraonline.com/news/233088": 1797564680.4443774
+  "https://gorkhapatraonline.com/news/233088": 1797564680.4443774,
+  "http://english.ratopati.com/story/91373/one-arrested-with-drugs-and-police-uniform-from-pokhara": 1797565269.7221243,
+  "https://risingnepaldaily.com/news/89912": 1797565269.7221243,
+  "https://theannapurnaexpress.com/story/69699": 1797565269.7221243,
+  "https://kathmandupost.com/national/2026/12/18/foreign-minister-to-visit-israel-on-friday-to-assess-deadly-strike-on-nepali-peacekeepers": 1797565269.7221243
  },
  "queue": [
   {
@@ -3108,28 +3111,6 @@
    "hits": 1
   },
   {
-   "title": "Karnali Province Government Spends Only 5.12% of Capital Budget in Five Months",
-   "summary": "Surkhet. With five months of the current fiscal year 2083/084 having passed, the Karnali Province government's capital expenditure has been...",
-   "link": "http://english.ratopati.com/story/91345/karnalis-development-expenditure-has-fallen-by-just-5-percent-in-five-months",
-   "source": "Ratopati EN",
-   "ts": 1797560100,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/karnali-bikash_48ZS5Wdhu4.webp",
-   "lang": "en",
-   "hl": "Karnali Province Government Spends Only 5.12% of Capital Budget in Five Months",
-   "en": "Karnali Province Government Spends Only 5.12% of Capital Budget in Five Months",
-   "ne": "Karnali Province Government Spends Only 5.12% of Capital Budget in Five Months",
-   "imp": 3,
-   "tags": [
-    "Karnali",
-    "Budget"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "अमेरिकी संसदले उल्ट्यायो एपस्टिनको फाइल सार्वजनिक गर्न रोक्ने ट्रम्पको भिटो",
    "summary": "आफ्नै पार्टीका सांसदहरूले समेत ट्रम्पको निर्णय विरुद्ध उभिएर भिटो उल्टाउनु उनको राष्ट्रपतीय कार्यकालमा महत्वपूर्ण राजनीतिक धक्का मानिएको छ।",
    "link": "https://www.setopati.com/politics/405099",
@@ -3799,29 +3780,6 @@
    "hits": 1
   },
   {
-   "title": "Saudi-linked tanker sinks off Djibouti",
-   "summary": "Mogadishu, Dec. 18: A Saudi-linked oil tanker sank after being struck in the Gulf of Aden off Djibouti, leaving seven pe...",
-   "link": "https://risingnepaldaily.com/news/89911",
-   "source": "Rising Nepal",
-   "ts": 1797564376,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Saudi-linked tanker sinks off Djibouti",
-   "en": "Saudi-linked tanker sinks off Djibouti",
-   "ne": "Saudi-linked tanker sinks off Djibouti",
-   "imp": 4,
-   "tags": [
-    "SaudiLinked",
-    "TankerSinking",
-    "Djibouti"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "१० सदस्य टोलीको नेतृत्व गर्दै आज इजरायल जाँदै परराष्ट्रमन्त्री खनाल",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510467",
@@ -4231,17 +4189,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1796960463.3962605,
-   "en": "Karki Commission recommends action against former PM Oli over Nepal Gen Z protests",
-   "ne": "Karki Commission recommends action against former PM Oli over Nepal Gen Z protests",
-   "link": "https://asianews.network/why-do-protests-in-nepal-end-in-deaths/",
-   "source": "Asia News Network",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1796961062.6605449,
    "en": "Nepal Secures US$105 Million From IMF Following August 2026 Floods",
@@ -12843,10 +12790,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797565275.420245,
+   "en": "Karnali Province Spends Only 5.12% of Capital Budget in Five Months",
+   "ne": "Karnali Province Spends Only 5.12% of Capital Budget in Five Months",
+   "link": "http://english.ratopati.com/story/91345/karnalis-development-expenditure-has-fallen-by-just-5-percent-in-five-months",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797564691,
- "pending_since": null,
+ "updated": 1797565275,
+ "pending_since": 1797565269.7221243,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
