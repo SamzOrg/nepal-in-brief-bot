@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkluY2huZWpwZnBYeHZndGdDMVN5bTUzV2U0T2tCLTktLUk2R1N3YTQ3Mzl0QVVHY1Y5MTlidTV0VHdFTTd4TS1mcHNmcDRYS21ESzFxZmxnQjRfYk5UazNQRThfSGduMnNyazRuVFdoMVU0MmhrZGdmYzN0Y3ZnaEpDRnNRUmZCelByVmVfV0VhZEZXcXVwamNKSjItQng5bDFRUklMbDJrQ3dQZlZLWmJRSEdiWW9BUUVDSWR3?oc=5": 1797511850.8333483,
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qc1VXNWpnYlNQd3pZYnZFRGRzN2szRXpHaFhKTmVaWWZZaGtIUzY2TlJJeXl0OXZoZ0Nwd190Z0pPWXRYaTZub0NkRzBIRjNkVWZGblRvTlBPY3g1cG9WeFYtTUVYTTZpSG51ODl0Z2hwZnFwNDY1STZ4NmJBZw?oc=5": 1797511850.8333483,
   "https://baahrakhari.com/detail/510433": 1797512486.5930576,
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjFWd0doQUdpc2gwXzE2VmhjSEtWbHNzZF9kX182RlZ3YUs2Qk92V3YzaExXbFd6TDZ4UlBIRkZMRWZDTHA3Q0ZXNFFDejQ1Vk92TjFDLW9CTm9jZWJFckVGWTdpdExZM0k1Mzk1M215VzJHbFZxMWRNbGtHaW4xZ2I2TGdYXy1sV1Z0bW1XczJPVmlhZUx2M2xGUEp2djlrVW12TjhNMUI0WGMtR0RXcDVGNS1NX0dFamhLeV81TQ?oc=5": 1797512486.5930576,
   "https://www.setopati.com/politics/405085": 1797512486.5930576,
@@ -1770,7 +1768,8 @@
   "http://english.ratopati.com/story/91590/no-debate-with-those-who-insult-rent-oli": 1797684064.7396865,
   "https://gorkhapatraonline.com/news/233269": 1797684064.7396865,
   "http://english.ratopati.com/story/91589/technical-problem-during-conductor-change-of-transmission-line-in-balaju": 1797684064.7396865,
-  "https://gorkhapatraonline.com/news/233268": 1797684064.7396865
+  "https://gorkhapatraonline.com/news/233268": 1797684064.7396865,
+  "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss": 1797684676.4337623
  },
  "queue": [
   {
@@ -1842,29 +1841,6 @@
    "hits": 1
   },
   {
-   "title": "Students Showcase Creative Journeys at BFA Show 2026",
-   "summary": "Kathmandu. Students of Creation College of Fine Arts have showcased their four-year creative journey by bringing to art subjects ranging...",
-   "link": "http://english.ratopati.com/story/91530/bfa-show-2026-the-stories-and-identities-of-a-new-generation-are-speaking-through-art-photos",
-   "source": "Ratopati EN",
-   "ts": 1797655833,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/02-bfa-show-photos_nepal-photo-library_mamoonkc-1_buqW9nXW7L.webp",
-   "lang": "en",
-   "hl": "Students Showcase Creative Journeys at BFA Show 2026",
-   "en": "Students Showcase Creative Journeys at BFA Show 2026",
-   "ne": "Students Showcase Creative Journeys at BFA Show 2026",
-   "imp": 1,
-   "tags": [
-    "Art",
-    "Students",
-    "Exhibition"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाली कांग्रेस उदयपुरको सभापतिमा कार्की सर्वसम्मत चयन",
    "summary": "बिन्द्र राईउदयपुर, पुस ४ गते । नेपाली कांग्रेस (संस्थापन)को १५औँ जिल्ला अधिवेशनले हिमाल कार्कीलाई सर्वसम्मत रूपमा जिल्ला सभापतिमा चयन गरेको छ । बिहीबारदेखि सुरु भएको अधिवेशनमा सभाप...",
    "link": "https://gorkhapatraonline.com/news/233230",
@@ -1885,28 +1861,6 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "The Future of Work in an AI-Dominated World",
-   "summary": "Many people in Silicon Valley see a positive side to widespread unemployment. As AI becomes more advanced and integrated with...",
-   "link": "http://english.ratopati.com/story/91526/what-would-people-do-all-day-if-ai-took-away-all-their-jobs",
-   "source": "Ratopati EN",
-   "ts": 1797655500,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ai-jobs_fsU8PIPBRS.webp",
-   "lang": "en",
-   "hl": "The Future of Work in an AI-Dominated World",
-   "en": "The Future of Work in an AI-Dominated World",
-   "ne": "The Future of Work in an AI-Dominated World",
-   "imp": 1,
-   "tags": [
-    "FutureOfWork",
-    "Technology"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -1951,29 +1905,6 @@
     "Spaniard"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "इलाममा नियमविपरीतका सवारीमाथि ट्राफिकको निगरानी",
-   "summary": "प्रकाश नेपालइलाम, पुस ४ गते । इलाममा ट्राफिक नियम उल्लङ्घन गरी सवारी सञ्चालन गर्नेहरूमाथि यातायात व्यवस्था सेवा कार्यालय इलाम र जिल्ला ट्राफिक प्रहरी कार्यालयले संयुक्त चेकजाँचलाई...",
-   "link": "https://gorkhapatraonline.com/news/233226",
-   "source": "Gorkhapatra",
-   "ts": 1797655677,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397149/conversions/checking-(2)-original.jpg",
-   "lang": "ne",
-   "hl": "इलाममा नियमविपरीतका सवारीमाथि ट्राफिकको निगरानी",
-   "en": "इलाममा नियमविपरीतका सवारीमाथि ट्राफिकको निगरानी",
-   "ne": "इलाममा नियमविपरीतका सवारीमाथि ट्राफिकको निगरानी",
-   "imp": 2,
-   "tags": [
-    "Ilam",
-    "Traffic",
-    "इलाम"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4450,30 +4381,6 @@
    "hits": 1
   },
   {
-   "title": "चार महिनामा वाणिज्य बैङ्कहरूले कमाए २५ अर्बभन्दा बढी मुनाफा",
-   "summary": "काठमाडौं, पुस ४ गते । पछिल्लो समय नेपालको बैङ्किङ क्षेत्रमा मुनाफा आर्जनको अवस्था सुधारोन्मुख देखिँदै गएको छ । चालु आर्थिक वर्ष २०८३/८४ को पहिलो चार महिनामै सञ्चालनमा रहेका २० वाणि...",
-   "link": "https://gorkhapatraonline.com/news/233271",
-   "source": "Gorkhapatra",
-   "ts": 1797683897,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397222/conversions/Nepal-Rastra-Bank-Building-original.jpg",
-   "lang": "ne",
-   "hl": "चार महिनामा वाणिज्य बैङ्कहरूले कमाए २५ अर्बभन्दा बढी मुनाफा",
-   "en": "चार महिनामा वाणिज्य बैङ्कहरूले कमाए २५ अर्बभन्दा बढी मुनाफा",
-   "ne": "चार महिनामा वाणिज्य बैङ्कहरूले कमाए २५ अर्बभन्दा बढी मुनाफा",
-   "imp": 4,
-   "tags": [
-    "CommercialBanks",
-    "Profit",
-    "Banking",
-    "बैंक"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Entrepreneurs should be recognised as partners in economic development: Minister Gautam",
    "summary": "CHITWAN: Minister for Law, Justice and Parliamentary Affairs Sobita Gautam has said entrepreneurs should be recognised as partners in building the national economy rather than being treated as potential offenders....",
    "link": "https://english.khabarhub.com/2026/19/580023/",
@@ -4730,17 +4637,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797079857.8388355,
-   "en": "NEPSE drops below 2,600 points as share investors lose Rs 29.8 billion in a week",
-   "ne": "NEPSE drops below 2,600 points as share investors lose Rs 29.8 billion in a week",
-   "link": "https://www.myrepublica.nagariknetwork.com/news/share-investors-lose-rs-298-billion-as-nepse-falls-below-2600-points-in-a-w-56-38.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797080506.3121712,
    "en": "Nepal beat Jersey by 3 wickets in World Cup Qualifier Play-off, securing third straight win and six points",
@@ -13419,10 +13315,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797684680.6907685,
+   "en": "चार महिनामा २० वाणिज्य बैङ्कले कमाए २५ अर्ब २६ करोडभन्दा बढी खुद मुनाफा",
+   "ne": "चार महिनामा २० वाणिज्य बैङ्कले कमाए २५ अर्ब २६ करोडभन्दा बढी खुद मुनाफा",
+   "link": "https://gorkhapatraonline.com/news/233271",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797684071,
- "pending_since": null,
+ "updated": 1797684682,
+ "pending_since": 1797684676.4337623,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
