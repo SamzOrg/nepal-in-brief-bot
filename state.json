@@ -1,23 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91220/rsp-president-lamichhane-condemns-attack-on-nepali-peacekeepers-in-syria-demands-investigation": 1797477666.3075218,
-  "https://gorkhapatraonline.com/news/232956": 1797477666.3075218,
-  "https://risingnepaldaily.com/news/89869": 1797477666.3075218,
-  "https://www.setopati.com/politics/405017": 1797477666.3075218,
-  "https://www.ujyaaloonline.com/detail/134526": 1797477666.3075218,
-  "http://english.ratopati.com/story/91212/contradictions-between-then-mayor-balen-and-current-prime-minister-balen": 1797477666.3075218,
-  "https://baahrakhari.com/detail/510354": 1797477666.3075218,
-  "https://news.google.com/rss/articles/CBMiggJBVV95cUxQemdHSXg3M2ZEaE1ueHBKeEtzVHFDNm9QZlFqT2o0VlNSdzltSVpoQjR6N3ZCWGdDUlNKOGVWS01fV0tDSkhzV0xGOVlVQ3V4YmlrTHVHd01YZWNZUjBOWEk1MzJFSzlYUFZvZUF6UF9MWjhDS2JzYkhtWWtGb0prRVJ1SDB5T29FVzFydi1HX280Vkt4MmkyZ2JnOU5VRkZtVnd6Z2lXWVdXWEtjMk1mUzZkYXkyeXZ1d2Y3UVN3eUtfMmQ1cTlHSTlZdk1ucEMtQ2tSRF9pNG9BQ2FQanpYUFlyallKaVZFeEhpNno2S1MySTg1TmV3bWQzcGROX1ZNeEE?oc=5": 1797477666.3075218,
-  "https://gorkhapatraonline.com/news/232955": 1797477666.3075218,
-  "https://kathmandupost.com/world/2026/12/17/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us": 1797477666.3075218,
-  "https://risingnepaldaily.com/news/89868": 1797477666.3075218,
-  "https://www.setopati.com/social/405015": 1797477666.3075218,
-  "https://www.ujyaaloonline.com/detail/134525": 1797477666.3075218,
-  "http://english.ratopati.com/story/91219/gorkhapatra-institute-opens-applications-for-online-news-portal": 1797477666.3075218,
-  "https://risingnepaldaily.com/news/89866": 1797477666.3075218,
-  "http://english.ratopati.com/story/91218/electricity-wires-are-being-buried-underground-in-janakpurdham": 1797477666.3075218,
-  "http://english.ratopati.com/story/91216/information-technology-officer-wanted-in-triveni-municipality": 1797477666.3075218,
-  "http://english.ratopati.com/story/91215/are-you-building-a-house-under-a-power-line-nea-sets-safe-distance-and-right-of-way": 1797477666.3075218,
   "https://risingnepaldaily.com/news/89871": 1797478272.6969154,
   "https://www.ujyaaloonline.com/detail/134527": 1797478272.6969154,
   "https://www.gorkhapatraonline.com/news/232956": 1797478272.6969154,
@@ -2063,7 +2045,9 @@
   "https://gorkhapatraonline.com/news/233207": 1797649855.4655252,
   "http://english.ratopati.com/story/91513/woman-who-cheated-two-nepalis-including-a-british-soldier-on-pretense-of-love-gets-five-and-a-half-years-in-prison": 1797649855.4655252,
   "https://gorkhapatraonline.com/news/233206": 1797649855.4655252,
-  "https://gorkhapatraonline.com/news/233205": 1797649855.4655252
+  "https://gorkhapatraonline.com/news/233205": 1797649855.4655252,
+  "https://baahrakhari.com/detail/510572": 1797651066.896536,
+  "https://gorkhapatraonline.com/news/233216": 1797651066.896536
  },
  "queue": [
   {
@@ -3049,29 +3033,6 @@
    "hits": 1
   },
   {
-   "title": "आज देशैभरि पालिका अधिवेशन गर्दै एमाले",
-   "summary": "आचार्यका अनुसार सबै जिल्लाबाट वडा अधिवेशनको विवरण प्राप्त भइसकेको छैन।",
-   "link": "https://www.setopati.com/social/405184",
-   "source": "Setopati",
-   "ts": 1797645746,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "आज देशैभरि पालिका अधिवेशन गर्दै एमाले",
-   "en": "आज देशैभरि पालिका अधिवेशन गर्दै एमाले",
-   "ne": "आज देशैभरि पालिका अधिवेशन गर्दै एमाले",
-   "imp": 3,
-   "tags": [
-    "CPNUML",
-    "Convention",
-    "एमाले"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Endrick Expresses Desire to Leave Real Madrid Due to Lack of Playing Time",
    "summary": "Madrid. Brazil's 20-year-old striker Endrick has expressed his desire to leave Real Madrid citing lack of playing opportunities. On Thursday,...",
    "link": "http://english.ratopati.com/story/91509/andric-expresses-desire-to-leave-real-madrid-citing-lack-of-playing-opportunities",
@@ -3786,20 +3747,32 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "सिकार खेल्ने क्रममा भरुवा बन्दुकको छर्रा लागेर एकको मृत्यु",
+   "summary": "कञ्चनपुर समाचारदाताकञ्चनपुर, पुस ४ गते । कञ्चनपुरको कृष्णपुर नगरपालिका-४ स्थित समैजी सामुदायिक वनमा सिकार खेल्ने क्रममा भरुवा बन्दुकको छर्रा लागेर एक जनाको मृत्यु भएको छ । शुक्रबार...",
+   "link": "https://gorkhapatraonline.com/news/233216",
+   "source": "Gorkhapatra",
+   "ts": 1797650971,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/397136/conversions/death-original.jpg",
+   "lang": "ne",
+   "hl": "सिकार खेल्ने क्रममा भरुवा बन्दुकको छर्रा लागेर एकको मृत्यु",
+   "en": "सिकार खेल्ने क्रममा भरुवा बन्दुकको छर्रा लागेर एकको मृत्यु",
+   "ne": "सिकार खेल्ने क्रममा भरुवा बन्दुकको छर्रा लागेर एकको मृत्यु",
+   "imp": 3,
+   "tags": [
+    "HuntingAccident",
+    "GunShot",
+    "शारसिकार"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797045654.555359,
-   "en": "CPN UML Holds Nationwide Ward Conventions Across 6,743 Wards",
-   "ne": "CPN UML Holds Nationwide Ward Conventions Across 6,743 Wards",
-   "link": "http://english.ratopati.com/story/90546/uml-conventions-in-wards-across-the-country-today",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797046300.669316,
    "en": "Bagmati registers 500 human rights violation complaints",
@@ -12489,9 +12462,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797651074.825249,
+   "en": "एमालेले आज देशभरका ७५३ स्थानीय तहमा पालिका अधिवेशन आयोजना",
+   "ne": "एमालेले आज देशभरका ७५३ स्थानीय तहमा पालिका अधिवेशन आयोजना",
+   "link": "https://www.setopati.com/social/405184",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797650457,
+ "updated": 1797651077,
  "pending_since": 1797650453.4942813,
  "fb_blocks": [
   1790350880.4125228,
