@@ -3502,28 +3502,6 @@
    "hits": 1
   },
   {
-   "title": "Plastic and Tobacco Products Banned in Tilaurakot Protected Monument Area",
-   "summary": "Kapilvastu. The use and sale of plastic and tobacco products have been banned in Tilaurakot, the protected monument area of...",
-   "link": "http://english.ratopati.com/story/91517/ban-on-the-use-and-sale-of-plastic-and-tobacco-products-in-tilaurakot",
-   "source": "Ratopati EN",
-   "ts": 1797649398,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/plastic-jhola_nlzOJFFS7d.jpg",
-   "lang": "en",
-   "hl": "Plastic and Tobacco Products Banned in Tilaurakot Protected Monument Area",
-   "en": "Plastic and Tobacco Products Banned in Tilaurakot Protected Monument Area",
-   "ne": "Plastic and Tobacco Products Banned in Tilaurakot Protected Monument Area",
-   "imp": 3,
-   "tags": [
-    "Tilaurakot",
-    "PlasticBan"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Beni-Darbang road remains in disrepair",
    "summary": "By Thakur Prasad Acharya, Myagdi, Dec. 19: The Beni-Darbang road, a lifeline connecting three local levels in western My...",
    "link": "https://risingnepaldaily.com/news/89949",
@@ -12500,10 +12478,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797650456.5402887,
+   "en": "Plastic and Tobacco Banned in Tilaurakot Protected Monument Area",
+   "ne": "Plastic and Tobacco Banned in Tilaurakot Protected Monument Area",
+   "link": "http://english.ratopati.com/story/91517/ban-on-the-use-and-sale-of-plastic-and-tobacco-products-in-tilaurakot",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797649863,
- "pending_since": null,
+ "updated": 1797650457,
+ "pending_since": 1797650453.4942813,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
