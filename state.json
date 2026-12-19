@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/17/579670/": 1797475248.7872238,
   "https://gorkhapatraonline.com/news/232954": 1797475572.6404157,
   "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdklVeHNiQjRsUjZ0dE1EQ0FPSkdLRERqVVM5Q1RhU3EwZlVHOHZ3TDUtTHBld2hCeDI2eWdHcGNxd21iN1BJejBHTU0wVG5xeFRzMERBX2VjU1ZrZnlneGd2aEgyYzhiS3dCRlNrYmJvdnlkdGMtR2dfenFnUVdkNElJbi1Mc21Qa0xvdWxvb3BiazRuZmdtU0ZmUEpHM1VQNmc?oc=5": 1797475572.6404157,
   "http://english.ratopati.com/story/91213/army-rescues-18-chinese-nationals-kidnapped-in-mali": 1797475572.6404157,
@@ -2065,7 +2064,10 @@
   "http://english.ratopati.com/story/91507/iran-is-accepting-payment-in-gold-to-evade-us-sanctions-importing-65-tons-of-gold-in-20-months-by-selling-oil": 1797647473.1154115,
   "https://risingnepaldaily.com/news/89941": 1797647473.1154115,
   "http://english.ratopati.com/story/91506/bayerns-win-reduces-the-gap-with-dortmund-to-one-point": 1797647473.1154115,
-  "https://risingnepaldaily.com/news/89940": 1797647473.1154115
+  "https://risingnepaldaily.com/news/89940": 1797647473.1154115,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLYlNhT3Q1MXh3QVBWUTNpQ3V1YjdpWUhpN251bEZPR0FCVDc1WVNPU2ljYXdWT2QtWUdqRlJjUVlzblItYm9CYXZma056M3g3b3BVdy1WVlk?oc=5": 1797648055.2033043,
+  "http://english.ratopati.com/story/91512/hundreds-attend-funeral-of-chinese-immigrant-in-new-york-17-year-old-charged-with-murder": 1797648055.2033043,
+  "https://www.setopati.com/politics/405185": 1797648055.2033043
  },
  "queue": [
   {
@@ -3024,7 +3026,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Fukuwa and the art of meaningful travel",
@@ -3391,6 +3393,29 @@
    ],
    "cat": "culture",
    "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Hundreds Attend Funeral of Chinese Immigrant Jay Kai 'Jackie' Liang Killed in NYC Subway Attack",
+   "summary": "New York. Hundreds of people attended the funeral of Chinese immigrant Jay Kai 'Jackie' Liang, who lost his life in...",
+   "link": "http://english.ratopati.com/story/91512/hundreds-attend-funeral-of-chinese-immigrant-in-new-york-17-year-old-charged-with-murder",
+   "source": "Ratopati EN",
+   "ts": 1797647842,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/ccc_sJi1cSZty3.webp",
+   "lang": "en",
+   "hl": "Hundreds Attend Funeral of Chinese Immigrant Jay Kai 'Jackie' Liang Killed in NYC Subway Attack",
+   "en": "Hundreds Attend Funeral of Chinese Immigrant Jay Kai 'Jackie' Liang Killed in NYC Subway Attack",
+   "ne": "Hundreds Attend Funeral of Chinese Immigrant Jay Kai 'Jackie' Liang Killed in NYC Subway Attack",
+   "imp": 1,
+   "tags": [
+    "NewYork",
+    "NYCSubway",
+    "USNews"
+   ],
+   "cat": "world",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -12085,10 +12110,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797648059.6875339,
+   "en": "रसुवा-भोटेकोशी बाढीपीडितलाई राहत दिन १ अर्ब निकासा, प्रतिपरिवार १ लाख दिइने",
+   "ne": "रसुवा-भोटेकोशी बाढीपीडितलाई राहत दिन १ अर्ब निकासा, प्रतिपरिवार १ लाख दिइने",
+   "link": "https://www.setopati.com/politics/405185",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797647481,
- "pending_since": null,
+ "updated": 1797648061,
+ "pending_since": 1797648055.2033043,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
