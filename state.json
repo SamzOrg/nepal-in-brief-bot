@@ -1756,72 +1756,6 @@
  },
  "queue": [
   {
-   "title": "Minister Mehta inspects GP Koirala Hospital",
-   "summary": "TANAHUN: Minister for Health and Food Safety Nisha Mehta inspected the GP Koirala Respiratory Treatment Centre in Tanahun district on Saturday. The health facility, established in the name of former Prime Minister...",
-   "link": "https://english.khabarhub.com/2026/19/580041/",
-   "source": "Khabarhub EN",
-   "ts": 1797693841,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/04/Nisha-Mehta-400x220.jpg",
-   "lang": "en",
-   "hl": "Minister Mehta inspects GP Koirala Hospital",
-   "en": "Minister Mehta inspects GP Koirala Hospital",
-   "ne": "Minister Mehta inspects GP Koirala Hospital",
-   "imp": 2,
-   "tags": [
-    "KoiralaHospital",
-    "Mehta"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Power Outage in Kathmandu Valley Due to Transmission Line Incident",
-   "summary": "Kathmandu. A wire snapped today during the capacity upgrade of the Balaju-Phutung 132 KV transmission line under the Balaju substation...",
-   "link": "http://english.ratopati.com/story/91598/wires-snapped-windows-of-houses-shattered-during-balaju-futung-transmission-line-upgrade",
-   "source": "Ratopati EN",
-   "ts": 1797693816,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/kathmandu-valley-ratopati_aTzvQCGVR0.jpg",
-   "lang": "en",
-   "hl": "Power Outage in Kathmandu Valley Due to Transmission Line Incident",
-   "en": "Power Outage in Kathmandu Valley Due to Transmission Line Incident",
-   "ne": "Power Outage in Kathmandu Valley Due to Transmission Line Incident",
-   "imp": 3,
-   "tags": [
-    "KathmanduPowerOutage",
-    "TransmissionLine"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नेपाली सैनिक 'शान्तिका नायक' : सिरियाली राष्ट्रपति अहमद",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510617",
-   "source": "Baahrakhari",
-   "ts": 1797693731,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपाली सैनिक 'शान्तिका नायक' : सिरियाली राष्ट्रपति अहमद",
-   "en": "नेपाली सैनिक 'शान्तिका नायक' : सिरियाली राष्ट्रपति अहमद",
-   "ne": "नेपाली सैनिक 'शान्तिका नायक' : सिरियाली राष्ट्रपति अहमद",
-   "imp": 1,
-   "tags": [
-    "SyrianPresident",
-    "PeaceSoldier"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Today's News in a Nutshell",
    "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Nepal, Syria seek UN probe into strike on Nepali peacekeepers...",
    "link": "https://english.khabarhub.com/2026/19/580014/",
@@ -2097,29 +2031,6 @@
     "सुन"
    ],
    "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Church Under Construction Vandalized in Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTnlCeHZueVE5TnhBSWpMcElEeTZqZ3EwM3llZXJJclByNkJCUjB3OG10b1FSbmhaOW9BcW9iTmx0amZBMkxrQUZpOFZ3UDR0UjRoY1pCc1BLZ0VUTXJDSElNcVZHdU5QYTZ4YVhSWERIWFlHZlpxS29pZnNfZUFLb2JxTFlmYjc2?oc=5",
-   "source": "International Christian Concern",
-   "ts": 1797719781,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Church Under Construction Vandalized in Nepal",
-   "en": "Church Under Construction Vandalized in Nepal",
-   "ne": "Church Under Construction Vandalized in Nepal",
-   "imp": 3,
-   "tags": [
-    "Church",
-    "Vandalism",
-    "Nepal"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10826,10 +10737,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797723072.5937672,
+   "en": "Golgotha Community Church Vandalized During Construction in Western Nepal on Dec. 3",
+   "ne": "Golgotha Community Church Vandalized During Construction in Western Nepal on Dec. 3",
+   "link": "https://persecution.org/2026/12/19/church-under-construction-vandalized-in-nepal/",
+   "source": "International Christian Concern",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797722471,
- "pending_since": 1797721864.5338664,
+ "updated": 1797723073,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
