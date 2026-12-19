@@ -1,10 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91214/syria-and-turkey-condemn-death-of-nepali-peacekeeper-nepal-demands-accountability": 1797475856.9586499,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OX1FERWVqRzJQc2xRNENCemlmQ3QzVGFiZUxlcTRhbG9paS1Kb19SOTloM21TNTVncjQtRkcyeGtoTDl0RDBBUF9MTXo3U0ZzZlB4SlBfMVU?oc=5": 1797475856.9586499,
-  "https://english.khabarhub.com/2026/17/579672/": 1797475856.9586499,
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxONklfZVF1QTBsNzlVSEFXUm9uU1dXNzJkMnc4VUNVMER5NWdZNW0zd1RxMkUzbzROUkRhaEpueGtwbm5oVm9GRFJDRHZoX3NlNWhWd01TTkplMDBOSjBFRDZPaDRyU0ZaOHhtOE9ERUdYOGl1UTd3VnhVZTFLOVdTR09WSEV6UjIweEZDSGtzVkkybnNNZGtBUkhwRlQ4MHdCQ1c4ZVpkZ3NVN1hTN2tXRVZyb3UwcDZUSEpFdzBDTjR0T1E3dkttWWFn?oc=5": 1797475856.9586499,
-  "https://baahrakhari.com/detail/510353": 1797476482.7166727,
   "http://english.ratopati.com/story/91217/films-from-33-countries-around-the-world-including-nepal-will-be-screened-at-the-15th-nepal-africa-international-film-festival-2027": 1797477048.0316315,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBocnkyd0RZcS1tR19oTUFwZ1ZGR1kySlJNV3VydllGcjJrY1poNFpfekxwbGtZd0UyNFF1bERLd2tMUU5BT1A0aGJKaFJ0cmpTRUZQSVR6OUk?oc=5": 1797477048.0316315,
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSjVjdmJjTkJYRmtTNC00cXBaRkhkMXVjcml2aDlwa3R3TWpacDgzOFU2bW9zdS1Db0Z1MWJ5RUduM3ViYTgwVFRHN29OUV9RLU5PWVU2QTVBN2dRZF9mcUpqbVNPbTloakZYT2d6T3JLVGJNdG5WY1I5X01uLWMtb2NPRTZRZXZEVUtPdnJVV3BkNE5CRm5uNk05VldPbGtFc3Rxc3pkeld1NXJzV3c1TjdlUkJKbzhmTHRZV1N4TQ?oc=5": 1797477048.0316315,
@@ -2661,29 +2656,6 @@
     "MedicalAdvice"
    ],
    "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Private sector lending gains pace",
-   "summary": "By A Staff Reporter,Kathmandu, Dec. 19: Bank lending to the private sector has gathered pace in the first four months of...",
-   "link": "https://risingnepaldaily.com/news/89937",
-   "source": "Rising Nepal",
-   "ts": 1797644528,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Private sector lending gains pace",
-   "en": "Private sector lending gains pace",
-   "ne": "Private sector lending gains pace",
-   "imp": 3,
-   "tags": [
-    "Banking",
-    "PrivateSector",
-    "Lending"
-   ],
-   "cat": "economy",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -12067,9 +12039,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797649286.6099734,
+   "en": "Nepal Private Sector Bank Lending Grew 3.4% in First Four Months",
+   "ne": "Nepal Private Sector Bank Lending Grew 3.4% in First Four Months",
+   "link": "https://risingnepaldaily.com/news/89937",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797648657,
+ "updated": 1797649290,
  "pending_since": 1797648055.2033043,
  "fb_blocks": [
   1790350880.4125228,
