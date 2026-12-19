@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/405007": 1797471064.688554,
   "https://gorkhapatraonline.com/news/232944": 1797471644.9902325,
   "http://english.ratopati.com/story/91201/ordinance-paves-the-way-for-unbundling-in-the-electricity-authority-path-to-reform-or-risk-of-uncertainty": 1797471644.9902325,
   "https://kathmandupost.com/editorial/2026/12/17/the-rsp-must-avoid-the-mistakes-of-nepal-s-past-majority-governments": 1797471644.9902325,
@@ -2074,7 +2073,9 @@
   "https://gorkhapatraonline.com/news/233189": 1797642798.7205484,
   "https://gorkhapatraonline.com/news/233187": 1797642798.7205484,
   "https://www.setopati.com/social/405182": 1797643255.041453,
-  "http://english.ratopati.com/story/91494/more-than-2000-public-companies-are-out-of-the-otc-market": 1797643255.041453
+  "http://english.ratopati.com/story/91494/more-than-2000-public-companies-are-out-of-the-otc-market": 1797643255.041453,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2VkUEh1WWF4NmQ2OUtaNFVZU1ZCa295MHdHSEdTa0R4Z083ZGJFU0dIMF91aHJ1cEN1MElLTk1jQWpjRS1xam03N0JJcWJMV05UcUF4UTJickVRdGFFSFhDRG5RY0tUUVVBdkFUWms3TjNZNDdINVhwTWhWRWF3azB1R2hBV0lKQlI2bHE0N2VQZXlIamY3eWZIYXh3MFFoYjFJMEotaHg?oc=5": 1797643869.7012098,
+  "https://risingnepaldaily.com/news/89939": 1797643869.7012098
  },
  "queue": [
   {
@@ -2096,29 +2097,6 @@
     "बालिका"
    ],
    "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "ठेकेदार थकाली पक्राउ",
-   "summary": "राजु लामिछानेरुकुमपश्चिम, पुस ३ गते । निर्माण व्यवसायी एवम् द क्याराभान कन्स्ट्रक्सन प्रा.लि.का प्रोप्राइटर चन्द्रप्रकाश थकाली पक्राउ परेका छन् । जिल्ला प्रहरी कार्यालय रुकुमपश्चिम...",
-   "link": "https://gorkhapatraonline.com/news/233184",
-   "source": "Gorkhapatra",
-   "ts": 1797614774,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397101/conversions/Chandra-Thakali-original.jpg",
-   "lang": "ne",
-   "hl": "ठेकेदार थकाली पक्राउ",
-   "en": "ठेकेदार थकाली पक्राउ",
-   "ne": "ठेकेदार थकाली पक्राउ",
-   "imp": 2,
-   "tags": [
-    "Thakali",
-    "Arrest",
-    "पक्राउ"
-   ],
-   "cat": "crime",
    "val": 2,
    "teaser": false,
    "hits": 2
@@ -2487,29 +2465,6 @@
    "hits": 1
   },
   {
-   "title": "Enact data protection law: SC",
-   "summary": "By A Staff Reporter,Kathmandu, Dec. 19: The Supreme Court (SC) has directed Nepal Rastra Bank (NRB) not to make the Nati...",
-   "link": "https://risingnepaldaily.com/news/89935",
-   "source": "Rising Nepal",
-   "ts": 1797641583,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Enact data protection law: SC",
-   "en": "Enact data protection law: SC",
-   "ne": "Enact data protection law: SC",
-   "imp": 3,
-   "tags": [
-    "SupremeCourt",
-    "DataProtection",
-    "Law"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "खप्तडका तपस्वी शिवनाथ",
    "summary": "नेपालको सुदूरपश्चिममा अवस्थित खप्तड प्राकृतिक सौन्दर्य, जैविक विविधता र धार्मिक महत्त्वका कारण परिचित छ । हरिया पाटन, घना वन, हिमाली भूदृश्य र शान्त वातावरणले भरिएको यस क्षेत्रलाई...",
    "link": "https://gorkhapatraonline.com/news/233195",
@@ -2643,7 +2598,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "स्वास्थ्य उत्पादनको गुणस्तर र प्रविधिबारे जानकारी दिन फार्मा एक्स्पो",
@@ -2714,20 +2669,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "India mine blast death toll hits 42",
+   "summary": "India, Dec. 19: The death toll from a coal mine explosion in India rose to 42 on Friday, authorities said, as rescuers b...",
+   "link": "https://risingnepaldaily.com/news/89939",
+   "source": "Rising Nepal",
+   "ts": 1797643592,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "India mine blast death toll hits 42",
+   "en": "India mine blast death toll hits 42",
+   "ne": "India mine blast death toll hits 42",
+   "imp": 2,
+   "tags": [
+    "India",
+    "MineBlast",
+    "Accident"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797039067.942874,
-   "en": "Awadhi language to feature on Nepal currency notes",
-   "ne": "Awadhi language to feature on Nepal currency notes",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXlCdHZQa2FYTlJhV3h1b21MRzVKNHFzUzEzMmRMTkE0WGpfd2tEWWVlMUYyTXZmYU5ZbkVLSGhmdnBhQmllR1JKNlZ6TGVSZ0RERkFKUEFvZ3JXWWY1ZHFzV2xkMFc2U3ExZkdTaEVzQU1hYzdTc0N1WHNSU21JSXBSYXNlLU9VSFVkTXlnS0haUUQ5ZWxOVFo2eE8yWEg1emhBNEVUdzMxcVBxdVFlLTM0MVNoSlNKQXNmSXRNQlJwbFXSAcgBQVVfeXFMTzQzN3hUb2p5ZS1YY280NVZaNVpoWVZiTG9yZ2hfaWdWY0JDX19SNU1iS0d4c1oxcUlPSjNWNVZ4SHZLV2xFcTFyQi1VRHN2SW16V1M1MGgxbDVoLVpMancxVDA2UkxOZFAtdTBiN1VkMXZtSGRhNmFHN002cG5nTlB6S2VHRGJ1NHVOclREZWREVU1BYXZJODFUZTFxV2ctWnVyYWliN0Zpcl8xSnRXMUN3bW5nVzdPc1NuWDVwMnZqWlhWZWtmM00?oc=5",
-   "source": "The Times of India",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1797039647.3415992,
    "en": "Nepal unveils $1.68B biodiversity plan for 2026-2030 with $1.39B funding gap",
@@ -11406,9 +11373,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1797643874.6989686,
+   "en": "Supreme Court Directs NRB Not to Make National ID Sole Requirement for Banking Services",
+   "ne": "Supreme Court Directs NRB Not to Make National ID Sole Requirement for Banking Services",
+   "link": "https://risingnepaldaily.com/news/89935",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797643259,
+ "updated": 1797643877,
  "pending_since": 1797643255.041453,
  "fb_blocks": [
   1790350880.4125228,
