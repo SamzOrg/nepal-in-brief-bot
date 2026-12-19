@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Zc2NzMW5CcGNhQjZqVW5td1BHUUNKMW1UUzZwbEUzVVJOTWhWSTRZc296SE52bFpCYnotSnFJN0ZEZkRKdkFVWklZU21oN3k5RVRwZFI0NlNjc0dCQmlrdlFobTdDUWhGTlR6Qy1sTUp2SzFDX25yQzVENG03dw?oc=5": 1797470452.9153974,
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZFpXUHR4T1k3TElQWktURFpYSk43NEExQjJDRHRVSzlZRDFvRkpjMGFiZEpUdWxGSzNIc3U2UXZQY09uai1rQ3drOGdvcENPT1ZfR0lWdVJWZ2tzZzNfSWhJOW1jdHlNU3M0NXdZWFBtVE56QmNrN0lmUnZ5UlVld2MtR1VDV3YwTThzdFZoZlZ5M1hrc2syUlIzeW40bU1oX1IzdEl6WVQtYTVUMHBnWXpabHRBa2szYlZRalZEOGFHRy000gHKAUFVX3lxTE9hUmt5ejNuSDF5TlJaSGZNdlAxMUZKdEVxdUhVbVNYTFVpMjNWdmZaVVA5WF9TdnlBYlVjNHdNdEhhWlIzU292bEpqNVB5Z3VpMm83UXJuUHJNbXJrSm8ycHpNMmNreEtXUnJnbFVTQkNQSzBsMVI4T3AwaWZXY1pvbGxNWnVNTjhGb0c5V2hEZ2hvdlJiOHppcERrT2doTXV5LUVNUWFaMWZRRVZTRzJIaURWYXZuNDE3aDJaaEVKX2Y3UmU5UVhTQlE?oc=5": 1797470452.9153974,
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxON3NYeTFPSnl0WkZTQ0gydU9jOVhzR0R0bjZ4WGUzNHNJOU9IUkVqdFpheng3OTZvZUhWUXh2aWZjcnpVOS1VdVF5dDV1aVNhTDBVQ3Y2R1A4U1c5QmdzZV9CWXRVdEMyQ1hzdnF2UVdyLTdTbDhOSF91ODFITThWQnFyVzR5Zm9Jc3ZiY3NQZ0lnNktrWXZEeDNSUkh1NS1KeVFSS09TQQ?oc=5": 1797470452.9153974,
-  "https://kathmandupost.com/money/2026/12/17/korean-firm-offers-nepali-brick-industry-a-cleaner-option": 1797470452.9153974,
-  "https://kathmandupost.com/national/2026/12/17/supreme-court-questions-seizure-of-civil-servants-phones": 1797470452.9153974,
-  "https://kathmandupost.com/columns/2026/12/16/how-my-journey-through-nepal-s-private-sector-inspired-a-commitment-to-political-reform": 1797470452.9153974,
   "https://www.setopati.com/social/405007": 1797471064.688554,
   "https://gorkhapatraonline.com/news/232944": 1797471644.9902325,
   "http://english.ratopati.com/story/91201/ordinance-paves-the-way-for-unbundling-in-the-electricity-authority-path-to-reform-or-risk-of-uncertainty": 1797471644.9902325,
@@ -2078,7 +2072,9 @@
   "https://gorkhapatraonline.com/news/233190": 1797642798.7205484,
   "http://english.ratopati.com/story/91493/partial-influence-of-the-westerly-wind-what-will-the-weather-be-like-today": 1797642798.7205484,
   "https://gorkhapatraonline.com/news/233189": 1797642798.7205484,
-  "https://gorkhapatraonline.com/news/233187": 1797642798.7205484
+  "https://gorkhapatraonline.com/news/233187": 1797642798.7205484,
+  "https://www.setopati.com/social/405182": 1797643255.041453,
+  "http://english.ratopati.com/story/91494/more-than-2000-public-companies-are-out-of-the-otc-market": 1797643255.041453
  },
  "queue": [
   {
@@ -2396,29 +2392,6 @@
    "cat": "tech",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Teacher Service Commission Announces Promotion Vacancies for Community School Teachers",
-   "summary": "Kathmandu. The Teacher Service Commission has opened a promotion advertisement for teachers working in community schools.The commission has called for...",
-   "link": "http://english.ratopati.com/story/91498/promotion-process-for-community-school-teachers-begins-applications-invited",
-   "source": "Ratopati EN",
-   "ts": 1797642600,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/Sikshak-sewa-aayog_4bu2wt4ov3_pE8On718vD.jpg",
-   "lang": "en",
-   "hl": "Teacher Service Commission Announces Promotion Vacancies for Community School Teachers",
-   "en": "Teacher Service Commission Announces Promotion Vacancies for Community School Teachers",
-   "ne": "Teacher Service Commission Announces Promotion Vacancies for Community School Teachers",
-   "imp": 3,
-   "tags": [
-    "TeacherServiceCommission",
-    "Education",
-    "Nepal"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -2744,17 +2717,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797038450.8347318,
-   "en": "Light to moderate rainfall reported in Sudurpashchim and Karnali",
-   "ne": "Light to moderate rainfall reported in Sudurpashchim and Karnali",
-   "link": "http://english.ratopati.com/story/90524/rain-in-various-parts-of-sudurpaschim-and-karnali",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797039067.942874,
    "en": "Awadhi language to feature on Nepal currency notes",
@@ -11433,10 +11395,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797643258.4380786,
+   "en": "Teacher Service Commission Opens Promotion Vacancies for Community Schools",
+   "ne": "Teacher Service Commission Opens Promotion Vacancies for Community Schools",
+   "link": "http://english.ratopati.com/story/91498/promotion-process-for-community-school-teachers-begins-applications-invited",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1797642806,
- "pending_since": null,
+ "updated": 1797643259,
+ "pending_since": 1797643255.041453,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
