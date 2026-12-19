@@ -1776,29 +1776,6 @@
  },
  "queue": [
   {
-   "title": "Taiwan Hospital Creates Unique Christmas Tree from Gallstones",
-   "summary": "Taipei. A unique 'Christmas tree' made from more than three thousand gallstones removed surgically from a hospital in Taiwan is...",
-   "link": "http://english.ratopati.com/story/91555/a-unique-christmas-tree-made-of-more-than-3000-stones",
-   "source": "Ratopati EN",
-   "ts": 1797664036,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture_4k1dVVT1xY.webp",
-   "lang": "en",
-   "hl": "Taiwan Hospital Creates Unique Christmas Tree from Gallstones",
-   "en": "Taiwan Hospital Creates Unique Christmas Tree from Gallstones",
-   "ne": "Taiwan Hospital Creates Unique Christmas Tree from Gallstones",
-   "imp": 1,
-   "tags": [
-    "Taiwan",
-    "Hospital",
-    "ChristmasTree"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "कङ्गोमा इबोला सङ्क्रमणबाट छ हजार सात सय बढीको मृत्यु",
    "summary": "किन्सासा, पुस ४ गते । प्रजातान्त्रिक गणतन्त्र कङ्गोमा इबोला सङ्क्रमणबाट मृत्यु हुनेको सङख्या छ हजार सात सय नाघेको छ । विश्व स्वास्थ्य सङ्गठन (डब्लुएचओ) का महानिर्देशक टेड्रोस अधानो...",
    "link": "https://gorkhapatraonline.com/news/233247",
@@ -1910,29 +1887,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Bangladesh celebrates 55th Victory Day in Kathmandu",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRnMzTzRuQ1NCUzkyWlJjdlpmZzlJbkY5dXhUb3lweTBqTG0xV1JBVmJTWm9QbWZqOUVldUV5TE0tM21yVFFrY1lEMWhqVjlqZEpfelJ1bHRBMms3a1V5Q2k5SGNRU0dCeFJTek9KMnRHMlFPTHNQcVoyNHpwOFR0TmFCN1U2LWlKQ21wQm9YTEZxellUTDU3Q3FtcEtGQkJucUhXb3hDRWEzUQ?oc=5",
-   "source": "myRepublica",
-   "ts": 1797664189,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Bangladesh celebrates 55th Victory Day in Kathmandu",
-   "en": "Bangladesh celebrates 55th Victory Day in Kathmandu",
-   "ne": "Bangladesh celebrates 55th Victory Day in Kathmandu",
-   "imp": 2,
-   "tags": [
-    "Bangladesh",
-    "Kathmandu",
-    "VictoryDay"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Speaker DP Aryal Meets Lumbini Province Assembly Speaker Tularam Ghartimagar",
@@ -2871,29 +2825,6 @@
    "val": 3,
    "teaser": false,
    "hits": 4
-  },
-  {
-   "title": "'न्यायपालिकामाथिको आलोचनालाई आक्रमणका रूपमा होइन, अवसरका रूपमा लिनुपर्छ'",
-   "summary": "न्यायपालिकामा समावेशिताको विषय पनि महत्वपूर्ण रहेको उल्लेख गर्दै उनले न्याय सम्पादन गर्ने ठाउँमा नागरिकले आफ्नो प्रतिबिम्ब देख्न पाउने अवस्था सुनिश्चित गर्नुपर्ने बताइन्।",
-   "link": "https://www.setopati.com/social/405204",
-   "source": "Setopati",
-   "ts": 1797674889,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "'न्यायपालिकामाथिको आलोचनालाई आक्रमणका रूपमा होइन, अवसरका रूपमा लिनुपर्छ'",
-   "en": "'न्यायपालिकामाथिको आलोचनालाई आक्रमणका रूपमा होइन, अवसरका रूपमा लिनुपर्छ'",
-   "ne": "'न्यायपालिकामाथिको आलोचनालाई आक्रमणका रूपमा होइन, अवसरका रूपमा लिनुपर्छ'",
-   "imp": 3,
-   "tags": [
-    "Judiciary",
-    "SupremeCourt",
-    "न्यायपालिका"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "भारतमा सोनिया गान्धीविरुद्ध एफआईआर दर्ता गर्न अदालतको आदेश",
@@ -13043,9 +12974,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797693055.2494707,
+   "en": "न्यायपालिकामाथिको आलोचनालाई आक्रमण होइन, सुधारको अवसर मान्नुपर्छ : न्यायाधीश मल्ल",
+   "ne": "न्यायपालिकामाथिको आलोचनालाई आक्रमण होइन, सुधारको अवसर मान्नुपर्छ : न्यायाधीश मल्ल",
+   "link": "https://www.setopati.com/social/405204",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797692499,
+ "updated": 1797693056,
  "pending_since": 1797692494.6233802,
  "fb_blocks": [
   1790350880.4125228,
