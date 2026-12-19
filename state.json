@@ -1884,29 +1884,6 @@
  },
  "queue": [
   {
-   "title": "India mine blast death toll hits 42",
-   "summary": "India, Dec. 19: The death toll from a coal mine explosion in India rose to 42 on Friday, authorities said, as rescuers b...",
-   "link": "https://risingnepaldaily.com/news/89939",
-   "source": "Rising Nepal",
-   "ts": 1797643592,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India mine blast death toll hits 42",
-   "en": "India mine blast death toll hits 42",
-   "ne": "India mine blast death toll hits 42",
-   "imp": 2,
-   "tags": [
-    "India",
-    "MineBlast",
-    "Accident"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सूचना सहरको नक्सा खोजी",
    "summary": "कल्पना गर्नुहोस्, तपाईं जीवनमा पहिलो पटक कुनै बिरानो सहरमा पुग्नुभएको छ । तपाईंसँग हातमा नक्सा पनि छैन, बाटो देखाउने कोही मान्छे पनि चिन्नुभएको छैन । कुन गल्ली सुरक्षित छ, कुन बजार...",
    "link": "https://gorkhapatraonline.com/news/233200",
@@ -2019,51 +1996,6 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Five Polling Stations Recommended for Addition in Tanahun",
-   "summary": "Tanahun. Five polling stations have been recommended for addition in Tanahun targeting the upcoming local level elections.The District Polling Station...",
-   "link": "http://english.ratopati.com/story/91503/recommendation-to-add-five-polling-stations-in-tanahun",
-   "source": "Ratopati EN",
-   "ts": 1797643855,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/tanahu-election-office_bCOvYbst3T.jpg",
-   "lang": "en",
-   "hl": "Five Polling Stations Recommended for Addition in Tanahun",
-   "en": "Five Polling Stations Recommended for Addition in Tanahun",
-   "ne": "Five Polling Stations Recommended for Addition in Tanahun",
-   "imp": 2,
-   "tags": [
-    "Election",
-    "Tanahun",
-    "PollingStation"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "US Soldier Convicted of Wire Fraud in Venezuela Bet",
-   "summary": "New York. Former Venezuelan leader Nicolas Maduro's exit-related speculation has earned more than four hundred thousand US dollars, but a...",
-   "link": "http://english.ratopati.com/story/91501/speculation-on-maduros-exit-us-soldier-found-guilty",
-   "source": "Ratopati EN",
-   "ts": 1797643468,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/us-army_141ummEUkD.webp",
-   "lang": "en",
-   "hl": "US Soldier Convicted of Wire Fraud in Venezuela Bet",
-   "en": "US Soldier Convicted of Wire Fraud in Venezuela Bet",
-   "ne": "US Soldier Convicted of Wire Fraud in Venezuela Bet",
-   "imp": 1,
-   "tags": [
-    "Crime",
-    "Fraud"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -5206,29 +5138,6 @@
    ],
    "cat": "disaster",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "प्रतिष्ठानका जग्गा जफतको तयारीप्रति पूर्वप्रधानमन्त्री माधव नेपालको विरोध",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510593",
-   "source": "Baahrakhari",
-   "ts": 1797671880,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "प्रतिष्ठानका जग्गा जफतको तयारीप्रति पूर्वप्रधानमन्त्री माधव नेपालको विरोध",
-   "en": "प्रतिष्ठानका जग्गा जफतको तयारीप्रति पूर्वप्रधानमन्त्री माधव नेपालको विरोध",
-   "ne": "प्रतिष्ठानका जग्गा जफतको तयारीप्रति पूर्वप्रधानमन्त्री माधव नेपालको विरोध",
-   "imp": 3,
-   "tags": [
-    "MadhavKoirala",
-    "LandSeizure",
-    "Protest"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -14321,10 +14230,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797672675.7619982,
+   "en": "प्रतिष्ठानका जग्गा जफत गर्ने सरकारको तयारीप्रति पूर्वप्रधानमन्त्री नेपालको विरोध",
+   "ne": "प्रतिष्ठानका जग्गा जफत गर्ने सरकारको तयारीप्रति पूर्वप्रधानमन्त्री नेपालको विरोध",
+   "link": "https://baahrakhari.com/detail/510593",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797672077,
- "pending_since": null,
+ "updated": 1797672677,
+ "pending_since": 1797672672.0259979,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
