@@ -1976,7 +1976,12 @@
   "http://english.ratopati.com/story/91540/ncp-demands-israel-be-declared-a-war-criminal": 1797660654.017274,
   "https://www.ujyaaloonline.com/detail/134597": 1797660654.017274,
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQa1N2X0l3TDNGM0RvM3pOZnNEbFFKZzBxWXpSZnZtVExQM2pid1ZsWDRpMV9hSWMwTk02MDNRS0dBNl9WOGVObTJHQWNPWjZn?oc=5": 1797660654.017274,
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05Z1ZDS3ljdE9GU2ZMaGQ4WXJ5MlZrdm5mLTBHbDVQcWdzOXJRdm0xMUozV1lNaTZxLWkw?oc=5": 1797660654.017274
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05Z1ZDS3ljdE9GU2ZMaGQ4WXJ5MlZrdm5mLTBHbDVQcWdzOXJRdm0xMUozV1lNaTZxLWkw?oc=5": 1797660654.017274,
+  "https://www.setopati.com/social/405194": 1797661251.646371,
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnp6RFl4WHFmTVl4WjFCcEJodkdDc2tteVIyeWMwRGxDRWNQUGxGQ3dzMHZzWk1NWmlMM2NBNnFaT3NhWXlOZHlickZIaERwdE5wTEhTOEV2VWRjU1hxV1Y1WXdlZGdVNlRTdXJqUlY1MlBvY1g3Q09uZ1BNb3MyWEQzMUx4NGw4SXdnWDdyWHBLeFktQml6RGZRRXBBMUVmUUc5eGtqdVk?oc=5": 1797661251.646371,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YWl9lZ1V0Yy1NVllYT1pHaHdRZmVNbFBudHlRaWJLZVJHandyc1NVYldDc3JKcHNxSHRsb3JoQkhjemlCX0oxSF9qTE1zTThwajhqVWN3dTRSVjctRUV2VFJTV1dKQjhOZFBpejdCcjBpN1FHX0VNQ3lvWG1Ea3M?oc=5": 1797661251.646371,
+  "https://www.ujyaaloonline.com/detail/134599": 1797661251.646371,
+  "http://english.ratopati.com/story/91541/nepali-technology-smart-bank-win-special-award-on-international-stage": 1797661251.646371
  },
  "queue": [
   {
@@ -4800,7 +4805,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "आदिकवि भानुभक्तको सालिक अनावरण",
@@ -4822,6 +4827,30 @@
    ],
    "cat": "culture",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Swift Technology's 'Smart Bank' Wins Special Award at Asia Pacific ICT Alliance Awards 2026",
+   "summary": "Kathmandu. Swift Technology's constructed digital banking platform 'Smart Bank' has received a 'Special Award' in the Business Services category under...",
+   "link": "http://english.ratopati.com/story/91541/nepali-technology-smart-bank-win-special-award-on-international-stage",
+   "source": "Ratopati EN",
+   "ts": 1797660714,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/957930008_2466858604054934_7836445460945033264_n_Ko5VTIQR2Y.webp",
+   "lang": "en",
+   "hl": "Swift Technology's 'Smart Bank' Wins Special Award at Asia Pacific ICT Alliance Awards 2026",
+   "en": "Swift Technology's 'Smart Bank' Wins Special Award at Asia Pacific ICT Alliance Awards 2026",
+   "ne": "Swift Technology's 'Smart Bank' Wins Special Award at Asia Pacific ICT Alliance Awards 2026",
+   "imp": 3,
+   "tags": [
+    "SwiftTechnology",
+    "SmartBank",
+    "APICTA",
+    "TechAward"
+   ],
+   "cat": "tech",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -13516,9 +13545,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797661256.240897,
+   "en": "भोटेकोशी बाढी प्रभावितलाई आउँदो बुधबारभित्र न्यानो राहत वितरण गर्न प्राधिकरणको परिपत्र",
+   "ne": "भोटेकोशी बाढी प्रभावितलाई आउँदो बुधबारभित्र न्यानो राहत वितरण गर्न प्राधिकरणको परिपत्र",
+   "link": "https://www.ujyaaloonline.com/detail/134599",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797660657,
+ "updated": 1797661256,
  "pending_since": 1797660654.017274,
  "fb_blocks": [
   1790350880.4125228,
