@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/17/579639/": 1797474046.860805,
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPc2VubjZfdWZwN2g3Q3htUGw5bnlVZGtDaDl2T1hXbzhxQWtsNU5KZlh5emdyQ29yWjBDbjlmMm90dXdjTml2allMTE5sNXBvUkUxV3dCVi1HOF9HdklOTG5nVXhDTHFoamQycnVwaXBQT19OQ0owRHYxT1lBM3luX0xjbnl5Wlh4RGFxV21ZdGw0ZllEX19ub3U4UUo?oc=5": 1797474046.860805,
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWNObWhtQk1BRDJ6ekJ2c0E4QUd2UktnUGwyMWZBZjZGQnZJY2pFYXNDb0ZWb2l6cHgyR3ZpamRvTWNpdjNKRkZ2ZWJHZUlMTWZqTHJyeEVvdWlpZFk3SkJDejhnblZzSk9meFVPR2FDMlN1d2RveVl3bE9JZURWM2M3ZjMzS0pmaWdlQnpocy16aFBIYXAyRjVqY1phMi00bXk4Szhja1JWdWxnRk5ZYzFYYkl1MVHSAb4BQVVfeXFMUDZLdjYwMzA4ZzN0LTFBWWh0bmgwRnQ2aVd0TDg4RGJsVF9obVVDY3dwX00xcTdqSUNsV095dFFRRnZvaUhsOC1TdFg0bmVRRDU3VlJZMk1ETGY4MjlnR19UWHBCRFB1aVVNRUVvVGZIMEpSaXM4M0V0LTlrTzdob3dBUlJBWnFkSTZHc2ZqcjNSYjdBakZ5UU5VTzNtcmoxOG1aaUhVQnlVYk5GNnlfN2N6SEdidUVXY3F2TU96UQ?oc=5": 1797474666.499525,
   "https://english.khabarhub.com/2026/17/579670/": 1797475248.7872238,
   "https://gorkhapatraonline.com/news/232954": 1797475572.6404157,
@@ -2680,29 +2678,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "प्रशारणलाइनको तार चुँडियो, काभ्रेका केही स्थानमा विद्युत् आपूर्ति बन्द",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510568",
-   "source": "Baahrakhari",
-   "ts": 1797643703,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "प्रशारणलाइनको तार चुँडियो, काभ्रेका केही स्थानमा विद्युत् आपूर्ति बन्द",
-   "en": "प्रशारणलाइनको तार चुँडियो, काभ्रेका केही स्थानमा विद्युत् आपूर्ति बन्द",
-   "ne": "प्रशारणलाइनको तार चुँडियो, काभ्रेका केही स्थानमा विद्युत् आपूर्ति बन्द",
-   "imp": 3,
-   "tags": [
-    "PowerOutage",
-    "Kavre",
-    "विद्युत्"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11625,9 +11600,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797646858.9967427,
+   "en": "काभ्रेमा प्रशारणलाइनको तार चुँडिएपछि विद्युत् आपूर्ति बन्द",
+   "ne": "काभ्रेमा प्रशारणलाइनको तार चुँडिएपछि विद्युत् आपूर्ति बन्द",
+   "link": "https://baahrakhari.com/detail/510568",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797646268,
+ "updated": 1797646860,
  "pending_since": 1797645687.904697,
  "fb_blocks": [
   1790350880.4125228,
