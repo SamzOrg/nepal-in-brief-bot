@@ -4093,29 +4093,6 @@
    "hits": 1
   },
   {
-   "title": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
-   "summary": "Kathmandu, December 19 A joint inspection team from the Department of Food Technology and Quality Control and Kathmandu Metropolitan City entered Singha Durbar, Nepal's principal administrative complex, on Thursday to...",
-   "link": "https://english.onlinekhabar.com/uninspected-meat-lacks-certified-supply.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797653700,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/singha-durbar-canteen.jpg",
-   "lang": "en",
-   "hl": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
-   "en": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
-   "ne": "Govt threatens action over uninspected meat, but Kathmandu lacks enough certified supply",
-   "imp": 3,
-   "tags": [
-    "MeatInspection",
-    "Kathmandu",
-    "FoodSafety"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "एआईमा बढ्दो लगानीले विश्व सेयर बजारमा सकारात्मक प्रभाव",
    "summary": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्पले चिनियाँ राष्ट्रपति सी जिनपिङसँगको संवादमा चीनतर्फ अमेरिकी चिप निर्यात विस्तार गर्न सकारात्मक सङ्केत दिएको खबरले पनि बजारलाई उत्साहित बनाएको छ ।",
    "link": "https://www.ujyaaloonline.com/detail/134593",
@@ -4438,17 +4415,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797050454.3076031,
-   "en": "Speaker Aryal Condemns Fraud and Human Trafficking in Foreign Employment in Qatar",
-   "ne": "Speaker Aryal Condemns Fraud and Human Trafficking in Foreign Employment in Qatar",
-   "link": "http://english.ratopati.com/story/90557/anyone-who-plays-with-the-sweat-labor-and-future-of-workers-should-be-brought-to-justice-speaker",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797051053.4836612,
    "en": "One Dead, One Injured in Kailali Motorcycle Crash",
@@ -13138,10 +13104,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797655854.5896854,
+   "en": "Joint team inspects meat in Singha Durbar canteens on Thursday",
+   "ne": "Joint team inspects meat in Singha Durbar canteens on Thursday",
+   "link": "https://english.onlinekhabar.com/uninspected-meat-lacks-certified-supply.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797655264,
- "pending_since": null,
+ "updated": 1797655855,
+ "pending_since": 1797655851.8811831,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
