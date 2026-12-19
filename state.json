@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/four-nepali-peacekeepers-killed.html": 1797472878.9865973,
-  "https://english.khabarhub.com/2026/17/579663/": 1797472878.9865973,
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlRyMjFFbU9yRVA0TU9xXzlLcFpiNFhCOENxeUhqU3Z3MTlLWEJYc0d2Y3I1T2s2Y3RvS3ZoeUFwUVp3c21ZYXhxNW9oWXBwTDQ2V0N0cEJtSlFXaWFndWJraWhNOUdKSFVaN05hOFRmV1FyTG9WVEdrWUs3OWg3ZHhGbEU1V19YUFY5bkQ2YkpnT0FhZjgyQlpRVDg?oc=5": 1797472878.9865973,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9aNXBTaXZNRkNwb3Q3dWQyQ21ucjZHOVU3T05kNG1tWi16cThTZmtvUVhSdEZzb0N5RzZoU3VZa2JtcmloQ2UyVm11MGpIRTcwYnFHazNxelcyOVZ3Yl9memN2cC1XVlpwWE9BT0tjZDU4R0lpMGFtQg?oc=5": 1797473449.6919794,
   "http://english.ratopati.com/story/91204/housing-loan-facility-of-up-to-40-years-for-first-time-home-buyers-nrb-revises-integrated-directive": 1797473449.6919794,
   "https://www.setopati.com/social/405010": 1797473449.6919794,
@@ -2064,7 +2061,9 @@
   "http://english.ratopati.com/story/91501/speculation-on-maduros-exit-us-soldier-found-guilty": 1797645055.051156,
   "https://gorkhapatraonline.com/news/233192": 1797645055.051156,
   "http://english.ratopati.com/story/91500/united-healthcare-executive-murder-case-manzioni-sentenced-to-more-than-35-years-in-prison": 1797645055.051156,
-  "http://english.ratopati.com/story/91499/koshi-government-to-provide-technology-support-to-women-entrepreneurs-calls-for-applications": 1797645055.051156
+  "http://english.ratopati.com/story/91499/koshi-government-to-provide-technology-support-to-women-entrepreneurs-calls-for-applications": 1797645055.051156,
+  "https://kathmandupost.com/national/2026/12/19/khanal-heads-to-syria-israel-to-seek-international-probe-into-killing-of-four-soldiers": 1797645687.904697,
+  "https://www.ujyaaloonline.com/detail/134588": 1797645687.904697
  },
  "queue": [
   {
@@ -2981,17 +2980,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797040885.9518952,
-   "en": "Taliban bans women from polio vaccine drive in Afghanistan",
-   "ne": "Taliban bans women from polio vaccine drive in Afghanistan",
-   "link": "https://risingnepaldaily.com/news/89668",
-   "source": "Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1797041459.7211275,
    "en": "Election Commission Proposes May 2027 for Local Polls, Citing March Deadline Infeasibility",
@@ -11670,10 +11658,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797645693.5230904,
+   "en": "भोटेकोशी बाढीपीडितलाई राहत र अनुदान वितरण हुँदै, सम्पर्क गर्न सरकारको आग्रह",
+   "ne": "भोटेकोशी बाढीपीडितलाई राहत र अनुदान वितरण हुँदै, सम्पर्क गर्न सरकारको आग्रह",
+   "link": "https://www.ujyaaloonline.com/detail/134588",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797645062,
- "pending_since": null,
+ "updated": 1797645694,
+ "pending_since": 1797645687.904697,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
