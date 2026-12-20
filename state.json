@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEZVeDh2Y3dXOXI0VjNlSWt5aHZwZWNBX0tKWTZMQU10V19lNGlyWXkzdzV6R2xtTzJGUnI3Z3lxV1JrUmw2TkJBRXNsQkhtTE1ocHlmLVpRZm0zdk9lOXBQbE5ZMHM5SjVjSG9MaWVBbWpUMTh5dUhLeDJEejlLb2RqMjAyWGwzdEZRVW1pU2xiRUk?oc=5": 1797571877.79162,
-  "http://english.ratopati.com/story/91402/thakur-who-changed-parties-5-times-became-an-mp-6-times": 1797571877.79162,
-  "http://english.ratopati.com/story/91401/shashank-group-in-discussion-after-commission-fails-to-update": 1797571877.79162,
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT2YxV1ZwbHppRWtJTVlVZWd4VEd0STNKa0J6a3Z1SUl6NWpGMHV3RGR5YmxKU0liRTY4ZzlGWHdQVklmRUdMZUJwSEtxbFN2d1dyXzFyTW5rWGEta0hQX1UtRDY1WlE2TERhS056YlBMcWNkbWM1bjJFbHMzQk95QS1fU3R2LU9zR1JsTjRBcHhXUzlwRjJpTm5TNVFPREkweFB2RVdpaXNZWmRxTVE?oc=5": 1797571877.79162,
   "https://www.ujyaaloonline.com/detail/134565": 1797572453.2638736,
   "https://baahrakhari.com/detail/510479": 1797572453.2638736,
   "https://www.gorkhapatraonline.com/news/233123": 1797572453.2638736,
@@ -1702,7 +1698,8 @@
   "https://gorkhapatraonline.com/news/233338": 1797743467.5340047,
   "https://gorkhapatraonline.com/news/233337": 1797743467.5340047,
   "https://www.ujyaaloonline.com/detail/134629": 1797744067.1513202,
-  "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html": 1797744067.1513202
+  "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html": 1797744067.1513202,
+  "https://baahrakhari.com/detail/510644": 1797745249.0291553
  },
  "queue": [
   {
@@ -4399,29 +4396,6 @@
     "Economy"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "उदयपुर कांग्रेस सभापतिमा पुनः हिमाल कार्की निर्विरोध",
-   "summary": "पुस २ गते सुरु भएको अधिवेशनमा अधिकांश पदमा सहमति जुटे पनि केही पदमा निर्वाचन भएको थियो।",
-   "link": "https://www.setopati.com/politics/405237",
-   "source": "Setopati",
-   "ts": 1797742965,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "उदयपुर कांग्रेस सभापतिमा पुनः हिमाल कार्की निर्विरोध",
-   "en": "उदयपुर कांग्रेस सभापतिमा पुनः हिमाल कार्की निर्विरोध",
-   "ne": "उदयपुर कांग्रेस सभापतिमा पुनः हिमाल कार्की निर्विरोध",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Udayapur",
-    "HimalKarki"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -13380,9 +13354,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797745252.8007233,
+   "en": "उदयपुर कांग्रेस सभापतिमा हिमाल कार्की पुनः निर्विरोध चयन",
+   "ne": "उदयपुर कांग्रेस सभापतिमा हिमाल कार्की पुनः निर्विरोध चयन",
+   "link": "https://www.setopati.com/politics/405237",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797744678,
+ "updated": 1797745254,
  "pending_since": 1797744067.1513202,
  "fb_blocks": [
   1790350880.4125228,
