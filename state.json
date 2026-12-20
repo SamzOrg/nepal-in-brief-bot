@@ -1,29 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2xVcGQwOE9uZ21pVzJ6a2RUQmF6OVF1eE51SHVGdmFfYm5NSEpWWTZsTzduM3NRY1NvVmRiY2FKdlBBbGVRbDAta3YzbGM0c3p6WlUxSlZSQjBMd3RtRlBqOHVoMlYxOUZKUHBIdGplZV9YYzExZU83c19lUnBNU2llYkhVZEM5NWtSSEF3NHN3SzAtTktycmNBWi1IU2dIdkJmZA?oc=5": 1797564680.4443774,
-  "https://www.setopati.com/kinmel/agriculture/405103": 1797564680.4443774,
-  "https://gorkhapatraonline.com/news/233090": 1797564680.4443774,
-  "http://english.ratopati.com/story/91371/preparations-underway-for-special-convention-in-new-hall-photos": 1797564680.4443774,
-  "https://risingnepaldaily.com/news/89911": 1797564680.4443774,
-  "https://baahrakhari.com/detail/510467": 1797564680.4443774,
-  "https://english.onlinekhabar.com/ministry-objects-opd-fee-hike-but-fails-to-stop.html": 1797564680.4443774,
-  "https://english.khabarhub.com/2026/18/579847/": 1797564680.4443774,
-  "https://theannapurnaexpress.com/story/69698": 1797564680.4443774,
-  "https://kathmandupost.com/national/2026/12/18/expressway-starting-point-to-shift-from-khokana-to-chobhar": 1797564680.4443774,
-  "https://www.setopati.com/sports/cricket/405102": 1797564680.4443774,
-  "https://gorkhapatraonline.com/news/233101": 1797564680.4443774,
-  "http://english.ratopati.com/story/91370/city-and-everton-to-face-each-other-in-carabao-cup-semi-finals-liverpool-to-face-crystal-palace": 1797564680.4443774,
-  "https://risingnepaldaily.com/news/89910": 1797564680.4443774,
-  "https://baahrakhari.com/detail/510466": 1797564680.4443774,
-  "https://theannapurnaexpress.com/story/69697": 1797564680.4443774,
-  "https://gorkhapatraonline.com/news/233100": 1797564680.4443774,
-  "http://english.ratopati.com/story/91369/real-overcomes-early-pressure-to-reach-last-16-of-copa-del-rey": 1797564680.4443774,
-  "https://baahrakhari.com/detail/510465": 1797564680.4443774,
-  "https://theannapurnaexpress.com/story/69695": 1797564680.4443774,
-  "https://gorkhapatraonline.com/news/233099": 1797564680.4443774,
-  "http://english.ratopati.com/story/91367/prime-minister-shah-pays-tribute-to-mahant-thakur": 1797564680.4443774,
-  "https://baahrakhari.com/detail/510464": 1797564680.4443774,
-  "https://gorkhapatraonline.com/news/233088": 1797564680.4443774,
   "http://english.ratopati.com/story/91373/one-arrested-with-drugs-and-police-uniform-from-pokhara": 1797565269.7221243,
   "https://risingnepaldaily.com/news/89912": 1797565269.7221243,
   "https://theannapurnaexpress.com/story/69699": 1797565269.7221243,
@@ -1757,7 +1733,8 @@
   "https://english.khabarhub.com/2026/20/580092/": 1797737466.5407465,
   "http://english.ratopati.com/story/91623/performance-of-the-ministry-of-education-and-sports-what-has-happened-in-curriculum-reform-from-homework-to-universities-and-sports": 1797737466.5407465,
   "https://kathmandupost.com/art-culture/2026/12/20/photo-circle-s-shared-futures-forum-brings-art-dialogue-and-diverse-perspectives-together": 1797737466.5407465,
-  "https://gorkhapatraonline.com/news/233319": 1797737466.5407465
+  "https://gorkhapatraonline.com/news/233319": 1797737466.5407465,
+  "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast": 1797738064.1639926
  },
  "queue": [
   {
@@ -3609,28 +3586,6 @@
    "hits": 1
   },
   {
-   "title": "Ministry of Education and Sports Reports on Performance",
-   "summary": "Kathmandu. The Ministry of Education and Sports has stated that it has carried out various tasks ranging from improving the...",
-   "link": "http://english.ratopati.com/story/91623/performance-of-the-ministry-of-education-and-sports-what-has-happened-in-curriculum-reform-from-homework-to-universities-and-sports",
-   "source": "Ratopati EN",
-   "ts": 1797735693,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/education-and-sports-ministry_fN03GK47w5.jpg",
-   "lang": "en",
-   "hl": "Ministry of Education and Sports Reports on Performance",
-   "en": "Ministry of Education and Sports Reports on Performance",
-   "ne": "Ministry of Education and Sports Reports on Performance",
-   "imp": 3,
-   "tags": [
-    "MinistryOfEducation",
-    "PerformanceReport"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Photo.Circle's 'Shared Futures Forum' brings art, dialogue and diverse perspectives together",
    "summary": "The three-day forum brought together artists, activists and experts to discuss ecological justice, alternative agriculture, debt, decolonisation and the future of education through conversations and exhibitions.",
    "link": "https://kathmandupost.com/art-culture/2026/12/20/photo-circle-s-shared-futures-forum-brings-art-dialogue-and-diverse-perspectives-together",
@@ -3675,31 +3630,32 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "summary": "Rescuers remain unable to reach the sections where around eight miners are believed trapped, as toxic gases and flooding hamper operations and grieving families accuse authorities of negligence.",
+   "link": "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast",
+   "source": "Kathmandu Post",
+   "ts": 1797723664.83385,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "en": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "ne": "Grief and anger mount as death toll rises to 50 in India mine blast",
+   "imp": 1,
+   "tags": [
+    "India",
+    "MineBlast",
+    "दुर्घटना"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797132679.7494874,
-   "en": "Six Arrested in Parsa Drug Bust With Over 11.5 Kg of Illegal Substances",
-   "ne": "Six Arrested in Parsa Drug Bust With Over 11.5 Kg of Illegal Substances",
-   "link": "https://english.khabarhub.com/2026/13/579103/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
-  {
-   "ts": 1797133253.3778067,
-   "en": "Bangladesh Women Under-19s vs Nepal Women Under-19s, 8th Match - Live Cricket Score",
-   "ne": "Bangladesh Women Under-19s vs Nepal Women Under-19s, 8th Match - Live Cricket Score",
-   "link": "https://www.crictracker.com/live-scores/ban-w-vs-nep-w19-8th-match-woment20-acc-womens-u19-asia-cup-14-dec-2026/overs/",
-   "source": "CricTracker",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797133858.781965,
    "en": "Home Minister Gurung vows maximum punishment for Akriti Shah's murderers",
@@ -12411,10 +12367,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797738068.469253,
+   "en": "Education Ministry Reports Progress on Curriculum, Autism Schools, and Counseling Services",
+   "ne": "Education Ministry Reports Progress on Curriculum, Autism Schools, and Counseling Services",
+   "link": "http://english.ratopati.com/story/91623/performance-of-the-ministry-of-education-and-sports-what-has-happened-in-curriculum-reform-from-homework-to-universities-and-sports",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797737475,
- "pending_since": null,
+ "updated": 1797738069,
+ "pending_since": 1797738064.1639926,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
