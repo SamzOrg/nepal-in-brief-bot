@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134564": 1797571251.0829253,
-  "https://risingnepaldaily.com/news/89916": 1797571251.0829253,
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPdzhwM2dEVFVoOENoY3FMeWhnbHdLRmE2ZTQ2RnlxZU1hV2dsMHplWVowRDBaS296aTAwR2FDRzRoUFY5X1N6UkNpeDZDeEMxYm5RUVo4OU53QlBYbG5aSnVMUU9mU1lFZjI3ZnN0Nkw5OXdSa1F0Ug?oc=5": 1797571251.0829253,
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT09ZX0R0ZDA2TjZ0X3ZJdTZwOFQzT0ZUMnVOdHJmYVRTbjNtaXVGeHpJWXJ2ZnlEZVFtN3BhM05TWmZpUjUxUzJrNkd4cktUZWJEWkx4c0JDZmUwVHk0ZHJ2RWxSekUzNWFSWGxGdjJoTkVzczZjMzJReHUzbEY0WnZhOTRqa0lILWc?oc=5": 1797571251.0829253,
-  "http://english.ratopati.com/story/91399/mahant-thakurs-life-was-spent-in-struggle": 1797571251.0829253,
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CLXRsQUJmTTRKNDUwaTdiSTFNTTV0NVpDVEFNRVZqc1ctbnM5eXhaMDBwNVJhbmtoZXNUckRzZVdka1YtZlZLbnhqSmRTRE1MRWR1d1JSNA?oc=5": 1797571251.0829253,
-  "https://thehimalayantimes.com/nepal/mahantha-thakur-prominent-voice-of-madhes-rights-dies-at-87": 1797571251.0829253,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeEZVeDh2Y3dXOXI0VjNlSWt5aHZwZWNBX0tKWTZMQU10V19lNGlyWXkzdzV6R2xtTzJGUnI3Z3lxV1JrUmw2TkJBRXNsQkhtTE1ocHlmLVpRZm0zdk9lOXBQbE5ZMHM5SjVjSG9MaWVBbWpUMTh5dUhLeDJEejlLb2RqMjAyWGwzdEZRVW1pU2xiRUk?oc=5": 1797571877.79162,
   "http://english.ratopati.com/story/91402/thakur-who-changed-parties-5-times-became-an-mp-6-times": 1797571877.79162,
   "http://english.ratopati.com/story/91401/shashank-group-in-discussion-after-commission-fails-to-update": 1797571877.79162,
@@ -1707,7 +1700,9 @@
   "https://baahrakhari.com/detail/510640": 1797743467.5340047,
   "https://gorkhapatraonline.com/news/233339": 1797743467.5340047,
   "https://gorkhapatraonline.com/news/233338": 1797743467.5340047,
-  "https://gorkhapatraonline.com/news/233337": 1797743467.5340047
+  "https://gorkhapatraonline.com/news/233337": 1797743467.5340047,
+  "https://www.ujyaaloonline.com/detail/134629": 1797744067.1513202,
+  "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html": 1797744067.1513202
  },
  "queue": [
   {
@@ -4660,31 +4655,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Nuwakot has enough flood relief supplies, but delivery to remote settlements delayed: CDO",
+   "summary": "Nuwakot, December 20 Nuwakot's Chief District Officer Shambhu Prasad Regmi has said there is no shortage of relief materials in the district, although their delivery to remote settlements affected by floods and...",
+   "link": "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1797743862,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Shambhu-Prasad-Regmi-1024x698-1.jpg",
+   "lang": "en",
+   "hl": "Nuwakot has enough flood relief supplies, but delivery to remote settlements delayed: CDO",
+   "en": "Nuwakot has enough flood relief supplies, but delivery to remote settlements delayed: CDO",
+   "ne": "Nuwakot has enough flood relief supplies, but delivery to remote settlements delayed: CDO",
+   "imp": 3,
+   "tags": [
+    "Nuwakot",
+    "FloodRelief",
+    "CDO"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797138668.1539178,
-   "en": "पहिरोका कारण गुल्मीमा कालीगण्डकी करिडोर अवरुद्ध",
-   "ne": "पहिरोका कारण गुल्मीमा कालीगण्डकी करिडोर अवरुद्ध",
-   "link": "https://www.gorkhapatraonline.com/news/232524",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": true,
-   "cat": "disaster"
-  },
-  {
-   "ts": 1797139253.8802922,
-   "en": "आइएमएफले बाढीपछिको राहत र पुनर्निर्माणका लागि नेपाललाई १०.५ करोड डलर (१५ अर्ब २८ करोड रुपैयाँ) आपतकालीन सहयोग स्वीकृत",
-   "ne": "आइएमएफले बाढीपछिको राहत र पुनर्निर्माणका लागि नेपाललाई १०.५ करोड डलर (१५ अर्ब २८ करोड रुपैयाँ) आपतकालीन सहयोग स्वीकृत",
-   "link": "https://www.setopati.com/kinmel/economy/404699",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797139870.7991405,
    "en": "काठमाण्डौमा आज सुनको भाउ तोलामा ४,३०० रुपैयाँले बढेर २,५२,७०० रुपैयाँ पुगेको",
@@ -13396,10 +13392,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797744071.763718,
+   "en": "भोटेकोशी बाढीपीडितलाई राहत पाउन कागजी झन्झट, सय दिनदेखि अस्थायी शिविरमा बास",
+   "ne": "भोटेकोशी बाढीपीडितलाई राहत पाउन कागजी झन्झट, सय दिनदेखि अस्थायी शिविरमा बास",
+   "link": "https://www.ujyaaloonline.com/detail/134629",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797743483,
- "pending_since": null,
+ "updated": 1797744072,
+ "pending_since": 1797744067.1513202,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
