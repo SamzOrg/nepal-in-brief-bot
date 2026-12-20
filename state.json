@@ -1712,7 +1712,11 @@
   "https://gorkhapatraonline.com/news/233330": 1797741069.7468588,
   "https://gorkhapatraonline.com/news/233329": 1797741069.7468588,
   "https://gorkhapatraonline.com/news/233328": 1797741069.7468588,
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzNBVHBmTUpfYU5SRjJnVnFjcF8xeWNDU0toTmlGb19TdzR0U1haSGZwdU5BOGpDeDJYY1NSbW9QZEVmSldqRG9YUEtBUXRzR0ZyemRNN2xkMG1YaGpuOHRaX0d0eFBDRjk0OEEwcVB2UmRMUUdYTzhfcHNtb2dETWx3Xy1sdThTb1JmZFhiTTVNaVgzdjRlRW1YY09fWFE0MGhINHFfMVcxcWdTbWVtUXBMbUdDQQ?oc=5": 1797741653.9068887
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzNBVHBmTUpfYU5SRjJnVnFjcF8xeWNDU0toTmlGb19TdzR0U1haSGZwdU5BOGpDeDJYY1NSbW9QZEVmSldqRG9YUEtBUXRzR0ZyemRNN2xkMG1YaGpuOHRaX0d0eFBDRjk0OEEwcVB2UmRMUUdYTzhfcHNtb2dETWx3Xy1sdThTb1JmZFhiTTVNaVgzdjRlRW1YY09fWFE0MGhINHFfMVcxcWdTbWVtUXBMbUdDQQ?oc=5": 1797741653.9068887,
+  "http://english.ratopati.com/story/91638/will-madhesh-chief-minister-yadav-be-able-to-retain-power": 1797742176.4729204,
+  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbGJFM2RsOXNhQWZxTXV1TTVMYlZKLTcteHBGTjREcEZxVGVNTGQtVENsU3Byd0JTLXhvV3pZaXJhS2tsN0ZLcmI5ay1OLWhYbk4yQUtsNXJ1OGZLMDhWYXl4M2pITmJvaHdzelBoeHNVaEN2NF9QQldzRUdvM25VV0lHYkJDY0JXbEdWQlZDdXdIWm5qQTcycE9pV1JiMUlib0FkaFV1WjJ1U1RDdGI1Z043S1hNYVBDc2VzS2VWY0RjZ0p6NkFuaVUzN05FNFZseWt2OFRYUDJyMFQtUXc?oc=5": 1797742176.4729204,
+  "http://english.ratopati.com/story/91639/four-killed-in-us-military-operation": 1797742176.4729204,
+  "https://www.setopati.com/politics/405235": 1797742176.4729204
  },
  "queue": [
   {
@@ -2898,29 +2902,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Under new rule, teachers can seek transfer after serving at one school for a year",
-   "summary": "Eleventh amendment to Education Regulations, 2002 allows permanent community school teachers to transfer after one year, removes consent requirement for school management committees and local governments, and extends...",
-   "link": "https://kathmandupost.com/national/2026/12/20/under-new-rule-teachers-can-seek-transfer-after-serving-at-one-school-for-a-year",
-   "source": "Kathmandu Post",
-   "ts": 1797718255.8512745,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Under new rule, teachers can seek transfer after serving at one school for a year",
-   "en": "Under new rule, teachers can seek transfer after serving at one school for a year",
-   "ne": "Under new rule, teachers can seek transfer after serving at one school for a year",
-   "imp": 3,
-   "tags": [
-    "Teachers",
-    "TransferPolicy",
-    "Education"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "सात गाउँमा जात्राको रौनक",
@@ -4412,20 +4393,55 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "US Military Operations Result in Four Deaths in Caribbean Sea Drug Bust",
+   "summary": "Red Sea. Four people were killed in action by the US military on Saturday in the Caribbean Sea on suspicion...",
+   "link": "http://english.ratopati.com/story/91639/four-killed-in-us-military-operation",
+   "source": "Ratopati EN",
+   "ts": 1797742000,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/lal-sagar_7r5ON4J2kL.jpg",
+   "lang": "en",
+   "hl": "US Military Operations Result in Four Deaths in Caribbean Sea Drug Bust",
+   "en": "US Military Operations Result in Four Deaths in Caribbean Sea Drug Bust",
+   "ne": "US Military Operations Result in Four Deaths in Caribbean Sea Drug Bust",
+   "imp": 1,
+   "tags": [
+    "USMilitary",
+    "CaribbeanSea",
+    "DrugBust"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन गर्न नेपाल र सिरियाको माग",
+   "summary": "शनिबार सिरियाको राजधानी दमास्कसमा नेपालका परराष्ट्रमन्त्री शिशिर खनाल र सिरियाका विदेशमन्त्री असाद अल-शैबानीबीच भएको भेटवार्तापछि दुवै देशले यस्तो माग गरेका हुन्।",
+   "link": "https://www.setopati.com/politics/405235",
+   "source": "Setopati",
+   "ts": 1797741994,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन गर्न नेपाल र सिरियाको माग",
+   "en": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन गर्न नेपाल र सिरियाको माग",
+   "ne": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा राष्ट्रसंघको नेतृत्वमा स्वतन्त्र छानबिन गर्न नेपाल र सिरियाको माग",
+   "imp": 3,
+   "tags": [
+    "NepalPeacekeepers",
+    "Syria",
+    "शान्तिसैनिक"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797136856.4257975,
-   "en": "अमेरिकी केन्द्रीय बैंकले ब्याजदर बढाएपछि अन्तर्राष्ट्रिय बजारमा सुनको मूल्य १.७ प्रतिशतले घट्यो",
-   "ne": "अमेरिकी केन्द्रीय बैंकले ब्याजदर बढाएपछि अन्तर्राष्ट्रिय बजारमा सुनको मूल्य १.७ प्रतिशतले घट्यो",
-   "link": "https://www.setopati.com/kinmel/jewellery/404652",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797137454.205492,
    "en": "Nepal Police Club Wins Men's Volleyball Title at 10th National Games",
@@ -13137,9 +13153,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1797742181.6573825,
+   "en": "Nepal cuts mandatory teacher service period for transfers to one year",
+   "ne": "Nepal cuts mandatory teacher service period for transfers to one year",
+   "link": "https://kathmandupost.com/national/2026/12/20/under-new-rule-teachers-can-seek-transfer-after-serving-at-one-school-for-a-year",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797741657,
+ "updated": 1797742183,
  "pending_since": 1797741653.9068887,
  "fb_blocks": [
   1790350880.4125228,
