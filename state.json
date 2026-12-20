@@ -1644,7 +1644,9 @@
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUWZFZjNZQkN2Qk9mWEo0aTVsWGZxajNjOUw0eDI1MWI2X0VWRG92ZTRrb3paYXI0ZVZ4dWhBME1XTC1Hb3hhNXpzZVdDQlVsSnF1OE9XREU2Q2dPcEJic2Jyc2JvSjZEYzVrS19HU2pnTGRGdHdUTUlPRXlhakNwUXMtY3poSmlGTkZaMTB6c0lIRzJs?oc=5": 1797751868.9517362,
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOTJHZ053TTBoMDdjVW92cFBobFd6Y3dBRUtGYWhtODNLY3cxdTRscVNQQ1hOSFU0VGNQLVk3cWxMMGtGRWszZWZNbGZBQVMtZi1RcDd2SFRpcXhxMEYwNFBHY202RWN5dUp5TU00Z0R3OWgwNnhuV2FmUWs1TTJ1Y3hSM2xWckRf?oc=5": 1797751868.9517362,
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EUktHUkVqcXVzNWJLcUUzZkNlMzNxM2xzSHRkejVzRmdBRkNYRmkwZGcwOGNCR21qVlJkWVREaW1oaGJXN0J5amFWamZvdw?oc=5": 1797751868.9517362,
-  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5odGxnbVl4RGpERGJDSUhIckZRVURVdnBsang3WTJNMjVmX3BwLUYyOFdRVW1VMmhVQ25NU0JBTEMtRkQ3SDJOUUlUOA?oc=5": 1797751868.9517362
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5odGxnbVl4RGpERGJDSUhIckZRVURVdnBsang3WTJNMjVmX3BwLUYyOFdRVW1VMmhVQ25NU0JBTEMtRkQ3SDJOUUlUOA?oc=5": 1797751868.9517362,
+  "https://risingnepaldaily.com/news/89980": 1797752448.8215165,
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MZTVfR1ViXzJUeThsVzB2dlBsaElPd1BTTlRDeFZ4UHFaV0QxTzAxVTROMFhtS3Rpa1lTTTA4ODRSTGVLRG9ONXpLNFUxeFZtemlUUXFBcVBVeFpjMUxXcXBlX2NiaUpEZVQ1RzN0Yms1ZkZCX1FfZw?oc=5": 1797752448.8215165
  },
  "queue": [
   {
@@ -4411,7 +4413,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "२४ अर्ब कर बुझाउँदा ५६ अर्ब छुट, ३४ हजारले लिए सुविधा",
@@ -4830,28 +4832,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
-   "summary": "Kathmandu, December Police in Siraha have seized an Indian-registered jeep carrying marijuana after firing shots at it. Police stopped the jeep, with registration number HR 22 AG 6733, at Radiyahi in Siraha...",
-   "link": "https://english.onlinekhabar.com/78-kg-of-marijuana-in-siraha.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1797748272,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/gaja-4.jpg",
-   "lang": "en",
-   "hl": "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
-   "en": "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
-   "ne": "Police fire shots to seize Indian vehicle carrying 78 kg of marijuana in Siraha",
-   "imp": 3,
-   "tags": [
-    "MarijuanaSeizure",
-    "Siraha"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "सेन्ट लरेन्सका डेढ सयभन्दा बढी विद्यार्थी दीक्षित",
@@ -5370,17 +5350,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797147076.6734197,
-   "en": "China-linked hackers target over 200 with Nepal-Tibet flood lures",
-   "ne": "China-linked hackers target over 200 with Nepal-Tibet flood lures",
-   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "source": "The Hacker News",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "tech"
-  },
   {
    "ts": 1797147651.779686,
    "en": "CAAN directs airlines to improve passenger services during flight disruptions",
@@ -14103,9 +14072,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797752453.3912327,
+   "en": "Siraha Police Seize Indian Jeep Carrying 78 Kg of Marijuana After Firing Shots",
+   "ne": "Siraha Police Seize Indian Jeep Carrying 78 Kg of Marijuana After Firing Shots",
+   "link": "https://english.onlinekhabar.com/78-kg-of-marijuana-in-siraha.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797751872,
+ "updated": 1797752453,
  "pending_since": 1797751251.0377748,
  "fb_blocks": [
   1790350880.4125228,
