@@ -1,9 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91373/one-arrested-with-drugs-and-police-uniform-from-pokhara": 1797565269.7221243,
-  "https://risingnepaldaily.com/news/89912": 1797565269.7221243,
-  "https://theannapurnaexpress.com/story/69699": 1797565269.7221243,
-  "https://kathmandupost.com/national/2026/12/18/foreign-minister-to-visit-israel-on-friday-to-assess-deadly-strike-on-nepali-peacekeepers": 1797565269.7221243,
   "http://english.ratopati.com/story/91375/gagan-thapa-expresses-condolences-on-the-passing-away-of-mahant-thakur": 1797565855.3686416,
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSzAxTmFpeXlXOHdLRUx2M0R5X282NW05MEFmT2xqNzFoRGJXOWczM0tlOVc0RU1KX0REOWQwX2FiWjUtTllIdDNmY2xXVkdPSzl0NjIwTS1oeG4zV3FVc2x2cjhJcW5sWV91OE1hdUN1cGZhLWNJb2VKN1p0ZVZrelJEdXIxRFBfLWN1YXNCbHlPd19CR2RSVHV0Wkd4dkJ5Z2IxbHRNMEgwMXlkT3NOTkNCaHJtRkQzLUlhcXVta1ZPZw?oc=5": 1797565855.3686416,
   "http://english.ratopati.com/story/91374/nifs-dashain-edition-to-be-held-at-10-locations": 1797565855.3686416,
@@ -1734,7 +1730,8 @@
   "http://english.ratopati.com/story/91623/performance-of-the-ministry-of-education-and-sports-what-has-happened-in-curriculum-reform-from-homework-to-universities-and-sports": 1797737466.5407465,
   "https://kathmandupost.com/art-culture/2026/12/20/photo-circle-s-shared-futures-forum-brings-art-dialogue-and-diverse-perspectives-together": 1797737466.5407465,
   "https://gorkhapatraonline.com/news/233319": 1797737466.5407465,
-  "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast": 1797738064.1639926
+  "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast": 1797738064.1639926,
+  "http://english.ratopati.com/story/91627/congress-conventions-have-concluded-in-17-districts-who-will-be-the-president": 1797738650.9965963
  },
  "queue": [
   {
@@ -3171,29 +3168,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "दूधको उपभोक्ता मूल्य १४ रुपैयाँसम्म बढ्यो",
-   "summary": "किसानलाई ७ रुपैयाँ बढ्दा उपभोक्तालाई भने १४ रुपैयाँसम्म बढाइएको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134622",
-   "source": "Ujyaalo",
-   "ts": 1797733260,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/milk-dery_KXd4S9K05B1643646073_SO5F6HXlr0.jpg",
-   "lang": "ne",
-   "hl": "दूधको उपभोक्ता मूल्य १४ रुपैयाँसम्म बढ्यो",
-   "en": "दूधको उपभोक्ता मूल्य १४ रुपैयाँसम्म बढ्यो",
-   "ne": "दूधको उपभोक्ता मूल्य १४ रुपैयाँसम्म बढ्यो",
-   "imp": 3,
-   "tags": [
-    "Milk",
-    "PriceHike",
-    "दुग्ध"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "राँगापालनबाट आत्मनिर्भर बन्दै तेजु कान्छा",
@@ -12378,9 +12352,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797738654.9983861,
+   "en": "डीडीसीले बढायो प्रशोधित दूधको उपभोक्ता मूल्य, नीलो प्याकेटको प्रतिलिटर ११४ रुपैयाँ",
+   "ne": "डीडीसीले बढायो प्रशोधित दूधको उपभोक्ता मूल्य, नीलो प्याकेटको प्रतिलिटर ११४ रुपैयाँ",
+   "link": "https://www.ujyaaloonline.com/detail/134622",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797738069,
+ "updated": 1797738655,
  "pending_since": 1797738064.1639926,
  "fb_blocks": [
   1790350880.4125228,
