@@ -1719,7 +1719,10 @@
   "https://theannapurnaexpress.com/story/69742": 1797739287.1664326,
   "https://gorkhapatraonline.com/news/233322": 1797739287.1664326,
   "https://english.onlinekhabar.com/nepal-probe-attack-syria.html": 1797739853.662433,
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ycFVNc3lZU3p1MXVSNXc3MnhJVXVRakJ4bTVscms1bE9PWmxYRjdaSkhQcjRrZ21KZHRQaFEyR1owbXk4SHdmMWZpYjY2c3puQWtjcXVmcHRuam0zRjR5LU1TWHF1MjBFNTFnOC1Rbw?oc=5": 1797739853.662433
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE4ycFVNc3lZU3p1MXVSNXc3MnhJVXVRakJ4bTVscms1bE9PWmxYRjdaSkhQcjRrZ21KZHRQaFEyR1owbXk4SHdmMWZpYjY2c3puQWtjcXVmcHRuam0zRjR5LU1TWHF1MjBFNTFnOC1Rbw?oc=5": 1797739853.662433,
+  "https://thehimalayantimes.com/nepal/pm-presses-un-chief-over-slain-peacekeepers": 1797740452.5359626,
+  "http://english.ratopati.com/story/91632/israeli-attack-on-gaza-kills-eight": 1797740452.5359626,
+  "https://theannapurnaexpress.com/story/69751": 1797740452.5359626
  },
  "queue": [
   {
@@ -3752,29 +3755,6 @@
    "hits": 1
   },
   {
-   "title": "डलर २१ महिनाकै उच्च, सुनको भाउ लगातार दोस्रो साता पनि घट्यो",
-   "summary": "दुई सातामै सुन प्रतिऔंस करिब ७० डलर सस्तिएको छ। अमेरिकी डलर बलियो हुनु र सरकारी ऋणपत्रको प्रतिफल बढ्नुले सुनको आकर्षण घटाएको छ। आगामी दिनमा सुनको मूल्य कता जान सक्छ?",
-   "link": "https://www.setopati.com/kinmel/jewellery/405220",
-   "source": "Setopati",
-   "ts": 1797738476,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "डलर २१ महिनाकै उच्च, सुनको भाउ लगातार दोस्रो साता पनि घट्यो",
-   "en": "डलर २१ महिनाकै उच्च, सुनको भाउ लगातार दोस्रो साता पनि घट्यो",
-   "ne": "डलर २१ महिनाकै उच्च, सुनको भाउ लगातार दोस्रो साता पनि घट्यो",
-   "imp": 3,
-   "tags": [
-    "USDollar",
-    "GoldPrice",
-    "Inflation"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "भारतलाई श्रीलंकाविरुद्धको एकदिवसीय अन्तर्राष्ट्रिय शृंखला",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510636",
@@ -4002,20 +3982,56 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Eight Killed in Gaza Attacks, Israel Reinforces West Bank",
+   "summary": "Israel. Eight people, including a woman and a 15-year-old girl, have died in various attacks by Israel in Gaza. Meanwhile,...",
+   "link": "http://english.ratopati.com/story/91632/israeli-attack-on-gaza-kills-eight",
+   "source": "Ratopati EN",
+   "ts": 1797740367,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/gaja_jhlEB9EB25.png",
+   "lang": "en",
+   "hl": "Eight Killed in Gaza Attacks, Israel Reinforces West Bank",
+   "en": "Eight Killed in Gaza Attacks, Israel Reinforces West Bank",
+   "ne": "Eight Killed in Gaza Attacks, Israel Reinforces West Bank",
+   "imp": 1,
+   "tags": [
+    "Gaza",
+    "Israel",
+    "WestBank"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Roma handed 3-0 defeat by Juve , Milan frustrated in Como draw",
+   "summary": "AS Roma suffered a third successive Serie A defeat as Juventus cruised to a 3-0 victory at the Stadio Olimpico on Saturday, while AC Milan lost further ground in the title race after being held to a frustrating 1-1 home...",
+   "link": "https://theannapurnaexpress.com/story/69751",
+   "source": "Annapurna Express",
+   "ts": 1797726053.9929452,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Roma handed 3-0 defeat by Juve , Milan frustrated in Como draw",
+   "en": "Roma handed 3-0 defeat by Juve , Milan frustrated in Como draw",
+   "ne": "Roma handed 3-0 defeat by Juve , Milan frustrated in Como draw",
+   "imp": 2,
+   "tags": [
+    "Roma",
+    "Juventus",
+    "ACMilan",
+    "SerieA"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797135519.3578594,
-   "en": "Nepal's Big Balancing Act: Balen Shah's India Visit, Modi's Rs 15,000-Cr Package And China Factor",
-   "ne": "Nepal's Big Balancing Act: Balen Shah's India Visit, Modi's Rs 15,000-Cr Package And China Factor",
-   "link": "https://timesofindia.indiatimes.com/videos/times-axis/nepals-big-balancing-act-balen-shahs-india-visit-modis-rs-15000-cr-package-and-china-factor/videoshow/136693477.cms",
-   "source": "The Times of India",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797135659.411627,
    "en": "Nepali Army Cadet Suman Thapa Named Best International Officer Cadet at Sandhurst",
@@ -12727,9 +12743,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797740456.922741,
+   "en": "अन्तर्राष्ट्रिय बजारमा सुनको मूल्य लगातार दोस्रो साता घट्यो, डलर २१ महिनाकै उच्च",
+   "ne": "अन्तर्राष्ट्रिय बजारमा सुनको मूल्य लगातार दोस्रो साता घट्यो, डलर २१ महिनाकै उच्च",
+   "link": "https://www.setopati.com/kinmel/jewellery/405220",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797739859,
+ "updated": 1797740458,
  "pending_since": 1797739853.662433,
  "fb_blocks": [
   1790350880.4125228,
