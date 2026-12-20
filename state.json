@@ -1756,32 +1756,10 @@
   "https://gorkhapatraonline.com/news/233296": 1797725457.9763734,
   "https://risingnepaldaily.com/news/89961": 1797725457.9763734,
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VNGRwZGNmZHVpVU9heEEyVVF2MHJ6eGloT3NpZUg5TU9vbFB5dFQtQVlIeld1X0xmRktTeGNoR2dEVGo5VXBGVGRoOU1Ra0VkLTBQSHl0cFpjZ3NrUGxqbTM3dXMtMERGRzJiZGxVUQ?oc=5": 1797725457.9763734,
-  "https://www.ujyaaloonline.com/detail/134615": 1797725457.9763734
+  "https://www.ujyaaloonline.com/detail/134615": 1797725457.9763734,
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40RzdLT2kySDhWb0MtYURFUFlXXzVIbG9aWFdGdFBfT1ctY1NiSGNMdno0bXpuZ3pVV2Q2VkRYTmt0dGFNTXdIMm4yUVZISEZ6cjduM1k1bEVNSEphazZXN2VaeE4?oc=5": 1797726052.3275292
  },
  "queue": [
-  {
-   "title": "प्राकृतिक स्रोतको उपयोगमा रहेका कानुनी जटिलता हटाउँछौँः मन्त्री चौधरी",
-   "summary": "सुदूरपश्चिम, पुस ४ गते । कृषि, वन तथा पर्यावरण मन्त्री गिता चौधरीले सुदूरपश्चिमका प्राकृतिक स्रोतको व्यावसायिक उपयोग गरी उत्पादन, पर्यटन र रोजगारी विस्तारका लागि कानुनी जटिलता हटाउ...",
-   "link": "https://gorkhapatraonline.com/news/233285",
-   "source": "Gorkhapatra",
-   "ts": 1797696926,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397242/conversions/Minister-chaudari-original.jpg",
-   "lang": "ne",
-   "hl": "प्राकृतिक स्रोतको उपयोगमा रहेका कानुनी जटिलता हटाउँछौँः मन्त्री चौधरी",
-   "en": "प्राकृतिक स्रोतको उपयोगमा रहेका कानुनी जटिलता हटाउँछौँः मन्त्री चौधरी",
-   "ne": "प्राकृतिक स्रोतको उपयोगमा रहेका कानुनी जटिलता हटाउँछौँः मन्त्री चौधरी",
-   "imp": 3,
-   "tags": [
-    "NaturalResources",
-    "MinisterChaudhary",
-    "कानूनीजटिलता"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "हत्केलामा अटाउने चिप्स उत्पादन गर्न शक्तिराष्ट्रबीच होडबाजी, प्रतिबन्धले मौलायो तस्करी",
    "summary": "",
@@ -1848,29 +1826,6 @@
     "Vipana"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Bagmati Province Chief Minister Urges Development of Bhaktapur as Religious Tourist Destination",
-   "summary": "Bhaktapur. Bagmati Province Chief Minister Kiran Thapa Magar has stated that all four local municipalities of the district must make...",
-   "link": "http://english.ratopati.com/story/91601/more-initiatives-should-be-taken-to-develop-religious-tourism-in-bhaktapur-chief-minister-thapa-magar",
-   "source": "Ratopati EN",
-   "ts": 1797697845,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kiran-thapa_jZgUkLZEAA.webp",
-   "lang": "en",
-   "hl": "Bagmati Province Chief Minister Urges Development of Bhaktapur as Religious Tourist Destination",
-   "en": "Bagmati Province Chief Minister Urges Development of Bhaktapur as Religious Tourist Destination",
-   "ne": "Bagmati Province Chief Minister Urges Development of Bhaktapur as Religious Tourist Destination",
-   "imp": 3,
-   "tags": [
-    "BagmatiProvince",
-    "Bhaktapur",
-    "Tourism"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2032,7 +1987,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -10758,10 +10713,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797726055.9938958,
+   "en": "Bagmati Province CM Kiran Thapa Magar calls for all four Bhaktapur municipalities to boost religious tourism",
+   "ne": "Bagmati Province CM Kiran Thapa Magar calls for all four Bhaktapur municipalities to boost religious tourism",
+   "link": "http://english.ratopati.com/story/91601/more-initiatives-should-be-taken-to-develop-religious-tourism-in-bhaktapur-chief-minister-thapa-magar",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797725464,
- "pending_since": null,
+ "updated": 1797726056,
+ "pending_since": 1797726052.3275292,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
