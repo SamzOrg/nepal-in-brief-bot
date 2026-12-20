@@ -1,10 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91393/foreign-minister-khanal-is-leaving-for-israel-today": 1797569449.4246566,
-  "https://baahrakhari.com/detail/510473": 1797569449.4246566,
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWcl8zTXVHcmh5b2wyM0NPd2czWFlhUVNUcnk1SFNVeTBZZkNvangteDFDMXBlR1dIVlo0Vkt0NWlEOEU4UUZrdV9JajVsZlQwbVlkbno2QlFIZDA?oc=5": 1797569449.4246566,
-  "https://baahrakhari.com/detail/510474": 1797569449.4246566,
-  "https://english.khabarhub.com/2026/18/579865/": 1797569449.4246566,
   "https://gorkhapatraonline.com/news/233123": 1797570118.9273517,
   "http://english.ratopati.com/story/91395/gold-smuggling-continues-183-kg-seized-in-5-years": 1797570118.9273517,
   "http://english.ratopati.com/story/91394/protest-in-front-of-israeli-embassy-demand-accountability-for-death-of-nepali-peacekeeper-photos": 1797570118.9273517,
@@ -1716,7 +1711,8 @@
   "http://english.ratopati.com/story/91638/will-madhesh-chief-minister-yadav-be-able-to-retain-power": 1797742176.4729204,
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbGJFM2RsOXNhQWZxTXV1TTVMYlZKLTcteHBGTjREcEZxVGVNTGQtVENsU3Byd0JTLXhvV3pZaXJhS2tsN0ZLcmI5ay1OLWhYbk4yQUtsNXJ1OGZLMDhWYXl4M2pITmJvaHdzelBoeHNVaEN2NF9QQldzRUdvM25VV0lHYkJDY0JXbEdWQlZDdXdIWm5qQTcycE9pV1JiMUlib0FkaFV1WjJ1U1RDdGI1Z043S1hNYVBDc2VzS2VWY0RjZ0p6NkFuaVUzN05FNFZseWt2OFRYUDJyMFQtUXc?oc=5": 1797742176.4729204,
   "http://english.ratopati.com/story/91639/four-killed-in-us-military-operation": 1797742176.4729204,
-  "https://www.setopati.com/politics/405235": 1797742176.4729204
+  "https://www.setopati.com/politics/405235": 1797742176.4729204,
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15akdaSDhCcG9IZFlpQmdZclJxZEZ3dm5ZUkpMWEw4bWRvbEhPbUtMN25VX1pDUU03RXhTTTRITUpBbDRVZFVDdG13?oc=5": 1797742255.7837276
  },
  "queue": [
   {
@@ -4140,29 +4136,6 @@
    "hits": 1
   },
   {
-   "title": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
-   "summary": "Chitwan. Cancer treatment services are to be started at Pokhara Health Sciences Academy. An agreement has been reached between Bharatpur's...",
-   "link": "http://english.ratopati.com/story/91634/cancer-hospital-collaboration-expands-from-treatment-to-higher-education",
-   "source": "Ratopati EN",
-   "ts": 1797740829,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/archived-media/BP-koirala-cancer-hospital.jpg",
-   "lang": "en",
-   "hl": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
-   "en": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
-   "ne": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
-   "imp": 3,
-   "tags": [
-    "CancerTreatment",
-    "Pokhara",
-    "Health"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विदेशी लगानीको कुरा हुनासाथ जाग्ने 'राष्ट्रवाद' !",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510638",
@@ -4442,17 +4415,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797137454.205492,
-   "en": "Nepal Police Club Wins Men's Volleyball Title at 10th National Games",
-   "ne": "Nepal Police Club Wins Men's Volleyball Title at 10th National Games",
-   "link": "http://english.ratopati.com/story/90703/police-wins-mens-volleyball-gold-defeating-tribhuvan-army",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797138082.2148757,
    "en": "Rasuwa-Bhote Koshi flood damages NPR 174.36 billion infrastructure, destroys 55 km road and 37 bridges",
@@ -13164,9 +13126,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797742259.075156,
+   "en": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
+   "ne": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
+   "link": "http://english.ratopati.com/story/91634/cancer-hospital-collaboration-expands-from-treatment-to-higher-education",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797742183,
+ "updated": 1797742260,
  "pending_since": 1797741653.9068887,
  "fb_blocks": [
   1790350880.4125228,
