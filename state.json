@@ -1738,7 +1738,8 @@
   "https://kathmandupost.com/arts/2026/12/20/his-sculptures-are-everywhere-so-why-does-nepal-barely-know-the-artist": 1797733876.2191098,
   "http://english.ratopati.com/story/91621/rafinhas-two-goals-secured-barcelonas-12th-consecutive-win-defeating-real-sociedad-3-0": 1797734453.2229178,
   "https://kathmandupost.com/national/2026/12/20/syrian-president-offers-condolences-over-deaths-of-nepali-peacekeepers": 1797734453.2229178,
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR29WX09sNXNhbjI1UVdaR29oM1oyUnpaVTlMd21ycTQyNS12bHgtajNFZko5SWpyY3VRV1RhX2pfM05GQXpmbU1lRU9wcTFveTlRUGw5TXlfbVlxNTJPcVZ6TUJseDZ2NVhHbUJ4dVRUblZKWjlxVEVZNWxzQVI3MlJXX0xxYjc0eW5hQVFn?oc=5": 1797734453.2229178
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR29WX09sNXNhbjI1UVdaR29oM1oyUnpaVTlMd21ycTQyNS12bHgtajNFZko5SWpyY3VRV1RhX2pfM05GQXpmbU1lRU9wcTFveTlRUGw5TXlfbVlxNTJPcVZ6TUJseDZ2NVhHbUJ4dVRUblZKWjlxVEVZNWxzQVI3MlJXX0xxYjc0eW5hQVFn?oc=5": 1797734453.2229178,
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXRNOHVNcTdMUkJ3X3BfYklpck1pc3V4alFXN3AyOGdfMmFFbzJ2emdZclF6ZFRlanNCQl9sSU9hbjBUWGxWcWpNcFZaUUNfdjFwZkVtRkQtdEpzQVM0NzE4SHZTQVZua1MxakQ3anZudVQ4eU1JSVRHcWcyUjBJcVpoR1REMGN0b3FWZk9aWlhmbVBzQ2FIZ3piQ0NGeVNXb3FpWFRRVnRfejZpWUVUN2Exa0tEZWZ2Z01yN3k5b3VOYUZ4OF9Paw?oc=5": 1797735051.2488997
  },
  "queue": [
   {
@@ -2671,30 +2672,6 @@
    "hits": 1
   },
   {
-   "title": "आज काठमाण्डौका विभिन्न ठाउँमा ६ घण्टा बत्ती जाने",
-   "summary": "आज नागार्जुन, गोलढुंगा, विष्णुमती, ढुंगेधारा, धर्मस्थली र जरंखु फिडरअन्तर्गतका विभिन्न क्षेत्रमा विद्युत् अवरुद्ध हुनेछ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134621",
-   "source": "Ujyaalo",
-   "ts": 1797732451,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/bulb_DWqFwbExPg.JPG",
-   "lang": "ne",
-   "hl": "आज काठमाण्डौका विभिन्न ठाउँमा ६ घण्टा बत्ती जाने",
-   "en": "आज काठमाण्डौका विभिन्न ठाउँमा ६ घण्टा बत्ती जाने",
-   "ne": "आज काठमाण्डौका विभिन्न ठाउँमा ६ घण्टा बत्ती जाने",
-   "imp": 3,
-   "tags": [
-    "Kathmandu",
-    "PowerOutage",
-    "Electricity",
-    "काठमाण्डौ"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Travis Head century keeps Australia, New Zealand even",
    "summary": "Adelaide, Dec. 20: Australia opener Travis Head scored a historic century, his teammate Josh Inglis came agonizingly clo...",
    "link": "https://risingnepaldaily.com/news/89970",
@@ -3111,17 +3088,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797129658.3720453,
-   "en": "Nepal amends BAFIA to cut dormant account reporting to 8 years and ban insider lending",
-   "ne": "Nepal amends BAFIA to cut dormant account reporting to 8 years and ban insider lending",
-   "link": "https://www.myrepublica.nagariknetwork.com/news/bafia-tightens-rules-on-dormant-deposits-and-insider-lending-29-90.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797130254.5106208,
    "en": "RSP defers electoral pledge for non-partisan local polls ahead of upcoming elections",
@@ -11844,9 +11810,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797735056.0905986,
+   "en": "काठमाडौंका विभिन्न ठाउँमा आज ६ घण्टासम्म विद्युत् आपूर्ति बन्द हुने",
+   "ne": "काठमाडौंका विभिन्न ठाउँमा आज ६ घण्टासम्म विद्युत् आपूर्ति बन्द हुने",
+   "link": "https://www.ujyaaloonline.com/detail/134621",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797734463,
+ "updated": 1797735056,
  "pending_since": 1797733254.954402,
  "fb_blocks": [
   1790350880.4125228,
