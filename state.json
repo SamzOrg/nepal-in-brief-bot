@@ -1942,44 +1942,9 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Pokhara Airport Gold Seizure: 7.66 kg Off Dubai Flight",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95MTJEY2FwLVZZZkdoR0RXemN2RkdUdUc0TU8tWklXcXpCbzM1YzFmaWJtcHIxTE9rYWNUdkxGVUFtb3RPWVdZOVJOQVo1c3NCY09zTDR5WEJpaXh4WXpTcEVLaks2Zw?oc=5",
-   "source": "Aviation Nepal",
-   "ts": 1797701196,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Pokhara Airport Gold Seizure: 7.66 kg Off Dubai Flight",
-   "en": "Pokhara Airport Gold Seizure: 7.66 kg Off Dubai Flight",
-   "ne": "Pokhara Airport Gold Seizure: 7.66 kg Off Dubai Flight",
-   "imp": 3,
-   "tags": [
-    "PokharaAirport",
-    "Gold",
-    "Smuggling",
-    "सुन"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797120089.5266037,
-   "en": "दसौँ राष्ट्रिय खेलकुदमा आर्मीको वर्चस्व, ३२७ पदक जित्दै पहिलो स्थानमा",
-   "ne": "दसौँ राष्ट्रिय खेलकुदमा आर्मीको वर्चस्व, ३२७ पदक जित्दै पहिलो स्थानमा",
-   "link": "https://baahrakhari.com/detail/509894",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797122476.470213,
    "en": "कर्णालीमा आयोजित १०औँ राष्ट्रिय खेलकुद प्रतियोगिता आज समापन हुँदै",
@@ -10680,9 +10645,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797724898.4276173,
+   "en": "Four Chinese women arrested at Pokhara Airport with 7.66 kg of gold",
+   "ne": "Four Chinese women arrested at Pokhara Airport with 7.66 kg of gold",
+   "link": "https://aviationnepal.com/pokhara-airport-gold-seizure/",
+   "source": "Aviation Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797724765,
+ "updated": 1797724902,
  "pending_since": 1797723651.2162752,
  "fb_blocks": [
   1790350880.4125228,
