@@ -1760,7 +1760,9 @@
   "https://gorkhapatraonline.com/news/233305": 1797730271.8432467,
   "https://gorkhapatraonline.com/news/233304": 1797730271.8432467,
   "https://gorkhapatraonline.com/news/233303": 1797730271.8432467,
-  "https://english.khabarhub.com/2026/20/580084/": 1797730865.096032
+  "https://english.khabarhub.com/2026/20/580084/": 1797730865.096032,
+  "https://risingnepaldaily.com/news/89969": 1797731446.8251894,
+  "https://kathmandupost.com/columns/2026/12/19/how-nepal-is-vulnerable-to-cognitive-warfare": 1797731446.8251894
  },
  "queue": [
   {
@@ -2400,7 +2402,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal demands an investigation into Israeli shelling that killed four peacekeeping soldiers.",
@@ -2491,28 +2493,6 @@
    "cat": "sports",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "House session petitions toppled governments. This one will try to hold the administration to account",
-   "summary": "Once used to challenge governments and push no-confidence motions, the constitutional provision is now being invoked over issues ranging from price rises to disaster response.",
-   "link": "https://kathmandupost.com/politics/2026/12/20/house-session-petitions-toppled-governments-this-one-will-try-to-hold-the-administration-to-account",
-   "source": "Kathmandu Post",
-   "ts": 1797715872.5276036,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "House session petitions toppled governments. This one will try to hold the administration to account",
-   "en": "House session petitions toppled governments. This one will try to hold the administration to account",
-   "ne": "House session petitions toppled governments. This one will try to hold the administration to account",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "Accountability"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -11459,9 +11439,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797731450.8562207,
+   "en": "President Paudel summons Parliament for Dec 23 following opposition petition",
+   "ne": "President Paudel summons Parliament for Dec 23 following opposition petition",
+   "link": "https://kathmandupost.com/politics/2026/12/20/house-session-petitions-toppled-governments-this-one-will-try-to-hold-the-administration-to-account",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797730868,
+ "updated": 1797731452,
  "pending_since": 1797730865.096032,
  "fb_blocks": [
   1790350880.4125228,
