@@ -4473,29 +4473,6 @@
    "hits": 1
   },
   {
-   "title": "Korean firms seek Nepali partners for green technology, clean energy projects",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUFnTlBMZ2hFbGlITC1CNFJzNFFtbGdnQnRyQ0hEdjJKWFhuWXNLTUVCa1Y0WS1IZy1ONlBvT040UVJaOFNJMmhWUHVnc0hycWQtd3l5ck1iSWt5ZzRNRU9uNHNRNlY2dnp3SHFTRnA5TG0wNGpTQTIyb1lfY2lOamhYSUZVNFRLV0QyelEtekNfLUpodUNIZlIzN245dzI4dlBMeDFrdk1tXzhuSGV0NVpCb19hVTDSAVxBVV95cUxQTGNZeGEzN1Rmb3J0REt2Vy1NUnZheDBZaWE2RnNxVmMzUnNWLW43aVJaWFJCbU9jLU00elVBemJ1N1JNWC1iMzdVU2dWb01QY19fdWZRdVNqN1Y1Vw?oc=5",
-   "source": "The Himalayan Times",
-   "ts": 1797740063,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Korean firms seek Nepali partners for green technology, clean energy projects",
-   "en": "Korean firms seek Nepali partners for green technology, clean energy projects",
-   "ne": "Korean firms seek Nepali partners for green technology, clean energy projects",
-   "imp": 3,
-   "tags": [
-    "GreenTechnology",
-    "CleanEnergy",
-    "KoreanInvestment"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Assamese Macaque Faces Extinction Threat in Nepal",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGpscEJXM1FtUllienVPNlkzbUx5aEFQTlRqbjlVYWNJVXctOVE3dmd4TUNWMWlxZ2Z1STdJMXJibWp1ZGFZVDJvblVwRVZiTTJBMU13RlZTMVlUajMwamZDdjl6VVVHRS1ncEUzMEN6cDN5Tl9nQnRlMUM4UFNrYlVvb2dEMU9ZWmQtalBlOEFtU3ZkUVVfVWdxSXRDb205Ym9qWUxZZkV2LVdFTlF5RA?oc=5",
@@ -4681,17 +4658,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797139870.7991405,
-   "en": "काठमाण्डौमा आज सुनको भाउ तोलामा ४,३०० रुपैयाँले बढेर २,५२,७०० रुपैयाँ पुगेको",
-   "ne": "काठमाण्डौमा आज सुनको भाउ तोलामा ४,३०० रुपैयाँले बढेर २,५२,७०० रुपैयाँ पुगेको",
-   "link": "https://www.ujyaaloonline.com/detail/134401",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797140468.0426524,
    "en": "Bus Accident in Nuwakot Injures Nine People",
@@ -13403,9 +13369,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797744677.394072,
+   "en": "Three South Korean firms seek Nepali partners for green technology projects",
+   "ne": "Three South Korean firms seek Nepali partners for green technology projects",
+   "link": "https://thehimalayantimes.com/kathmandu/korean-firms-seek-nepali-partners-for-green-technology-clean-energy-projects",
+   "source": "The Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797744072,
+ "updated": 1797744678,
  "pending_since": 1797744067.1513202,
  "fb_blocks": [
   1790350880.4125228,
