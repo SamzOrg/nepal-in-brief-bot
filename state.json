@@ -1648,32 +1648,12 @@
   "https://gorkhapatraonline.com/news/233361": 1797753711.235993,
   "https://gorkhapatraonline.com/news/233360": 1797753711.235993,
   "https://theannapurnaexpress.com/story/69758": 1797753711.235993,
-  "https://kathmandupost.com/national/2026/12/20/two-women-found-dead-in-bajhang-three-year-old-girl-still-missing": 1797753711.235993
+  "https://kathmandupost.com/national/2026/12/20/two-women-found-dead-in-bajhang-three-year-old-girl-still-missing": 1797753711.235993,
+  "http://english.ratopati.com/story/91663/madhesh-province-congress-to-remain-neutral-on-cms-confidence-vote-proposal-will-not-participate-in-voting": 1797754251.3384771,
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdU9GX1VEU1RrcnhpUnJtZ1l5UWlOQklhNWpPS2dPRmtYTFA5Um5MdENjcWZ1aFRRTkN0Z3ozWjlVRTJsYUZBOXpnNnRUNndkcjlOQ2I1NFVLenJ3SVhtbDY1SXlEcHA1X3d2cUE0ZkR2ZnN1a1lPX2hIeDVpcVJ3SFA4dGNtN2VwbTY4OUdnT1YyNWdac2psVDdEOWhzUlJYd0E?oc=5": 1797754251.3384771,
+  "https://kathmandupost.com/profiles/2026/12/20/opposition-parties-meet-to-set-agenda-for-parliament-session": 1797754251.3384771
  },
  "queue": [
-  {
-   "title": "अमेरिकी डलरको मूल्य कति छ ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510620",
-   "source": "Baahrakhari",
-   "ts": 1797725077,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अमेरिकी डलरको मूल्य कति छ ?",
-   "en": "अमेरिकी डलरको मूल्य कति छ ?",
-   "ne": "अमेरिकी डलरको मूल्य कति छ ?",
-   "imp": 2,
-   "tags": [
-    "USDollar",
-    "ExchangeRate",
-    "डलर"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
   {
    "title": "जापानको उत्तरी तट होक्काइडोमा अर्को शक्तिशाली भूकम्पको चेतावनी",
    "summary": "जापानको उत्तरी तट होक्काइडो नजिक शक्तिशाली भूकम्प गएपछि त्यहाँको सरकारले अझ ठूलो भूकम्प आउन सक्ने चेतावनी दिएको छ ।",
@@ -5283,7 +5263,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गोरखामा सवारीको ठक्करबाट चितुवाको मृत्यु",
@@ -5328,29 +5308,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "डिजिटल युगमा करको आधार र स्वरूप परिवर्तन हुँदैछ: अर्थमन्त्री वाग्ले",
-   "summary": "नेपालले अन्तर्राष्ट्रिय मापदण्ड र कर लगाउने सार्वभौम अधिकारअनुसार आर्थिक ऐन, २०७९ मार्फत डिजिटल सेवा कर लागू गरेको उनले बताए।",
-   "link": "https://www.setopati.com/kinmel/economy/405249",
-   "source": "Setopati",
-   "ts": 1797752100,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "डिजिटल युगमा करको आधार र स्वरूप परिवर्तन हुँदैछ: अर्थमन्त्री वाग्ले",
-   "en": "डिजिटल युगमा करको आधार र स्वरूप परिवर्तन हुँदैछ: अर्थमन्त्री वाग्ले",
-   "ne": "डिजिटल युगमा करको आधार र स्वरूप परिवर्तन हुँदैछ: अर्थमन्त्री वाग्ले",
-   "imp": 3,
-   "tags": [
-    "Wagle",
-    "DigitalTax",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -5585,17 +5542,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797149449.1093342,
-   "en": "दशौँ राष्ट्रिय खेलकुद: महिला फुटबलमा पुलिसलाई कांस्य",
-   "ne": "दशौँ राष्ट्रिय खेलकुद: महिला फुटबलमा पुलिसलाई कांस्य",
-   "link": "https://baahrakhari.com/detail/509927",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797150051.3558862,
    "en": "Opposition parties finalise agenda for petition seeking special parliamentary session",
@@ -14307,9 +14253,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797754255.398303,
+   "en": "डिजिटल प्रविधिको विकाससँगै करको आधार र स्वरूप परिवर्तन हुँदैछ: अर्थमन्त्री वाग्ले",
+   "ne": "डिजिटल प्रविधिको विकाससँगै करको आधार र स्वरूप परिवर्तन हुँदैछ: अर्थमन्त्री वाग्ले",
+   "link": "https://www.setopati.com/kinmel/economy/405249",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797753719,
+ "updated": 1797754257,
  "pending_since": 1797753051.473972,
  "fb_blocks": [
   1790350880.4125228,
