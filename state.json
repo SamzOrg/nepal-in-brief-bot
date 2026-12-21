@@ -2476,29 +2476,6 @@
    "hits": 1
   },
   {
-   "title": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxT3cySVZ6MWN2UXB2bXFSc2dhVFQwNUdyTEpCdUlENkdkb3dMQU0tbGNOYVp2MnNEVW9KVDhQYzJCaUpSd3VoNWpjbjBrN1NuZFVJNTFn?oc=5",
-   "source": "Ynetnews",
-   "ts": 1797884771,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
-   "en": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
-   "ne": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
-   "imp": 4,
-   "tags": [
-    "UNPeacekeepers",
-    "IDF",
-    "Nepal"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Melbourne doctor sends Christmas relief to Nepal, urges Australian government to support mental health",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOXgtdkNHV3pCMkE0djRULUtXc0tIUHFWMGxLUDBxMWowZ3Z5UGNEMVFvUDA4MHE4VkNEbzNaSDhnZWlwUC1DSUV1UzhtZFBIWDZmNjBDRnhxLTJmUFI0V2sxNnhoSGdPYUJQSVhMS1NxcHJCRmNWbmlsVTZwbWc5anY0VDBHMWtzTDJwdHRCbEZyWEZjZ0o0ZkhkR0M5czEzNjFzN3h3Y0JCVGVjSEFuVHVNUnRDS0ZQN1ctcV8yalZObF9EOUN5ZGVWNnRDQ3lMNUlZLWFjUmZ5UmNGWllwelJiUQ?oc=5",
@@ -11407,10 +11384,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797891672.3400528,
+   "en": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
+   "ne": "Three men and a woman: four Nepalese peacekeepers killed by accidental IDF fire identified",
+   "link": "https://www.ynetnews.com/article/h1795xwwxl",
+   "source": "Ynetnews",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1797891075,
- "pending_since": null,
+ "updated": 1797891672,
+ "pending_since": 1797891650.8985038,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
