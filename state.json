@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWS1SZk5CQ1lLT2dXZWx2dGl4OW5MY2VFcks5WUtSRWtlNWVISHcwNHNzUGZiRUswSnI0bXBLbEp2MWFob09xbkd6V0VFNkVHNGo3cU9BNVlNNVo5T1RuNVhHMng4Ql9MSHVvcTVUOXRzSldUYnBmVzdsbHhiSWNiQ2JWOWlzdDBhbDNGYnh3WV81MVE4b3B4YlROWEg2ZEZKT3JhZ29jTjBuQQ?oc=5": 1797659452.0928876,
-  "http://english.ratopati.com/story/91536/third-nepal-china-friendship-dragon-boat-race-begins-in-fewa-lake": 1797659452.0928876,
   "http://english.ratopati.com/story/91538/dhulikhel-khawa-road-to-be-closed-from-december-25-to-december-29-for-expansion": 1797660084.042443,
   "https://gorkhapatraonline.com/news/233238": 1797660084.042443,
   "http://english.ratopati.com/story/91537/christmas-spirit-christian-community-singing-carols-from-house-to-house": 1797660084.042443,
@@ -1650,7 +1648,10 @@
   "https://kathmandupost.com/national/2026/12/21/nea-halts-planned-power-maintenance-in-kathmandu-valley": 1797831653.0497804,
   "https://english.onlinekhabar.com/country-could-face-serious-crisis-if-old-generation-refuses-to-reform-and-new-generation-refuses-to-learn-bhattarai.html": 1797831653.0497804,
   "http://english.ratopati.com/story/91737/the-price-of-gold-has-fallen-slightly-what-is-the-trading-price-today": 1797831653.0497804,
-  "https://www.ujyaaloonline.com/detail/134658": 1797831653.0497804
+  "https://www.ujyaaloonline.com/detail/134658": 1797831653.0497804,
+  "https://risingnepaldaily.com/news/90020": 1797832253.116195,
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdDd6YS1EUndpOHZTUnhrUjF2SFN4SHgzM0MyNlREOGt6TFROa01PVDFpTkdkZ3o2eVhHQmNwczBIaU9HaEEyYUpxY0hYUWNSUlZma2ZCMzJHWGZtSElqV2FVOE9rTTlnMXptaTFDM2xwTFYyY2VQUnJjVVJZRFZELU1nMF9sZVM0US1GLW1mdzgwUEYwR0lORy1CaWt5TzVmWGpjVzE4ZmtxLUxpQmYzUEtPcUNROEgwYTNJ?oc=5": 1797832253.116195,
+  "https://english.onlinekhabar.com/1-killed-another-injured-as-bitumen-tanker-overturns-and-catches-fire-in-nawalparasi.html": 1797832253.116195
  },
  "queue": [
   {
@@ -4264,7 +4265,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 5
+   "hits": 6
   },
   {
    "title": "Play 'Teen Ghumti' Based on BP Koirala's Work to Stage from Poush 9",
@@ -4471,29 +4472,6 @@
    "hits": 1
   },
   {
-   "title": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली सबै पालिकामा विस्तार गर्ने तयारी",
-   "summary": "विभागकी महानिर्देशक डा.अर्चना श्रेष्ठले मौसम पूर्वानुमान प्रणालीलाई प्रविधिमैत्री र प्रभावकारी बनाउन दक्ष जनशक्तिको अभाव मुख्य चुनौती रहेको बताउनुभयो ।",
-   "link": "https://www.ujyaaloonline.com/detail/134659",
-   "source": "Ujyaalo",
-   "ts": 1797830493,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/weather_department_AUSNERZ3Dd.JPG",
-   "lang": "ne",
-   "hl": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली सबै पालिकामा विस्तार गर्ने तयारी",
-   "en": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली सबै पालिकामा विस्तार गर्ने तयारी",
-   "ne": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली सबै पालिकामा विस्तार गर्ने तयारी",
-   "imp": 3,
-   "tags": [
-    "Weather",
-    "Forecast",
-    "मौसम"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Prachanda calls for unity among like-minded political forces",
    "summary": "KATHMANDU: Pushpa Kamal Dahal 'Prachanda', coordinator of the Nepali Communist Party (NCP), has stressed the importance of unity and cooperation among political groups and communist parties that share common ideologies,...",
    "link": "https://english.khabarhub.com/2026/21/580264/",
@@ -4564,17 +4542,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797226855.2290814,
-   "en": "Bodies of two men found at Chhetrala Pass in Solukhumbu",
-   "ne": "Bodies of two men found at Chhetrala Pass in Solukhumbu",
-   "link": "https://english.khabarhub.com/2026/14/579263/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1797227454.0480254,
    "en": "Govt enters gravel and stone trade via new Construction Materials Authority",
@@ -13319,10 +13286,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797832259.16733,
+   "en": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली देशका ७५३ वटै पालिकामा विस्तार गरिने",
+   "ne": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली देशका ७५३ वटै पालिकामा विस्तार गरिने",
+   "link": "https://www.ujyaaloonline.com/detail/134659",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797831661,
- "pending_since": null,
+ "updated": 1797832260,
+ "pending_since": 1797832253.116195,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
