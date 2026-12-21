@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nNTNMREFVdTQ2UUZPdVpNWGtlMGN4dHc0QnlpQkwxb3pPUkVYbnE0eVE0Mk1zOHVfbTJwd3l3U0hKOXpCMk9xN0NwTE1iSkVS?oc=5": 1797648652.425867,
-  "https://risingnepaldaily.com/news/89948": 1797648652.425867,
-  "http://english.ratopati.com/story/91502/complaints-that-interrelationship-and-inter-legislative-cooperation-between-the-three-levels-of-government-have-not-been-effective": 1797648652.425867,
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNnozbzY0ZExOejFFWmZLNW5XMkRoekROM0FHR181VDBRZG0yNzZmcHV2Z0V3OUpOcnlRbjZPdHhENkI3UUs1bEtkQkpPbUFTcVVYLTR0VlpScVVabnFLeVVkXzE2bkFfMHFzR0VNcjlYdkxJcWwxMUtLbk0ySG8tTElqR0NjbElVc04yU2tzdm5GN0g4eFV6U0hURdIBoAFBVV95cUxPdGJDTi13VTdiZ3FSUjdIbkRPOVljMW1vTVBLaUNwaUt0YkdMbnNIUW5EUWF5XzVOdnRiRE5MVV84aU16OVBlLWRENEl2cGtQVDFCUWNrTmk3VHNYMmt4c3ptUENVQlBfajM2Y1Y0UDRLVU96SFpXZUFZUi1wMTZTazlNNFVrcnBOTnlFZnJOWDFQRnFWZFJRTUxHcVI5NUlG?oc=5": 1797648652.425867,
   "https://english.khabarhub.com/2026/19/579976/": 1797649855.4655252,
   "https://gorkhapatraonline.com/news/233211": 1797649855.4655252,
   "http://english.ratopati.com/story/91518/farmers-complain-of-problems-selling-cinnamon-and-coriander": 1797649855.4655252,
@@ -1626,7 +1622,8 @@
   "https://risingnepaldaily.com/news/90010": 1797821450.7753131,
   "https://www.setopati.com/politics/405302": 1797821450.7753131,
   "https://gorkhapatraonline.com/news/233441": 1797821450.7753131,
-  "https://risingnepaldaily.com/news/90009": 1797821450.7753131
+  "https://risingnepaldaily.com/news/90009": 1797821450.7753131,
+  "https://www.setopati.com/politics/405305": 1797822088.2951844
  },
  "queue": [
   {
@@ -1672,29 +1669,6 @@
    "val": 1,
    "teaser": false,
    "hits": 5
-  },
-  {
-   "title": "Now, 'annoying' ringback tones will no longer play when calling Nepal Telecom and Ncell mobile numbers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN1ozcngwdFQtdzJpZlV2Q2xTQmZ2Nl9xR19jU2xsbnVrTjZ5OW80TVo0NHhRcVl5OEtxTlE3TkFfZk1pWEFLMDE0aUs2enlEbkFGMnRJRDV4SV9MM3NaZjVQWGVNdkp4cTJvZU40ZVcyaVBseUxTbnhKUU1WeG1KNXc0Y3dEc1BT?oc=5",
-   "source": "TechPana",
-   "ts": 1797793278,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Now, 'annoying' ringback tones will no longer play when calling Nepal Telecom and Ncell mobile numbers",
-   "en": "Now, 'annoying' ringback tones will no longer play when calling Nepal Telecom and Ncell mobile numbers",
-   "ne": "Now, 'annoying' ringback tones will no longer play when calling Nepal Telecom and Ncell mobile numbers",
-   "imp": 2,
-   "tags": [
-    "NepalTelecom",
-    "Ncell",
-    "Telecom"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Is Marvel losing its magic? 'Avengers: Doomsday' sparks debate among fans",
@@ -3246,29 +3220,6 @@
    "hits": 1
   },
   {
-   "title": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
-   "summary": "नेपाली कांग्रेस भोजपुरको सभापतिमा कैलाशकुमार आले निर्वाचित भएका छन्।",
-   "link": "https://www.setopati.com/politics/405302",
-   "source": "Setopati",
-   "ts": 1797820109,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
-   "en": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
-   "ne": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
-   "imp": 3,
-   "tags": [
-    "Bhojpur",
-    "NepaliCongress",
-    "भोजपुर"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "महँगीको दबाबमा विश्व अर्थतन्त्र",
    "summary": "विश्वले साझा मान्दै आएको इस्वी संवत् पात्रोले वर्ष फेर्न लागेको छ । सन् २०२६ को अन्तिम हुँदै छ । नयाँ वर्ष २०२७ को स्वागतको तयारी भइरहेको छ । सबैतिर बित्न लागेको वर्षको समीक्षा हुन...",
    "link": "https://gorkhapatraonline.com/news/233441",
@@ -3316,28 +3267,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797216669.2145042,
-   "en": "नेपाल र कतारबीचको श्रम सम्झौता पुनरावलोकन गर्न जोड",
-   "ne": "नेपाल र कतारबीचको श्रम सम्झौता पुनरावलोकन गर्न जोड",
-   "link": "https://www.ujyaaloonline.com/detail/134425",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1797217286.7742496,
-   "en": "Government will convene Parliament session within a week, says PM's adviser",
-   "ne": "Government will convene Parliament session within a week, says PM's adviser",
-   "link": "https://english.khabarhub.com/2026/14/579241/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797217855.9094636,
    "en": "बर्दियामा सरकारले उखुको मूल्य नतोक्दा उधारोमै उखु बेच्न बाध्य भए किसान",
@@ -12082,10 +12011,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797822093.5671248,
+   "en": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
+   "ne": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
+   "link": "https://www.setopati.com/politics/405302",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797821470,
- "pending_since": null,
+ "updated": 1797822094,
+ "pending_since": 1797822088.2951844,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
