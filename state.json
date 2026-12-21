@@ -1622,7 +1622,8 @@
   "https://theannapurnaexpress.com/story/69772": 1797813027.340083,
   "https://theannapurnaexpress.com/story/69771": 1797813027.340083,
   "https://theannapurnaexpress.com/story/69770": 1797813027.340083,
-  "https://theannapurnaexpress.com/story/69769": 1797813027.340083
+  "https://theannapurnaexpress.com/story/69769": 1797813027.340083,
+  "https://gorkhapatraonline.com/news/233420": 1797813081.8754282
  },
  "queue": [
   {
@@ -2240,7 +2241,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Rastra Bank fixes foreign exchange rates for today",
@@ -2284,29 +2285,6 @@
     "Football"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Madhesh Province Chief calls for claims for CM's post",
-   "summary": "JANAKPURDHAM: Madhesh Province Chief Surendralabh Karna has called on members of the Provincial Assembly to submit their claims for the post of Chief Minister to form a new government under Article 168(5) of the...",
-   "link": "https://english.khabarhub.com/2026/21/580218/",
-   "source": "Khabarhub EN",
-   "ts": 1797811811,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/10/Surendra-Labh-Karna-e1792217703591-400x220.jpg",
-   "lang": "en",
-   "hl": "Madhesh Province Chief calls for claims for CM's post",
-   "en": "Madhesh Province Chief calls for claims for CM's post",
-   "ne": "Madhesh Province Chief calls for claims for CM's post",
-   "imp": 4,
-   "tags": [
-    "MadheshProvince",
-    "Government",
-    "मधेस"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11186,10 +11164,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797813084.784808,
+   "en": "Madhesh Province Chief calls for claims to form new government",
+   "ne": "Madhesh Province Chief calls for claims to form new government",
+   "link": "https://english.khabarhub.com/2026/21/580218/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797813035,
- "pending_since": null,
+ "updated": 1797813085,
+ "pending_since": 1797813081.8754282,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
