@@ -1865,32 +1865,11 @@
   "https://www.gorkhapatraonline.com/news/233519": 1797859257.051117,
   "https://www.gorkhapatraonline.com/news/233518": 1797859257.051117,
   "https://www.gorkhapatraonline.com/news/233517": 1797859257.051117,
-  "https://www.gorkhapatraonline.com/news/233516": 1797859257.051117
+  "https://www.gorkhapatraonline.com/news/233516": 1797859257.051117,
+  "https://gorkhapatraonline.com/news/233526": 1797859877.6592777,
+  "https://english.onlinekhabar.com/openai-suspend-experimental-ai-model-eim1.html": 1797859877.6592777
  },
  "queue": [
-  {
-   "title": "काठमाडौंमा मध्यराति नियन्त्रणमा लिइएकी महिलाको मृत्यु",
-   "summary": "राति साढे १ बजेतिर नियन्त्रणमा लिइएकी महिलाको बिहान पौने ६ बजेतिर मृत्यु भएको जिल्ला प्रहरी परिसर काठमाडौंका एसपी दानबहादुर थापाले जानकारी दिए।",
-   "link": "https://www.setopati.com/social/405316",
-   "source": "Setopati",
-   "ts": 1797830534,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "काठमाडौंमा मध्यराति नियन्त्रणमा लिइएकी महिलाको मृत्यु",
-   "en": "काठमाडौंमा मध्यराति नियन्त्रणमा लिइएकी महिलाको मृत्यु",
-   "ne": "काठमाडौंमा मध्यराति नियन्त्रणमा लिइएकी महिलाको मृत्यु",
-   "imp": 3,
-   "tags": [
-    "Kathmandu",
-    "Police",
-    "प्रहरी"
-   ],
-   "cat": "crime",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Gold prices fall, silver rates rise",
    "summary": "Kathmandu. December 21 Gold prices edged down on Monday, while silver prices increased. The price of gold fell by Rs 100 per tola. According to the Federation of Nepal Gold and Silver Dealers' Associations, gold is...",
@@ -1956,29 +1935,6 @@
     "Shahi"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "China Allocates 12.4 Trillion Yuan for Livelihood Sectors in 2026",
-   "summary": "Beijing. China will spend 12.4 trillion yuan (out of a total budget of approximately 4.48 trillion US dollars) in 2026...",
-   "link": "http://english.ratopati.com/story/91738/china-spends-124-trillion-yuan-on-livelihoods",
-   "source": "Ratopati EN",
-   "ts": 1797830927,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/china_flag_lyrhf4kmYf.jpg",
-   "lang": "en",
-   "hl": "China Allocates 12.4 Trillion Yuan for Livelihood Sectors in 2026",
-   "en": "China Allocates 12.4 Trillion Yuan for Livelihood Sectors in 2026",
-   "ne": "China Allocates 12.4 Trillion Yuan for Livelihood Sectors in 2026",
-   "imp": 2,
-   "tags": [
-    "China",
-    "Economy",
-    "Budget"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5772,7 +5728,7 @@
    "cat": "tech",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विगतमा भन्दा यो हिउँदमा बिजुलीको माग व्यवस्थापनमा चुनौती थपिएको छ- ऊर्जामन्त्री श्रेष्ठ",
@@ -6597,28 +6553,6 @@
    "hits": 1
   },
   {
-   "title": "Dr. Govinda KC's Health Deteriorates Amidst Unresponsive Education Minister",
-   "summary": "Kathmandu. Even as medical education campaigner Dr. Govinda KC has been on a 26th hunger strike for 11 days and...",
-   "link": "http://english.ratopati.com/story/91786/dr-govinda-kcs-health-is-becoming-serious-education-minister-is-not-available-for-dialogue",
-   "source": "Ratopati EN",
-   "ts": 1797856390,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/drgovinda_HhFTXTLE7o.webp",
-   "lang": "en",
-   "hl": "Dr. Govinda KC's Health Deteriorates Amidst Unresponsive Education Minister",
-   "en": "Dr. Govinda KC's Health Deteriorates Amidst Unresponsive Education Minister",
-   "ne": "Dr. Govinda KC's Health Deteriorates Amidst Unresponsive Education Minister",
-   "imp": 4,
-   "tags": [
-    "GovindaKC",
-    "HealthCrisis"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "काठमाडौंमा लोडसेडिङको हल्ला निराधार, माग धान्न पूर्वाधार सक्षम : प्राधिकरण",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510815",
@@ -7322,17 +7256,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797254464.9908128,
-   "en": "President Ram Chandra Paudel issues ordinance to amend forest and environment laws for investment, 2083",
-   "ne": "President Ram Chandra Paudel issues ordinance to amend forest and environment laws for investment, 2083",
-   "link": "https://english.khabarhub.com/2026/14/579330/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797255081.6928241,
    "en": "President Paudel Issues Investment Facilitation and Infrastructure Ordinance",
@@ -16077,9 +16000,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797859882.2176604,
+   "en": "Dr Govinda KC's health worsens during 26th hunger strike in Kathmandu hospital, education minister unresponsive",
+   "ne": "Dr Govinda KC's health worsens during 26th hunger strike in Kathmandu hospital, education minister unresponsive",
+   "link": "http://english.ratopati.com/story/91786/dr-govinda-kcs-health-is-becoming-serious-education-minister-is-not-available-for-dialogue",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797859265,
+ "updated": 1797859883,
  "pending_since": 1797859257.051117,
  "fb_blocks": [
   1790350880.4125228,
