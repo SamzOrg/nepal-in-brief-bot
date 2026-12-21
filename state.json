@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNU5fNEZlZmxGendCOE4yZnd6T1p0RFp6WXVwU2RlMHBHM1JGbXB4WXRXSWNENTVIWkd6UUw5TlJzWVZmZ1I1T0s1MnlZUnh6UTJtaGJfOE1SRXh0QjI3bjByZ1BOYUFjTFhkRTJOZHdJaS16Qi1GUjRZQ0lmYzF3OW9jbC1kbk9YNHNCNFpoZ1JvUWJwc0U3Z0hB?oc=5": 1797654673.2675526,
   "https://gorkhapatraonline.com/news/233225": 1797655253.7816002,
   "https://baahrakhari.com/detail/510577": 1797655253.7816002,
   "http://english.ratopati.com/story/91529/lumbini-government-provides-free-treatment-to-those-injured-in-the-protests-including-genji": 1797655253.7816002,
@@ -1646,7 +1645,16 @@
   "http://english.ratopati.com/story/91734/how-much-has-mina-made-hetauda-sub-metropolitan-city-prosperous": 1797827469.0322728,
   "https://baahrakhari.com/detail/510743": 1797827469.0322728,
   "https://gorkhapatraonline.com/news/233466": 1797827469.0322728,
-  "https://english.onlinekhabar.com/2-killed-in-motorcycle-collision-in-dhangadhi.html": 1797827469.0322728
+  "https://english.onlinekhabar.com/2-killed-in-motorcycle-collision-in-dhangadhi.html": 1797827469.0322728,
+  "https://www.gorkhapatraonline.com/news/233463": 1797828051.9215353,
+  "http://english.ratopati.com/story/91735/rs-8-for-farmers-rs-20-for-consumers-who-benefits-from-the-increase-in-milk-prices": 1797828051.9215353,
+  "https://www.gorkhapatraonline.com/news/233466": 1797828051.9215353,
+  "https://www.gorkhapatraonline.com/news/233461": 1797828051.9215353,
+  "https://www.gorkhapatraonline.com/news/233460": 1797828051.9215353,
+  "https://www.gorkhapatraonline.com/news/233459": 1797828051.9215353,
+  "https://www.gorkhapatraonline.com/news/233458": 1797828051.9215353,
+  "https://theannapurnaexpress.com/story/69780": 1797828051.9215353,
+  "https://theannapurnaexpress.com/story/69779": 1797828051.9215353
  },
  "queue": [
   {
@@ -3192,7 +3200,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "स्वास्थ्य बीमा कार्ड हुनु र गुणस्तरीय सेवा पाउनु एउटै कुरा हो त ?",
@@ -3733,7 +3741,7 @@
    "cat": "health",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एनएफएल : फुटबल शून्यताको बीच छचल्किएको तरङ्ग",
@@ -3755,29 +3763,6 @@
    "cat": "sports",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "21 injured as truck rams college bus from behind in Chitwan",
-   "summary": "KEY TAKEAWAYS: 21 injured, including 20 students and the bus driver Collision occurred at Piple along the East-West Highway Three injured are receiving treatment at Maulakalikā...",
-   "link": "https://thehimalayantimes.com/nepal/21-injured-as-truck-rams-college-bus-from-behind-in-chitwan",
-   "source": "Himalayan Times",
-   "ts": 1797825878,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/21/52412.png",
-   "lang": "en",
-   "hl": "21 injured as truck rams college bus from behind in Chitwan",
-   "en": "21 injured as truck rams college bus from behind in Chitwan",
-   "ne": "21 injured as truck rams college bus from behind in Chitwan",
-   "imp": 3,
-   "tags": [
-    "Chitwan",
-    "Accident",
-    "Truck"
-   ],
-   "cat": "accident",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3846,7 +3831,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "नागबेली अरुण",
@@ -3936,7 +3921,7 @@
    "cat": "accident",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "स्वर्गद्वारीमा भक्तजन",
@@ -3982,7 +3967,7 @@
    "cat": "economy",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "राजमार्गका पहिरो हटाइने",
@@ -4005,7 +3990,7 @@
    "cat": "disaster",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "2 killed in motorcycle collision in Dhangadhi",
@@ -4032,17 +4017,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797222689.3719788,
-   "en": "नागरिकको निजी मोबाइल खोस्ने र सरसफाइकर्मीलाई थुन्ने घटनाप्रति प्रदीप पौडेलको आपत्ति",
-   "ne": "नागरिकको निजी मोबाइल खोस्ने र सरसफाइकर्मीलाई थुन्ने घटनाप्रति प्रदीप पौडेलको आपत्ति",
-   "link": "https://www.setopati.com/politics/404785",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797223254.6632416,
    "en": "Nepal's passport supply woes could resurface as unpaid dues leave German firms 'unable' to deliver",
@@ -12787,9 +12761,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797828072.2912693,
+   "en": "21 injured as truck rams college bus from behind in Chitwan",
+   "ne": "21 injured as truck rams college bus from behind in Chitwan",
+   "link": "https://thehimalayantimes.com/nepal/21-injured-as-truck-rams-college-bus-from-behind-in-chitwan",
+   "source": "Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "accident"
   }
  ],
- "updated": 1797827475,
+ "updated": 1797828073,
  "pending_since": 1797827469.0322728,
  "fb_blocks": [
   1790350880.4125228,
