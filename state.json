@@ -1796,28 +1796,6 @@
  },
  "queue": [
   {
-   "title": "Did you know Jyotiraditya Scindia has a Nepal connection?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS2RtdWktUk01cW9OSVhGYWtWd1J4ZTVHNmVSNGphdG11cE90Z3hpZC1WSURYZGhNWnRCUGhmR2h0TkpaV3dMZVgydEJPVG1rbTBGYVIxZlVHZEFYNkFqSmpveC1kSmxyY29DT0RhMHIxc3NMSUxRZnNDSktFYmR0SThOSTJQSlR6UHFnYjZuRGFVSUozUXhzUU5VSGt2dXotTm1aVEtObHB1ZWVianhkeHl6MXAyUExfUkZDUXJ6cVJpV0HSAcMBQVVfeXFMTktkbXVpLVJNNXFvTklYRmFrVndSeGU1RzZlUjRqYXRtdXBPdGd4aWQtVklEWGRoTVp0QlBoZkdodE5KWld3TGVYMnRCT1Rta20wRmFSMWZVR2RBWDZBakpqb3gtZEpscmNvQ09EYTByMXNzTElMUWZzQ0pLRWJkdEk4TkkyUEpUelBxZ2I2bkRhVUlKM1F4c1FOVUhrdnV6LU5tWlRLTmxwdWVlYmp4ZHh5ejFwMlBMX1JGQ1FyenFSaVdB?oc=5",
-   "source": "India Today",
-   "ts": 1797867306,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Did you know Jyotiraditya Scindia has a Nepal connection?",
-   "en": "Did you know Jyotiraditya Scindia has a Nepal connection?",
-   "ne": "Did you know Jyotiraditya Scindia has a Nepal connection?",
-   "imp": 1,
-   "tags": [
-    "JyotiradityaScindia",
-    "NepalConnection"
-   ],
-   "cat": "world",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
    "title": "Top 10 News Events in Nepal",
    "summary": "Today is Monday, Push 6, 2083. We have presented the top 10 main events of the day in Ratopati.com's regular...",
    "link": "http://english.ratopati.com/story/91789/10-news-at-10-mandate-to-seek-vote-of-confidence-for-gandaki-chief-minister-what-decision-did-the-rsvp-secretariat-meeting-make",
@@ -2131,30 +2109,6 @@
    "hits": 1
   },
   {
-   "title": "Devex: Nepal's Community Health Heroes 'Won't Quit' Helping Flood-impacted Communities Recover",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLW9LN29jZzc5VnBiYWJKZHNUVkxTZ0tMbG5PRnNpUnFjc2l0LWFqYUtLS2tGYzUyTENfV1NEb1p5VGxnVHJTTTd4NTVhYkdaa0hlVnNGRGxEMzBSTEUwOUo0bC1LZm5UdEw2VVdiZHVSXzRiNGp5Z3Y5YVV1U2wtNzFWcDZQYVNhZEE?oc=5",
-   "source": "Helen Keller Intl",
-   "ts": 1797877813,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Devex: Nepal's Community Health Heroes 'Won't Quit' Helping Flood-impacted Communities Recover",
-   "en": "Devex: Nepal's Community Health Heroes 'Won't Quit' Helping Flood-impacted Communities Recover",
-   "ne": "Devex: Nepal's Community Health Heroes 'Won't Quit' Helping Flood-impacted Communities Recover",
-   "imp": 3,
-   "tags": [
-    "CommunityHealth",
-    "Flood",
-    "Nepal",
-    "स्वास्थ्य"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Melbourne doctor sends Christmas relief to Nepal, urges Australian government to support mental health",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOXgtdkNHV3pCMkE0djRULUtXc0tIUHFWMGxLUDBxMWowZ3Z5UGNEMVFvUDA4MHE4VkNEbzNaSDhnZWlwUC1DSUV1UzhtZFBIWDZmNjBDRnhxLTJmUFI0V2sxNnhoSGdPYUJQSVhMS1NxcHJCRmNWbmlsVTZwbWc5anY0VDBHMWtzTDJwdHRCbEZyWEZjZ0o0ZkhkR0M5czEzNjFzN3h3Y0JCVGVjSEFuVHVNUnRDS0ZQN1ctcV8yalZObF9EOUN5ZGVWNnRDQ3lMNUlZLWFjUmZ5UmNGWllwelJiUQ?oc=5",
@@ -2227,17 +2181,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797291077.600239,
-   "en": "Indian Ambassador Meets Nepal Chamber of Commerce Delegation",
-   "ne": "Indian Ambassador Meets Nepal Chamber of Commerce Delegation",
-   "link": "https://ddindia.co.in/2026/12/indian-ambassador-meets-nepal-chamber-of-commerce-delegation/",
-   "source": "DD India",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797291660.2513971,
    "en": "Kathmandu Court Receives Malaysia Labor Fraud Indictment and RPP Elects Lingden",
@@ -10982,10 +10925,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1797896481.730251,
+   "en": "Nepal's Community Health Workers Aid Flood-Impacted Communities",
+   "ne": "Nepal's Community Health Workers Aid Flood-Impacted Communities",
+   "link": "https://helenkellerintl.org/newsroom/nepal-flood-recovery-community-health-heroes/",
+   "source": "Helen Keller Intl",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797895897,
- "pending_since": null,
+ "updated": 1797896482,
+ "pending_since": 1797896450.9617898,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
