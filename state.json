@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcnd5Q3JJTnlxd1VqSkQyVVpfbWVvRVlucEpkQjh2VmtSTVJRaHJ2N3QxU2Q4R0hveVc5WF9JZ2FUWHVSREY3VTZnb3NtUXhaN3VtMkk0UjVxb3lRdUlqN1hvdzF6ZUlPVGRJU01SWDM3LVRzV3NpLWxpRVhTSHhYTEQ0RG1LM3A2TmJmODBiMDRxMXlwdUczdFFob2RRZC00d3IxUVdvQmJRb2x6dndxS1dfXzdTQTZNYUkydW5B0gHCAUFVX3lxTFAzanVjdHlYdlhBbkJzeF91YnpVQW43UFhyNmc1VnlZU05lMk9fc295amxqRk5pOVI3VE9wbHlDVEZWcWZUdjhOWExzNENmN0h4WFdqQVJQZzVuQkhXelFBbHJvT05meng2NUlwWGNEajhRVDBCbE40alZkaS12VzRDY0x0QVJrQTlPQ0NHS2FTSkdITGd2V1FoWHFwZmVsTG91Q3AxOWhCUVdVZnd4MnVWQ2FON2dmUUdsWnBvZ0VSLU5n?oc=5": 1797710482.5622451,
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUJ6ZGN4QXg1U05RV1p3eU1CdjJndWdEbWVtSXJqU0RuX29BdVN5Y21EdmZ4SElnWV9LUVFLNjVtX0xPLVJETWNidHpfTi0zLTRhWVJkZzBXaWRQMXlraEQ1YVBpODV5V0M1dFlkZHY5MUNFZWI5XzdjZW5UNXhCMlBvQmg5RnJ4cHRTMmJyNGhmbHV3cW5uVUVYa3JBN3FBM2tQT0JoX3Etd0czV1FrNXpIaVNWQQ?oc=5": 1797710482.5622451,
   "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSEtmWlZMSlRtaXZleWdQOGJvRjh3VW1QMVJXc3ZGT2o2TURYaVR5b0NMODBJR25zVklaUTgyT0JXSDlvU3U2UEp6cklhRUMyYVd2TFBlMVR6RnR0ZWhMVUFacl9TYlEtbDZiMFM0VDlDMmh1eXpWYjViRUNrTXN6QXNWVjU?oc=5": 1797712275.6955233,
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA2RGdIWHFuTEo3TDE1cnpnSURMMXNsTTJCdHR1NkRRSk9qX3Rwc1k0c1F0WnJaRjV5OHkyTXppOXNLR3FUNHFieFkxM1dtUkhCcG5V?oc=5": 1797712275.6955233,
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfQlE2UE5CclZQNTdhQXB5UGVlRV9fWkRLWXZGR0lRTjFqSERaZHpuMlBaUXRYdF9KLXZSVTh4Q1RvcjZ0S3BUYWtkdklPd3JkTk84?oc=5": 1797712853.6328754,
@@ -2313,29 +2311,6 @@
     "बेलबारीगोल्डकप"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "ओखरका दुई जात सिफारिसको अन्तिम चरणमा",
-   "summary": "नौरते नेपालीजुम्ला, पुष ६ गते । हिमाली जिल्ला जुम्लामा रहेको बागवानी अनुसन्धान केन्द्र राजिकोटले पैने र हार्टले जातका दुई ओखरलाई राष्ट्रिय स्तरमा सिफारिस गर्ने तयारी गरेको छ । लामो...",
-   "link": "https://gorkhapatraonline.com/news/233516",
-   "source": "Gorkhapatra",
-   "ts": 1797854488,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397554/conversions/Okhar---jumla-naurate-original.jpg",
-   "lang": "ne",
-   "hl": "ओखरका दुई जात सिफारिसको अन्तिम चरणमा",
-   "en": "ओखरका दुई जात सिफारिसको अन्तिम चरणमा",
-   "ne": "ओखरका दुई जात सिफारिसको अन्तिम चरणमा",
-   "imp": 2,
-   "tags": [
-    "Agriculture",
-    "Walnut",
-    "ओखर"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 2
@@ -11990,8 +11965,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1797882995,
- "pending_since": 1797882974.602571,
+ "updated": 1797883311,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
