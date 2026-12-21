@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNzBIOVB0THpiRmVyWjdLazgzTkNZRTI4dGIzTnNsQWhRNXF4OEhWbjNmd3J6UWhibGtpVng3TWoxQ2UyVzF0bkp0aUJzNWlQRkFPdjhFVzJpdW9pNmZyNF9IZ1psX3FpVUthR3RtNWk2bU4wbXRwQkdJbDF0cUVUVFIzTktHamN5SW9MZzRNZUx0WFhRVVlxWlJNbmNwNkRTYm4zdg?oc=5": 1797721864.5338664,
   "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVME1IcUN2MTJBNDJnNjBNQnhaWmJZcEUzZ1M3TndSLW9vME9oZ2FBV005dEdPQXdoXzFzUi11VDA3T2tQbWRFTTRhT1lrNWdpZ0pZTm8tQkFfaXVYbjR3TjBhaFcyeEtUVW1ETHc1blZiQmZu?oc=5": 1797723651.2162752,
   "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc3VHX3prWHNhbEdXMHl0T2lLR1ZhQ1ZkRUktRzFacEFkaDhTODlpbk0zLTBYeFhZZllqVV9jTXduYWkzelNpTUR3OEEwZTB0aEJ1aG5ERzVHZ1NUY1lnUWpzanNqcEFsdjE3QndQdWNSQWpZcHFBZ3FFRmY0dmtIZGVESnREM3ZvNkxxZU90bDJMd2JrMkxYMWpTYkZpSWFvRHU4V01xN003dVhv?oc=5": 1797724253.3651688,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LUHk5NFhLYnBNeGEwWTJUZFpOSXh1SjZlRTRwczdkelN1T19Vc3J4R2JRMDJtS2tqZ1hGTUtTNzl5dVNqaVI4YWNEOUxSNDFfM0ptMTJSODVTcC1NemZ5ODdRXzFwZVdVMnhnUjJWLXdmTVNWQkIxaA?oc=5": 1797724253.3651688,
@@ -2245,29 +2244,6 @@
    ],
    "cat": "health",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal risks biometric passport disruption as payments to vendors stall",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFg2cjdtUi1Td0pwTHI2U1RlSlFRX2JWbnNyV2dCc1R4TzYtalRLTElRdkJyWmp0WkljanVtLXlVTUNBbl83aGxjZGlNcE5xaGo5MmFidUNDbmRFeEZjME15eWVJcFlVQjlGMThDUUF6Nkhvd05lWU5jeVhNYkpQYlBFSV9vcEpJUnE4a2hjbVRObHBCeHNFbkFRTllqaTYtTUE5YjZzdjhfR1RhWmc?oc=5",
-   "source": "Biometric Update",
-   "ts": 1797890820,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal risks biometric passport disruption as payments to vendors stall",
-   "en": "Nepal risks biometric passport disruption as payments to vendors stall",
-   "ne": "Nepal risks biometric passport disruption as payments to vendors stall",
-   "imp": 3,
-   "tags": [
-    "BiometricPassport",
-    "Nepal",
-    "Payments"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11040,9 +11016,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797895272.9942322,
+   "en": "Nepal faces biometric passport disruption as govt delays $7.1 million payments to German suppliers Veridos and Mühlbauer",
+   "ne": "Nepal faces biometric passport disruption as govt delays $7.1 million payments to German suppliers Veridos and Mühlbauer",
+   "link": "https://www.biometricupdate.com/202612/nepal-risks-biometric-passport-disruption-as-payments-to-vendors-stall",
+   "source": "Biometric Update",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797894705,
+ "updated": 1797895273,
  "pending_since": 1797894654.7704158,
  "fb_blocks": [
   1790350880.4125228,
