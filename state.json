@@ -1623,7 +1623,10 @@
   "https://www.setopati.com/politics/405302": 1797821450.7753131,
   "https://gorkhapatraonline.com/news/233441": 1797821450.7753131,
   "https://risingnepaldaily.com/news/90009": 1797821450.7753131,
-  "https://www.setopati.com/politics/405305": 1797822088.2951844
+  "https://www.setopati.com/politics/405305": 1797822088.2951844,
+  "https://baahrakhari.com/detail/510730": 1797822652.2847703,
+  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40TkRQU2xUUkZ1RTU4eFlKeDEzLWNrWDBuVWFyekkxZWhGY2xBUDFyUnhESEp2RC1rbUl4TnplNGRibUpSYTNLZHJoeEM0OU04ajBzNE9TZTFwZy1HYW4xcF9TSQ?oc=5": 1797822652.2847703,
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFRMSXoxVHN6ZFNTN1RmZlp0NzJuSHVHSDF0UDVIRVIwUThlWGdlMW1rTloxUWlJbkkteGZCWFAtSzFlR0tDWHRJX0ZwbnRhdVhPRzJlSkFUTmZpX1ZTYzZhTFRBQXVFSjRBYUdRbWJaM09NSDdhXzdXYnNwV1VaS3dzOUx2YnZkd2pxYUZFcTFITFJCSlViYy1GS25xX3Z5TldIRjh1a2hUT25rSmtYZDZfSExhcjA3dHBmVENQSQ?oc=5": 1797822652.2847703
  },
  "queue": [
   {
@@ -1647,7 +1650,7 @@
    "cat": "sports",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Tag",
@@ -2895,29 +2898,6 @@
    ],
    "cat": "culture",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "काठमाडौंमा विद्युत् आपूर्ति प्रभावित नहुने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510727",
-   "source": "Baahrakhari",
-   "ts": 1797821432,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "काठमाडौंमा विद्युत् आपूर्ति प्रभावित नहुने",
-   "en": "काठमाडौंमा विद्युत् आपूर्ति प्रभावित नहुने",
-   "ne": "काठमाडौंमा विद्युत् आपूर्ति प्रभावित नहुने",
-   "imp": 3,
-   "tags": [
-    "Kathmandu",
-    "Electricity",
-    "विद्युत्"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -12022,9 +12002,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797822662.0201945,
+   "en": "रत्नपार्क वितरण केन्द्रले काठमाडौंमा विद्युत् आपूर्ति बन्द नहुने जनायो",
+   "ne": "रत्नपार्क वितरण केन्द्रले काठमाडौंमा विद्युत् आपूर्ति बन्द नहुने जनायो",
+   "link": "https://baahrakhari.com/detail/510727",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797822094,
+ "updated": 1797822663,
  "pending_since": 1797822088.2951844,
  "fb_blocks": [
   1790350880.4125228,
