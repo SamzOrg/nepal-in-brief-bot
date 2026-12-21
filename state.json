@@ -1,9 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91540/ncp-demands-israel-be-declared-a-war-criminal": 1797660654.017274,
-  "https://www.ujyaaloonline.com/detail/134597": 1797660654.017274,
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQa1N2X0l3TDNGM0RvM3pOZnNEbFFKZzBxWXpSZnZtVExQM2pid1ZsWDRpMV9hSWMwTk02MDNRS0dBNl9WOGVObTJHQWNPWjZn?oc=5": 1797660654.017274,
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05Z1ZDS3ljdE9GU2ZMaGQ4WXJ5MlZrdm5mLTBHbDVQcWdzOXJRdm0xMUozV1lNaTZxLWkw?oc=5": 1797660654.017274,
   "https://www.setopati.com/social/405194": 1797661251.646371,
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnp6RFl4WHFmTVl4WjFCcEJodkdDc2tteVIyeWMwRGxDRWNQUGxGQ3dzMHZzWk1NWmlMM2NBNnFaT3NhWXlOZHlickZIaERwdE5wTEhTOEV2VWRjU1hxV1Y1WXdlZGdVNlRTdXJqUlY1MlBvY1g3Q09uZ1BNb3MyWEQzMUx4NGw4SXdnWDdyWHBLeFktQml6RGZRRXBBMUVmUUc5eGtqdVk?oc=5": 1797661251.646371,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YWl9lZ1V0Yy1NVllYT1pHaHdRZmVNbFBudHlRaWJLZVJHandyc1NVYldDc3JKcHNxSHRsb3JoQkhjemlCX0oxSF9qTE1zTThwajhqVWN3dTRSVjctRUV2VFJTV1dKQjhOZFBpejdCcjBpN1FHX0VNQ3lvWG1Ea3M?oc=5": 1797661251.646371,
@@ -1656,7 +1652,11 @@
   "http://english.ratopati.com/story/91741/is-the-communist-world-envisioned-by-marx-possible": 1797832885.019593,
   "https://www.setopati.com/social/405294": 1797832885.019593,
   "https://baahrakhari.com/detail/510750": 1797832885.019593,
-  "https://www.setopati.com/kinmel/banking/405317": 1797832885.019593
+  "https://www.setopati.com/kinmel/banking/405317": 1797832885.019593,
+  "https://risingnepaldaily.com/news/90023": 1797833467.3825634,
+  "https://baahrakhari.com/detail/510755": 1797833467.3825634,
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNXNEOUZCVjE3LS1iWTVZeHFvaDlaTnFQZ2xvcjlnNVllT3BVWHBwd25URWZ5STFyQjdxYksweE1lWHBicnFhQThhcnFwWFBraWtMMmtmakg1SFI3Z3dhUTJTcXpZT2lidkl5VGNNWXh2TFc5OWxkbjF2VFc2czk4VkROVTJxQTlybUtjaFZMUWFvZ210Q2FiRkZIcDlkZ3p4dVZ5N2ZlRjE3SXh2b1E?oc=5": 1797833467.3825634,
+  "https://theannapurnaexpress.com/story/69784": 1797833467.3825634
  },
  "queue": [
   {
@@ -4660,29 +4660,6 @@
    "hits": 1
   },
   {
-   "title": "Reliance Sugar Mill, farmers reach seven-point deal, relay fast continues",
-   "summary": "KEY TAKEAWAYS: Reliance Sugar Mills and Bara farmers reach a seven-point agreement Sugarcane procurement to proceed at the existing government-fixed rate Quality-related deduct...",
-   "link": "https://thehimalayantimes.com/nepal/reliance-sugar-mill-farmers-reach-seven-point-deal-relay-fast-continues",
-   "source": "Himalayan Times",
-   "ts": 1797832176,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/21/52417.jpeg",
-   "lang": "en",
-   "hl": "Reliance Sugar Mill, farmers reach seven-point deal, relay fast continues",
-   "en": "Reliance Sugar Mill, farmers reach seven-point deal, relay fast continues",
-   "ne": "Reliance Sugar Mill, farmers reach seven-point deal, relay fast continues",
-   "imp": 3,
-   "tags": [
-    "RelianceSugar",
-    "Farmers",
-    "Deal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "CPN UML Chairman KP Sharma Oli Calls Standing Committee Meeting",
    "summary": "Kathmandu. CPN UML Chairman KP Sharma Oli has called a standing committee meeting. Party Publicity and Publication Department Chief Niraj...",
    "link": "http://english.ratopati.com/story/91742/oli-calls-uml-standing-committee-meeting",
@@ -5019,20 +4996,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "summary": "The death toll from flooding fuelled by a particularly powerful El Nino in Ecuador has risen to 19 as the western towns of San Vicente and Manta remain buried under mud, rocks and debris, Aljazeera reported. One person...",
+   "link": "https://theannapurnaexpress.com/story/69784",
+   "source": "Annapurna Express",
+   "ts": 1797819068.5732243,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "en": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "ne": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+   "imp": 1,
+   "tags": [
+    "Ecuador",
+    "Floods",
+    "ElNino"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797228091.5541973,
-   "en": "Canada Reach 177-5 Against Nepal in Kirtipur ODI",
-   "ne": "Canada Reach 177-5 Against Nepal in Kirtipur ODI",
-   "link": "https://demokratis.co.id/en/canada-nepal-kirtipur-odi-score",
-   "source": "Demokratis.co.id",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797228678.7816586,
    "en": "सामाजिक सुरक्षा कोषको दायरा विस्तार, वैकल्पिक क्षेत्रमा लगानी गर्न पाइने",
@@ -13777,10 +13766,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797833471.6478965,
+   "en": "Reliance Sugar Mill and Bara farmers reach 7-point deal, relay fast continues",
+   "ne": "Reliance Sugar Mill and Bara farmers reach 7-point deal, relay fast continues",
+   "link": "https://thehimalayantimes.com/nepal/reliance-sugar-mill-farmers-reach-seven-point-deal-relay-fast-continues",
+   "source": "Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797832891,
- "pending_since": null,
+ "updated": 1797833472,
+ "pending_since": 1797833467.3825634,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
