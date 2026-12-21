@@ -1695,7 +1695,9 @@
   "https://www.setopati.com/politics/405297": 1797836483.4500825,
   "https://english.onlinekhabar.com/shahi-accuses-government-ordinance.html": 1797836483.4500825,
   "https://baahrakhari.com/detail/510760": 1797836483.4500825,
-  "http://english.ratopati.com/story/91749/the-eighth-convocation-of-shaheed-dasharath-chand-university-of-health-sciences-begins": 1797836483.4500825
+  "http://english.ratopati.com/story/91749/the-eighth-convocation-of-shaheed-dasharath-chand-university-of-health-sciences-begins": 1797836483.4500825,
+  "https://baahrakhari.com/detail/510765": 1797837053.421461,
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE84cUI2QURDaU5xdDdOVGYyVUNPeXhpai1YMmliYkx2SkVwRDd2VmJLTDVaR1pUOW1HLWpCSEVob1FuVWVxVU5XNFliT21HRjdmMHJtMUhCMkVicF8wa2hjSHZvRl9MMzlVTzluRDVlaEtEeGVC?oc=5": 1797837053.421461
  },
  "queue": [
   {
@@ -2995,7 +2997,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Former Teacher Turns to Beekeeping, Establishes 250 Hive Enterprise",
@@ -5544,29 +5546,6 @@
    "hits": 1
   },
   {
-   "title": "Three half-centuries power Nepal to 279/6 against Kuwait",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSlREMHlpU19FM2RzSU5YWG13b3NmTmFfT1RJaUZZT0NYZy15eThlcFpnTElZQTVSa25veFBaczNfeG5fQjlDOGFaQnpNTE1xTU15Y21FWXB6clI1eXctbEtCWG9sUDBIOGczUkZHUElfOEFKUUwyY1RDcC1LdkFTUnRtdEZtaUtGUGswdU9CVkd0LUhnM3hwVVNULWtmaFlkTEh3?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1797834286,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Three half-centuries power Nepal to 279/6 against Kuwait",
-   "en": "Three half-centuries power Nepal to 279/6 against Kuwait",
-   "ne": "Three half-centuries power Nepal to 279/6 against Kuwait",
-   "imp": 4,
-   "tags": [
-    "Cricket",
-    "Kuwait",
-    "ICCWorldCup"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Cold affects life in Madhesh, impoverished settlements worst hit",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnNoWXBJRXFuTnBndDVGVHpPeVhRS1ZnblRZV2xVbzN3ZGM4WXEtbXNicnk4ZkRmNW82V09WVTQ5U2MybXhtd1F1S3pLeTFjZVFEd3B6VVc3MkxiZWFWT2UxSEIwUWsyVTlDMEQyMGRLV3BRVEhSRG1SSlBUek92UlM1RnZiYzQ1cU5FX1lBVU1ZWE93UndvTkFyb2c5ZkNlRXZ4NzFZVEl5TW5CSHJ0N2piRjI3NE1ELUE?oc=5",
@@ -5936,17 +5915,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797231701.78523,
-   "en": "चितवनको तुइनखोलामा पहिरो रोकथामका लागि सवारी बन्द हुने समय संशोधन",
-   "ne": "चितवनको तुइनखोलामा पहिरो रोकथामका लागि सवारी बन्द हुने समय संशोधन",
-   "link": "https://gorkhapatraonline.com/news/232645",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797232259.6580245,
    "en": "Govt to take over dormant bank accounts inactive for 10 years via BAFIA ordinance",
@@ -14691,9 +14659,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797837062.1908138,
+   "en": "Nepal post 279/6 against Kuwait in CWC Qualifier Play-off",
+   "ne": "Nepal post 279/6 against Kuwait in CWC Qualifier Play-off",
+   "link": "https://kathmandupost.com/cricket/2026/12/21/three-half-centuries-power-nepal-to-279-6-against-kuwait",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797836493,
+ "updated": 1797837064,
  "pending_since": 1797836483.4500825,
  "fb_blocks": [
   1790350880.4125228,
