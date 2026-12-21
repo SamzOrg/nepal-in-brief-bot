@@ -1646,7 +1646,9 @@
   "https://gorkhapatraonline.com/news/233442": 1797829290.4218216,
   "https://english.onlinekhabar.com/bhirkot-municipality-generates-rs-7-95-million-from-waste-management-in-6-years.html": 1797829290.4218216,
   "https://gorkhapatraonline.com/news/233467": 1797829290.4218216,
-  "https://gorkhapatraonline.com/news/233465": 1797829290.4218216
+  "https://gorkhapatraonline.com/news/233465": 1797829290.4218216,
+  "http://english.ratopati.com/story/91736/third-world-meditation-day-celebrated-in-kathmandu-see-photos": 1797829851.606852,
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBzUXpaNnNKVFBkSG50M3lzTUtkMkdyQkVRQW5US21tVkJmWTF2c3pwWFVGcWJueE13amFR?oc=5": 1797829851.606852
  },
  "queue": [
   {
@@ -1944,30 +1946,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Milk costs more, but families may end up with less nutrition",
-   "summary": "The Rs14 increase in retail prices comes amid rising food inflation and stagnant incomes. It raises fears of a fresh squeeze on household budgets and a slowdown in dairy consumption.",
-   "link": "https://kathmandupost.com/money/2026/12/21/milk-costs-more-but-families-may-end-up-with-less-nutrition",
-   "source": "Kathmandu Post",
-   "ts": 1797800491.6703265,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Milk costs more, but families may end up with less nutrition",
-   "en": "Milk costs more, but families may end up with less nutrition",
-   "ne": "Milk costs more, but families may end up with less nutrition",
-   "imp": 2,
-   "tags": [
-    "Milk",
-    "Nutrition",
-    "Inflation"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Maitighar Mandala undergoes refurbishment",
@@ -2125,28 +2104,6 @@
     "स्थानीयतह"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Great-power rivalry is killing climate action",
-   "summary": "The inconclusive COP31 was the result of years of watered-down pledges, withheld finance and rising geopolitical tension.",
-   "link": "https://kathmandupost.com/columns/2026/12/20/great-power-rivalry-is-killing-climate-action",
-   "source": "Kathmandu Post",
-   "ts": 1797800491.6703265,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Great-power rivalry is killing climate action",
-   "en": "Great-power rivalry is killing climate action",
-   "ne": "Great-power rivalry is killing climate action",
-   "imp": 1,
-   "tags": [
-    "ClimateChange",
-    "Geopolitics"
-   ],
-   "cat": "world",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -3059,29 +3016,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Three fires reported in Jhapa within two days",
-   "summary": "JHAPA: Three fire incidents have been reported in Birtamod and Arjundhara municipalities of Jhapa district over the past two days, with preliminary investigations pointing to electrical short circuits as the cause....",
-   "link": "https://english.khabarhub.com/2026/21/580254/",
-   "source": "Khabarhub EN",
-   "ts": 1797822957,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2022/08/FIRE-image-for-Representation-640x360.webp",
-   "lang": "en",
-   "hl": "Three fires reported in Jhapa within two days",
-   "en": "Three fires reported in Jhapa within two days",
-   "ne": "Three fires reported in Jhapa within two days",
-   "imp": 3,
-   "tags": [
-    "Fire",
-    "Jhapa",
-    "झापा"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Former Teacher Turns to Beekeeping, Establishes 250 Hive Enterprise",
@@ -4377,17 +4311,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797224493.0392187,
-   "en": "Rain and Snow Likely in Himalayan Regions as Westerly Winds Impact Nepal",
-   "ne": "Rain and Snow Likely in Himalayan Regions as Westerly Winds Impact Nepal",
-   "link": "https://thehimalayantimes.com/environment/rain-snowfall-likely-in-himalayan-regions-as-westerly-winds-influence-nepal",
-   "source": "The Himalayan Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797225062.9350238,
    "en": "Oli and Prachanda Meet in Gundu to Discuss Koshi Chief Minister Dispute",
@@ -13132,10 +13055,21 @@
    "n_ig": 0,
    "brk": true,
    "cat": "accident"
+  },
+  {
+   "ts": 1797829875.4731114,
+   "en": "Three fires in Jhapa over two days cause crores in property damage",
+   "ne": "Three fires in Jhapa over two days cause crores in property damage",
+   "link": "https://english.khabarhub.com/2026/21/580254/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797829300,
- "pending_since": null,
+ "updated": 1797829876,
+ "pending_since": 1797829851.606852,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
