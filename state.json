@@ -1713,7 +1713,12 @@
   "http://english.ratopati.com/story/91754/forest-research-will-be-carried-forward-in-a-broader-scope": 1797838286.4531527,
   "https://baahrakhari.com/detail/510764": 1797838286.4531527,
   "https://english.onlinekhabar.com/nepal-bank-proposes-dividend.html": 1797838286.4531527,
-  "http://english.ratopati.com/story/91748/new-congress-president-in-28-districts": 1797838286.4531527
+  "http://english.ratopati.com/story/91748/new-congress-president-in-28-districts": 1797838286.4531527,
+  "https://baahrakhari.com/detail/510769": 1797838856.6614735,
+  "https://gorkhapatraonline.com/news/233481": 1797838856.6614735,
+  "https://gorkhapatraonline.com/news/233480": 1797838856.6614735,
+  "https://gorkhapatraonline.com/news/233479": 1797838856.6614735,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oMDhqV21CYWlNWFhYbVNHWDFCbS12V2RjNm9NaHN1MnFyMHlsZHppS3Z2VS16TWVOVjhkMEQyQnhMa2ludERlenczcVlHY0p6MGczQTl4aw?oc=5": 1797838856.6614735
  },
  "queue": [
   {
@@ -3124,7 +3129,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "स्वास्थ्य बीमा कार्ड हुनु र गुणस्तरीय सेवा पाउनु एउटै कुरा हो त ?",
@@ -5927,7 +5932,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "विपक्षी दलले संसद‍्मा सार्वजनिक महत्त्व र सङ्कल्प प्रस्ताव दर्ता गर्ने",
@@ -6044,29 +6049,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Airlines Overweight Cargo Case on Hong Kong Flight",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EaGpVck5PeGhRTDFFTEVST3ptd3J4cjR3MFdTWmxORUEyMkVyX2txOWphZEIxcFZBbU1FUXowSzVMOHRVcm5NbVkwZnRLV1JSeU9CSXlRRV8yYy0yd0U5dXpTa21HNkhwVkdXa1RENlZLalM1VlhF?oc=5",
-   "source": "Aviation Nepal",
-   "ts": 1797834772,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Airlines Overweight Cargo Case on Hong Kong Flight",
-   "en": "Nepal Airlines Overweight Cargo Case on Hong Kong Flight",
-   "ne": "Nepal Airlines Overweight Cargo Case on Hong Kong Flight",
-   "imp": 4,
-   "tags": [
-    "FacebookBan",
-    "BandwidthLoss",
-    "340Million"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Banning Facebook would backfire on Nepal, causing a monthly loss of 340 million in bandwidth costs alone",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZnY0VGRvWmREUjRUVGVDWTJ5ZU1NWF9aUVNyRERNRVViQjlIcEZ6X0V3LXAxTnlsVjhwdW1lQm1sUXBUMDZPdGVQYklTV1ZBWVJSdU5ZdHJnOXFYR3NOTmNRZ1lTUEpIRDI3TFBHeGpYc3BtSlVPUlg0UmtoV3BPTTZSRGhCUEZjQWZzNUxseVQ1Wk9MdUlhLWhPcFc3b2RXbEU3NEQ2QQ?oc=5",
@@ -6110,7 +6092,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Oil Corporation proposes merging gas firms into 'single cylinder' system",
@@ -6202,7 +6184,7 @@
    "cat": "crime",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Eight senior police officers, including SSP, face departmental action",
@@ -15087,10 +15069,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1797838860.7859564,
+   "en": "Nepal Airlines Airbus carries 700kg unrecorded cargo on HK flight",
+   "ne": "Nepal Airlines Airbus carries 700kg unrecorded cargo on HK flight",
+   "link": "https://aviationnepal.com/nepal-airlines-overweight-cargo-hong-kong/",
+   "source": "Aviation Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1797838294,
- "pending_since": null,
+ "updated": 1797838862,
+ "pending_since": 1797838856.6614735,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
