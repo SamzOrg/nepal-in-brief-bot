@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/19/579949/": 1797640292.7115946,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rWElwb3ZmUmtJSDZTTFdfRFNGWmNrRllpU1MyRmdSbDNQeFA3T3MzMldSQlFKV3dDeVZjSzBhSW16dTRVY1A4Q2djNXZNRFFucFd1UVBmZjA?oc=5": 1797640292.7115946,
-  "http://english.ratopati.com/story/91490/how-was-your-day-today-check-your-horoscope": 1797640292.7115946,
-  "https://english.khabarhub.com/2026/19/579944/": 1797640292.7115946,
-  "https://www.gorkhapatraonline.com/news/233186": 1797640292.7115946,
   "http://english.ratopati.com/story/91492/this-is-the-foreign-currency-exchange-rate-for-today": 1797640854.811568,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4RXhpd0xFOVplTUh4Q3VnVzlRRlk4Sm52R3RlTnNmQWFldnRURF8yMGxfN3FnNjNwM2dzMk4weTdJNVRUYnlGS1VDZ0w5cHFoQmNObElPZHc?oc=5": 1797640854.811568,
   "http://english.ratopati.com/story/91491/25-years-of-chinas-wto-membership-why-couldnt-nepal-benefit": 1797640854.811568,
@@ -1623,32 +1618,10 @@
   "https://theannapurnaexpress.com/story/69771": 1797813027.340083,
   "https://theannapurnaexpress.com/story/69770": 1797813027.340083,
   "https://theannapurnaexpress.com/story/69769": 1797813027.340083,
-  "https://gorkhapatraonline.com/news/233420": 1797813081.8754282
+  "https://gorkhapatraonline.com/news/233420": 1797813081.8754282,
+  "http://english.ratopati.com/story/91712/nepal-wins-five-gold-and-five-silver-medals-in-scottish-karate-championship": 1797813649.400478
  },
  "queue": [
-  {
-   "title": "पुस ६ गतेदेखि सूर्य नेपाल गल्फ टुर",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510714",
-   "source": "Baahrakhari",
-   "ts": 1797784573,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पुस ६ गतेदेखि सूर्य नेपाल गल्फ टुर",
-   "en": "पुस ६ गतेदेखि सूर्य नेपाल गल्फ टुर",
-   "ne": "पुस ६ गतेदेखि सूर्य नेपाल गल्फ टुर",
-   "imp": 2,
-   "tags": [
-    "Golf",
-    "SuryaNepalGolfTour",
-    "गल्फ"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Prabhu Sah Accuses Federal Government and Rastriya Swatantra Party of Hindering Maulapur's Development",
    "summary": "Rautahat. Aam Janata Party (AJP) Chairman and former minister Prabhu Sah has made a serious allegation that the Rastriya Swatantra...",
@@ -2475,17 +2448,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797208282.2002509,
-   "en": "Expert Bipin Adhikari Questions Legal Basis of Police Seizing 60 Phones",
-   "ne": "Expert Bipin Adhikari Questions Legal Basis of Police Seizing 60 Phones",
-   "link": "http://english.ratopati.com/story/90785/vigilance-center-has-no-authority-to-enforce-rule-of-the-gun-constitutional-expert-adhikari",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797210104.964167,
    "en": "Nepal weighs simultaneous local and provincial elections amid legal hurdles",
@@ -11175,9 +11137,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797813653.4198773,
+   "en": "Nepali Players Win 10 Medals at International Karate Championship in Sri Lanka",
+   "ne": "Nepali Players Win 10 Medals at International Karate Championship in Sri Lanka",
+   "link": "http://english.ratopati.com/story/91712/nepal-wins-five-gold-and-five-silver-medals-in-scottish-karate-championship",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797813085,
+ "updated": 1797813654,
  "pending_since": 1797813081.8754282,
  "fb_blocks": [
   1790350880.4125228,
