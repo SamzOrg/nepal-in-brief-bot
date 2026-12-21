@@ -1630,7 +1630,8 @@
   "https://gorkhapatraonline.com/news/233436": 1797819649.058016,
   "https://gorkhapatraonline.com/news/233435": 1797819649.058016,
   "https://gorkhapatraonline.com/news/233434": 1797819649.058016,
-  "https://gorkhapatraonline.com/news/233433": 1797819649.058016
+  "https://gorkhapatraonline.com/news/233433": 1797819649.058016,
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzhqM29TZ3QxZ2NmWUozS3lORkVUSlJKYUhGWmxXSi04VmMwTDN4alJQeHhubmVUYmtsOEJpei1UVjFxSWZZbGdlNE5lbzlHazBNM09xWnE4NWpkNzZHVEhtOVhkSlVKNUNXd0pDVHZQVDRwM2RpVG9OS0N3ZlgtRHRvdDM2MXZUSl9VeVZfaUYzWTdtcHNOYlVpX3pSMmZac2YwZVNR?oc=5": 1797820269.8025362
  },
  "queue": [
   {
@@ -2794,29 +2795,6 @@
    "hits": 1
   },
   {
-   "title": "रुपन्देही कांग्रेस सभापतिमा पुनः रामकृष्ण खाँण विजयी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510724",
-   "source": "Baahrakhari",
-   "ts": 1797819206,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "रुपन्देही कांग्रेस सभापतिमा पुनः रामकृष्ण खाँण विजयी",
-   "en": "रुपन्देही कांग्रेस सभापतिमा पुनः रामकृष्ण खाँण विजयी",
-   "ne": "रुपन्देही कांग्रेस सभापतिमा पुनः रामकृष्ण खाँण विजयी",
-   "imp": 3,
-   "tags": [
-    "Congress",
-    "Rupandehi",
-    "RamkrishnaKhand"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Every Woman Deserves Freedom",
    "summary": "Just because you have rights today doesn't mean you will have rights tomorrow. As women around the world experience viol...",
    "link": "https://risingnepaldaily.com/news/90007",
@@ -3090,17 +3068,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797214859.4955819,
-   "en": "सुदूरपश्चिमसहित तीन प्रदेशबाट ३८ कर्मचारीका मोबाइल प्रहरीद्वारा नियन्त्रणमा",
-   "ne": "सुदूरपश्चिमसहित तीन प्रदेशबाट ३८ कर्मचारीका मोबाइल प्रहरीद्वारा नियन्त्रणमा",
-   "link": "https://www.setopati.com/social/404777",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1797215482.1932027,
    "en": "CAAN orders domestic airlines to provide meals for flight delays of two hours or more",
@@ -11845,10 +11812,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1797820277.2773418,
+   "en": "रुपन्देही कांग्रेस सभापतिमा रामकृष्ण खाँण पुनः विजयी",
+   "ne": "रुपन्देही कांग्रेस सभापतिमा रामकृष्ण खाँण पुनः विजयी",
+   "link": "https://baahrakhari.com/detail/510724",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797819657,
- "pending_since": null,
+ "updated": 1797820356,
+ "pending_since": 1797820269.8025362,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
