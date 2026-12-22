@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/89985": 1797756653.2649198,
-  "https://english.onlinekhabar.com/china-gdp-per-capita-income-new-high.html": 1797756653.2649198,
-  "https://theannapurnaexpress.com/story/69760": 1797756653.2649198,
-  "https://www.ujyaaloonline.com/detail/134636": 1797756653.2649198,
   "https://www.gorkhapatraonline.com/news/233369": 1797757299.717105,
   "http://english.ratopati.com/story/91670/tourism-sectors-annual-income-is-equal-to-20-days-remittances-finance-minister-wagle": 1797757299.717105,
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa0ROdU53OEg5UV9hbjVkdDlHeUtQVnplZHJBaUtxVTljSWJGY0FTY0tYdjdDUkJVcUJVYURxU2dYUUU3T3hhQ3FWdEVrdG4xNkhVUHk1NkdMTmRGQTM0bFhYMERpVnJabDFxMDJjek1MbGFSSWNvcnp6bXBKUW1TNVFTU1RxSm1LZ0V6QWszbDFMWGRY?oc=5": 1797757299.717105,
@@ -1774,7 +1770,10 @@
   "https://english.onlinekhabar.com/police-officers-staff-college.html": 1797928853.5199504,
   "https://english.onlinekhabar.com/ordinance-based-governance-disrespects-speaker-and-lawmakers-says-aaren-rai.html": 1797928853.5199504,
   "https://english.khabarhub.com/2026/22/580478/": 1797929260.3743408,
-  "https://baahrakhari.com/detail/510890": 1797929260.3743408
+  "https://baahrakhari.com/detail/510890": 1797929260.3743408,
+  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZeE02eXE3SlV2YThjUWZnM25oMnZJX0JKeXpiRkttQVJzSVZHclA5QjUyUFM4UDBBYk9PQXFaa2liSTE4SXlCSGFhSE9SMUtXaXVCZDU4Vjc?oc=5": 1797930092.2832096,
+  "https://baahrakhari.com/detail/510893": 1797930092.2832096,
+  "https://english.khabarhub.com/2026/22/580483/": 1797930092.2832096
  },
  "queue": [
   {
@@ -1800,29 +1799,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Israeli PM Eisenkot heads to US for first meeting with Trump",
-   "summary": "JERUSALEM: Israeli Prime Minister Gadi Eisenkot has left for the United States for his first face-to-face meeting with US President Donald Trump, describing him as one of Israel's \"greatest friends.\" According to the...",
-   "link": "https://english.khabarhub.com/2026/22/580402/",
-   "source": "Khabarhub EN",
-   "ts": 1797902112,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Gadi-Eisenkot-Reuters-400x220.jpg",
-   "lang": "en",
-   "hl": "Israeli PM Eisenkot heads to US for first meeting with Trump",
-   "en": "Israeli PM Eisenkot heads to US for first meeting with Trump",
-   "ne": "Israeli PM Eisenkot heads to US for first meeting with Trump",
-   "imp": 3,
-   "tags": [
-    "Electricity",
-    "Kathmandu",
-    "Unreliable"
-   ],
-   "cat": "tech",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
   },
   {
    "title": "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
@@ -1953,28 +1929,6 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Restaurant News: KS Kitchen brings a taste of Nepal and India to the downtown lunch buffet scene",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeUlHSF94SHpWd0MtbmhaeXJncmVsaDVjZHFzZlJWU3pmTGQ4elVZdk5iUlhDd3FwWkhnclRRbm5JWE50bG9JMzFxMWpFZ0RhUTlOTjFQb2puem1sMTEyWnpqRnVPX2ttMDhrY2c3bXp0TDM0enota0hsQWQ2ckVUSjZ3YXVDSG1PUzROeEZkSzVUWXk1Nlp6dUxQMmtCd0hSVzFBRS1XVW13U3JveXlFSEUyQS0temRHY2lsWkx1UVhHdGhJYWZj?oc=5",
-   "source": "Manchester Ink Link",
-   "ts": 1797901224,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Restaurant News: KS Kitchen brings a taste of Nepal and India to the downtown lunch buffet scene",
-   "en": "Restaurant News: KS Kitchen brings a taste of Nepal and India to the downtown lunch buffet scene",
-   "ne": "Restaurant News: KS Kitchen brings a taste of Nepal and India to the downtown lunch buffet scene",
-   "imp": 1,
-   "tags": [
-    "KSKitchen",
-    "Food"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3628,29 +3582,6 @@
     "Books"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "BIMSTEC Has Moved Beyond Declarations: Secy General Pandey",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTnN1X19iVEJKVy12SjRlczI0TndfbU0yd1hUMC1WY2dLZXJXNUNmZzVoR1BoTmd5ZFVkOVAtR3pmTjdFdFItSjlmaHdoUldZWElUbzJ1UjluR0FHZWNLcy11dkpIUU8tQWFoWGFNRGNVWExnVkE2WkJQUjRlSjhSS3ViNWJyb2d6T1cxNExBTnNUbVFWejFJQ2JBTVJnNWE1eHQ4SlJtU2VoSmN5ejZITWFn?oc=5",
-   "source": "myRepublica",
-   "ts": 1797900717,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "BIMSTEC Has Moved Beyond Declarations: Secy General Pandey",
-   "en": "BIMSTEC Has Moved Beyond Declarations: Secy General Pandey",
-   "ne": "BIMSTEC Has Moved Beyond Declarations: Secy General Pandey",
-   "imp": 3,
-   "tags": [
-    "BIMSTEC",
-    "Pandey",
-    "Diplomacy"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5446,7 +5377,7 @@
    "cat": "accident",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Bagmati distributes THC test kits to strengthen drug screening of drivers",
@@ -5701,17 +5632,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797324662.4656744,
-   "en": "RSP whip questions safe spaces for youth following death of 17-year-old Akriti Shah in Sundhara",
-   "ne": "RSP whip questions safe spaces for youth following death of 17-year-old Akriti Shah in Sundhara",
-   "link": "https://www.myrepublica.nagariknetwork.com/news/akritis-death-rsp-lawmaker-questions-lack-of-safe-spaces-for-youth-44-47.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797325865.0928204,
    "en": "Rasuwa Border Closure and Displacement Persist Months After Floods",
@@ -14445,9 +14365,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797930100.9398715,
+   "en": "Israeli PM Gadi Eisenkot travels to US for first meeting with President Trump",
+   "ne": "Israeli PM Gadi Eisenkot travels to US for first meeting with President Trump",
+   "link": "https://english.khabarhub.com/2026/22/580402/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1797929456,
+ "updated": 1797930102,
  "pending_since": 1797929260.3743408,
  "fb_blocks": [
   1790350880.4125228,
