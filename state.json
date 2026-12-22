@@ -1,12 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/510706": 1797776459.5806253,
-  "https://risingnepaldaily.com/news/89993": 1797776459.5806253,
-  "https://english.khabarhub.com/2026/20/580196/": 1797776459.5806253,
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUwtQUVzS0xyb2FUTXZReERTSDBjQlJsb0ZVekFvYTBHY29QcF9hTXBBaFBBc3lCWE53NTI3U3Rzd0tJTzUzZl9jNDk4NDB3MGFBZFJZSGdsUWlGRFJkalFINVNPY0tLdUo4bGliVmluTDNOT0V5WE53UzdVWl8wakFTY3Ntd28?oc=5": 1797776459.5806253,
-  "https://gorkhapatraonline.com/news/233409": 1797777068.2396667,
-  "https://risingnepaldaily.com/news/89995": 1797777068.2396667,
-  "https://risingnepaldaily.com/news/89994": 1797777068.2396667,
   "https://theannapurnaexpress.com/story/69768": 1797777652.0459893,
   "https://risingnepaldaily.com/news/89997": 1797777652.0459893,
   "https://baahrakhari.com/detail/510707": 1797777652.0459893,
@@ -1791,7 +1784,10 @@
   "https://gorkhapatraonline.com/news/233646": 1797949250.0758066,
   "https://risingnepaldaily.com/news/90079": 1797949250.0758066,
   "https://english.khabarhub.com/2026/22/580540/": 1797949250.0758066,
-  "https://risingnepaldaily.com/news/90080": 1797949250.0758066
+  "https://risingnepaldaily.com/news/90080": 1797949250.0758066,
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakVTcTR3SGVkUW11UGtNTWs2ZTM5bjhTYlRfVUg3eXJsS0pIRTg0ZTQ5WTlkc1FFVWlIZGNISWlITlNJTF94TTlNRHBhMGlYNjhzc2RPWTNjMDN5ZmtNX3RMb2puRXE3cHByRlF5QWh2S0lfOVlaVUlOLWZSRTkxVXRIaEMtMGx0QV9tT01md3B3SThqSzJxaHU5UVB5TjhJOWNuUWdyUHo0Tjl0VlllWlFyaWl2RlhFdzVRZGI3RQ?oc=5": 1797949873.6203794,
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVJxZGJ6YjBRR0RQT0hZR3h3dFo1X3hkWkY4d3JFbW53QUdpRzk2UzRvTm9uN1FCOE9kMkduVGNUaC1vM2k2SGJSOVpkc3VBOFpXX1k4OWw3cTA5dWRWOUJkT28taGdvMUNvRXJmdVBIdWJqNEVuaEVHQzc2NDRwNm05UUFtNTJCX0ItYnNONjNjcU1sQU1VUzJXTDg?oc=5": 1797949873.6203794,
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZVVQeHhnR2RHVEs4RGJCblFkVUxBMjQtc3pQT3ctUnkxR0xmZmNSUlU1a1JxSnoxcDBUYjNKNUJjS1RJeHJGVjBoa0hyV0FfNVJSM3NtSFk5NnFqQ2s1em9xbnVWSWNLSEI2dWF2SU9tQWdidW9Rb0NxZERoRXdTdHR2MENOZFVpV0dYZ0pWN0NkWkk?oc=5": 1797949873.6203794
  },
  "queue": [
   {
@@ -1926,28 +1922,6 @@
    "hits": 1
   },
   {
-   "title": "Gold, silver prices decline",
-   "summary": "Kathmandu, Dec 22: The price of gold and silver has decreased in the domestic market today. The gold price has declined...",
-   "link": "https://risingnepaldaily.com/news/90063",
-   "source": "Rising Nepal",
-   "ts": 1797920663,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Gold, silver prices decline",
-   "en": "Gold, silver prices decline",
-   "ne": "Gold, silver prices decline",
-   "imp": 2,
-   "tags": [
-    "Gold",
-    "Silver"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "एनसेल बिजनेस आईसीटी अवार्ड २०२६ बाट सम्मानित",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510876",
@@ -1967,28 +1941,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "सुडानमा बजार र फुटबल मैदानमा भएको ड्रोन आक्रमणमा ४३ जनाको ज्यान गयो",
-   "summary": "सुडानको न्यालामा बजार र नजिकै भएको ड्रोन आक्रमणमा ४३ जनाको ज्यान गएको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134696",
-   "source": "Ujyaalo",
-   "ts": 1797920474,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/south-Sudan-abc-1797920089.jpg",
-   "lang": "ne",
-   "hl": "सुडानमा बजार र फुटबल मैदानमा भएको ड्रोन आक्रमणमा ४३ जनाको ज्यान गयो",
-   "en": "सुडानमा बजार र फुटबल मैदानमा भएको ड्रोन आक्रमणमा ४३ जनाको ज्यान गयो",
-   "ne": "सुडानमा बजार र फुटबल मैदानमा भएको ड्रोन आक्रमणमा ४३ जनाको ज्यान गयो",
-   "imp": 2,
-   "tags": [
-    "Sudan",
-    "DroneAttack"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Umesh Shrestha flees before police raid, leaves phone behind to mislead investigators",
@@ -2013,28 +1965,6 @@
    "hits": 1
   },
   {
-   "title": "डिसेम्बर २५ देखि २७ बीच बङ्गलादेश फर्कने हसिनाको घोषणा",
-   "summary": "ढाका, पुस ७ गते । बङ्गलादेशकी पूर्वप्रधानमन्त्री शेख हसिनाले आगामी डिसेम्बर २५ देखि २७ तारिखभित्र स्वदेश फर्कने घोषणा गर्नुभएको छ ।आफ्नो दल अवामी लिगले सामाजिक सञ्जाल एक्समार्फत सा...",
-   "link": "https://gorkhapatraonline.com/news/233590",
-   "source": "Gorkhapatra",
-   "ts": 1797920982,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397648/conversions/Hasina-original.jpg",
-   "lang": "ne",
-   "hl": "डिसेम्बर २५ देखि २७ बीच बङ्गलादेश फर्कने हसिनाको घोषणा",
-   "en": "डिसेम्बर २५ देखि २७ बीच बङ्गलादेश फर्कने हसिनाको घोषणा",
-   "ne": "डिसेम्बर २५ देखि २७ बीच बङ्गलादेश फर्कने हसिनाको घोषणा",
-   "imp": 2,
-   "tags": [
-    "Hasina",
-    "Bangladesh"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Bir Hospital Director Dr. Bikash Nepal Discusses Improvements and Challenges",
    "summary": "Kathmandu. The oldest Bir Hospital in the country is a center of hope for patients nationwide. Patients from Taplejung in...",
    "link": "http://english.ratopati.com/story/91817/we-are-implementing-a-q-pass-system-at-bir-hospital-the-hassle-of-long-lines-will-be-eliminated",
@@ -2057,28 +1987,6 @@
    "hits": 1
   },
   {
-   "title": "कुवेतको एयरबेसमा आक्रमण गरेको इरानको दाबी, निसानामा अमेरिकी प्याट्रियट प्रणाली",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510875",
-   "source": "Baahrakhari",
-   "ts": 1797921049,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कुवेतको एयरबेसमा आक्रमण गरेको इरानको दाबी, निसानामा अमेरिकी प्याट्रियट प्रणाली",
-   "en": "कुवेतको एयरबेसमा आक्रमण गरेको इरानको दाबी, निसानामा अमेरिकी प्याट्रियट प्रणाली",
-   "ne": "कुवेतको एयरबेसमा आक्रमण गरेको इरानको दाबी, निसानामा अमेरिकी प्याट्रियट प्रणाली",
-   "imp": 2,
-   "tags": [
-    "Iran",
-    "Kuwait"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Athletics Association to hold World Athletics Level 1 coaching course",
    "summary": "Kathmandu, December 22 The Nepal Athletics Association is set to conduct a World Athletics Level 1 coaching course to produce coaches and strengthen technical capacity in the sport. The course will be held in two...",
    "link": "https://english.onlinekhabar.com/athletics-association-coaching-course.html",
@@ -2096,28 +2004,6 @@
     "CoachingCourse"
    ],
    "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अवैध नदीजन्य पदार्थ उत्खनन गर्ने छ ट्याक्टर नियन्त्रणमा",
-   "summary": "साजन परियारपर्वत, पुस ७ गते । कालीगण्डकी नदीबाट अवैध रूपमा नदीजन्य पदार्थ उत्खनन तथा ओसारपसार गर्ने क्रम नरोकिएपछि पर्वत प्रहरीले निगरानी बढाएको छ । प्रहरीले ढुङ्गा र बालुवा अवैध र...",
-   "link": "https://gorkhapatraonline.com/news/233589",
-   "source": "Gorkhapatra",
-   "ts": 1797920562,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397647/conversions/pic-police-parbat-original.jpg",
-   "lang": "ne",
-   "hl": "अवैध नदीजन्य पदार्थ उत्खनन गर्ने छ ट्याक्टर नियन्त्रणमा",
-   "en": "अवैध नदीजन्य पदार्थ उत्खनन गर्ने छ ट्याक्टर नियन्त्रणमा",
-   "ne": "अवैध नदीजन्य पदार्थ उत्खनन गर्ने छ ट्याक्टर नियन्त्रणमा",
-   "imp": 2,
-   "tags": [
-    "RiverExtraction",
-    "Illegal"
-   ],
-   "cat": "disaster",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -3133,29 +3019,6 @@
    "hits": 1
   },
   {
-   "title": "Opposition plans 15-day special parliamentary session, to register proposals today",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQX2dGOFhlSlhURE9YRE1HaGZCV2NGVmlxRG41ZWc1Y1Y5SGVrQXZYVTBxVmxKejhzVHQ2RXFXQ3VqRkJOM3cwdlJmcDhQdjdnX3g0bVpyNTRWaWZ5UjF0MEZrdDhRdWh4emFHUlJKaFlteS1hUndfZmhoSHpsbmlINDh1aUYtYmhCMDdvelBGMDhMNHFkb3U2NmZfSEhTcDY5X1hnUThyb1VCb2NFaExUQlRUNnZ0Z3NfZDJyX0ExaGRTR1NoTkUzVkt3?oc=5",
-   "source": "myRepublica",
-   "ts": 1797922805,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Opposition plans 15-day special parliamentary session, to register proposals today",
-   "en": "Opposition plans 15-day special parliamentary session, to register proposals today",
-   "ne": "Opposition plans 15-day special parliamentary session, to register proposals today",
-   "imp": 3,
-   "tags": [
-    "Opposition",
-    "SpecialParliamentSession",
-    "Proposals"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "पूर्वनिर्धारित कार्यतालिकामा जिल्ला अधिवेशन गर्न सकेन कांग्रेसले, थपियो समय",
    "summary": "नेपाली कांग्रेसले पूर्वनिर्धारित कार्यतालिकाअनुसार जिल्ला अधिवेशन गर्न सकेको छैन।",
    "link": "https://www.setopati.com/politics/405427",
@@ -3601,7 +3464,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ल्यान्डफिल साइटका प्रभावित बासिन्दाको व्यवस्थापन गर्न संसदीय समितिको निर्देशन",
@@ -3666,28 +3529,6 @@
     "Complaint"
    ],
    "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Iran shuts government offices for 3rd time in Dec amid fuel shortages",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb0V4dmJ2QmNrcTJBNjVBRGthWUhJcXRFMEFsUXVOTF90OHBtbExPejFvQXVlZFN0ZzdVcV8yN1VlNlBVZEJBNzE1dFJlQ0dWcGlvRkYwVHFtREttckpzUVZaSnM3bWQzQVUxdThZS01PdDMtVk90RDVhZ0U0NmIwSm9QMnNMN0JsZTdSdnZmUzRrVGpWcVlQZ0tVWEZkV2syV3dIeGVha0c2aHh3a2p1TkF3RTZpeDk5WHZaMXJhdkVOUQ?oc=5",
-   "source": "myRepublica",
-   "ts": 1797920860,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Iran shuts government offices for 3rd time in Dec amid fuel shortages",
-   "en": "Iran shuts government offices for 3rd time in Dec amid fuel shortages",
-   "ne": "Iran shuts government offices for 3rd time in Dec amid fuel shortages",
-   "imp": 1,
-   "tags": [
-    "Iran",
-    "FuelShortage"
-   ],
-   "cat": "world",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -4196,28 +4037,6 @@
    ],
    "cat": "sports",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Company Profile: Greentech Nepal succeeds in becoming one of the world's top cybersecurity companies",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUdOZk9JT0kzRG5ISHkxV2VpQm12M01GWkVuVXl3TmlaNXRUNUdUTGttTXhvZmNZcXh4SUZNRTlZLWpQaVEtMzc3YkRzalBaei1zT0JSRlh0MmRUZ3A2RnFVb2djWEZtekJKaXE5cWJlWl9XdlgzZ3oyR0pRTXVlQUdYSHZ4UE0?oc=5",
-   "source": "TechPana",
-   "ts": 1797920883,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Company Profile: Greentech Nepal succeeds in becoming one of the world's top cybersecurity companies",
-   "en": "Company Profile: Greentech Nepal succeeds in becoming one of the world's top cybersecurity companies",
-   "ne": "Company Profile: Greentech Nepal succeeds in becoming one of the world's top cybersecurity companies",
-   "imp": 3,
-   "tags": [
-    "GreentechNepal",
-    "Cybersecurity"
-   ],
-   "cat": "tech",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -5497,29 +5316,6 @@
    "hits": 1
   },
   {
-   "title": "Israel tells Nepal changing rules in Syria after killing peacekeepers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1dxTzVfQ2JXMzE4RGZ0VjhSLU1mN0d0ZlQzeF9NN0ZzNUhKNkJ3cU9zaEVuWS1XeldsRUFreVVMYjVKanlreEJYSUNfNS15dUE2NTFSMnR5MExWZW9HYjktTTFRTHoxOF9ETDNpR1N5cHJiUlR3UWlmQ3Q4RjlDUHQzQkFXQXFXY1FRUUpqYzlJSGIydW1Tc1ZDSGpLNTBSQVM5TmptMV8zQ09MZk9kOWRn?oc=5",
-   "source": "Naharnet",
-   "ts": 1797944520,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Israel tells Nepal changing rules in Syria after killing peacekeepers",
-   "en": "Israel tells Nepal changing rules in Syria after killing peacekeepers",
-   "ne": "Israel tells Nepal changing rules in Syria after killing peacekeepers",
-   "imp": 3,
-   "tags": [
-    "Israel",
-    "Syria",
-    "NepalPeacekeepers"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
    "summary": "Two attacks in Zamfara and Niger states leave villagers dead and wedding guests among those kidnapped, residents say.",
    "link": "https://kathmandupost.com/world/2026/12/22/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks",
@@ -5678,17 +5474,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797344461.1357207,
-   "en": "UML leader Bidya Bhandari urges Koshi CM Karki not to resign",
-   "ne": "UML leader Bidya Bhandari urges Koshi CM Karki not to resign",
-   "link": "https://kathmandupost.com/politics/2026/12/15/uml-senior-leader-bidya-bhandari-urges-koshi-chief-minister-not-to-resign",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797345083.1189299,
    "en": "Pakistani national and Rajasthan man detained at Sonauli border while trying to enter India from Nepal",
@@ -14444,9 +14229,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797949876.819582,
+   "en": "Israel tells Nepal changing rules in Syria after killing peacekeepers",
+   "ne": "Israel tells Nepal changing rules in Syria after killing peacekeepers",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ1dxTzVfQ2JXMzE4RGZ0VjhSLU1mN0d0ZlQzeF9NN0ZzNUhKNkJ3cU9zaEVuWS1XeldsRUFreVVMYjVKanlreEJYSUNfNS15dUE2NTFSMnR5MExWZW9HYjktTTFRTHoxOF9ETDNpR1N5cHJiUlR3UWlmQ3Q4RjlDUHQzQkFXQXFXY1FRUUpqYzlJSGIydW1Tc1ZDSGpLNTBSQVM5TmptMV8zQ09MZk9kOWRn?oc=5",
+   "source": "Naharnet",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1797949266,
+ "updated": 1797949877,
  "pending_since": 1797948084.0309665,
  "fb_blocks": [
   1790350880.4125228,
