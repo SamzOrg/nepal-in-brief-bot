@@ -1934,29 +1934,6 @@
    "hits": 2
   },
   {
-   "title": "India gains ground in Nepal's electric vehicle import market",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2lIeUtxVkMxdXA3SmN1dHlEaHUtTFlZWnVKLXRBekE4cFppcjBkTnZqT2U0THM5aTAyVnM4QXZyMVhMU0xfMlZ4YVRxQ3NCZ25uQ0dMajVJOUpmMk80bm1tRGVKNzdZWkRxdC1fQWFjWkxSVHFlRDFMNDZRVjBnZmhpaDFveThqMlZmRkw5blBiUngzOEoxMFYxUDZYV2VVdk1VenV3?oc=5",
-   "source": "NewsBytes",
-   "ts": 1797900303,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India gains ground in Nepal's electric vehicle import market",
-   "en": "India gains ground in Nepal's electric vehicle import market",
-   "ne": "India gains ground in Nepal's electric vehicle import market",
-   "imp": 3,
-   "tags": [
-    "ElectricVehicles",
-    "India",
-    "NepalTrade"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Man Dies After Falling From Cable Crossing in Humla, Karnali Declared Cable Car Free a Year Ago",
    "summary": "Surkhet. A year after Karnali was declared free of cable cars, Bisya Nepali, 40, known as Gambhire, from Ripa village...",
    "link": "http://english.ratopati.com/story/91795/a-year-after-karnali-was-declared-tuin-free-a-civilian-lost-his-life-in-tuin",
@@ -2162,17 +2139,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797297073.2141185,
-   "en": "Acquitted in Malaysia job fraud, businessmen built new operation collecting Rs 2.37B",
-   "ne": "Acquitted in Malaysia job fraud, businessmen built new operation collecting Rs 2.37B",
-   "link": "https://asianews.network/how-nepali-businessmen-acquitted-in-malaysia-job-fraud-cases-built-a-new-operation-with-official-backing/",
-   "source": "Asia News Network",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797297663.9564178,
    "en": "जी-२० सम्मेलनमा पुटिनद्वारा युक्रेनमाथिको सैन्य कारबाही आक्रमण नभएको दाबी",
@@ -10895,9 +10861,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797902472.1520674,
+   "en": "India gains ground in Nepal's electric vehicle import market",
+   "ne": "India gains ground in Nepal's electric vehicle import market",
+   "link": "https://www.newsbytesapp.com/news/auto/india-gains-ground-in-nepals-electric-vehicle-import-market/tldr",
+   "source": "NewsBytes",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797901888,
+ "updated": 1797902472,
  "pending_since": 1797901286.2029722,
  "fb_blocks": [
   1790350880.4125228,
