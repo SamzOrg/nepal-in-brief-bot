@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91706/no-one-won-a-majority-in-kaski-congress-next-election-to-be-held-on-monday": 1797786657.5923338,
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZmZuWHJxck1CNU9CbHZzbUl6TmIzdGZHc3JhOXdoUjljb0Nxd1NqMEMxTWVPV18zUXNyTFF6WkVJdWZFMU1heVpUVk9rTjcwYThVY2QzV1l4dV9wTE5iN1h2TXRrYWthSVZyTEhGTTBpcDlXemZFc3I4OGRFWEpCb1Z1VWw2TmMweWhQXzd4WnJWV2c?oc=5": 1797786657.5923338,
   "https://gorkhapatraonline.com/news/233408": 1797788480.4250426,
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMldXa0xqWUZaQWpUSTk1eVdXNXdnTjJfeElqOVhqaXpyaHVfSVdXdjlkS1VJWTFLbGpsdzEtcTR1ZXpnM1ZCX3o1dWM5OWdNZ2FzQnMtbG1UbFlsRlpxek9ISG41aG1kNmVTdEc4ZGEzVjQ5a0dTOVNwTDgtbVdFRXhBRVR3cS0wSE800gGQAUFVX3lxTE10aXpqeXB3ZGZHYTVUSXY2RmswaUIxbThoSi1YWUprLVVLMi10aVFtSzN3TmFBaGdCQnFRcnJGYkkxcEJWTDNqZ1k5WGdkdksyZDRiRlg4NVVaT1BjTUY2T2RwOVJ0NzJQOU81ZENrTGw3ejN0cFNoaGs4VjlMdkM3aUtNYmZQOTBiaUxsX1ZfSQ?oc=5": 1797788480.4250426,
   "https://baahrakhari.com/detail/510716": 1797788480.4250426,
@@ -1794,7 +1792,8 @@
   "http://english.ratopati.com/story/91846/arrest-warrant-issued-against-former-minister-deepak-khadka": 1797958889.9761112,
   "https://gorkhapatraonline.com/news/233653": 1797958889.9761112,
   "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTk5seW5GbWJJUWFqSGhqVHQzSG10QkdHQ1Vyam1FWWR0b2N0aDF1WTluWmtmQ3ZKOHZqOW1rQ3kwdVBWU2JPSUdYR1F2QUpXdlp2U05hQnJ6cVFoSkdCcVA0UFNXbXRIdFI1N3F0czJEV19WcTJLMmJEckNFcVZkcjVZRTJjQlpPSTN3b1dDaG82ZGhvZ29GT3NWYVVneXRNRjlkaEVkTFZZUjd0dGpUYkhFaHE?oc=5": 1797958889.9761112,
-  "https://gorkhapatraonline.com/news/233654": 1797959454.3244183
+  "https://gorkhapatraonline.com/news/233654": 1797959454.3244183,
+  "https://gorkhapatraonline.com/news/233655": 1797960051.5710506
  },
  "queue": [
   {
@@ -1907,28 +1906,6 @@
    "val": 2,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "Nepal Police Chief KC bids farewell to women volleyball team",
-   "summary": "Kathmandu, Dec 22: Inspector General of Nepal Police, Dr Manoj Kumar KC, bade farewell to women volleyball team of the N...",
-   "link": "https://risingnepaldaily.com/news/90072",
-   "source": "Rising Nepal",
-   "ts": 1797931076,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Police Chief KC bids farewell to women volleyball team",
-   "en": "Nepal Police Chief KC bids farewell to women volleyball team",
-   "ne": "Nepal Police Chief KC bids farewell to women volleyball team",
-   "imp": 1,
-   "tags": [
-    "PoliceChief",
-    "Volleyball"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "कांग्रेस लुम्बिनी महामन्त्रीमा विमल ढकालको उम्मेदवारी घोषणा",
@@ -4326,17 +4303,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797354664.9967258,
-   "en": "राष्ट्रपति पौडेलद्वारा प्रतिनिधिसभाको विशेष अधिवेशन आह्वान, पुस ८ गते बैठक बस्ने",
-   "ne": "राष्ट्रपति पौडेलद्वारा प्रतिनिधिसभाको विशेष अधिवेशन आह्वान, पुस ८ गते बैठक बस्ने",
-   "link": "https://baahrakhari.com/detail/510211",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797373252.019812,
    "en": "Nepal receives over Rs 847 billion remittance in four months",
@@ -13105,7 +13071,7 @@
    "cat": "society"
   }
  ],
- "updated": 1797959470,
+ "updated": 1797960053,
  "pending_since": 1797958889.9761112,
  "fb_blocks": [
   1790350880.4125228,
