@@ -1772,7 +1772,9 @@
   "https://english.onlinekhabar.com/ai-creates-doubt-childrens-creativity.html": 1797928853.5199504,
   "https://www.setopati.com/art/bollywood/405421": 1797928853.5199504,
   "https://english.onlinekhabar.com/police-officers-staff-college.html": 1797928853.5199504,
-  "https://english.onlinekhabar.com/ordinance-based-governance-disrespects-speaker-and-lawmakers-says-aaren-rai.html": 1797928853.5199504
+  "https://english.onlinekhabar.com/ordinance-based-governance-disrespects-speaker-and-lawmakers-says-aaren-rai.html": 1797928853.5199504,
+  "https://english.khabarhub.com/2026/22/580478/": 1797929260.3743408,
+  "https://baahrakhari.com/detail/510890": 1797929260.3743408
  },
  "queue": [
   {
@@ -2400,7 +2402,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Chitwan's Mustard Fields Bloom Amidst Weather Uncertainties and Wildlife Threats",
@@ -4779,29 +4781,6 @@
    "hits": 2
   },
   {
-   "title": "Western Disturbance Affects Nepal: Snowfall, Rain, and Fog Expected",
-   "summary": "Kathmandu. Due to the partial influence of the western disturbance in Nepal, there will be rain and snowfall in the...",
-   "link": "http://english.ratopati.com/story/91823/the-weather-will-remain-like-this-for-five-days-due-to-the-influence-of-the-westerly-wind",
-   "source": "Ratopati EN",
-   "ts": 1797923230,
-   "weight": 2,
-   "img": "https://rpcdn.ratopati.com/media/albums/winter_cold_18_aWiRurN1a5.JPG",
-   "lang": "en",
-   "hl": "Western Disturbance Affects Nepal: Snowfall, Rain, and Fog Expected",
-   "en": "Western Disturbance Affects Nepal: Snowfall, Rain, and Fog Expected",
-   "ne": "Western Disturbance Affects Nepal: Snowfall, Rain, and Fog Expected",
-   "imp": 3,
-   "tags": [
-    "WesternDisturbance",
-    "Snowfall",
-    "Weather"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Nepal Bar Association marks 71st establishment day",
    "summary": "Kathmandu, December 22 The Nepal Bar Association (NBA), the umbrella organisation of legal professionals across Nepal, is marking its 71st Establishment Day on Tuesday with a special programme in Kathmandu. Established...",
    "link": "https://english.onlinekhabar.com/nepal-bar-association-marks-71st-establishment-day.html",
@@ -5744,17 +5723,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797324061.4564104,
-   "en": "Mother and daughter from Oradea, declared dead nearly four months after the August flash flood in Nepal",
-   "ne": "Mother and daughter from Oradea, declared dead nearly four months after the August flash flood in Nepal",
-   "link": "https://informat.ro/en/current-affairs/mother-and-daughter-from-oradea-declared-dead-after-flood-in-nepal-152336",
-   "source": "Informat.ro",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1797324662.4656744,
    "en": "RSP whip questions safe spaces for youth following death of 17-year-old Akriti Shah in Sundhara",
@@ -14477,10 +14445,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797929273.4986634,
+   "en": "Western Disturbance brings rain, snowfall, and Terai fog to Nepal",
+   "ne": "Western Disturbance brings rain, snowfall, and Terai fog to Nepal",
+   "link": "http://english.ratopati.com/story/91823/the-weather-will-remain-like-this-for-five-days-due-to-the-influence-of-the-westerly-wind",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797928862,
- "pending_since": null,
+ "updated": 1797929273,
+ "pending_since": 1797929260.3743408,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
