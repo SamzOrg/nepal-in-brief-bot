@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/233362": 1797753711.235993,
-  "https://gorkhapatraonline.com/news/233361": 1797753711.235993,
-  "https://gorkhapatraonline.com/news/233360": 1797753711.235993,
-  "https://theannapurnaexpress.com/story/69758": 1797753711.235993,
-  "https://kathmandupost.com/national/2026/12/20/two-women-found-dead-in-bajhang-three-year-old-girl-still-missing": 1797753711.235993,
-  "http://english.ratopati.com/story/91663/madhesh-province-congress-to-remain-neutral-on-cms-confidence-vote-proposal-will-not-participate-in-voting": 1797754251.3384771,
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdU9GX1VEU1RrcnhpUnJtZ1l5UWlOQklhNWpPS2dPRmtYTFA5Um5MdENjcWZ1aFRRTkN0Z3ozWjlVRTJsYUZBOXpnNnRUNndkcjlOQ2I1NFVLenJ3SVhtbDY1SXlEcHA1X3d2cUE0ZkR2ZnN1a1lPX2hIeDVpcVJ3SFA4dGNtN2VwbTY4OUdnT1YyNWdac2psVDdEOWhzUlJYd0E?oc=5": 1797754251.3384771,
-  "https://kathmandupost.com/profiles/2026/12/20/opposition-parties-meet-to-set-agenda-for-parliament-session": 1797754251.3384771,
   "https://english.khabarhub.com/2026/20/580146/": 1797754852.9503314,
   "https://baahrakhari.com/detail/510667": 1797754852.9503314,
   "https://english.onlinekhabar.com/surya-nepal-golf-tour-20th-season.html": 1797754852.9503314,
@@ -1780,7 +1772,12 @@
   "https://baahrakhari.com/detail/510885": 1797926486.7266219,
   "https://www.setopati.com/politics/405419": 1797926486.7266219,
   "https://baahrakhari.com/detail/510884": 1797926486.7266219,
-  "https://www.setopati.com/politics/405414": 1797926486.7266219
+  "https://www.setopati.com/politics/405414": 1797926486.7266219,
+  "https://english.onlinekhabar.com/finance-minister-urges-practical-approach-to-amendments-to-finance-related-laws.html": 1797927053.0323973,
+  "https://gorkhapatraonline.com/news/233603": 1797927053.0323973,
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16a3Fsd3hmUUpiMUlzeDZtY2tpa0kyRUtwS1FuQWV4ODIzdFlVV0JuTGh0VkVaY1ZzRW9USzhzZ3FSdEJMSWNaam45Y28wMHZKcHhuZjB3?oc=5": 1797927053.0323973,
+  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSDNfbWp3dGp2T2xPd1VIeG9ndE9YNnZGQ1AtMlhxYy1RRzBXb3hCNWI2ZFBtNUtwMFhDUGdyZzQyT0NBd0tCYVdrak5HWEpUYzdJdm9pc3ZHRWZHY3pXaWVDZEJMNDZOa0NGdHNqNW9tNjVza3VPMUJ5U1RxV3kwOURrbmczZVkzODFfZWZKQWhlUG1fdjJGR09oMjN5ZDh1a2toM3BIODhIdVZpRE9URTBMR05nVU9xYVFCazN2ZXVVZGdnSkpNdzRYWmc?oc=5": 1797927053.0323973,
+  "https://theannapurnaexpress.com/story/69832": 1797927053.0323973
  },
  "queue": [
   {
@@ -1987,7 +1984,7 @@
    "cat": "tech",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Why is electricity supply becoming increasingly unreliable in Kathmandu?",
@@ -2963,7 +2960,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 7
+   "hits": 8
   },
   {
    "title": "सुधारलाई अर्थमन्त्रीको एकमहिने 'अल्टिमेटम'",
@@ -4679,7 +4676,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेपाल दूरसञ्चार कम्पनीले घोषणा गर्‍यो लाभांश, साधारण सभा कहिले?",
@@ -4724,28 +4721,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Nepal dismisses reports of AI data centres in Manang, Mustang, says project in early stage",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSDNfbWp3dGp2T2xPd1VIeG9ndE9YNnZGQ1AtMlhxYy1RRzBXb3hCNWI2ZFBtNUtwMFhDUGdyZzQyT0NBd0tCYVdrak5HWEpUYzdJdm9pc3ZHRWZHY3pXaWVDZEJMNDZOa0NGdHNqNW9tNjVza3VPMUJ5U1RxV3kwOURrbmczZVkzODFfZWZKQWhlUG1fdjJGR09oMjN5ZDh1a2toM3BIODhIdVZpRE9URTBMR05nVU9xYVFCazN2ZXVVZGdnSkpNdzRYWmfSAdIBQVVfeXFMTklKMzBDNnFNN3ZqSjBlaEdKbDV4WnVJVVVaazdmVmNRTTZFUWJMYXVwbGdsVEFMYnF4LV9BVjY4YmJaOUpnQURaQnN4QW41eXduVkFXc2ZDNjNzS2FTYUxVakF3ejlJZERsWDFydkUxY2RycndQcDd5TmdaTk95c1R4azJlc3ltYVZEeXB5RGZGZHZvdUtLTk9sYmU1WXVUWTNMODJfRF9JSUZJbTlvZF9XSXV3RU1HSlo5Z3NpZFBrcEFTOFhkcERERjVEYmhyQ3NB?oc=5",
-   "source": "WION",
-   "ts": 1797917879,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal dismisses reports of AI data centres in Manang, Mustang, says project in early stage",
-   "en": "Nepal dismisses reports of AI data centres in Manang, Mustang, says project in early stage",
-   "ne": "Nepal dismisses reports of AI data centres in Manang, Mustang, says project in early stage",
-   "imp": 3,
-   "tags": [
-    "AIDataCenter",
-    "Manang"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "China vows 'resolute measures' after US Senate passes chip restriction bills",
@@ -5482,7 +5457,7 @@
    "cat": "tech",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "परालका चप्पलको माग धान्नै मुस्किल",
@@ -5724,17 +5699,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797321692.66364,
-   "en": "Congress Warns Against Kosi Assembly Dissolution Amid UML Dispute",
-   "ne": "Congress Warns Against Kosi Assembly Dissolution Amid UML Dispute",
-   "link": "http://english.ratopati.com/story/90961/congress-concludes-that-umls-internal-conflict-should-not-affect-the-provincial-assembly",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797322255.8045459,
    "en": "Commercial Banks' Interest Rates Decline in Poush 2083",
@@ -14457,10 +14421,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797927058.50231,
+   "en": "Nepal denies AI data centres planned for Manang and Mustang",
+   "ne": "Nepal denies AI data centres planned for Manang and Mustang",
+   "link": "https://www.wionews.com/world/nepal-dismisses-reports-of-ai-data-centres-in-manang-mustang-says-project-in-early-stage-1797921914842",
+   "source": "WION",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1797926497,
- "pending_since": null,
+ "updated": 1797927059,
+ "pending_since": 1797927053.0323973,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
