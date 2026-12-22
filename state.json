@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91609/today-is-mokshada-ekadashi-gita-jayanti-being-celebrated": 1797729654.8992867,
   "http://english.ratopati.com/story/91611/congress-conventions-concluded-in-13-districts-who-will-be-the-president": 1797730271.8432467,
   "http://english.ratopati.com/story/91612/seven-killed-in-clashes-between-hasina-supporters-and-security-forces-in-bangladesh": 1797730271.8432467,
   "https://english.khabarhub.com/2026/20/580080/": 1797730271.8432467,
@@ -1769,7 +1768,10 @@
   "https://english.khabarhub.com/2026/22/580374/": 1797900658.7823129,
   "https://english.khabarhub.com/2026/22/580407/": 1797901286.2029722,
   "http://english.ratopati.com/story/91796/goalkeeper-thakuri-joins-chitwan-fc-as-city-star": 1797901855.5959747,
-  "https://www.setopati.com/social/405397": 1797901855.5959747
+  "https://www.setopati.com/social/405397": 1797901855.5959747,
+  "https://english.khabarhub.com/2026/22/580411/": 1797903071.189894,
+  "http://english.ratopati.com/story/91797/rape-and-the-daughters-screams": 1797903071.189894,
+  "https://kathmandupost.com/national/2026/12/22/court-denies-warrant-against-ex-chief-justice-rana-police-hunt-for-congress-leader-shrestha": 1797903071.189894
  },
  "queue": [
   {
@@ -1932,29 +1934,6 @@
    "val": 1,
    "teaser": true,
    "hits": 2
-  },
-  {
-   "title": "Man Dies After Falling From Cable Crossing in Humla, Karnali Declared Cable Car Free a Year Ago",
-   "summary": "Surkhet. A year after Karnali was declared free of cable cars, Bisya Nepali, 40, known as Gambhire, from Ripa village...",
-   "link": "http://english.ratopati.com/story/91795/a-year-after-karnali-was-declared-tuin-free-a-civilian-lost-his-life-in-tuin",
-   "source": "Ratopati EN",
-   "ts": 1797900300,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bishe-tuin_3cJYUHPz3F.webp",
-   "lang": "en",
-   "hl": "Man Dies After Falling From Cable Crossing in Humla, Karnali Declared Cable Car Free a Year Ago",
-   "en": "Man Dies After Falling From Cable Crossing in Humla, Karnali Declared Cable Car Free a Year Ago",
-   "ne": "Man Dies After Falling From Cable Crossing in Humla, Karnali Declared Cable Car Free a Year Ago",
-   "imp": 3,
-   "tags": [
-    "Humla",
-    "CableCar",
-    "Accident"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "काठमाडौंको न्यूनतम तापक्रम आज कति छ ?",
@@ -2139,17 +2118,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797297663.9564178,
-   "en": "जी-२० सम्मेलनमा पुटिनद्वारा युक्रेनमाथिको सैन्य कारबाही आक्रमण नभएको दाबी",
-   "ne": "जी-२० सम्मेलनमा पुटिनद्वारा युक्रेनमाथिको सैन्य कारबाही आक्रमण नभएको दाबी",
-   "link": "https://www.ujyaaloonline.com/detail/134453",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797298295.848856,
    "en": "Nepal opens electricity trade and transmission to private sector via ordinance",
@@ -10872,9 +10840,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797903098.2958753,
+   "en": "40-Year-Old Man Dies After Falling From Cable Crossing in Humla",
+   "ne": "40-Year-Old Man Dies After Falling From Cable Crossing in Humla",
+   "link": "http://english.ratopati.com/story/91795/a-year-after-karnali-was-declared-tuin-free-a-civilian-lost-his-life-in-tuin",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797902472,
+ "updated": 1797903098,
  "pending_since": 1797901286.2029722,
  "fb_blocks": [
   1790350880.4125228,
