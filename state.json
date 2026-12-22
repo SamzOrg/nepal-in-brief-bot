@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/world/2026/12/20/grief-and-anger-mount-as-death-toll-rises-to-50-in-india-mine-blast": 1797738064.1639926,
   "http://english.ratopati.com/story/91627/congress-conventions-have-concluded-in-17-districts-who-will-be-the-president": 1797738650.9965963,
   "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5aTkQzNDkxZmpMRWJqUGdOdXYtdndMVG1UZEhSWUFUQm5YNEF5Mk5fOHdudFdIUTR0dEptcTdXLWp4ckE?oc=5": 1797739287.1664326,
   "https://theannapurnaexpress.com/story/69748": 1797739287.1664326,
@@ -1748,7 +1747,9 @@
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWXZ1enpYYkNTeHlZRTkyeHVnUjdaY2J3TTVMbVl1VGlJVTQtcThsV19RbzJFdVU0TDFiMnNJMmZIbUVwMFJXeGM2TW9ER3BnVlg1dENGb3lfeXl5bkJpSGZzMDhoTTc2LWIwWnFBTlZINkZEb3EzZjRpLWJXRDdYdnhhN1pEWFk4aGVyRWpFR2kxZ2VBR0VwUHJBamJFaHVyeUZuZUZkbFZiWE9tcEJ2bEJJUDR5QVhaR29r?oc=5": 1797910856.060979,
   "https://theannapurnaexpress.com/story/69819": 1797910856.060979,
   "https://baahrakhari.com/detail/510855": 1797910856.060979,
-  "https://baahrakhari.com/detail/510854": 1797910856.060979
+  "https://baahrakhari.com/detail/510854": 1797910856.060979,
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenBnSHp4WnpINGpjZ1o5SHg3cmVtSDVTTC1EdUZsRmwwT0V1eEtGWUVRbGVFU1hjRW5OVGtZNnZ1N2dHcDk0ajVYOTJGM3Zwa3gzVHhMQ3g4Q21uaXA3R0M4LUdnSmNHOUhRRnhzaXM1U1cwQVY4WXFRZHZsYlJKUUlRSFQ0eFkxdEtEVExsdGNtU21wRWZnRVJ3TmhwTWVCTVMxU1lKSTVHbGtwSE92OXFlb0xLQQ?oc=5": 1797911450.1367068,
+  "https://baahrakhari.com/detail/510859": 1797911450.1367068
  },
  "queue": [
   {
@@ -2813,28 +2814,6 @@
    "hits": 1
   },
   {
-   "title": "आजदेखि सिद्धार्थ राजमार्ग राति सात घण्टा बन्द हुने",
-   "summary": "सिद्धबाबा सुरुङ निर्माण क्षेत्रमा सडक चौडा गर्न चट्टानी भिर (रक स्लोप) कटान गर्नुपर्ने भएकाले राजमार्ग बन्द गर्न लागिएको हो।",
-   "link": "https://www.setopati.com/social/405402",
-   "source": "Setopati",
-   "ts": 1797909244,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "आजदेखि सिद्धार्थ राजमार्ग राति सात घण्टा बन्द हुने",
-   "en": "आजदेखि सिद्धार्थ राजमार्ग राति सात घण्टा बन्द हुने",
-   "ne": "आजदेखि सिद्धार्थ राजमार्ग राति सात घण्टा बन्द हुने",
-   "imp": 3,
-   "tags": [
-    "SiddharthaHighway",
-    "NightClosure"
-   ],
-   "cat": "other",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "गण्डकी र कर्णाली प्रदेशको हिमाली क्षेत्रमा आज र भोलि हल्का वर्षा र हिमपातको सम्भावना",
    "summary": "गण्डकी र कर्णाली प्रदेशको हिमाली क्षेत्रका एक-दुई ठाउँमा आज र भोलि हल्का वर्षा र हिमपातको सम्भावना रहेको छ ।",
    "link": "https://www.ujyaaloonline.com/detail/134689",
@@ -3096,7 +3075,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विशेष अधिवेशनमा विपक्षीले माग्नेछन् यी विषयमा जवाफ",
@@ -3119,20 +3098,33 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "सर्बियाको कारखाना विस्फोटमा संलग्नता अस्वीकार गर्दै रुस",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510859",
+   "source": "Baahrakhari",
+   "ts": 1797911192,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "सर्बियाको कारखाना विस्फोटमा संलग्नता अस्वीकार गर्दै रुस",
+   "en": "सर्बियाको कारखाना विस्फोटमा संलग्नता अस्वीकार गर्दै रुस",
+   "ne": "सर्बियाको कारखाना विस्फोटमा संलग्नता अस्वीकार गर्दै रुस",
+   "imp": 1,
+   "tags": [
+    "Serbia",
+    "Russia",
+    "Explosion",
+    "विस्फोट"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797306064.5339804,
-   "en": "आज पाँच संसदीय समितिको बैठक बस्दै, विभिन्न विधेयक र विषयमा छलफल हुने",
-   "ne": "आज पाँच संसदीय समितिको बैठक बस्दै, विभिन्न विधेयक र विषयमा छलफल हुने",
-   "link": "https://www.setopati.com/politics/404863",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797306656.7500634,
    "en": "Trump and Modi sign $500B trade deal at Florida G20 summit",
@@ -11866,10 +11858,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797911457.3870587,
+   "en": "सिद्धार्थ राजमार्ग आजदेखि राति ७ घण्टा बन्द हुने",
+   "ne": "सिद्धार्थ राजमार्ग आजदेखि राति ७ घण्टा बन्द हुने",
+   "link": "https://www.setopati.com/social/405402",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "other"
   }
  ],
- "updated": 1797910866,
- "pending_since": null,
+ "updated": 1797911458,
+ "pending_since": 1797911450.1367068,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
