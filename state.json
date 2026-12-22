@@ -1962,30 +1962,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal improves in ICC ODI rankings",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQa1N2X0l3TDNGM0RvM3pOZnNEbFFKZzBxWXpSZnZtVExQM2pid1ZsWDRpMV9hSWMwTk02MDNRS0dBNl9WOGVObTJHQWNPWjZn?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1797954789,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal improves in ICC ODI rankings",
-   "en": "Nepal improves in ICC ODI rankings",
-   "ne": "Nepal improves in ICC ODI rankings",
-   "imp": 3,
-   "tags": [
-    "ICCODI",
-    "Cricket",
-    "Nepal",
-    "क्रिकेट"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "लेखा अधिकृतविरुद्ध मुद्दा दायर",
    "summary": "काठमाडौँ, पुस ७ गते । अख्तियार दुरुपयोग अनुसन्धान आयोगले व्यवसाय दर्ता खारेज र स्थायी लेखा नम्बर (प्यान) बन्द गर्नेसम्बन्धी सिफारिस दिने प्रयोजनकालागि सेवाग्राहीसँग रु २१ हजार घुस...",
    "link": "https://www.gorkhapatraonline.com/news/233648",
@@ -2057,17 +2033,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797376857.2616153,
-   "en": "LR Baral's new book explores Nepal's diplomatic balancing act between India and China",
-   "ne": "LR Baral's new book explores Nepal's diplomatic balancing act between India and China",
-   "link": "https://www.business-standard.com/book/lr-baral-s-book-details-nepal-s-careful-balancing-between-india-and-china-126121501576_1.html",
-   "source": "Business Standard",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1797377512.368704,
    "en": "रास्वपाद्वारा 'क्यान्डिडेट क्लब हेल्प डेस्क' सञ्चालनमा",
@@ -10834,9 +10799,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1797982274.2541344,
+   "en": "Nepal improves in ICC ODI rankings",
+   "ne": "Nepal improves in ICC ODI rankings",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQa1N2X0l3TDNGM0RvM3pOZnNEbFFKZzBxWXpSZnZtVExQM2pid1ZsWDRpMV9hSWMwTk02MDNRS0dBNl9WOGVObTJHQWNPWjZn?oc=5",
+   "source": "The Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797981657,
+ "updated": 1797982274,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
