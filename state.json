@@ -1761,7 +1761,9 @@
   "https://theannapurnaexpress.com/story/69812": 1797904254.0947433,
   "https://theannapurnaexpress.com/story/69810": 1797904254.0947433,
   "https://kathmandupost.com/cricket/2026/12/22/nepal-conquer-home-conditions-a-bigger-test-awaits-in-africa": 1797904884.6590936,
-  "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens": 1797904884.6590936
+  "https://kathmandupost.com/editorial/2026/12/22/bhotekoshi-flood-survivors-need-a-resettlement-deadline-before-winter-deepens": 1797904884.6590936,
+  "https://theannapurnaexpress.com/story/69811": 1797905082.4934464,
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEI1cTZkM3VxZ2VRb0dkNG1hamQ2aDNYXzZBT1NRejNpcF81d3pLZFpBTkozbElBNWR4bjdLeUVZR1V4LWxtX1NEZHhKYXAyT3k2MmhpandlVHUxVlRYWUFFU05ObklqdHQ4NE13VmI4OFNVQUlfSjRFdmxvaVZhNGkzS2tnaUF0QVlwOGVqY1ZTdmNFMU9iQmVTUEN0aFFQSXpxLVFjT0xnOXAzYWRpZ2xNQTFEZw?oc=5": 1797905082.4934464
  },
  "queue": [
   {
@@ -2153,29 +2155,6 @@
    "hits": 1
   },
   {
-   "title": "नेपाल बार एशोसिएशनले स्थापना दिवस मनाउँदै",
-   "summary": "कानुन व्यवसायीको छाता संगठन नेपाल बार एशोसिएशनले आज आफ्नो ७१औँ स्थापना दिवस मनाउँदैछ।",
-   "link": "https://www.setopati.com/social/405396",
-   "source": "Setopati",
-   "ts": 1797900698,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपाल बार एशोसिएशनले स्थापना दिवस मनाउँदै",
-   "en": "नेपाल बार एशोसिएशनले स्थापना दिवस मनाउँदै",
-   "ne": "नेपाल बार एशोसिएशनले स्थापना दिवस मनाउँदै",
-   "imp": 3,
-   "tags": [
-    "ChitwanFC",
-    "BhabindraMallaThakuri",
-    "NepalFootballLeague"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Arrest warrant issued for Lebanese ex-president in Beirut explosion probe",
    "summary": "Arrest warrants have been issued against former Lebanese President Michel Aoun and ex-Prime Minister Hassan Diab, in connection with the 2020 Beirut port explosion, a Lebanese judicial source has told Al Jazeera,...",
    "link": "https://theannapurnaexpress.com/story/69812",
@@ -2223,17 +2202,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797300105.3758059,
-   "en": "430 people from 110 families remain in Bana Chautari shelter, Nuwakot, 109 days after Bhotekoshi floods",
-   "ne": "430 people from 110 families remain in Bana Chautari shelter, Nuwakot, 109 days after Bhotekoshi floods",
-   "link": "https://kathmandupost.com/national/2026/12/15/three-months-after-bhotekoshi-floods-families-face-a-winter-in-makeshift-shelters",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797300665.4358485,
    "en": "सात वर्षपछि केराउ, छोकडा र मरिचको आयात बन्देज हट्यो, सुपारीमा सर्त",
@@ -10956,9 +10924,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797905107.2302134,
+   "en": "नेपाल बार एशोसिएशनले आज ७१औँ स्थापना दिवस मनायो",
+   "ne": "नेपाल बार एशोसिएशनले आज ७१औँ स्थापना दिवस मनायो",
+   "link": "https://www.setopati.com/social/405396",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1797904911,
+ "updated": 1797905108,
  "pending_since": 1797904254.0947433,
  "fb_blocks": [
   1790350880.4125228,
