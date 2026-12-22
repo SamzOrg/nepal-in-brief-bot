@@ -1752,7 +1752,9 @@
   "https://theannapurnaexpress.com/story/69815": 1797907869.6462507,
   "http://english.ratopati.com/story/91803/former-minister-and-scholar-madhav-chaulagain-joins-rashtriya-swayamsevak-sangh-rss-assumes-responsibility-as-deputy-head-of-the-organization-department": 1797907869.6462507,
   "https://kathmandupost.com/money/2026/12/22/how-to-open-a-tms-account-and-start-trading-shares-in-nepal": 1797908481.1656945,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjBlRklJWWVSOTU1RWZBWC1fWUFBMV9PMllYLUdWbEVUSnYwbDg2a3JKUXM2ck83NVFIVTJjc1BlMGxPVGdfWEtOYm5HMVNCU0dGbzlvR0lUVzlRNkptZ2NMNVBNS0dQZnh6S1huUjhzT0RSTG96bnh2aEFEZWY0RHRjNlJET3JzWlU0allDN1JQdHVoalRVeTZ6X2h0WjR0UGxsd1dGWDhlWnRPLWtF?oc=5": 1797909050.2135272
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjBlRklJWWVSOTU1RWZBWC1fWUFBMV9PMllYLUdWbEVUSnYwbDg2a3JKUXM2ck83NVFIVTJjc1BlMGxPVGdfWEtOYm5HMVNCU0dGbzlvR0lUVzlRNkptZ2NMNVBNS0dQZnh6S1huUjhzT0RSTG96bnh2aEFEZWY0RHRjNlJET3JzWlU0allDN1JQdHVoalRVeTZ6X2h0WjR0UGxsd1dGWDhlWnRPLWtF?oc=5": 1797909050.2135272,
+  "http://english.ratopati.com/story/91809/ganesh-parajuli-appointed-as-head-of-rsps-industry-department-bishal-gaire-as-deputy-head": 1797909652.8446636,
+  "https://baahrakhari.com/detail/510856": 1797909652.8446636
  },
  "queue": [
   {
@@ -2731,42 +2733,29 @@
    "hits": 1
   },
   {
-   "title": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
-   "summary": "Surkhet. Former minister and researcher Madhav Chaulagain has joined the Rastriya Swatantra Party (RSP). He joined the party after meeting...",
-   "link": "http://english.ratopati.com/story/91803/former-minister-and-scholar-madhav-chaulagain-joins-rashtriya-swayamsevak-sangh-rss-assumes-responsibility-as-deputy-head-of-the-organization-department",
-   "source": "Ratopati EN",
-   "ts": 1797906311,
+   "title": "अछाममा गयो ३.९ म्याग्निच्युडको भूकम्प",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510856",
+   "source": "Baahrakhari",
+   "ts": 1797909345,
    "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/madhav-chaulagain_LNjjlDp1A9.webp",
-   "lang": "en",
-   "hl": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
-   "en": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
-   "ne": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
-   "imp": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "अछाममा गयो ३.९ म्याग्निच्युडको भूकम्प",
+   "en": "अछाममा गयो ३.९ म्याग्निच्युडको भूकम्प",
+   "ne": "अछाममा गयो ३.९ म्याग्निच्युडको भूकम्प",
+   "imp": 2,
    "tags": [
-    "MadhavChaulagain",
-    "RSP",
-    "Politics",
-    "रास्वपा"
+    "Earthquake",
+    "Achham"
    ],
-   "cat": "politics",
+   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797304274.061552,
-   "en": "Xi Jinping Urges G20 Nations in Miami to Prioritize Openness and Global Economic Stability",
-   "ne": "Xi Jinping Urges G20 Nations in Miami to Prioritize Openness and Global Economic Stability",
-   "link": "http://english.ratopati.com/story/90918/xi-urges-emphasis-on-openness-and-cooperation-for-global-economic-development",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797304861.961304,
    "en": "Former Gurkha Soldiers Continue Decades-Long Fight for Equal Pensions in London",
@@ -11500,9 +11489,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797909679.3104467,
+   "en": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
+   "ne": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
+   "link": "http://english.ratopati.com/story/91803/former-minister-and-scholar-madhav-chaulagain-joins-rashtriya-swayamsevak-sangh-rss-assumes-responsibility-as-deputy-head-of-the-organization-department",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797909071,
+ "updated": 1797909680,
  "pending_since": 1797908481.1656945,
  "fb_blocks": [
   1790350880.4125228,
