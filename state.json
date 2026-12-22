@@ -1774,28 +1774,6 @@
  },
  "queue": [
   {
-   "title": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा इजरायली राजदूतले मागे माफी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510950",
-   "source": "Baahrakhari",
-   "ts": 1797950551,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा इजरायली राजदूतले मागे माफी",
-   "en": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा इजरायली राजदूतले मागे माफी",
-   "ne": "नेपाली शान्ति सैनिकको मृत्यु भएको घटनामा इजरायली राजदूतले मागे माफी",
-   "imp": 3,
-   "tags": [
-    "PeaceSoldier",
-    "IsraeliAmbassador"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "जीएचसीएलाई 'राइजिङ स्टार यू-१३ ब्वाइजको उपाधि",
    "summary": "",
    "link": "https://baahrakhari.com/detail/510953",
@@ -2114,30 +2092,6 @@
    "hits": 1
   },
   {
-   "title": "सुदूरपश्चिम भ्रमणमा ऊर्जामन्त्री श्रेष्ठ, विद्युत पूर्वाधार र सिँचाइ आयोजना निरीक्षण गर्ने",
-   "summary": "धनगढी, पुस ७ गते । ऊर्जा, जलस्रोत तथा सिँचाइ मन्त्री विराज भक्त श्रेष्ठ धनगढी आइपुग्नुभएको छ । कैलाली र कञ्चनपुरका विभिन्न कार्यक्रममा सहभागी हुन मन्त्री श्रेष्ठ मंगलबार धनगढी आइपु...",
-   "link": "https://gorkhapatraonline.com/news/233656",
-   "source": "Gorkhapatra",
-   "ts": 1797959997,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397749/conversions/IMG_4691-original.jpg",
-   "lang": "ne",
-   "hl": "सुदूरपश्चिम भ्रमणमा ऊर्जामन्त्री श्रेष्ठ, विद्युत पूर्वाधार र सिँचाइ आयोजना निरीक्षण गर्ने",
-   "en": "सुदूरपश्चिम भ्रमणमा ऊर्जामन्त्री श्रेष्ठ, विद्युत पूर्वाधार र सिँचाइ आयोजना निरीक्षण गर्ने",
-   "ne": "सुदूरपश्चिम भ्रमणमा ऊर्जामन्त्री श्रेष्ठ, विद्युत पूर्वाधार र सिँचाइ आयोजना निरीक्षण गर्ने",
-   "imp": 3,
-   "tags": [
-    "Sudurpashchim",
-    "EnergyMinister",
-    "Hydropower",
-    "ऊर्जामन्त्री"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Nepal's foreign minister praises 'world-class' Israeli care for wounded UN peacekeepers",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yMmhVWGJyUFRna1JNc0Zuc29wSDE3TW1zNmMzbkc4VXc1U0tNU3Bkcm9BMTctYWllQlQzcTgzdXR6dWhPVVplTWJLV1hqUWxnS1R2SFIwUQ?oc=5",
@@ -2325,28 +2279,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797374454.6425943,
-   "en": "खोटाङमा १२ वर्षीया किशोरीले जन्माइन् बच्चा, अवैध सम्बन्ध राख्ने ५१ वर्षीय पुरुष पक्राउ",
-   "ne": "खोटाङमा १२ वर्षीया किशोरीले जन्माइन् बच्चा, अवैध सम्बन्ध राख्ने ५१ वर्षीय पुरुष पक्राउ",
-   "link": "https://gorkhapatraonline.com/news/232818",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
-  {
-   "ts": 1797375051.3336563,
-   "en": "Modi offers flood-hit Nepal $1.6b aid package",
-   "ne": "Modi offers flood-hit Nepal $1.6b aid package",
-   "link": "https://www.newagebd.net/post/south-asia/323797/articlelist/7/new-age-specials",
-   "source": "New Age BD",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797375690.5474713,
    "en": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
@@ -11102,10 +11034,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797979857.9887452,
+   "en": "सुदूरपश्चिम पुगे ऊर्जामन्त्री श्रेष्ठ, सिँचाइ र विद्युत पूर्वाधार निरीक्षण गर्ने",
+   "ne": "सुदूरपश्चिम पुगे ऊर्जामन्त्री श्रेष्ठ, सिँचाइ र विद्युत पूर्वाधार निरीक्षण गर्ने",
+   "link": "https://gorkhapatraonline.com/news/233656",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797979253,
- "pending_since": 1797979248.001995,
+ "updated": 1797979860,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
