@@ -1723,7 +1723,9 @@
   "https://gorkhapatraonline.com/news/233544": 1797913259.7655869,
   "https://thehimalayantimes.com/nepal/nepal-police-forms-central-task-force-to-strengthen-gender-based-violence-investigations": 1797913888.2761612,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHVFdDlLbWxrdEprQllUWElwcWF2QXVFay1aNWk1dHRuV0RaOTQtSGRkaHZ5TlhHZU0zRkNpQ2hremJodkpoRjMyZ0VZYm01RE5EUVVWZzFpLWREeXBCN2lKcGp6UVI1SUR4U3JSVDdFNFBhY3JGX0plYnVkejZtdzFxeFlkWEpBQ1BybHBjRmRtcVFkT0tPcTZBX3d2TXNfMmllOVEzZw?oc=5": 1797913888.2761612,
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkozSWdpNWpMenl4ZVdnT1NWc1BxRC1rQjFEdC1Kb2FrOTdSUDhjUzBnR0dtcmN6X0VRQ0RtU1lLQXdWS3pYLWJIQ2lNalVzeWV3aVdYRUNqSmtpSmQ1YVU5bkNKTGpDdVQyckVKX3VqM2RuUlNTM1VQVzFtOHVFM1AwcWwyd2FfN215SjFhT0luaFZpWGoyTmpIOEp0RVVGSldfWVZFRmlJVms?oc=5": 1797913888.2761612
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTkozSWdpNWpMenl4ZVdnT1NWc1BxRC1rQjFEdC1Kb2FrOTdSUDhjUzBnR0dtcmN6X0VRQ0RtU1lLQXdWS3pYLWJIQ2lNalVzeWV3aVdYRUNqSmtpSmQ1YVU5bkNKTGpDdVQyckVKX3VqM2RuUlNTM1VQVzFtOHVFM1AwcWwyd2FfN215SjFhT0luaFZpWGoyTmpIOEp0RVVGSldfWVZFRmlJVms?oc=5": 1797913888.2761612,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcWtqWWFDSGFuTThTOU53NFB3ZXBWNERzdFZrcm9uNVhiOEd2TWttUWI5RGxfWFY0dUFtVWlqc003YzVwUDlVUlhWa1ZrT3pybFB0Z1lGRjRqR19kZzRpV2lCODhFSzVuUUM3MWhpRkducTZhRUkzVzA3X2FvU2ZFQm5iclM4TEExU2Z4Rk9mSXN0X2JkY1ROS1BLT3FxRkl4UTBhZ2gwOXBUREtNMk8xT010Y09oeFRlRHRRcWZBS3VBRC1OeGZ3dFc0eE5CYXc?oc=5": 1797914449.539832,
+  "https://gorkhapatraonline.com/news/233561": 1797914449.539832
  },
  "queue": [
   {
@@ -3291,28 +3293,6 @@
    "hits": 1
   },
   {
-   "title": "मुलुकभर दुई खर्ब बिस अर्बको उत्पादन",
-   "summary": "काठमाडौँ, पुस ७ गते । यो वर्ष मुलुकभर अहिलेसम्मकै धेरै धान उत्पादन भएको छ । आर्थिक वर्ष २०८३/८४ मा धानको उत्पादन ६.४८ प्रतिशतले बढेर ६० लाख ७४ हजार ७६१ मेट्रिक टन उत्पादन भएको कृषि...",
-   "link": "https://gorkhapatraonline.com/news/233551",
-   "source": "Gorkhapatra",
-   "ts": 1797912639,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397596/conversions/dhan-original.jpg",
-   "lang": "ne",
-   "hl": "मुलुकभर दुई खर्ब बिस अर्बको उत्पादन",
-   "en": "मुलुकभर दुई खर्ब बिस अर्बको उत्पादन",
-   "ne": "मुलुकभर दुई खर्ब बिस अर्बको उत्पादन",
-   "imp": 4,
-   "tags": [
-    "Production",
-    "GDP"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Police HQ forms special unit to tackle riots, sudden security challenges",
    "summary": "By A Staff Reporter,Kathmandu, Dec. 22: Nepal Police Headquarters has established a special unit with a strength of 1,00...",
    "link": "https://risingnepaldaily.com/news/90043",
@@ -3530,6 +3510,29 @@
    ],
    "cat": "disaster",
    "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "हिमबाढीको वैज्ञानिक अनुसन्धान",
+   "summary": "रसुवाको भोटेकोशी-त्रिशूली हुँदै आएको हिमबाढी पछिल्लो कालखण्डको अकल्पनीय विपत् हो । गत भदौ १० गतेको यो विपत्बाट नेपालमा जनधन र पूर्वाधारमा ठुलो क्षति भएको छ । यस्तो विपत् कसरी आयो भ...",
+   "link": "https://gorkhapatraonline.com/news/233561",
+   "source": "Gorkhapatra",
+   "ts": 1797914162,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/397607/conversions/sampadakiya-original.jpg",
+   "lang": "ne",
+   "hl": "हिमबाढीको वैज्ञानिक अनुसन्धान",
+   "en": "हिमबाढीको वैज्ञानिक अनुसन्धान",
+   "ne": "हिमबाढीको वैज्ञानिक अनुसन्धान",
+   "imp": 2,
+   "tags": [
+    "GlacialLakeOutburst",
+    "Research",
+    "हिमाल"
+   ],
+   "cat": "disaster",
+   "val": 2,
    "teaser": false,
    "hits": 1
   }
@@ -12268,9 +12271,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797914477.1532767,
+   "en": "धन्य वर्षमा मुलुकभर ६० लाख ७४ हजार ७६१ मेट्रिक टन धान उत्पादन, मूल्य दुई खर्ब २० अर्ब रुपैयाँ",
+   "ne": "धन्य वर्षमा मुलुकभर ६० लाख ७४ हजार ७६१ मेट्रिक टन धान उत्पादन, मूल्य दुई खर्ब २० अर्ब रुपैयाँ",
+   "link": "https://gorkhapatraonline.com/news/233551",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797913902,
+ "updated": 1797914479,
  "pending_since": 1797913888.2761612,
  "fb_blocks": [
   1790350880.4125228,
