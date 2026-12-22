@@ -3058,28 +3058,6 @@
    "hits": 2
   },
   {
-   "title": "No Location Finalized for Nepal's Proposed AI Data Center Project, PMO Clarifies",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODRYMHhVdGJXeTdOQU9xS2pFMmFoXzJ0S2ttTkpkRXpJT1FrYWJPVS00UzI3RjlVZVE2T0VWVzZjbVpQbHVnSDNjaG1qZkFscFVZOXBsMmxYR1V0dHNKYnpiZ2hTb0FoQ3ZVenBIWG14RFBkcUhJeVFXc1BkdmR6QkhCR2ZQOFBkRFN6bTYyUDR3RmhpYzZCR2NLSWI5SVpHQ0I2b0VuYW1TY2FGaGFSN25DT3MzcE1GRHZVUFlR?oc=5",
-   "source": "NepaliTelecom",
-   "ts": 1797938941,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "No Location Finalized for Nepal's Proposed AI Data Center Project, PMO Clarifies",
-   "en": "No Location Finalized for Nepal's Proposed AI Data Center Project, PMO Clarifies",
-   "ne": "No Location Finalized for Nepal's Proposed AI Data Center Project, PMO Clarifies",
-   "imp": 3,
-   "tags": [
-    "AIDataCenter",
-    "PMO"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "What Nepal Telecom mobile customers must know about recharge validity",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vQXpmUmJEdXpSWGhOSkQ0MFBqZzNSOGxuekh3M3NYSDlULUhFVEhucXp1d1dRcExnenZibTVvRGtueU56RkVMOGxJelRqN3ZBMlhtUmpZUFFrTEhPd0RqUWNYcHJMNkU?oc=5",
@@ -13253,9 +13231,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1797957656.9066994,
+   "en": "PMO says no location finalized for Nepal's Rs 50 billion AI data center project, site still under review",
+   "ne": "PMO says no location finalized for Nepal's Rs 50 billion AI data center project, site still under review",
+   "link": "https://www.nepalitelecom.com/2026/12/no-location-finalized-for-nepals-proposed-ai-data-center-project-pmo-clarifies.html",
+   "source": "NepaliTelecom",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1797957625,
+ "updated": 1797957657,
  "pending_since": 1797956457.711331,
  "fb_blocks": [
   1790350880.4125228,
