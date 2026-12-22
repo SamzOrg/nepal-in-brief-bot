@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134629": 1797744067.1513202,
-  "https://english.onlinekhabar.com/nuwakot-enough-flood-relief-supplies.html": 1797744067.1513202,
   "https://baahrakhari.com/detail/510644": 1797745249.0291553,
   "https://baahrakhari.com/detail/510645": 1797745850.239155,
   "http://english.ratopati.com/story/91642/thousands-protest-again-against-inflation-in-france-hundreds-arrested": 1797745850.239155,
@@ -1753,7 +1751,8 @@
   "https://gorkhapatraonline.com/news/233572": 1797916848.4798346,
   "https://gorkhapatraonline.com/news/233571": 1797916848.4798346,
   "https://gorkhapatraonline.com/news/233570": 1797916848.4798346,
-  "https://gorkhapatraonline.com/news/233569": 1797916848.4798346
+  "https://gorkhapatraonline.com/news/233569": 1797916848.4798346,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yaHJtQ2E1V25JYjdHeTJjYnVLbzhDcHdPNTlyWjlzbFloSUJMVEhUcXBweE5nMy1aQW9zLWY0Q3JmOGxWMmd3ZjRzTzNZbW9Y?oc=5": 1797917473.7012854
  },
  "queue": [
   {
@@ -4078,28 +4077,6 @@
    "hits": 1
   },
   {
-   "title": "सुनको मूल्य तोलामा तीन हजारले घट्यो",
-   "summary": "महासंघका अनुसार, यस दिन सुन प्रतितोला दुई लाख ४५ हजार १०० रुपैयाँमा किनबेच भइरहेको छ । सोमबार सुनको मूल्य तोलामा दुई लाख ४८ हजार १०० रुपैयाँमा कारोबार भएको थियो ।",
-   "link": "https://baahrakhari.com/detail/510865",
-   "source": "Baahrakhari",
-   "ts": 1797916620,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सुनको मूल्य तोलामा तीन हजारले घट्यो",
-   "en": "सुनको मूल्य तोलामा तीन हजारले घट्यो",
-   "ne": "सुनको मूल्य तोलामा तीन हजारले घट्यो",
-   "imp": 3,
-   "tags": [
-    "GoldPrice",
-    "सुनकोमूल्य"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "उपभोक्ताले सामान किन्दा तिर्ने कर संकलनमा छलाङ, मूल्य वृद्धिले थप लाभ!",
    "summary": "चार्टर्ड एकाउन्टेन्ट शेषमणि दाहालले वस्तुको बिक्री तथा वितरणमा भ्याट बढ्नुमा सरकारले सञ्चालन गरेको बिल चिठ्ठा कार्यक्रमको प्रभाव महत्वपूर्ण रहेको बताए। 'आन्तरिक बिक्री तथा वितरणतर्फ ४६ प्रतिशत जुन बढ्यो, यो चाहिँ...",
    "link": "https://www.setopati.com/kinmel/economy/405399",
@@ -4490,17 +4467,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797312058.372899,
-   "en": "तनहुँको घिरिङमा बस दुर्घटना हुँदा ५ जनाको मृत्यु, ३४ घाइते",
-   "ne": "तनहुँको घिरिङमा बस दुर्घटना हुँदा ५ जनाको मृत्यु, ३४ घाइते",
-   "link": "https://www.ujyaaloonline.com/detail/134463",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797312674.7219899,
    "en": "Gold price drops by Rs 1,600 per tola to Rs 249,300 in domestic market",
@@ -13234,10 +13200,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797917484.045954,
+   "en": "सुनको मूल्य तोलामा ३ हजार रुपैयाँले घट्यो",
+   "ne": "सुनको मूल्य तोलामा ३ हजार रुपैयाँले घट्यो",
+   "link": "https://baahrakhari.com/detail/510865",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1797916860,
- "pending_since": null,
+ "updated": 1797917485,
+ "pending_since": 1797917473.7012854,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
