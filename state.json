@@ -1750,7 +1750,8 @@
   "https://risingnepaldaily.com/news/90050": 1797915689.0420175,
   "https://gorkhapatraonline.com/news/233565": 1797915689.0420175,
   "https://risingnepaldaily.com/news/90049": 1797915689.0420175,
-  "https://gorkhapatraonline.com/news/233563": 1797915689.0420175
+  "https://gorkhapatraonline.com/news/233563": 1797915689.0420175,
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSjhjZlZWc0xhTVQ4Q3NQMkVXR0V1bTNKOUw2WXNHNkpVRUVFNnFtZERlcVNyRUo3c293akJSWHdTR2paY1RKQUpDNW9FWDRwdHFLVFBGUnFBOVhIMmg2ZkxHZmlWNTR3NnNCa0dPVU03amloU0hPQ3BsTmJkdENSOWVpNEFXVEM1OHlZeno5WEcycWwtNzJtak1zanRoX3Q0dVBnRUpDU2MwdUgxeEZrSklwTTZvR1hJekt0enMtTQ?oc=5": 1797916257.8576033
  },
  "queue": [
   {
@@ -3540,29 +3541,6 @@
    "hits": 1
   },
   {
-   "title": "Masta rural municipality vice-chair dies of suspected heart attack",
-   "summary": "Harka Dhami, 63, fell ill while returning from an inspection of fruit farms in Bajhang. He had diabetes and high blood pressure, family members said.",
-   "link": "https://kathmandupost.com/national/2026/12/22/masta-rural-municipality-vice-chair-dies-of-suspected-heart-attack",
-   "source": "Kathmandu Post",
-   "ts": 1797900653.9836178,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Masta rural municipality vice-chair dies of suspected heart attack",
-   "en": "Masta rural municipality vice-chair dies of suspected heart attack",
-   "ne": "Masta rural municipality vice-chair dies of suspected heart attack",
-   "imp": 3,
-   "tags": [
-    "MastaRuralMunicipality",
-    "HeartAttack",
-    "Bajhang"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Doctors wear black armbands demanding action on Dr Govinda KC's demands",
    "summary": "Kathmandu, December 22 Doctors across the country wore black armbands while attending to patients on Tuesday, demanding that the government address the demands raised by Dr Govinda KC and create an environment for him...",
    "link": "https://english.onlinekhabar.com/doctors-black-armband-govinda-kc.html",
@@ -4076,17 +4054,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797310889.1363533,
-   "en": "RSP Whip Dhital questions government hotel consent form rule",
-   "ne": "RSP Whip Dhital questions government hotel consent form rule",
-   "link": "https://english.onlinekhabar.com/dhital-questions-control-over-safe-spaces.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797311458.1747122,
    "en": "National Disaster Authority urges claims for 34 Nepali and 2 Dutch missing persons in Rasuwa-Bhotekoshi flood within 7 days",
@@ -12820,9 +12787,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797916263.790297,
+   "en": "Masta Rural Municipality Vice-Chair Harka Dhami Dies at 63",
+   "ne": "Masta Rural Municipality Vice-Chair Harka Dhami Dies at 63",
+   "link": "https://kathmandupost.com/national/2026/12/22/masta-rural-municipality-vice-chair-dies-of-suspected-heart-attack",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1797915696,
+ "updated": 1797916265,
  "pending_since": 1797915689.0420175,
  "fb_blocks": [
   1790350880.4125228,
