@@ -1775,7 +1775,8 @@
   "https://kathmandupost.com/national/2026/12/22/bodies-of-four-nepali-peacekeepers-expected-in-kathmandu-on-wednesday-1797905912": 1797907869.6462507,
   "http://english.ratopati.com/story/91804/manchester-citys-financial-irregularities-appeal-hearing-complete-verdict-to-come-in-january": 1797907869.6462507,
   "https://theannapurnaexpress.com/story/69815": 1797907869.6462507,
-  "http://english.ratopati.com/story/91803/former-minister-and-scholar-madhav-chaulagain-joins-rashtriya-swayamsevak-sangh-rss-assumes-responsibility-as-deputy-head-of-the-organization-department": 1797907869.6462507
+  "http://english.ratopati.com/story/91803/former-minister-and-scholar-madhav-chaulagain-joins-rashtriya-swayamsevak-sangh-rss-assumes-responsibility-as-deputy-head-of-the-organization-department": 1797907869.6462507,
+  "https://kathmandupost.com/money/2026/12/22/how-to-open-a-tms-account-and-start-trading-shares-in-nepal": 1797908481.1656945
  },
  "queue": [
   {
@@ -1798,30 +1799,6 @@
     "डाक्टर"
    ],
    "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "How this town in Nepal annually recalls and celebrates the wedding of Rama and Sita from the epics",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOOUtJUE5FMklnLXdkUU96SjFjOWlwcGthdW1uMTZRNXFnMEwybjlPa3BKYXNkdHQ4dVN1WTdpUnpSMmRtUjc3RzRTVG1MM3hrUWluLW4tN0ZzTmloZDZyUGRJczhMOFZOSVZBaVlVaUJUelZaN3JLWFg0b3BMY0VGaF9CU19tazExQkc2SzVBWUdqQ081dFBZakJoOTlYV1pRVnFPUjhQQlBFRG5Zb05Banp5dlJRdEZEN3hmQlByUnRLcmZpT2twNU5FM2Z5VTFIODViZlJyWU9OMzFKQTMtMXA5UzF6ZzYxREdLZnpRdw?oc=5",
-   "source": "The Federal",
-   "ts": 1797879443,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "How this town in Nepal annually recalls and celebrates the wedding of Rama and Sita from the epics",
-   "en": "How this town in Nepal annually recalls and celebrates the wedding of Rama and Sita from the epics",
-   "ne": "How this town in Nepal annually recalls and celebrates the wedding of Rama and Sita from the epics",
-   "imp": 2,
-   "tags": [
-    "RamSita",
-    "VivahPanchami",
-    "Culture",
-    "संस्कृति"
-   ],
-   "cat": "culture",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -2167,28 +2144,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Major Road Sections Blocked Due to Landslides, Floods, and Road Maintenance",
-   "summary": "Kathmandu. Major road sections across the country are blocked due to landslides, floods, and road maintenance and upgrades. Nepal Police,...",
-   "link": "http://english.ratopati.com/story/91802/landslides-and-road-repairs-affect-these-highways",
-   "source": "Ratopati EN",
-   "ts": 1797905339,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ghoptevir_55VV7f1ev8.webp",
-   "lang": "en",
-   "hl": "Major Road Sections Blocked Due to Landslides, Floods, and Road Maintenance",
-   "en": "Major Road Sections Blocked Due to Landslides, Floods, and Road Maintenance",
-   "ne": "Major Road Sections Blocked Due to Landslides, Floods, and Road Maintenance",
-   "imp": 3,
-   "tags": [
-    "Landslide",
-    "RoadBlock"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Nepalis need safer, more reliable public transport now: The Kathmandu Post",
@@ -2847,17 +2802,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797303073.631634,
-   "en": "Nepal flash floods sweep away houses",
-   "ne": "Nepal flash floods sweep away houses",
-   "link": "https://www.newagebd.net/post/south-asia/317567/articlelist/156",
-   "source": "New Age BD",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797303694.7338707,
    "en": "विशेष अधिवेशन आह्वानको माग गर्दै राष्ट्रपतिसमक्ष ७६ सांसदको समावेदन",
@@ -11591,10 +11535,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797908504.320875,
+   "en": "Major Roads Blocked Across Nepal Due to Landslides, Floods, and Upgrades",
+   "ne": "Major Roads Blocked Across Nepal Due to Landslides, Floods, and Upgrades",
+   "link": "http://english.ratopati.com/story/91802/landslides-and-road-repairs-affect-these-highways",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797907904,
- "pending_since": null,
+ "updated": 1797908505,
+ "pending_since": 1797908481.1656945,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
