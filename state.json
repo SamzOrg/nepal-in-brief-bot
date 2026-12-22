@@ -2048,27 +2048,6 @@
    "hits": 1
   },
   {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5iaEJLMFNkWDZhM3U2TDdvUjk1bUloV1B5YmNvbzJJamtzVTZuX25BXzAyT0xUUGRwZEJYT250ZDNpMnYzZ3pzVGZPVW55X1R6N0hDWlgwUkQxUGtNWjlVUEpGcFRkalVHMzVOeWF3?oc=5",
-   "source": "myRepublica",
-   "ts": 1797952214,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Nepal improves in ICC ODI rankings",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQa1N2X0l3TDNGM0RvM3pOZnNEbFFKZzBxWXpSZnZtVExQM2pid1ZsWDRpMV9hSWMwTk02MDNRS0dBNl9WOGVObTJHQWNPWjZn?oc=5",
@@ -2088,29 +2067,6 @@
     "क्रिकेट"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "India and Nepal review defence ties, discuss military equipment supplies and joint exercises",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWHBzOTh2OUV0VDhGQnRTSzhaY1FsZGgwMGM5WnltQ29TOGhBQ2pBRkFycHVxQ3NGZG5PQ2RzWGJaSERFcGFOU0wwU2xsc2V6YzBId3JRX1dYcEdzYkJSd0plQWpuaHhKUE5oeE96SDJJSVFnLWk4eE1OS3lVemJhaDRDVXJkcjkyMHJ2ZVJOWnhxQnRYVHFJekZQRmxrbE13QUpGUEhzMkp1Ml9HZ0ctd3FyM2UzTDBJREhfWVBvYVlNMm5UZGlMMVZ4dDVwLTRtS1lndVUwcGlNRm820gHqAUFVX3lxTE5nMHpfZXZab3pxRm5obFZkT1RLSk80dnNlczJwNmZRMno1R215M2FUVHFuejZneGR0enJXNUxyMUpMdUJRMVZVQnN6NUFBcmJSZ0o1M2dlTURSVk9VNWxwQ3BTRk02LXBqYTR0cXJ4YXRqcFQ1cG00YmRNRDBCOUlXdnowLTBsM2tadXVMdVlKbGZiWndic3lfaGJDQlNJX2QzNUFpUmdFV3d2ZDlvZ0hWbFg3RzltLTVMeTl2X3hySDFSbUF1SVVWUVFBbjh5WWJTc2NGTDRBQTdmVk05YThiRDl6Nl9FVUQwZw?oc=5",
-   "source": "Defence Watch",
-   "ts": 1797962134,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India and Nepal review defence ties, discuss military equipment supplies and joint exercises",
-   "en": "India and Nepal review defence ties, discuss military equipment supplies and joint exercises",
-   "ne": "India and Nepal review defence ties, discuss military equipment supplies and joint exercises",
-   "imp": 3,
-   "tags": [
-    "India",
-    "Nepal",
-    "DefenceTies"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2187,17 +2143,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797375690.5474713,
-   "en": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
-   "ne": "IMF approves $105bn fund for Nepal as relief amid devastating floods",
-   "link": "https://newsonair.gov.in/imf-approves-105bn-fund-for-nepal-as-relief-amid-devastating-floods/",
-   "source": "News On AIR",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797376254.9976218,
    "en": "DDC to launch Pokhara production within a month, claims financial recovery",
@@ -10964,9 +10909,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797981056.7167337,
+   "en": "India and Nepal hold 17th security meeting in Kathmandu to review defence ties",
+   "ne": "India and Nepal hold 17th security meeting in Kathmandu to review defence ties",
+   "link": "https://www.defencewatch.in/defence-news/geopolitics/india-and-nepal-review-defence-ties-discuss-military-equipment-supplies-and-joint-exercises",
+   "source": "Defence Watch",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1797980492,
+ "updated": 1797981057,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
