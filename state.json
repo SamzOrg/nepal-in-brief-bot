@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134631": 1797750083.9561088,
-  "https://baahrakhari.com/detail/510655": 1797750083.9561088,
-  "https://baahrakhari.com/detail/510653": 1797750083.9561088,
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2J3OVpJT3ctSXNCTXJGM1c0SmtUSHR5T1RPU1V4V0JJS3JwQ2NyZTRDSGU4Q1Vfb1lTUEthTE92dDF6RUNqYmMtSmd5TE5GZ1RPanNGakV6MWI4Mm1rYVVRbHpCNnRUY0YzbkhEeTN4T19PRmJwNzVDdFU2ZHZvOWJEbE9MQUVqaWlyNnhSSzdpQQ?oc=5": 1797750083.9561088,
-  "https://theannapurnaexpress.com/story/69753": 1797750083.9561088,
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEhlTnE5X2tVazFqWklvRmFGRW1oQ1ZqZWZJMkE4VEVlUl9hUy15SE10dG5HWHltbmtVRWdROF9pWU1yQlFwQW9LdlR2TXRmQTJlX3c5TC15RVZQSDU4SW44VWFoazZ6cVRzdVY2SjBxc0JIZUcxbXVYNEtCZ21ndzluOG92SFZHZmxnbzV5VFdpM0Q5NE85cEFSeFRPTmJXc05OanBsWEpGQQ?oc=5": 1797750083.9561088,
   "http://english.ratopati.com/story/91657/dozens-of-actresses-seen-on-the-same-ramp-photos": 1797750667.9675152,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE80MDVZZ0oxaFpEVUxtdDdyUm00emo4bmFtb0Y0ZVo4dmJmcXlRYlBCVGNVVXNQdXVIQ0V2cEZyaVUzR1EzZXIweDRaM0ExTWRjOVoyeUJ3dzdWYzRwRnk5djZYbmhZSkJWd08ybDFKMXdBYWl3d0Facw?oc=5": 1797750667.9675152,
   "https://thehimalayantimes.com/nepal/nepals-forex-reserves-rise-to-rs-422-trillion-covering-216-months-of-imports": 1797750667.9675152,
@@ -1790,7 +1784,9 @@
   "https://gorkhapatraonline.com/news/233589": 1797922250.126827,
   "https://www.setopati.com/kinmel/banking/405409": 1797922250.126827,
   "http://english.ratopati.com/story/91815/six-governments-in-four-years-in-madhesh-disappointment-among-the-people": 1797922250.126827,
-  "https://english.onlinekhabar.com/nepali-workers-qatar-stories.html": 1797922250.126827
+  "https://english.onlinekhabar.com/nepali-workers-qatar-stories.html": 1797922250.126827,
+  "https://gorkhapatraonline.com/news/233593": 1797922885.5428524,
+  "https://www.setopati.com/kinmel/information-technology/405412": 1797922885.5428524
  },
  "queue": [
   {
@@ -2334,29 +2330,6 @@
    "hits": 1
   },
   {
-   "title": "Former Portugal manager Martinez named US coach",
-   "summary": "Former Portugal and Belgium manager Roberto Martinez will take over as the US men's national team coach, US Soccer announced on Monday, replacing Mauricio Pochettino, who departed in November, Reuters reported. Martinez...",
-   "link": "https://theannapurnaexpress.com/story/69818",
-   "source": "Annapurna Express",
-   "ts": 1797893470.854064,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Former Portugal manager Martinez named US coach",
-   "en": "Former Portugal manager Martinez named US coach",
-   "ne": "Former Portugal manager Martinez named US coach",
-   "imp": 1,
-   "tags": [
-    "Martinez",
-    "USSoccer",
-    "Portugal"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Supreme Court Gives States 3 Months to Implement Road Safety Rules Amidst Rising Fatalities",
    "summary": "New Delhi. As road accidents in India are causing an average of 506 deaths daily, the Supreme Court has given...",
    "link": "http://english.ratopati.com/story/91806/an-average-of-506-people-die-every-day-in-road-accidents-in-india",
@@ -2426,29 +2399,6 @@
    "hits": 1
   },
   {
-   "title": "Raphinha driving Barcelona title charge after latest position switch",
-   "summary": "Barcelona head into the winter break with an eight-point lead over second-placed Real Madrid in LaLiga, propelled by Raphinha's fine form in front of goal, Reuters reported. Arguably no player embodies the aggressive...",
-   "link": "https://theannapurnaexpress.com/story/69817",
-   "source": "Annapurna Express",
-   "ts": 1797893470.854064,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Raphinha driving Barcelona title charge after latest position switch",
-   "en": "Raphinha driving Barcelona title charge after latest position switch",
-   "ne": "Raphinha driving Barcelona title charge after latest position switch",
-   "imp": 1,
-   "tags": [
-    "Raphinha",
-    "Barcelona",
-    "LaLiga"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Minister Sunil Lamsal Inspects Development Projects in Jhapa and Morang",
    "summary": "Biratnagar. Balendra Shah (Balen), after being elected from Jhapa Constituency Number 5 and assuming the responsibility of Prime Minister of...",
    "link": "http://english.ratopati.com/story/91805/minister-of-physical-infrastructure-lamsals-three-day-visit-to-jhapa-and-morang-what-did-he-accomplish",
@@ -2468,52 +2418,6 @@
     "Development"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Man City appeal hearing ends, decision due next month",
-   "summary": "Manchester City's appeal hearing against a verdict that the club broke more than 100 Premier League financial rules has concluded and a decision is expected next month, Sky Sports and the BBC reported on Monday,...",
-   "link": "https://theannapurnaexpress.com/story/69816",
-   "source": "Annapurna Express",
-   "ts": 1797893470.854064,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Man City appeal hearing ends, decision due next month",
-   "en": "Man City appeal hearing ends, decision due next month",
-   "ne": "Man City appeal hearing ends, decision due next month",
-   "imp": 1,
-   "tags": [
-    "ManchesterCity",
-    "PremierLeague",
-    "Appeal"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Neymar extends Santos contract through 2027",
-   "summary": "Neymar has extended his contract with Santos through December 2027, the Brazilian club said on Monday, keeping the forward at his boyhood team for their return to the Copa Libertadores, Reuters reported. The 34-year-old...",
-   "link": "https://theannapurnaexpress.com/story/69815",
-   "source": "Annapurna Express",
-   "ts": 1797893470.854064,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Neymar extends Santos contract through 2027",
-   "en": "Neymar extends Santos contract through 2027",
-   "ne": "Neymar extends Santos contract through 2027",
-   "imp": 1,
-   "tags": [
-    "Neymar",
-    "Santos",
-    "Brazil"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3154,7 +3058,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "सुधारलाई अर्थमन्त्रीको एकमहिने 'अल्टिमेटम'",
@@ -4259,28 +4163,6 @@
    "hits": 1
   },
   {
-   "title": "Why did Rabi-Balen meeting fail to take place?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2o3SkVQYWtvTnNxNXF3QU5KdzQ0UGhJR2I1QnlDVUt4dmVma0JkYnNXYm5MdTE2U1ZXdmpwWEdiSGtIcFJ6UUlKOG1fRndsY01BNDJRRnlsX0JsSVBjUklEcUluRHFyN3JOT3gtRlR3QUdINVdfdndjYnhEV2J2aVVpeV9LUFIyV1V5Sk0zUXc3QWZISWhKMk0yUzkwbDlhM0VLSVVDVQ?oc=5",
-   "source": "myRepublica",
-   "ts": 1797916560,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Why did Rabi-Balen meeting fail to take place?",
-   "en": "Why did Rabi-Balen meeting fail to take place?",
-   "ne": "Why did Rabi-Balen meeting fail to take place?",
-   "imp": 3,
-   "tags": [
-    "RabiLamichhane",
-    "BalenShah"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "हड्डी खिइएर अपाङ्गता हुनेको सङ्ख्या बढ्दै",
    "summary": "बैतडी, पुस ७ गते । सुदूरपश्चिम प्रदेशमा अपाङ्गता तथा शारीरिक अशक्तताको मुख्य कारण हड्डी खिइने समस्या देखिएको छ । खानपानमा क्याल्सियम तथा भिटामिन 'डी' जस्ता पोषण तत्वको कमी, पुरानो...",
    "link": "https://gorkhapatraonline.com/news/233581",
@@ -5068,7 +4950,7 @@
    "cat": "tech",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सुडानमा बजार र फुटबल मैदानमा भएको ड्रोन आक्रमणमा ४३ जनाको ज्यान गयो",
@@ -5292,17 +5174,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797317460.1389253,
-   "en": "Dhulikhel-Khawa road section closed for 20 days for upgrading",
-   "ne": "Dhulikhel-Khawa road section closed for 20 days for upgrading",
-   "link": "https://english.khabarhub.com/2026/15/579426/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797318098.8060021,
    "en": "Rajendra Lingden Wins RPP Presidency in Eighth General Convention",
@@ -14025,10 +13896,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797922893.9405196,
+   "en": "Special House session Wednesday as Rabi-Balen meeting fails to occur",
+   "ne": "Special House session Wednesday as Rabi-Balen meeting fails to occur",
+   "link": "https://www.myrepublica.nagariknetwork.com/news/why-did-rabi-balen-meeting-fail-to-take-place-78-26.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797922264,
- "pending_since": null,
+ "updated": 1797922894,
+ "pending_since": 1797922885.5428524,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
