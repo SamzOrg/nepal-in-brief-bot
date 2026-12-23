@@ -1743,7 +1743,9 @@
   "https://www.setopati.com/social/405462": 1797990664.5811014,
   "https://www.ujyaaloonline.com/detail/134718": 1797990664.5811014,
   "https://kathmandupost.com/sports/2026/12/23/shukra-overtakes-rahul-bhuwan-to-lead-surya-nepal-central-open": 1797990664.5811014,
-  "https://kathmandupost.com/national/2026/12/23/government-prepares-to-grant-non-resident-nepalis-property-rights-on-par-with-nepali-citizens": 1797990664.5811014
+  "https://kathmandupost.com/national/2026/12/23/government-prepares-to-grant-non-resident-nepalis-property-rights-on-par-with-nepali-citizens": 1797990664.5811014,
+  "https://theannapurnaexpress.com/story/69853": 1797991283.5318503,
+  "https://theannapurnaexpress.com/story/69855": 1797991283.5318503
  },
  "queue": [
   {
@@ -2134,30 +2136,6 @@
    ],
    "cat": "economy",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Roads Affected by Floods and Maintenance in Gandaki and Bagmati Provinces",
-   "summary": "Kathmandu. Various main road sections in Gandaki and Bagmati provinces have been fully or partially affected due to floods and...",
-   "link": "http://english.ratopati.com/story/91854/obstructions-on-various-highways-here-are-the-latest-details",
-   "source": "Ratopati EN",
-   "ts": 1797987684,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/ghoptebhir-pahiro-prithivi-highway_nepal-photo-library_hiralal-gurung-1_2SEJRTjvg2.webp",
-   "lang": "en",
-   "hl": "Roads Affected by Floods and Maintenance in Gandaki and Bagmati Provinces",
-   "en": "Roads Affected by Floods and Maintenance in Gandaki and Bagmati Provinces",
-   "ne": "Roads Affected by Floods and Maintenance in Gandaki and Bagmati Provinces",
-   "imp": 3,
-   "tags": [
-    "Gandaki",
-    "Bagmati",
-    "Roads",
-    "Floods"
-   ],
-   "cat": "disaster",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2756,6 +2734,29 @@
    ],
    "cat": "economy",
    "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Lebanon's ex-PM among more than 50 accused of murder over Beirut blast",
+   "summary": "Former Lebanese Prime Minister Hassan Diab is among more than 50 former officials who have been accused of murder and other offences in a judge's indictment over the deadly 2020 Beirut port explosion, Aljazeera...",
+   "link": "https://theannapurnaexpress.com/story/69855",
+   "source": "Annapurna Express",
+   "ts": 1797976885.0116124,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Lebanon's ex-PM among more than 50 accused of murder over Beirut blast",
+   "en": "Lebanon's ex-PM among more than 50 accused of murder over Beirut blast",
+   "ne": "Lebanon's ex-PM among more than 50 accused of murder over Beirut blast",
+   "imp": 1,
+   "tags": [
+    "Lebanon",
+    "BeirutBlast",
+    "Murder"
+   ],
+   "cat": "world",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -11494,9 +11495,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797991289.3699675,
+   "en": "Roads in Gandaki and Bagmati Provinces Affected by Floods and Maintenance",
+   "ne": "Roads in Gandaki and Bagmati Provinces Affected by Floods and Maintenance",
+   "link": "http://english.ratopati.com/story/91854/obstructions-on-various-highways-here-are-the-latest-details",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797990669,
+ "updated": 1797991290,
  "pending_since": 1797990664.5811014,
  "fb_blocks": [
   1790350880.4125228,
