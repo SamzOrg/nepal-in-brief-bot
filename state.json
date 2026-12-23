@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/405382": 1797858088.7388573,
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVlaYjJacnR4TERTU3R1LUZ0Z3NQbHVwclY1Qk5JdVZtMHZBSHJCTkdJYUlLdmdLS1pDbE1NbEVPQms0Y3EyOEJxZFN3emZLM1gwNlpNTFlvMkxkaFVJalFPaVJyT3d2V3JmZVhXV0EyZE9aNTJMSVVyQUo4YnpsVC1LcThsNVV5bUdIN3VVamRrUGJMMWN5M2JNcUpxTTVoVWpFakx3?oc=5": 1797858088.7388573,
-  "https://english.khabarhub.com/2026/21/580358/": 1797858088.7388573,
-  "https://theannapurnaexpress.com/story/69808": 1797858088.7388573,
   "https://www.setopati.com/politics/405383": 1797858655.9349582,
   "https://www.setopati.com/politics/405381": 1797858655.9349582,
   "https://baahrakhari.com/detail/510817": 1797858655.9349582,
@@ -1811,7 +1807,8 @@
   "http://english.ratopati.com/story/91929/the-middlemans-quilt-on-the-farmers-sweat": 1798030257.8489516,
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNb2pEOVh2Ykc0ZzFrYmNLSkRBRVVlZU9BU1BuaFRTWEUzdU4tdzlPLUVkaFhBWFEyR1BDbkJwcW5rTW5fMXZMNDJOdmxvYXR4X0FqTmlpM0NHZGN0eDBoM3dqZVFRQXJ5TXlJdzg0Y2xYeTN5QXRmZW1TaUlxNlpxb2pSY1BXMWZia2RBaHBsWlJTU25MUGM5QjdqVXhna2F0U0pDejNoaU1aLUJxRDlxNkh2NV90RWJkdHFnenlhMldlYndSa0x5QlZVTVRiRUgtdWc?oc=5": 1798030257.8489516,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2JLNUZyUDR4VWY3X3dON2Z3R1hwYWozREVzS0NaVlNFVWtNRV9qbGhWc2FudUJXSWlhN3hXSGJncWI4Y3d6eElEQUR3Y29XR2lwV0dfOGhRY2F5Rld1M2FuQzZjZzVJVnExczNIZDdaWF9TYWhWX2ZibUd6VXlNR2E3T1RudVcxVG5GMWVYYmJablVLSlcxQUpKTVMyR1o2R1I4QzJWZU0xSGZXSERhc1BGdkUyRnZRMHhWLWRsYnJvR2lCRUVVRHdR?oc=5": 1798030257.8489516,
-  "https://baahrakhari.com/detail/511057": 1798030257.8489516
+  "https://baahrakhari.com/detail/511057": 1798030257.8489516,
+  "https://gorkhapatraonline.com/news/233753": 1798030891.7198746
  },
  "queue": [
   {
@@ -1859,29 +1856,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Four Dead in West Bengal Steel Plant Gas Leak",
-   "summary": "West Bengal. At least four people have died and some workers have fallen ill due to a carbon monoxide gas...",
-   "link": "http://english.ratopati.com/story/91867/four-killed-in-toxic-gas-leak-at-steel-factory",
-   "source": "Ratopati EN",
-   "ts": 1798002079,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/india-map_fuq7GLhm0D.webp",
-   "lang": "en",
-   "hl": "Four Dead in West Bengal Steel Plant Gas Leak",
-   "en": "Four Dead in West Bengal Steel Plant Gas Leak",
-   "ne": "Four Dead in West Bengal Steel Plant Gas Leak",
-   "imp": 1,
-   "tags": [
-    "WestBengal",
-    "GasLeak",
-    "India"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "आलु तितेकरेला विवाह",
@@ -1949,98 +1923,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Third edition of Everest Women's Volleyball League to begin on January 15",
-   "summary": "Kathmandu, December 23 The third edition of the Red Bull Everest Women's Volleyball League will be held from January 15 to 24. The tournament will take place at the covered hall of Dasharath Stadium in Tripureshwor,...",
-   "link": "https://english.onlinekhabar.com/everest-womens-volleyball-league-2.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798001911,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/ewvl-2026.png",
-   "lang": "en",
-   "hl": "Third edition of Everest Women's Volleyball League to begin on January 15",
-   "en": "Third edition of Everest Women's Volleyball League to begin on January 15",
-   "ne": "Third edition of Everest Women's Volleyball League to begin on January 15",
-   "imp": 3,
-   "tags": [
-    "EverestWomensVolleyball",
-    "Volleyball",
-    "भलिबल"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "हाते कागज उद्योगमा कच्चा पदार्थ अभाव",
-   "summary": "गोरखा समाचारदातागोरखा, पुस ८ गते । नेपाली हाते कागज उद्योगबाट उत्पादित कागज बिक्रीका लागि बजार अभाव छैन । उत्पादित कागजले मूल्य नपाउने चिन्ता पनि छैन तर उद्योग सञ्चालनका लागि आवश्य...",
-   "link": "https://gorkhapatraonline.com/news/233705",
-   "source": "Gorkhapatra",
-   "ts": 1798002042,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397804/conversions/777-original.jpg",
-   "lang": "ne",
-   "hl": "हाते कागज उद्योगमा कच्चा पदार्थ अभाव",
-   "en": "हाते कागज उद्योगमा कच्चा पदार्थ अभाव",
-   "ne": "हाते कागज उद्योगमा कच्चा पदार्थ अभाव",
-   "imp": 2,
-   "tags": [
-    "HandmadePaper",
-    "RawMaterials",
-    "हातेकागज"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सेवा प्रवाहमा जिम्मेवार बन्न आग्रह",
-   "summary": "मकवानपुर समाचारदातामकवानपुर, पुस ८ गते । बागमती प्रदेशका मुख्यमन्त्री किरण थापामगरले सार्वजनिक बिदाबाहेकका कार्यदिनमा कार्यालय नछाड्न र विशेष कामबाहेक बिदा नलिन सरकारी कर्मचारीलाई...",
-   "link": "https://gorkhapatraonline.com/news/233704",
-   "source": "Gorkhapatra",
-   "ts": 1798001910,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397803/conversions/Untitled-1-original.jpg",
-   "lang": "ne",
-   "hl": "सेवा प्रवाहमा जिम्मेवार बन्न आग्रह",
-   "en": "सेवा प्रवाहमा जिम्मेवार बन्न आग्रह",
-   "ne": "सेवा प्रवाहमा जिम्मेवार बन्न आग्रह",
-   "imp": 2,
-   "tags": [
-    "PublicService",
-    "Governance",
-    "सेवाप्रवाह"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "कोरला नाकामा रोकिएका सामान नेपाल भित्रिन थाले",
-   "summary": "मुस्ताङ, पुस ८ गते । चिनियाँ भन्सार एजेन्टको विरोधका कारण करिब तीन सातादेखि प्रभावित बनेको मुस्ताङको कोरला नाकाबाट सामान पैठारी पुनः सुरु भएको छ । चीनको तिब्बत हुँदै नेपालतर्फ निर्...",
-   "link": "https://gorkhapatraonline.com/news/233703",
-   "source": "Gorkhapatra",
-   "ts": 1798001571,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397802/conversions/korola-original.jpg",
-   "lang": "ne",
-   "hl": "कोरला नाकामा रोकिएका सामान नेपाल भित्रिन थाले",
-   "en": "कोरला नाकामा रोकिएका सामान नेपाल भित्रिन थाले",
-   "ne": "कोरला नाकामा रोकिएका सामान नेपाल भित्रिन थाले",
-   "imp": 3,
-   "tags": [
-    "Korala",
-    "Customs",
-    "कोरलानाका"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -4331,29 +4213,6 @@
    "hits": 1
   },
   {
-   "title": "New Blueprint for a Legacy Giant: Golyan Group Elevates Key Leaders in 2027 Overhaul",
-   "summary": "KATHMANDU, December 23 - The Golyan Group has announced a new management structure set to take effect on January 1, 2027, as part of its efforts to streamline operations and strengthen corporate leadership.Under the...",
-   "link": "https://theannapurnaexpress.com/story/69874",
-   "source": "Annapurna Express",
-   "ts": 1798002088.3630874,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "New Blueprint for a Legacy Giant: Golyan Group Elevates Key Leaders in 2027 Overhaul",
-   "en": "New Blueprint for a Legacy Giant: Golyan Group Elevates Key Leaders in 2027 Overhaul",
-   "ne": "New Blueprint for a Legacy Giant: Golyan Group Elevates Key Leaders in 2027 Overhaul",
-   "imp": 2,
-   "tags": [
-    "GolyanGroup",
-    "Business",
-    "Leadership"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "CPN (UML) Spokesperson Lekhraj Bhatta States Top Bahadur Rayamajhi Appointed to Central and Standing Committees",
    "summary": "Kathmandu. CPN (UML) Deputy General Secretary and Spokesperson Lekhraj Bhatta stated that Top Bahadur Rayamajhi was deemed to have been...",
    "link": "http://english.ratopati.com/story/91918/top-bahadur-rayamajhi-was-nominated-considering-him-to-have-been-wronged-spokesperson-bhatta",
@@ -4395,29 +4254,6 @@
     "Parliament"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Click, Credit, Connect: nBank Turns Four with a Bold New Vision",
-   "summary": "Kathmandu: Nabil Bank Limited's integrated digital banking platform, nBank, has celebrated its fourth anniversary by unveiling a bold new tagline, \"Make It Happen.\" The refreshed brand message underscores the bank's...",
-   "link": "https://theannapurnaexpress.com/story/69872",
-   "source": "Annapurna Express",
-   "ts": 1798002088.3630874,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Click, Credit, Connect: nBank Turns Four with a Bold New Vision",
-   "en": "Click, Credit, Connect: nBank Turns Four with a Bold New Vision",
-   "ne": "Click, Credit, Connect: nBank Turns Four with a Bold New Vision",
-   "imp": 2,
-   "tags": [
-    "NBank",
-    "GlobalIMEBank",
-    "Banking"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4558,7 +4394,7 @@
    "cat": "society",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एमाले पोखरामा विवाद, नेतृत्व चयन अन्यौलमा",
@@ -5757,29 +5593,6 @@
    "cat": "tech",
    "val": 2,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Homeless people stage protest against government at Maitighar",
-   "summary": "Homeless and landless people from across the Kathmandu Valley staged a pressure rally against the government and parliament on Wednesday, demanding that their rights be guaranteed.The rally began at Maitighar Mandala in...",
-   "link": "https://theannapurnaexpress.com/story/69880",
-   "source": "Annapurna Express",
-   "ts": 1798008668.5205877,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Homeless people stage protest against government at Maitighar",
-   "en": "Homeless people stage protest against government at Maitighar",
-   "ne": "Homeless people stage protest against government at Maitighar",
-   "imp": 3,
-   "tags": [
-    "HomelessProtest",
-    "Maitighar",
-    "Government"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -7107,17 +6920,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797425469.5687537,
-   "en": "Election Commission likely to reject Deuba faction's new Nepali Congress committee record update in Kathmandu",
-   "ne": "Election Commission likely to reject Deuba faction's new Nepali Congress committee record update in Kathmandu",
-   "link": "https://english.onlinekhabar.com/ec-unlikely-recognise-deuba-faction.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797426097.0576522,
    "en": "Nepal: Ruling RSP Questions President's Decision to Summon Parliament, But Says It Will Respect the Move",
@@ -15862,9 +15664,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798030895.3846157,
+   "en": "Homeless and landless people stage protest against government at Maitighar",
+   "ne": "Homeless and landless people stage protest against government at Maitighar",
+   "link": "https://theannapurnaexpress.com/story/69880",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798030264,
+ "updated": 1798030897,
  "pending_since": 1798029652.1027288,
  "fb_blocks": [
   1790350880.4125228,
