@@ -1839,29 +1839,6 @@
  },
  "queue": [
   {
-   "title": "महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
-   "summary": "सिराज खान बाँके, पुस ८ गते । लुम्बिनी प्रदेशका मुख्यमन्त्री चेत नारायण आचार्यले आर्थिक बिकासका लागि स्थानीयस्तरमा आयोजना गरिने मेला महोत्सवको ठुलो महत्त्व रहेको बताउनु भएको छ। बाँक...",
-   "link": "https://gorkhapatraonline.com/news/233761",
-   "source": "Gorkhapatra",
-   "ts": 1798039356,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397899/conversions/unnamed-original.jpg",
-   "lang": "ne",
-   "hl": "महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
-   "en": "महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
-   "ne": "महोत्सवले आर्थिक गतिविधि चलायमान बनाउँछ: मुख्यमन्त्री आचार्य",
-   "imp": 2,
-   "tags": [
-    "Festival",
-    "Economy",
-    "Acharya"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "घरेलु मदिराको व्यावसायिक उत्पादनतर्फ कोसी सरकार",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511074",
@@ -2269,29 +2246,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal's Immunization Review Identifies Three Governance Gaps Across Federal System",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTZCYnNEb3NOSVVudmZPcHFRcVJZZzZ0N1ZPUk9sNGlJbFE2WUFCcFVlWUEzbjlpcmQ2djBXaUlpSkZDSTd4RGdIaDZoX19YaWFrXzBNQTVkbWxuSEZ2SWl5UEN1VFBEcFlQOWdoR1VMODkyZHhleUFjaWI4NmJKelhmRFJ2SlBtV3RldkZBLWJfd3hfZUZLLUdJei0tbExDYTRpY1Zzb0JQUQ?oc=5",
-   "source": "Bioengineer.org",
-   "ts": 1798048857,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's Immunization Review Identifies Three Governance Gaps Across Federal System",
-   "en": "Nepal's Immunization Review Identifies Three Governance Gaps Across Federal System",
-   "ne": "Nepal's Immunization Review Identifies Three Governance Gaps Across Federal System",
-   "imp": 3,
-   "tags": [
-    "Immunization",
-    "Governance",
-    "Nepal"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बुद्धकाजी श्रेष्ठ",
    "summary": "काठमाडौँ, पुस ८ गते । स्वास्थ्य बीमा बोर्डको कार्यकारी निर्देशकमा बीमा क्षेत्रका विज्ञ प्राध्यापक बुद्धकाजी श्रेष्ठ नियुक्त हुनुभएको छ ।मन्त्रीपरिषद्को पछिल्लो बैठकले श्रेष्ठलाई बो...",
    "link": "https://www.gorkhapatraonline.com/news/233762",
@@ -2339,17 +2293,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797463263.8329852,
-   "en": "फिफाको ६ अर्ब ४० करोड डलर लगानी, नेपालले पनि १ करोड डलर पाउने",
-   "ne": "फिफाको ६ अर्ब ४० करोड डलर लगानी, नेपालले पनि १ करोड डलर पाउने",
-   "link": "https://www.setopati.com/sports/football/405005",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797463890.4752371,
    "en": "Water Flow Increasing in Nepal, Risks Also Rising",
@@ -11083,9 +11026,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798068694.4551575,
+   "en": "Nepal Immunization Review Finds Three Governance Gaps",
+   "ne": "Nepal Immunization Review Finds Three Governance Gaps",
+   "link": "https://bioengineer.org/nepals-immunization-review-identifies-three-governance-gaps-across-federal-system/",
+   "source": "Bioengineer.org",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798068059,
+ "updated": 1798068697,
  "pending_since": 1798067453.3805857,
  "fb_blocks": [
   1790350880.4125228,
