@@ -2087,29 +2087,6 @@
    "hits": 1
   },
   {
-   "title": "बालेनले भने- समास्या समाधान गर्न आएका हौँ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511085",
-   "source": "Baahrakhari",
-   "ts": 1798047994,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बालेनले भने- समास्या समाधान गर्न आएका हौँ",
-   "en": "बालेनले भने- समास्या समाधान गर्न आएका हौँ",
-   "ne": "बालेनले भने- समास्या समाधान गर्न आएका हौँ",
-   "imp": 3,
-   "tags": [
-    "BalenShah",
-    "Kathmandu",
-    "बालेन"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Bowdoin College grad to serve with Peace Corps in Nepal",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVFrTzNDc3ZuTWYxRnlqbVVuWjh2Q1g3elF3NXc5WXdyeHpJSWRETFktajJ2Zlo3bXFoTjJMNGM1aVJUUUhXUnZjQkdBRjRyLXNnUklrODkxODgxQUdvOF9adVBFMkhGZExtYUQzU0o4dWZ1bVdxaFhfd3R6aENlcHBndWtFV1M0cldkcGQ4dzRfZVQyaWxwLU5nbw?oc=5",
@@ -2293,17 +2270,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797463890.4752371,
-   "en": "Water Flow Increasing in Nepal, Risks Also Rising",
-   "ne": "Water Flow Increasing in Nepal, Risks Also Rising",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVjc5bW1KQTBiMkVIanEySF9RVDJGRUhCcUlvYThEamZKaDgwSG8yaVF6am1zY1E0TWhJN0dmTENCb2hSY2EtWE55YVZvVEU4VmFSaHctdW5oWHVJN2V5ZllEOUFGNWozVWw4dWNabkdSUEFqMkhiVEVGYV9QRlc0UklLaE5Ldm1reExrMWIyZHBUaFFxMThYaFlLVTE1WG5rb1JmOWpvblpndjRXS3NGdQ?oc=5",
-   "source": "Ekantipur",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797464481.6112509,
    "en": "Nepal Foreign Minister condemns Israeli attack killing three peacekeepers",
@@ -11037,9 +11003,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798069255.0192535,
+   "en": "प्रधानमन्त्री बालेनले भने- समस्या समाधान गर्न आएका हौँ",
+   "ne": "प्रधानमन्त्री बालेनले भने- समस्या समाधान गर्न आएका हौँ",
+   "link": "https://baahrakhari.com/detail/511085",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798068697,
+ "updated": 1798069256,
  "pending_since": 1798067453.3805857,
  "fb_blocks": [
   1790350880.4125228,
