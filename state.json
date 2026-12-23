@@ -3362,29 +3362,6 @@
    "hits": 1
   },
   {
-   "title": "डिजिटल बैंकिङमा एआईले साइबर सुरक्षाको जोखिम बढाउँदै",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510968",
-   "source": "Baahrakhari",
-   "ts": 1797992705,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "डिजिटल बैंकिङमा एआईले साइबर सुरक्षाको जोखिम बढाउँदै",
-   "en": "डिजिटल बैंकिङमा एआईले साइबर सुरक्षाको जोखिम बढाउँदै",
-   "ne": "डिजिटल बैंकिङमा एआईले साइबर सुरक्षाको जोखिम बढाउँदै",
-   "imp": 3,
-   "tags": [
-    "DigitalBanking",
-    "CyberSecurity",
-    "साइबरसुरक्षा"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "किन चर्किँदै छ एआईलाई मानव नियन्त्रणमा राख्नेबारेको बहस?",
    "summary": "अहिले विश्वका शक्तिशाली नेता तथा एआई निर्माता कम्पनीहरू एआईको विकासक्रमलाई सुस्त बनाउने र यसलाई मानव नियन्त्रणमा राख्नेबारेको बहसमा व्यस्त छन्। एआईको बढ्दो प्रयोगले निम्त्याउन सक्ने खतराहरू के कस्ता छन्?",
    "link": "https://www.setopati.com/kinmel/information-technology/405435",
@@ -3477,17 +3454,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797390091.8359518,
-   "en": "Tatopani border crossing between Nepal and China reopens for five days",
-   "ne": "Tatopani border crossing between Nepal and China reopens for five days",
-   "link": "http://english.ratopati.com/story/91045/tatopani-border-crossing-to-open-for-five-days-from-today",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797390658.3929026,
    "en": "एमाले कोसी संसदीय दलको विवाद आज टुंग्याइने, नभए प्रदेशसभा विघटनको जोखिम",
@@ -12221,9 +12187,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797995452.8150313,
+   "en": "डिजिटल बैंकिङमा कृत्रिम बुद्धिमत्ताको विकासले साइबर सुरक्षा र इन्क्रिप्सनमा बझायो जोखिम",
+   "ne": "डिजिटल बैंकिङमा कृत्रिम बुद्धिमत्ताको विकासले साइबर सुरक्षा र इन्क्रिप्सनमा बझायो जोखिम",
+   "link": "https://baahrakhari.com/detail/510968",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1797994897,
+ "updated": 1797995454,
  "pending_since": 1797994889.352974,
  "fb_blocks": [
   1790350880.4125228,
