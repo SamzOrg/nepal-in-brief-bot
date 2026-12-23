@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/510736": 1797824451.2970426,
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdTdicTFOOXk2blZRS09lR0ZaVUp6SWVueEdJc3RXYURCWllWNTRrb2RZUlJOZnlJVi01ajdHSXpHUWRROGJIT0NSNE1Za0pCSHBudmF1YkJYbVg4RFpZOVlsb2ZjZUQ2MmZzQmRUNGJudUREZm9od2NtNE5wT1Y2TlhvOFNkOU9jeU8yTmlYcGlSS0ctYkFKeHY4QmNfamNBUmlZVW1UanVnQQ?oc=5": 1797824451.2970426,
   "https://baahrakhari.com/detail/510738": 1797825052.4860399,
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWk1ZDluM0lSYU43Y3MzYmJscjdrS1hWQjlTaHBibm9kRDN1Si10Yk5FQ01KZDQtZ0M2ZWo0cmdPMWk4R3ZKNjZteEtacVNGYVEza3FLWGhPTXV3RzdKU1I2cG9RN1pfT3FLcVViOUZpVldyTkc0TkhlSnk4TEJHMFdtdVBDMnY0VFpZTlNpandfWElrUHVoZw?oc=5": 1797825052.4860399,
   "https://www.setopati.com/social/405309": 1797825052.4860399,
@@ -1757,7 +1755,10 @@
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX2tQbHQ3QV9jdEgydkl5YmcwdEFXWm9iMlV4bWxEaHFnZ2dkSWRRdFdNVDhvd3BCaXJrU3l2V0lJYXFpb3d1RzNRWkw1aDRKU3p6RHl4LUNnbVhvSEc5WkI5UHprQjVYbWxTdFdaaEdRZENjR3BtMFpEYnM2WGIzV3RQUGJ5cTBVbWRWZXFPTzJoVllBQXRraG9NeGtuMWk4cnkzNm5n?oc=5": 1797996669.2122114,
   "https://gorkhapatraonline.com/news/233683": 1797996669.2122114,
   "https://gorkhapatraonline.com/news/233682": 1797996669.2122114,
-  "https://gorkhapatraonline.com/news/233681": 1797996669.2122114
+  "https://gorkhapatraonline.com/news/233681": 1797996669.2122114,
+  "http://english.ratopati.com/story/91862/12th-world-shitorio-karate-championship-to-be-held-in-nepal": 1797997253.0237322,
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEhhbTBOTE1mcjItak9ENU11Vzd3YlY1alFtczhBcXY1eERWc1lLUHk1Nk1JWVBLSG1Tc1VGUVZJS0R4ZzFvVjJ6SUlodGt1akk1ZWg2NWUwZjl6UXNjcHNVNkh3RjBJZnVfOHpSS2otMjV6UGFHeU1FRG42MndHeEZ2ZmRfbXdBX0V0d3pDT1NsTDBEZWp1cFhqeklhTHY1VW9WNlkyTVdDUQ?oc=5": 1797997253.0237322,
+  "https://theannapurnaexpress.com/story/69859": 1797997253.0237322
  },
  "queue": [
   {
@@ -3524,29 +3525,6 @@
    "hits": 1
   },
   {
-   "title": "Could air pollution be adding to Nepal's dementia burden?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQclRyLVRydjhhUzhtb1JBNjZwSjlUZmJ3LWlqOE9DMDI2TUU1VnFWMGd6SkFaNEZYY1BNcHZNdzVPYVpqYTNQVmFFclNMajZmczlYN1FTNzNyZUhBZmFfTjBZdEZEZWNCendQUkpFT3VGX0xZWnVvWGM4ekZMSTh5MmM5SVBGRHJBcWhxbExnVzc2c0syNGpUZVRaUnpJVmU4Z3c?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1797995986,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Could air pollution be adding to Nepal's dementia burden?",
-   "en": "Could air pollution be adding to Nepal's dementia burden?",
-   "ne": "Could air pollution be adding to Nepal's dementia burden?",
-   "imp": 3,
-   "tags": [
-    "AirPollution",
-    "Dementia",
-    "Nepal"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
    "summary": "An unprecedented crackdown on AI-assisted cheating in South Korea's recent national university entrance exam known as Suneung has exposed an even deeper problem with assessment itself. Concerns intensified days before...",
    "link": "https://english.onlinekhabar.com/ai-cheating-smart-glass-korea-redesign-exams.html",
@@ -3590,7 +3568,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "MAW Vriddhi opens Nepal's largest EV commercial service center, technical academy in Pepsicola",
@@ -3866,17 +3844,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797391872.6604638,
-   "en": "Nepal prepares new labor pact to send workers to Japan under ESDP",
-   "ne": "Nepal prepares new labor pact to send workers to Japan under ESDP",
-   "link": "https://kathmandupost.com/national/2026/12/16/nepal-moves-to-send-workers-to-japan-under-new-skills-development-scheme",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797392454.3575711,
    "en": "Tiger Attacks Increase in Nepal Amidst Conservation Success",
@@ -12610,10 +12577,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1797997257.4939213,
+   "en": "Nepal Faces Rising Dementia Cases Amid Aging Population And Air Pollution",
+   "ne": "Nepal Faces Rising Dementia Cases Amid Aging Population And Air Pollution",
+   "link": "https://kathmandupost.com/health/2026/12/23/could-air-pollution-be-adding-to-nepal-s-dementia-burden",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1797996677,
- "pending_since": null,
+ "updated": 1797997259,
+ "pending_since": 1797997253.0237322,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
