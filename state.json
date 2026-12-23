@@ -1745,7 +1745,18 @@
   "https://kathmandupost.com/columns/2026/12/22/what-it-really-takes-to-be-mayor": 1797991858.7514956,
   "https://english.khabarhub.com/2026/23/580579/": 1797992001.525309,
   "https://english.khabarhub.com/2026/23/580549/": 1797992452.8930304,
-  "https://theannapurnaexpress.com/story/69857": 1797992452.8930304
+  "https://theannapurnaexpress.com/story/69857": 1797992452.8930304,
+  "https://www.gorkhapatraonline.com/news/233679": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233678": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233677": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233676": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233675": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233674": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233673": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233672": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233671": 1797993068.8039434,
+  "https://www.gorkhapatraonline.com/news/233670": 1797993068.8039434,
+  "https://kathmandupost.com/art-culture/2026/12/23/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96": 1797993068.8039434
  },
  "queue": [
   {
@@ -2344,7 +2355,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "मेयर महर्जनको अभिनन्दन",
@@ -2367,30 +2378,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पूर्वप्रधानन्यायाधीश चोलेन्द्रलाई बयानमा बोलाउँदा प्रहरीले काटेको पत्रमा के छ?",
-   "summary": "अदालतले अनुसन्धानमा सहयोग गर्नु प्रत्येक व्यक्तिको कर्तव्य भएको भन्दै जबरालाई पक्राउ नगरी अनुसन्धान गर्न सकिने आदेश दिएको पत्रमा उल्लेख छ।",
-   "link": "https://www.setopati.com/social/405461",
-   "source": "Setopati",
-   "ts": 1797989795,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "पूर्वप्रधानन्यायाधीश चोलेन्द्रलाई बयानमा बोलाउँदा प्रहरीले काटेको पत्रमा के छ?",
-   "en": "पूर्वप्रधानन्यायाधीश चोलेन्द्रलाई बयानमा बोलाउँदा प्रहरीले काटेको पत्रमा के छ?",
-   "ne": "पूर्वप्रधानन्यायाधीश चोलेन्द्रलाई बयानमा बोलाउँदा प्रहरीले काटेको पत्रमा के छ?",
-   "imp": 3,
-   "tags": [
-    "CholendraShumsher",
-    "SupremeCourt",
-    "अदालत"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "काठमाडौंमा एकैदिन २.८ डिग्री सेल्सियस बढ्यो तापक्रम, कम हुँदै चिसो",
@@ -2505,7 +2493,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "52 convicted fugitives arrested in Kaski in a month",
@@ -2574,7 +2562,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Education Ministry to livestream talks on intern doctors' allowance dispute",
@@ -2620,7 +2608,7 @@
    "cat": "sports",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Kathmandu's minimum temperature rises on Wednesday morning",
@@ -2781,7 +2769,7 @@
    "cat": "education",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Move to enforce discipline and accountability",
@@ -2917,7 +2905,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Law Key To Social Discipline, Peace",
@@ -3031,7 +3019,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ANFA moves to end FIFA suspension, revive stalled football competitions",
@@ -3077,7 +3065,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Court leaves single ISIN policy decision to regulators",
@@ -3146,20 +3134,32 @@
    "val": 1,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+   "summary": "The Hollywood icon, known for playing hard-edged cowboys and cops, won four Oscars as a director and producer while continuing to make films into his 90s.",
+   "link": "https://kathmandupost.com/art-culture/2026/12/23/clint-eastwood-famed-tough-guy-actor-and-oscar-winning-director-dies-at-96",
+   "source": "Kathmandu Post",
+   "ts": 1797978669.5718474,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+   "en": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+   "ne": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+   "imp": 1,
+   "tags": [
+    "ClintEastwood",
+    "Hollywood",
+    "Obituary"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797387671.6150553,
-   "en": "Flash flood in mountainous region of Rasuwa, Nepal, washes away villages and infrastructure, kills 8",
-   "ne": "Flash flood in mountainous region of Rasuwa, Nepal, washes away villages and infrastructure, kills 8",
-   "link": "https://www.straitstimes.com/videos/6404065980112",
-   "source": "The Straits Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797388290.9394462,
    "en": "Education Minister Pokharel defends Geta's launch amid Dr KC's 26th hunger strike",
@@ -11904,9 +11904,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797993074.4318237,
+   "en": "पूर्वप्रधानन्यायाधीश जबरालाई बयानका लागि परिसरमा उपस्थित हुन प्रहरीको पत्र",
+   "ne": "पूर्वप्रधानन्यायाधीश जबरालाई बयानका लागि परिसरमा उपस्थित हुन प्रहरीको पत्र",
+   "link": "https://www.setopati.com/social/405461",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797992459,
+ "updated": 1797993076,
  "pending_since": 1797992001.525309,
  "fb_blocks": [
   1790350880.4125228,
