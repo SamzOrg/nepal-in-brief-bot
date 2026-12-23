@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMndEV3oxczZTMV9CNzZNVFFxOVhFR1ZQeG5IVG5vNEdhTUpVckFtd0QtbG5qczZFOFZCbG5TRXd3R3JHUm1NU1c5QUdwd1JpQ09MS3BlWm9aaDBoTjlqWkJ1VUZXQlRkNHNxT0ZkRUVWTzZiY0Q2aWtqZklyZnlISUUwMV9BRDRRblN3RTB4NjdsS2M?oc=5": 1797870680.4303162,
-  "https://gorkhapatraonline.com/news/233532": 1797870680.4303162,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPckJhb3Bnc3FvWXZBLUFZdWNtaTFXakhFMjZHc1AwTG1fUTFoajJ3MjNCTjQzbklSak54VXhtclQ0NURkQU5Ca2RiTXU3c3NnWEFvVzZWY2N2ODZqWnVTNVB0ckdBVVJLalJhZDZJQkt3UHNpNjdyaGl0bk45TjBRYlVHN3YxbUJjVXFacWVhaHFSMlI1dG1aZmNqUFczMGItVkNVeThXTEd3LUcyMldtMXM1TlJaOUEwc1JXa3RCYXRlYUY0MTB4U2Jn?oc=5": 1797871857.4107473,
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcHlQZGxvLXdtcGxZeDFTWm5BNkg4dGRDNUFCLVVBNkVjM0VEbWdiN0EtclBtUENsbTQyNG1GRWFaa1d0X0g1dmNKWl9jZHl3QUVvYlo5d2lsVlgwZVlqM3haY1VDOS0wdUpYTFpBVExRSW1iYUlmTFJGQUZ0cEtEaWhhUDk0bFlySy0zVGoyMDVYSUpNVjZhTFJHZEY0VVcydVdCWDktdkJodFROSElOX0c4b2cxUlNfWURfRkNrVQ?oc=5": 1797872509.2285557,
   "http://english.ratopati.com/story/91791/manoj-gurung-elected-as-kaski-congress-president": 1797872509.2285557,
@@ -2169,29 +2167,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Nepali 'Creators' of Cartoon Animation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOd3ZEdWthYXRQZEE2VlZzaHhHNThMd3VZSWtqVjZfdTQ0NVRCUlh3bnJjYnVOQVBwaXozWGg5MzdOeUI3aTRuc2R6UHJjSF8xYVhKaDFTcG1lTE80NTlfQ1hWbFFGX0YwUmdnclJkZldrbERaOGRHQ1RtWDNvaEk3dEdFQW9qUFl5UTlBU2Y5d1A4LWNtd08yV0QyYlduQ2JPS1lNM3VnTVFaZ2tMYWdiVkpTWkJnZ0lPeWljcjVpR0ZsX01zdWZCSGtqMDF0aDVmRk5uMkoxOW1vWmJRMU8wSXRzdURBdkgtbmplR0dfRWpuTnRkcURScW9qVEVsYTVfNFdoWmo1QlA1ckdrM2cxc05GU0VkbUpkLVJBSGRkOWl6eUFUMDFuXzJYUTdKUTZfck85TG91R3RWc2dP?oc=5",
-   "source": "TechPana",
-   "ts": 1798014689,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepali 'Creators' of Cartoon Animation",
-   "en": "Nepali 'Creators' of Cartoon Animation",
-   "ne": "Nepali 'Creators' of Cartoon Animation",
-   "imp": 2,
-   "tags": [
-    "Animation",
-    "Cartoon",
-    "Creators"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -5045,17 +5020,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797438676.1601555,
-   "en": "Dropati Kumari Sada left husband missing after Aug 26 Bhotekoshi flood and injured in e-rickshaw accident, family of five in Boriya, Rajbiraj faces hardship",
-   "ne": "Dropati Kumari Sada left husband missing after Aug 26 Bhotekoshi flood and injured in e-rickshaw accident, family of five in Boriya, Rajbiraj faces hardship",
-   "link": "https://kathmandupost.com/national/2026/12/16/flood-takes-husband-accident-takes-away-mother-s-livelihood",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797439274.1121838,
    "en": "Nepal Opens PPAs for Hydropower Projects Exceeding 10MW",
@@ -13780,7 +13744,7 @@
    "cat": "economy"
   },
   {
-   "ts": 1798043476.285664,
+   "ts": 1798043509.8645673,
    "en": "Nepal Sugarcane Farmers Protest in Mahottari Demanding Rs1,025 per Quintal",
    "ne": "Nepal Sugarcane Farmers Protest in Mahottari Demanding Rs1,025 per Quintal",
    "link": "https://theannapurnaexpress.com/story/69882",
@@ -13791,8 +13755,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1798043478,
- "pending_since": 1798043471.8627486,
+ "updated": 1798043511,
+ "pending_since": 1798043500.7358308,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
