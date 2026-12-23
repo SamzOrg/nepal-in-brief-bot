@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91715/call-to-submit-claims-for-the-formation-of-a-new-government-in-madhesh-province": 1797816053.994639,
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdUtYT1NTQk42cHYxMFVXR2R4WDBtVE5hMDlwd3pMV19Uc2lDRm1vUFpaSDY2bWZXQUJqN2psWDBlSWlXNVNla1V6UG1BOGg5VkVFVXVtTk55S3pob09BMUhYUDZvZUllVUFzbnQyejZreng5SUhDaUpfcnNVZ3oxR0Z5T3ZIcFI4ZFBFMzlZSQ?oc=5": 1797816053.994639,
   "http://english.ratopati.com/story/91716/dhulikhel-khawa-road-section-completely-closed-until-december-11-here-are-five-alternative-routes": 1797816680.6308599,
   "http://english.ratopati.com/story/91719/huge-demonstration-of-150000-hezbollah-supporters-in-beirut-one-killed-in-shooting": 1797817247.5103934,
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQkpqSkZDQVFZZi1rVmd4OE1vWlJGZWFfM0NjSll0TlJ5Zkg4WXdTZWZuZTFlUW9MRVE4dFVIRXR4LXVZM0Z4eEtXd1BZajJtX180elRJXzNwR3JGY2lJTWxjZnhfR09BYkt5OHl2WUNmNkRRbjNTRWNlM3pDbTI0WUM2blhNLTdjX2RqWUliZWkzVk9hX0ZiUXhKWE5lak8zcUNUYnBhVG5nRjkyNF9yZGl0bVNiOUN0NlNYUw?oc=5": 1797817247.5103934,
@@ -2117,28 +2115,6 @@
    "hits": 1
   },
   {
-   "title": "A Government Missing in Action",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZUVfdE02cWltaVJsMm54Z21aWmJXS2VZd0M4cFNpcUs5eFlBOXZUMU5wMTZyMHFNRTJvb1ExTWZhdllWeXhPTzBGZ2xFNnUzWFdKRTBmME5TNTkxc2NscGtwdDZvRzhZZFBZTHB5dWNHQWdCcWtTbUhuS1FCM1JVZVlpLUNCOFpFUUpVUlFB?oc=5",
-   "source": "myRepublica",
-   "ts": 1797985821,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "A Government Missing in Action",
-   "en": "A Government Missing in Action",
-   "ne": "A Government Missing in Action",
-   "imp": 3,
-   "tags": [
-    "Government",
-    "Opinion"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "सन् २०२६ : द्वन्द्व, शक्ति प्रतिस्पर्धा र जलवायु सङ्कटको चपेटामा विश्व",
    "summary": "विश्व राजनीतिमा अमेरिकाको विदेश नीति र चीनसँगको प्रतिस्पर्धा वर्षभर चर्चामा रह्यो ।",
    "link": "https://www.ujyaaloonline.com/detail/134716",
@@ -2394,28 +2370,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797383462.6428823,
-   "en": "Westerly wind brings rain and snow to Himalayan regions",
-   "ne": "Westerly wind brings rain and snow to Himalayan regions",
-   "link": "http://english.ratopati.com/story/91030/partial-influence-of-westerly-winds-persists-light-rain-and-snowfall-likely-in-these-five-provinces-today",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
-  {
-   "ts": 1797384068.7880511,
-   "en": "Nepal moves to split state-owned power utility through ordinance",
-   "ne": "Nepal moves to split state-owned power utility through ordinance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUGZPRUN4N1MzdGhISnh6TnZFSExQXzdyRjNkZVJlN2JEMGs2VUhib2p2WFhXT1cybVNSQlU0eWxKZ25ROURmeGdzZmtkaHJDR0ZnZGdTMlRHWEo1dG1rdGNzT2VSQUo1TkRyVk1XOHlJdFdSb1M0a3g1WVVGdlF4WHNUM2pkalozbVZZdnpIaXFfR3dGNFZneFZObnRNalRnNlU0azJIbzFEbUk?oc=5",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797384669.54044,
    "en": "Nepal PM, ministers pledge one month's salary to disaster relief fund",
@@ -11138,10 +11092,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1797988876.5592895,
+   "en": "Nepal Households Face Rising Prices as Inflation Hits 6.19 Percent",
+   "ne": "Nepal Households Face Rising Prices as Inflation Hits 6.19 Percent",
+   "link": "https://myrepublica.nagariknetwork.com/news/a-government-missing-in-action-19-40.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797988258,
- "pending_since": null,
+ "updated": 1797988877,
+ "pending_since": 1797988871.16051,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
