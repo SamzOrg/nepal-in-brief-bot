@@ -1742,33 +1742,12 @@
   "http://english.ratopati.com/story/91852/rich-from-orange-farming-after-leaving-malaysia-annual-target-is-3-million": 1797988249.5112476,
   "https://risingnepaldaily.com/news/90086": 1797988249.5112476,
   "https://gorkhapatraonline.com/news/233661": 1797988249.5112476,
-  "https://gorkhapatraonline.com/news/233660": 1797988249.5112476
+  "https://gorkhapatraonline.com/news/233660": 1797988249.5112476,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWW9LRTJSZ01Sejg2WDNRV1NzUmpqRjVEOTQ1S3d0SUVWZVYtN2hNTEpqemJnTDktOXVkX0Z6ZlROLUVlMFl3Nm9QeEhFcDltVDNDTnktakpXNjZmOHQ1OGtOelJ4aXM2SWlUN0tfVnZYajBJeHRVWDhoRUtCQ2phZ3FpcVFZdV8yNU1nVHJUajVuUmNRQ2FkbWFlX2dZLUV4aDViY1kzeUxzbkRBQnVFT3VVZnJQYzd0Tlc3eHh6dDNySDFMWGtmYklkS1AwS0k?oc=5": 1797989469.6089447,
+  "https://gorkhapatraonline.com/news/233670": 1797989469.6089447,
+  "https://kathmandupost.com/national/2026/12/23/billions-sit-in-relief-funds-as-flood-survivors-endure-winter-in-tents": 1797989469.6089447
  },
  "queue": [
-  {
-   "title": "ढोरपाटनमा आठ नाउर र पाँच झारलको सिकार",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510959",
-   "source": "Baahrakhari",
-   "ts": 1797960076,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "ढोरपाटनमा आठ नाउर र पाँच झारलको सिकार",
-   "en": "ढोरपाटनमा आठ नाउर र पाँच झारलको सिकार",
-   "ne": "ढोरपाटनमा आठ नाउर र पाँच झारलको सिकार",
-   "imp": 2,
-   "tags": [
-    "Dhorpatan",
-    "Wildlife",
-    "Hunting",
-    "शिकार"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "UP polls: Security tightened along India-Nepal border in Bahraich",
    "summary": "",
@@ -2367,20 +2346,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "बाढी प्रभावित गोरखाका ७८ परिवारले आवास पुनर्निर्माण अनुदान पाउने",
+   "summary": "गोरखा, पुस ८ गते । बूढीगण्डकी र भोटेकोशीको बाढीबाट प्रभावित गोरखाका ७८ घरधुरीलाई बसोबास तथा जीविकोपार्जन अनुदानका लाभग्राही कायम गरिएको छ ।जिल्ला विपद् जोखिम न्यूनीकरण तथा व्यवस्था...",
+   "link": "https://gorkhapatraonline.com/news/233670",
+   "source": "Gorkhapatra",
+   "ts": 1797989299,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/397764/conversions/Gorkha-(2)-original.jpg",
+   "lang": "ne",
+   "hl": "बाढी प्रभावित गोरखाका ७८ परिवारले आवास पुनर्निर्माण अनुदान पाउने",
+   "en": "बाढी प्रभावित गोरखाका ७८ परिवारले आवास पुनर्निर्माण अनुदान पाउने",
+   "ne": "बाढी प्रभावित गोरखाका ७८ परिवारले आवास पुनर्निर्माण अनुदान पाउने",
+   "imp": 3,
+   "tags": [
+    "Flood",
+    "Gorkha",
+    "Reconstruction"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797384669.54044,
-   "en": "Nepal PM, ministers pledge one month's salary to disaster relief fund",
-   "ne": "Nepal PM, ministers pledge one month's salary to disaster relief fund",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcXI0cUJIOFpiRVdEU1RoTDNMNjdMbDN0LTV0MmJWb3lrOEdWSlZXVzU0V1BzbldYQ3FzNkFxUVA3VmhmUXRMbndVTER0S3J2RWlzMVpTd3VFaE02QUQwTlVVTmlFNWNEYWRnRk1pTnNWUzJaZHBvTlRXbUVleGM0bHB0UkxXRjNpbDlFdHEzalRBQWlsMHZWSEhNaXpUMUlJZ1ZiZXJGck9vb3BoRUFaOFRwc1czdnltQmIySWVTOGI3cUpZS1otQ3dTNjFFeTFMdzRha05NazVWRGlhbFVzWEZDd2xVczM4cFE?oc=5",
-   "source": "DD News",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797385261.3561282,
    "en": "Nepal's preparedness scrutinized as Nipah virus outbreak in India's Telangana kills 5",
@@ -11103,9 +11094,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797989475.1135342,
+   "en": "Flood survivors wait for relief as billions sit in funds 4 months after Bhotekoshi disaster",
+   "ne": "Flood survivors wait for relief as billions sit in funds 4 months after Bhotekoshi disaster",
+   "link": "https://kathmandupost.com/national/2026/12/23/billions-sit-in-relief-funds-as-flood-survivors-endure-winter-in-tents",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1797988877,
+ "updated": 1797989477,
  "pending_since": 1797988871.16051,
  "fb_blocks": [
   1790350880.4125228,
