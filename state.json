@@ -1744,7 +1744,8 @@
   "https://news.google.com/rss/articles/CBMivwJBVV95cUxPT0hxYnFGeTJEWmVWX3N2MmJlZFFYTjk5b3JIeFozUGRuUUNQTTV4bDI3a3oxeTcteHV6VWIwLXlPOFdFTHo1N0ZuamZRVFVyMGRUOEdGR0tldkNEbVdMMTFtZ3RZRUt4dTNObFRpZDIxdmpRemdCMzRXVXRERVdTZ3A1eG9PTWJQRFlNWlktTWkybUttUVpaQk1TQ2UxRERjZ05BeHBEZmpLT2xBSUJjUUozUE9kOGdpQjZ1QkZiMHc0SWdzWEtFZWVVU3ZEeG1rX1NIajAtSy1TVGQ4Vk9BQTRoSUtDdjM4SS11Q2VDYkhqY0wtNzYzSGpYcVNqeTRrcGZlczctWHdMZzRQamFYazY0d2ZCUkdRQnhDMzNmZ3RDNkw0dGozYmhtd1pMY0o4eFZiRk8xMkVlVDZzajk0?oc=5": 1797985886.9294708,
   "https://gorkhapatraonline.com/news/233657": 1797985886.9294708,
   "https://baahrakhari.com/detail/510960": 1797985886.9294708,
-  "https://www.ujyaaloonline.com/detail/134712": 1797985886.9294708
+  "https://www.ujyaaloonline.com/detail/134712": 1797985886.9294708,
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbVNabGNTRHZRejlsanF4VUZBMWtzNnFxWnRrRUhibE5MSHR0dW1yMUw4YUxrUEJRQmF3QlBoQnMxT3FPZHd1aUtlLUZETmxldXAtRU03TU1KdXNvbnlheThCN1dhSHJUd1pvUTVJcGpYSUVzUDVSNkgwX3k0WHNlRlZfX3VpQ2NjLXV2eGRKbXF4MUJCZUYxQQ?oc=5": 1797986448.499405
  },
  "queue": [
   {
@@ -1863,29 +1864,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Ruling RSP holding Parliamentary Party meeting today",
-   "summary": "KATHMANDU: The ruling Rastriya Swatantra Party (RSP) is holding a meeting of its Parliamentary Party at 11:00 am today at the Parliamentary Party office in Singha Durbar. RSP Parliamentary Party Chief Whip Kabindra...",
-   "link": "https://english.khabarhub.com/2026/23/580536/",
-   "source": "Khabarhub EN",
-   "ts": 1797985354,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/08/RSP-_-PP-Parliamentary-Party-meeting-e1787131433895-400x220.jpg",
-   "lang": "en",
-   "hl": "Ruling RSP holding Parliamentary Party meeting today",
-   "en": "Ruling RSP holding Parliamentary Party meeting today",
-   "ne": "Ruling RSP holding Parliamentary Party meeting today",
-   "imp": 3,
-   "tags": [
-    "RSP",
-    "Parliament",
-    "रास्वपा"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Curriculum Reform",
@@ -2141,17 +2119,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797381088.4154406,
-   "en": "धनुषामा स्रोत नखुलेको १५ लाखभन्दा बढी भारतीय रकमसहित एक पक्राउ",
-   "ne": "धनुषामा स्रोत नखुलेको १५ लाखभन्दा बढी भारतीय रकमसहित एक पक्राउ",
-   "link": "https://gorkhapatraonline.com/news/232812",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1797382256.6657636,
    "en": "१९ वर्षमुनीको एशिया कप महिला क्रिकेटमा नेपालले आज श्रीलङ्कासँग खेल्दै",
@@ -10874,10 +10841,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1797986452.4209254,
+   "en": "Ruling RSP holding Parliamentary Party meeting at Singha Durbar today",
+   "ne": "Ruling RSP holding Parliamentary Party meeting at Singha Durbar today",
+   "link": "https://english.khabarhub.com/2026/23/580536/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1797985897,
- "pending_since": null,
+ "updated": 1797986452,
+ "pending_since": 1797986448.499405,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
