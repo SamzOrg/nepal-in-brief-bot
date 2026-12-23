@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjcjdkLXhOR0ZLUTEySEY4YkhkcG9HSWlsc0dDdEs4N20weG8xMkw4SkZSUGROaE5FQ0ZSRlo4QXNMMFNzVlNmTkY1cG1pNm9qQUhqeFFpN18xcUd6M25HdHlWTV8zcVI1R0xOLTdZdlVQYzRlYXBTeE9RYw?oc=5": 1797828669.094196,
-  "https://gorkhapatraonline.com/news/233463": 1797828669.094196,
   "https://english.onlinekhabar.com/geta-university-senate-meeting.html": 1797829290.4218216,
   "https://baahrakhari.com/detail/510747": 1797829290.4218216,
   "https://www.setopati.com/social/405313": 1797829290.4218216,
@@ -1753,7 +1751,10 @@
   "https://gorkhapatraonline.com/news/233695": 1798000851.4502876,
   "https://www.ujyaaloonline.com/detail/134723": 1798001451.5762396,
   "https://www.setopati.com/politics/405474": 1798001451.5762396,
-  "https://baahrakhari.com/detail/510979": 1798001451.5762396
+  "https://baahrakhari.com/detail/510979": 1798001451.5762396,
+  "http://english.ratopati.com/story/91866/cpn-uml-standing-committee-meeting-underway": 1798002084.8367827,
+  "https://gorkhapatraonline.com/news/233702": 1798002084.8367827,
+  "https://kathmandupost.com/national/2026/12/23/israel-admits-fault-in-attack-that-killed-four-nepali-peacekeepers-minister-says": 1798002084.8367827
  },
  "queue": [
   {
@@ -3106,7 +3107,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Demand for certification of traditional skills of Dalit community",
@@ -4020,29 +4021,6 @@
    "hits": 1
   },
   {
-   "title": "धुलिखेलको रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशीसहित १७ जना पक्राउ",
-   "summary": "काभ्रेपलाञ्चोकको धुलिखेलस्थित एक रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशी नागरिकसहित १७ जना पक्राउ परेका छन्।",
-   "link": "https://www.setopati.com/social/405473",
-   "source": "Setopati",
-   "ts": 1798000594,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "धुलिखेलको रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशीसहित १७ जना पक्राउ",
-   "en": "धुलिखेलको रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशीसहित १७ जना पक्राउ",
-   "ne": "धुलिखेलको रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशीसहित १७ जना पक्राउ",
-   "imp": 3,
-   "tags": [
-    "Dhulikhel",
-    "Police",
-    "Arrest"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Sukra surges to top with one-stroke lead",
    "summary": "By A Staff Reporter,Kathmandu, Dec. 23: Former top pro Sukra Bahadur Rai surged to the top after the second round of the...",
    "link": "https://risingnepaldaily.com/news/90101",
@@ -4410,17 +4388,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797396663.9032454,
-   "en": "संसद्को विशेष अधिवेशन आह्वानमा राष्ट्रपतिले हतार गर्नुभयो : सचेतक परियार",
-   "ne": "संसद्को विशेष अधिवेशन आह्वानमा राष्ट्रपतिले हतार गर्नुभयो : सचेतक परियार",
-   "link": "https://baahrakhari.com/detail/510242",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797397292.2319431,
    "en": "Nepal's Social Security Fund Expands Investment Scope and Worker Coverage",
@@ -13154,9 +13121,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798002088.125351,
+   "en": "धुलिखेलको रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशीसहित १७ जना पक्राउ",
+   "ne": "धुलिखेलको रिसोर्टबाट १२ चिनियाँ र दुई बंगलादेशीसहित १७ जना पक्राउ",
+   "link": "https://www.setopati.com/social/405473",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798001458,
+ "updated": 1798002089,
  "pending_since": 1798001451.5762396,
  "fb_blocks": [
   1790350880.4125228,
