@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/233462": 1797826253.4516275,
-  "https://english.onlinekhabar.com/foreign-minister-site-of-attack-syria.html": 1797826253.4516275,
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMjhxRl96ekxtbDl3TXJpa2Y2UlQxa29ISW5kQ1NwNkVoazlmeVpDMzc1cFEtdGRBeXpVdjFOMVhZMGdyRk5QREtVUFRZVzlpNm1GVHhRTEZmLUlFYWRZb3JUUzd4SmFlQzlQMVdmOWI4OHhKRGxOUkpFbnlsT2tKZQ?oc=5": 1797826253.4516275,
-  "https://gorkhapatraonline.com/news/233457": 1797826253.4516275,
-  "https://kathmandupost.com/national/2026/12/21/20-students-injured-as-truck-hits-college-bus-in-chitwan": 1797826253.4516275,
   "https://english.onlinekhabar.com/sharada-municipalitys-electricity-subsidy-programme-to-benefit-7200-households.html": 1797826855.5665653,
   "http://english.ratopati.com/story/91732/we-laid-the-foundation-for-hetaudas-development-in-five-years-mayor-lama": 1797826855.5665653,
   "https://english.khabarhub.com/2026/21/580260/": 1797826855.5665653,
@@ -3847,29 +3842,6 @@
    "hits": 1
   },
   {
-   "title": "Police detain 17, including 14 foreigners, in raid on Kavre resort",
-   "summary": "Police seized 17 laptops, 30 mobile phones and two Starlink internet kits during a raid on a resort in Dhulikhel over suspected suspicious activities involving electronic devices.",
-   "link": "https://kathmandupost.com/province-no-3/2026/12/23/police-detain-17-including-14-foreigners-in-raid-on-kavre-resort",
-   "source": "Kathmandu Post",
-   "ts": 1797984086.5951865,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police detain 17, including 14 foreigners, in raid on Kavre resort",
-   "en": "Police detain 17, including 14 foreigners, in raid on Kavre resort",
-   "ne": "Police detain 17, including 14 foreigners, in raid on Kavre resort",
-   "imp": 3,
-   "tags": [
-    "Kavre",
-    "Police",
-    "Arrest"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Three youths in Nepal build a sensor-based sanitizer machine",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNSTFrNkh1YXlaeGRFWkZ0VVBLWWg1NWEzSnNXLTdxYmN3WmJLVzh6QVAzeUhOT2xLQWYxSkdpMlJOOHNmMG9SR1psc3pEcGE1Y2hLZkYxVGNNdF9uSXhzUGxyLTV2T2FFa292NUkzNTRoVGpwSEpJaTJ5bTEzSFYtQ2VqanpMOEkxcndSY25OMHFEdENrV2ZKZDRHVEUxd3FWaEtHR2t0UmNoQnFNYTA5dU51YkpyTmhfb1ItcHNwajlCV1hLd1gwMjJBZHhGdmt4ZWJHOTVTaGE0S2E4dUx5SkxvVjJZRlpGQ2hnRVZ2ZTZ3N3duU1F2X3ZEQWVoSGdWRWwzdGFIN0JmMUp4TW4wZ3ZkTUhlMTBHeGJVczNoNjgzS0tpTWtlS0FxM3dqd1FfNl9VV2lfRmMwU2tTcmZZ?oc=5",
@@ -4078,17 +4050,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797394267.4323697,
-   "en": "PM Shah Proposes Nepal-India-China Trilateral Mechanism at UNGA to Save Himalayas",
-   "ne": "PM Shah Proposes Nepal-India-China Trilateral Mechanism at UNGA to Save Himalayas",
-   "link": "https://risingnepaldaily.com/news/89836",
-   "source": "The Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "environment"
-  },
   {
    "ts": 1797394862.7263386,
    "en": "तनहुँ बस दुर्घटनामा घाइते थप एकको मृत्यु, मृतकको संख्या ६ पुग्यो",
@@ -12822,9 +12783,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1797999656.7858303,
+   "en": "Police detain 17 people, including 14 foreigners, in Kavre resort raid over electronic devices",
+   "ne": "Police detain 17 people, including 14 foreigners, in Kavre resort raid over electronic devices",
+   "link": "https://kathmandupost.com/province-no-3/2026/12/23/police-detain-17-including-14-foreigners-in-raid-on-kavre-resort",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1797999056,
+ "updated": 1797999658,
  "pending_since": 1797999051.6451776,
  "fb_blocks": [
   1790350880.4125228,
