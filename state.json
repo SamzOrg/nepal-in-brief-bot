@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnhrOG00RDZaUGcweWo5c0t6ZElNeWoxa3Viakp4SWlCRHFCaXZ1aVk3MzJUa0VYbll4ZFJveVctNDJmaXBEUVVkblNfNHM2bm4tN3NzQ1hLZFZXT21LN29yMk9hdnByZHFCQXY3eTFZdU9CdFdLcmRsQW05WjlkWmZuZ3piSDdHeWFKREl6T2I5N1RuQWFPRUlUVW1wNlp2WGhZMXZLVm1iMk1fQmJMLW1uYUwzeDZBLUZZY2pxTndVYU1MeEVlX21n?oc=5": 1797873054.5522726,
   "https://baahrakhari.com/detail/510840": 1797873676.2376032,
   "https://baahrakhari.com/detail/510842": 1797874277.2406433,
   "https://baahrakhari.com/detail/510841": 1797875462.2537417,
@@ -1832,125 +1831,10 @@
   "https://baahrakhari.com/detail/511077": 1798045853.706803,
   "http://english.ratopati.com/story/91955/pushed-naur-and-jharal-counting": 1798045853.706803,
   "https://baahrakhari.com/detail/511076": 1798045853.706803,
-  "https://baahrakhari.com/detail/511075": 1798045853.706803
+  "https://baahrakhari.com/detail/511075": 1798045853.706803,
+  "https://baahrakhari.com/detail/511080": 1798046474.0558076
  },
  "queue": [
-  {
-   "title": "एमाले पोखरामा विवाद, नेतृत्व चयन अन्यौलमा",
-   "summary": "माधवप्रसाद बरालपोखरा, पुस ८ गते । नेकपा (एमाले) पोखरा महानगर कमिटीको तेस्रो अधिवेशनको उद्घाटन भएको चार दिन बितिसक्दा पनि नयाँ नेतृत्व चयन हुन सकेको छैन ।सहमतिबाट नेतृत्व चयन गर्ने...",
-   "link": "https://gorkhapatraonline.com/news/233732",
-   "source": "Gorkhapatra",
-   "ts": 1798017615,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397856/conversions/uml-pokhara-adhibesan-photo-original.jpg",
-   "lang": "ne",
-   "hl": "एमाले पोखरामा विवाद, नेतृत्व चयन अन्यौलमा",
-   "en": "एमाले पोखरामा विवाद, नेतृत्व चयन अन्यौलमा",
-   "ne": "एमाले पोखरामा विवाद, नेतृत्व चयन अन्यौलमा",
-   "imp": 2,
-   "tags": [
-    "UML",
-    "Pokhara",
-    "Leadership"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पाकिस्तानको हवाई आक्रमणमा १२ जनाको मृत्यु भएको अफगान तालिबानको दाबी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511026",
-   "source": "Baahrakhari",
-   "ts": 1798017592,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पाकिस्तानको हवाई आक्रमणमा १२ जनाको मृत्यु भएको अफगान तालिबानको दाबी",
-   "en": "पाकिस्तानको हवाई आक्रमणमा १२ जनाको मृत्यु भएको अफगान तालिबानको दाबी",
-   "ne": "पाकिस्तानको हवाई आक्रमणमा १२ जनाको मृत्यु भएको अफगान तालिबानको दाबी",
-   "imp": 1,
-   "tags": [
-    "Pakistan",
-    "Afghanistan",
-    "Taliban",
-    "Airstrike"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "इनम प्रकरण- चोलेन्द्रशमशेरलाई पनि प्रतिवादी बनाइने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511025",
-   "source": "Baahrakhari",
-   "ts": 1798017360,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "इनम प्रकरण- चोलेन्द्रशमशेरलाई पनि प्रतिवादी बनाइने",
-   "en": "इनम प्रकरण- चोलेन्द्रशमशेरलाई पनि प्रतिवादी बनाइने",
-   "ne": "इनम प्रकरण- चोलेन्द्रशमशेरलाई पनि प्रतिवादी बनाइने",
-   "imp": 3,
-   "tags": [
-    "CholendraShumsher",
-    "InamScandal",
-    "Court"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "चिसो बढेपछि आगो ताप्न दाउरा व्यवस्था",
-   "summary": "विजयकुमार साहढल्केबर, पुस ८ गते । केही दिनयता चिसो र शीतलहर बढ्दै गएपछि धनुषाका विभिन्न स्थानमा सर्वसाधारणलाई आगो ताप्ने व्यवस्था मिलाइएको छ । सशस्त्र प्रहरी बल धनुषाले जिल्लाको ढल...",
-   "link": "https://gorkhapatraonline.com/news/233730",
-   "source": "Gorkhapatra",
-   "ts": 1798017100,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397854/conversions/1234-original.jpg",
-   "lang": "ne",
-   "hl": "चिसो बढेपछि आगो ताप्न दाउरा व्यवस्था",
-   "en": "चिसो बढेपछि आगो ताप्न दाउरा व्यवस्था",
-   "ne": "चिसो बढेपछि आगो ताप्न दाउरा व्यवस्था",
-   "imp": 2,
-   "tags": [
-    "ColdWave",
-    "Firewood",
-    "Winter"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बायोमेट्रिक राहदानी आपूर्ति बेलैमा सुनिश्चित गर",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511024",
-   "source": "Baahrakhari",
-   "ts": 1798017070,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बायोमेट्रिक राहदानी आपूर्ति बेलैमा सुनिश्चित गर",
-   "en": "बायोमेट्रिक राहदानी आपूर्ति बेलैमा सुनिश्चित गर",
-   "ne": "बायोमेट्रिक राहदानी आपूर्ति बेलैमा सुनिश्चित गर",
-   "imp": 3,
-   "tags": [
-    "Passport",
-    "Biometric",
-    "Government"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": true,
-   "hits": 1
-  },
   {
    "title": "शेयर बजारमा नेप्से र कारोबार दुबै बढ्यो",
    "summary": "शेयर बजार परिसूचक नेप्से आज ४.८२ अंकले बढेर २ हजार ५७३.५८ विन्दुमा पुगेको हो ।आज नेप्सेसँगै कारोबार रकम पनि बढेको छ ।",
@@ -2400,29 +2284,6 @@
    "hits": 2
   },
   {
-   "title": "Bring an international probe; I'll take the punishment if guilty: Sunar",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSURKM2RfSm9iZzY1SXhUV3h4dGNTYnNXbWZfV1d5ck1ZbEZEQmJHYk1iVTZEVkQ1a2hHTGdLSGNTTGowRDhfa09tSnRpeEZuNDFSQmUza0dwN1p1YlF6ZVA3N1hmY3VlQlZEMmkzMWdFRjYyTjgxOUh4SUFoNXZRMTVTZG85SW5iRldLMm8tV1VKZE1IaUxuUTdBTjE3d3RXMHA3SHNqU2tqc1QxRHQ4U2JxU0JQVXIyVzJ0bVF3RDE?oc=5",
-   "source": "myRepublica",
-   "ts": 1798017292,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Bring an international probe; I'll take the punishment if guilty: Sunar",
-   "en": "Bring an international probe; I'll take the punishment if guilty: Sunar",
-   "ne": "Bring an international probe; I'll take the punishment if guilty: Sunar",
-   "imp": 2,
-   "tags": [
-    "Sunar",
-    "InternationalProbe",
-    "Punishment"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "King Film Advance Booking Reaches Rs 56.08 Crore",
    "summary": "Mumbai. Bollywood superstar Shah Rukh Khan's much-awaited film 'King' is being screened in cinemas from Thursday (December 24). His daughter...",
    "link": "http://english.ratopati.com/story/91931/shah-rukh-khans-king-is-releasing-on-thursday-how-is-the-advance-booking",
@@ -2466,7 +2327,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Sugarcane Farmers Face Financial Crisis Amid Unpaid Dues and Market Uncertainty",
@@ -4849,17 +4710,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797441067.3242366,
-   "en": "UN envoy pledges full probe into deaths of Nepali peacekeepers from errant IDF shell",
-   "ne": "UN envoy pledges full probe into deaths of Nepali peacekeepers from errant IDF shell",
-   "link": "https://www.timesofisrael.com/liveblog_entry/un-envoy-pledges-full-probe-into-deaths-of-nepali-peacekeepers-from-errant-idf-shell/",
-   "source": "The Times of Israel",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797459591.47953,
    "en": "सिरियामा इजरायली आक्रमण: १२ नेपाली शान्ति सैनिक घाइते, ३ को मृत्यु",
@@ -13595,8 +13445,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1798045861,
- "pending_since": null,
+ "updated": 1798046484,
+ "pending_since": 1798046474.0558076,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
