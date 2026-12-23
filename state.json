@@ -1,14 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/233463": 1797828051.9215353,
-  "http://english.ratopati.com/story/91735/rs-8-for-farmers-rs-20-for-consumers-who-benefits-from-the-increase-in-milk-prices": 1797828051.9215353,
-  "https://www.gorkhapatraonline.com/news/233466": 1797828051.9215353,
-  "https://www.gorkhapatraonline.com/news/233461": 1797828051.9215353,
-  "https://www.gorkhapatraonline.com/news/233460": 1797828051.9215353,
-  "https://www.gorkhapatraonline.com/news/233459": 1797828051.9215353,
-  "https://www.gorkhapatraonline.com/news/233458": 1797828051.9215353,
-  "https://theannapurnaexpress.com/story/69780": 1797828051.9215353,
-  "https://theannapurnaexpress.com/story/69779": 1797828051.9215353,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjcjdkLXhOR0ZLUTEySEY4YkhkcG9HSWlsc0dDdEs4N20weG8xMkw4SkZSUGROaE5FQ0ZSRlo4QXNMMFNzVlNmTkY1cG1pNm9qQUhqeFFpN18xcUd6M25HdHlWTV8zcVI1R0xOLTdZdlVQYzRlYXBTeE9RYw?oc=5": 1797828669.094196,
   "https://gorkhapatraonline.com/news/233463": 1797828669.094196,
   "https://english.onlinekhabar.com/geta-university-senate-meeting.html": 1797829290.4218216,
@@ -1759,7 +1750,10 @@
   "https://theannapurnaexpress.com/story/69864": 1798000851.4502876,
   "https://gorkhapatraonline.com/news/233696": 1798000851.4502876,
   "https://theannapurnaexpress.com/story/69863": 1798000851.4502876,
-  "https://gorkhapatraonline.com/news/233695": 1798000851.4502876
+  "https://gorkhapatraonline.com/news/233695": 1798000851.4502876,
+  "https://www.ujyaaloonline.com/detail/134723": 1798001451.5762396,
+  "https://www.setopati.com/politics/405474": 1798001451.5762396,
+  "https://baahrakhari.com/detail/510979": 1798001451.5762396
  },
  "queue": [
   {
@@ -4046,30 +4040,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "स्वदेश फर्किए परराष्ट्रमन्त्री",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/510978",
-   "source": "Baahrakhari",
-   "ts": 1798000494,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "स्वदेश फर्किए परराष्ट्रमन्त्री",
-   "en": "स्वदेश फर्किए परराष्ट्रमन्त्री",
-   "ne": "स्वदेश फर्किए परराष्ट्रमन्त्री",
-   "imp": 3,
-   "tags": [
-    "ForeignMinister",
-    "Nepal",
-    "परराष्ट्रमन्त्री"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Sukra surges to top with one-stroke lead",
@@ -4413,20 +4384,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "शान्ति सैनिकको मृत्यु प्रकरणमा नेपालको जोड- अनुसन्धान, जवाफदेहिता र क्षतिपूर्ति",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/510979",
+   "source": "Baahrakhari",
+   "ts": 1798001009,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "शान्ति सैनिकको मृत्यु प्रकरणमा नेपालको जोड- अनुसन्धान, जवाफदेहिता र क्षतिपूर्ति",
+   "en": "शान्ति सैनिकको मृत्यु प्रकरणमा नेपालको जोड- अनुसन्धान, जवाफदेहिता र क्षतिपूर्ति",
+   "ne": "शान्ति सैनिकको मृत्यु प्रकरणमा नेपालको जोड- अनुसन्धान, जवाफदेहिता र क्षतिपूर्ति",
+   "imp": 3,
+   "tags": [
+    "Peacekeeping",
+    "Nepal",
+    "शान्तिसैनिक"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797396054.1627333,
-   "en": "Rising tiger population in Chitwan National Park fuels attacks in Nawalpur",
-   "ne": "Rising tiger population in Chitwan National Park fuels attacks in Nawalpur",
-   "link": "https://english.khabarhub.com/2026/16/579560/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797396663.9032454,
    "en": "संसद्को विशेष अधिवेशन आह्वानमा राष्ट्रपतिले हतार गर्नुभयो : सचेतक परियार",
@@ -13160,10 +13143,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798001457.6750734,
+   "en": "स्वदेश फर्किए परराष्ट्रमन्त्री खनाल, सिरिया र इजरायलका उच्च अधिकारीसँग भेटवार्ता",
+   "ne": "स्वदेश फर्किए परराष्ट्रमन्त्री खनाल, सिरिया र इजरायलका उच्च अधिकारीसँग भेटवार्ता",
+   "link": "https://baahrakhari.com/detail/510978",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798000859,
- "pending_since": null,
+ "updated": 1798001458,
+ "pending_since": 1798001451.5762396,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
