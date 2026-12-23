@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/police-sweep-operation-kathmandu.html": 1797835258.0257154,
-  "https://english.onlinekhabar.com/opposition-to-take-floods-parliament.html": 1797835258.0257154,
   "https://english.onlinekhabar.com/veg-fest-2026-to-be-held.html": 1797835848.925816,
   "https://english.khabarhub.com/2026/21/580290/": 1797835848.925816,
   "https://www.gorkhapatraonline.com/news/233464": 1797835848.925816,
@@ -1780,7 +1778,8 @@
   "https://gorkhapatraonline.com/news/233715": 1798008053.9361396,
   "https://www.setopati.com/art/bollywood/405486": 1798008053.9361396,
   "https://baahrakhari.com/detail/510989": 1798008053.9361396,
-  "https://gorkhapatraonline.com/news/233713": 1798008053.9361396
+  "https://gorkhapatraonline.com/news/233713": 1798008053.9361396,
+  "http://english.ratopati.com/story/91891/river-level-has-risen-by-40-feet-rehabilitation-is-not-possible-without-study-pradya-regmi": 1798008647.2888963
  },
  "queue": [
   {
@@ -3017,30 +3016,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-   "summary": "Trump says he would back Israeli military action if Hamas refuses to disarm, while expecting Israel to return territory seized from Syria and signalling an end to US financial aid to Israel.",
-   "link": "https://kathmandupost.com/world/2026/12/23/trump-backs-israel-against-hamas-expects-israeli-pullback-from-syria",
-   "source": "Kathmandu Post",
-   "ts": 1797979846.097929,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-   "en": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-   "ne": "Trump backs Israel against Hamas, expects Israeli pullback from Syria",
-   "imp": 1,
-   "tags": [
-    "Trump",
-    "Israel",
-    "Hamas",
-    "Syria"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Federal Office Cancels Contracts for Four Morang Projects",
@@ -5409,17 +5384,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797403258.6211731,
-   "en": "Three microfinance institutions in Nepal announce dividends for shareholders",
-   "ne": "Three microfinance institutions in Nepal announce dividends for shareholders",
-   "link": "https://english.onlinekhabar.com/three-microfinance-announce-dividends.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797403857.7226179,
    "en": "75 flood-displaced people to receive transitional shelters in Gorkha",
@@ -14153,10 +14117,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798008657.6449513,
+   "en": "Nepal Government Decides on Land for Rehabilitation of Bhote Koshi Flood Victims",
+   "ne": "Nepal Government Decides on Land for Rehabilitation of Bhote Koshi Flood Victims",
+   "link": "http://english.ratopati.com/story/91891/river-level-has-risen-by-40-feet-rehabilitation-is-not-possible-without-study-pradya-regmi",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798008081,
- "pending_since": null,
+ "updated": 1798008658,
+ "pending_since": 1798008647.2888963,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
