@@ -1766,7 +1766,10 @@
   "https://www.setopati.com/politics/405481": 1798005053.7556174,
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQU5fellndEtwLVUwVTQyeWRQV01nTlJPby1ab2NNR0RDX3NuNFVtSW9FdHdsWDQybDJaczl4NmpBQmppLVV3Q20xNlpBMU0zLXhxM3pITW5KQlpXWDB0dU1vVlZlUUR1ZndEdXczM1BUb2RISkRfZHdmTDVCX0U3NXNid0lkMDRPUjYtSFhoa3JqMTlocl92TjVTdTFKbDFoVGN0UVZnOGdzaTlQYTFGdF9ZSUJiZw?oc=5": 1798005053.7556174,
   "https://english.onlinekhabar.com/anfa-to-write-to-fifa.html": 1798005053.7556174,
-  "http://english.ratopati.com/story/91876/resolution-proposed-in-parliament-on-disaster-management-and-reconstruction-in-the-bhotekoshi-and-gandaki-regions": 1798005053.7556174
+  "http://english.ratopati.com/story/91876/resolution-proposed-in-parliament-on-disaster-management-and-reconstruction-in-the-bhotekoshi-and-gandaki-regions": 1798005053.7556174,
+  "https://thehimalayantimes.com/nepal/wildfire-destroys-400-ropanis-of-land-at-hillary-park-in-solukhumbu": 1798005683.416388,
+  "http://english.ratopati.com/story/91881/prime-minister-pays-tribute-to-four-nepali-peacekeepers-killed-in-syria": 1798005683.416388,
+  "https://www.setopati.com/politics/405482": 1798005683.416388
  },
  "queue": [
   {
@@ -4996,23 +4999,22 @@
    "hits": 1
   },
   {
-   "title": "Parliament Secretariat Receives Resolution Proposal on Flood Disaster Management",
-   "summary": "Kathmandu. A resolution proposal has been submitted to the Federal Parliament Secretariat regarding disaster management, livelihood, rehabilitation, and reconstruction following...",
-   "link": "http://english.ratopati.com/story/91876/resolution-proposed-in-parliament-on-disaster-management-and-reconstruction-in-the-bhotekoshi-and-gandaki-regions",
-   "source": "Ratopati EN",
-   "ts": 1798004579,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/arjun-narsingh-kc_6gYq9NTOrT.jpg",
-   "lang": "en",
-   "hl": "Parliament Secretariat Receives Resolution Proposal on Flood Disaster Management",
-   "en": "Parliament Secretariat Receives Resolution Proposal on Flood Disaster Management",
-   "ne": "Parliament Secretariat Receives Resolution Proposal on Flood Disaster Management",
-   "imp": 4,
+   "title": "भोटेकोशी र बूढीगण्डकी बाढीपीडितको पुनःस्थापनाका लागि १३ बुँदे संकल्प प्रस्ताव",
+   "summary": "भोटेकोशी, बूढीगण्डकी र कालीगण्डकी नदी क्षेत्रमा आएको बाढीबाट प्रभावित नागरिकको सुरक्षित पुनःस्थापना, जीविकोपार्जन र पुनर्निर्माणका लागि सरकारको ध्यानाकर्षण गराउँदै प्रतिनिधिसभामा १३ बुँदे संकल्प प्रस्ताव पेस भएको छ।",
+   "link": "https://www.setopati.com/politics/405482",
+   "source": "Setopati",
+   "ts": 1798005079,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "भोटेकोशी र बूढीगण्डकी बाढीपीडितको पुनःस्थापनाका लागि १३ बुँदे संकल्प प्रस्ताव",
+   "en": "भोटेकोशी र बूढीगण्डकी बाढीपीडितको पुनःस्थापनाका लागि १३ बुँदे संकल्प प्रस्ताव",
+   "ne": "भोटेकोशी र बूढीगण्डकी बाढीपीडितको पुनःस्थापनाका लागि १३ बुँदे संकल्प प्रस्ताव",
+   "imp": 3,
    "tags": [
-    "Parliament",
-    "FloodDisaster",
-    "Nepal",
-    "बाढी"
+    "Flood",
+    "Bhojpur",
+    "Boudhigandaki"
    ],
    "cat": "disaster",
    "val": 3,
@@ -5021,17 +5023,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797400269.431467,
-   "en": "म्याग्दीको महभिर र भिरकाटे सडक दुई लेनमा विस्तार, ११ मिटर फराकिलो बनाइयो",
-   "ne": "म्याग्दीको महभिर र भिरकाटे सडक दुई लेनमा विस्तार, ११ मिटर फराकिलो बनाइयो",
-   "link": "https://www.setopati.com/social/404937",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797400899.93647,
    "en": "Govt committed to free and professional media: Minister Timilsina",
@@ -13765,9 +13756,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798005689.2053118,
+   "en": "Parliament Secretariat receives resolution proposal on flood disaster management",
+   "ne": "Parliament Secretariat receives resolution proposal on flood disaster management",
+   "link": "http://english.ratopati.com/story/91876/resolution-proposed-in-parliament-on-disaster-management-and-reconstruction-in-the-bhotekoshi-and-gandaki-regions",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798005070,
+ "updated": 1798005690,
  "pending_since": 1798005053.7556174,
  "fb_blocks": [
   1790350880.4125228,
