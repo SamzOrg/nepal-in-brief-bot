@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/politics/405375": 1797855056.4769454,
-  "https://english.onlinekhabar.com/senior-police-officer-awarded.html": 1797855056.4769454,
-  "https://risingnepaldaily.com/news/90035": 1797855056.4769454,
-  "https://www.setopati.com/politics/405374": 1797855056.4769454,
-  "https://baahrakhari.com/detail/510814": 1797855056.4769454,
-  "https://theannapurnaexpress.com/story/69804": 1797855056.4769454,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDMjlDRUx3MnYyeHdIa3V2SnpucnJOWHhyN2dESkhCMzdzUWd2VU8yTnVRMjNGUUtZZnhwSTNwZEJXTGs5dkZYMDJhQzVXMFN3VDFsNnh0YlFaMGtIQnV5Ukhjc2VWdkMzTlVEWHZvOTRyUmdfS2Qtam51cGluU1U?oc=5": 1797855658.1341603,
   "https://theannapurnaexpress.com/story/69807": 1797855658.1341603,
   "https://www.ujyaaloonline.com/detail/134681": 1797855658.1341603,
@@ -1821,7 +1815,9 @@
   "http://english.ratopati.com/story/91939/press-union-objects-to-police-arrest-of-nepali-journalists-federation-president-and-general-secretary": 1798027310.4614406,
   "http://english.ratopati.com/story/91936/special-cards-were-made-for-scams-in-hetauda": 1798027310.4614406,
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeVJydmdndXNodDNINFdhMElLZHFkUkI2WmdyRTYybnJKTFpNTmZWR3p1UlR6NTUxTXFKcEoySjRMX0ozaEJBMG5ybkRSSVp1UnlDM21Lbi01cG5NVUtnMTRZZ1Z1cE56eTFkeUpycWVZcDN1bnJISzR2YnRGbkNGMl9scFZvMUVySEtxYWJTSFpQM3RTdFlWaDBieUJrZldhY0VB0gGnAUFVX3lxTFB1Z3NkbGVManhHS19TNzFQUk95TDZ2bjRtZjJFM0FURVB1M19XU19lRmhkZkUwU3lMOHR4VXN1TDVIOTk0RFlUZnFzU3pBa3lIWXZVUmlzd2hfSTdVeS1ZaFJieDhsdHR4RHdRR1E1LXVqYnZQc0swTVNvMjhFMjVUQVhUbW83WE9BX2xpSXYtRnBRSkY4QmlkR1ZWZ2tXb1I3a0l6c3JF?oc=5": 1798027854.8005817,
-  "http://english.ratopati.com/story/91945/115-killed-in-sudan-clashes-over-cattle-rustling": 1798027854.8005817
+  "http://english.ratopati.com/story/91945/115-killed-in-sudan-clashes-over-cattle-rustling": 1798027854.8005817,
+  "http://english.ratopati.com/story/91947/foundation-stone-laid-for-motorable-bridge-over-marsyangdi-river": 1798028451.344914,
+  "https://risingnepaldaily.com/news/90120": 1798028451.344914
  },
  "queue": [
   {
@@ -1846,51 +1842,6 @@
    "val": 3,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "Sukra surges to top with one-stroke lead",
-   "summary": "By A Staff Reporter,Kathmandu, Dec. 23: Former top pro Sukra Bahadur Rai surged to the top after the second round of the...",
-   "link": "https://risingnepaldaily.com/news/90101",
-   "source": "Rising Nepal",
-   "ts": 1797999412,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Sukra surges to top with one-stroke lead",
-   "en": "Sukra surges to top with one-stroke lead",
-   "ne": "Sukra surges to top with one-stroke lead",
-   "imp": 3,
-   "tags": [
-    "Golf",
-    "Sukra",
-    "Sports"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Kastup Panta Expresses Concern Over AI's Impact on Nepali Music Industry",
-   "summary": "Kastup Panta is a renowned lyricist, singer, and musician. Active in Nepali folk and light music for over two decades,...",
-   "link": "http://english.ratopati.com/story/91864/music-that-comes-from-practice-never-comes-from-ai",
-   "source": "Ratopati EN",
-   "ts": 1797999300,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kastup-panta_8MZoDeiEwM.webp",
-   "lang": "en",
-   "hl": "Kastup Panta Expresses Concern Over AI's Impact on Nepali Music Industry",
-   "en": "Kastup Panta Expresses Concern Over AI's Impact on Nepali Music Industry",
-   "ne": "Kastup Panta Expresses Concern Over AI's Impact on Nepali Music Industry",
-   "imp": 2,
-   "tags": [
-    "MusicIndustry",
-    "KastupPanta"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "कान्तिपुरका रैथाने घर",
@@ -3095,28 +3046,6 @@
    ],
    "cat": "economy",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "UN peacekeeping missions shrink, putting millions in investment at risk",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2h6ZGFaUjRXSzNJZlB6RlJTN2tsSWtWRkRqZDU5VVJWTG1IYU52UWxmLUpoc3lSTXRkZVlBaTg3RFZXMUtuczNTUGRGalh0aGI0ZWlTNWktaklqd1pQSE1yZ3U2bWRCX094MWVid3BfaUc4dFcwMW9VYlYyRTRRZHBNQkJDTWdDV1pMYjRFMFpPT2JpNW56SHpOeFhZTGMxbG52aXZNRG1iOFl3SDFiX1ViUmhodjRhN19HX1E0ZHhJUjA?oc=5",
-   "source": "myRepublica",
-   "ts": 1797999360,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "UN peacekeeping missions shrink, putting millions in investment at risk",
-   "en": "UN peacekeeping missions shrink, putting millions in investment at risk",
-   "ne": "UN peacekeeping missions shrink, putting millions in investment at risk",
-   "imp": 3,
-   "tags": [
-    "UNPeacekeeping",
-    "InvestmentRisk"
-   ],
-   "cat": "world",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -6405,28 +6334,6 @@
    "hits": 2
   },
   {
-   "title": "महँगीको मुद्दा संसदमा, बालेन सरकार आएपछि कति बढ्यो बजार भाउ?",
-   "summary": "बालेनले गत चैत १३ गते प्रधानमन्त्रीको शपथ लिएका थिए। त्यसअघि फागुन मसान्तमा नेपालको वार्षिक मूल्यवृद्धि दर ३.६२ प्रतिशत थियो। राष्ट्र बैंकको पछिल्लो तथ्यांक अनुसार कात्तिक मसान्तमा त्यो दर ६.०८ प्रतिशत पुगेको छ।",
-   "link": "https://www.setopati.com/politics/405521",
-   "source": "Setopati",
-   "ts": 1798024183,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "महँगीको मुद्दा संसदमा, बालेन सरकार आएपछि कति बढ्यो बजार भाउ?",
-   "en": "महँगीको मुद्दा संसदमा, बालेन सरकार आएपछि कति बढ्यो बजार भाउ?",
-   "ne": "महँगीको मुद्दा संसदमा, बालेन सरकार आएपछि कति बढ्यो बजार भाउ?",
-   "imp": 3,
-   "tags": [
-    "Inflation",
-    "BalenGovt"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Nepal, India agree to step up night patrols along border to curb smuggling",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2txaDViTFhzZHV4dDJUSm9DNzhuS2RiMTdQX2xOcTgzRW8xVldkeHFmaDFZRF9VeFRwQWJwUlVubVZOUDJPdktnazRuQ1NsNEJZM2s2ZU5hSlNqREZUclpnWFFORmk1VWl3TzJCVXM4d2FIZWJWWjhsZzk5a1RMMGdGeno5eGl0cUdxb2xwSWJ5YXRLMFpEWGRHd0Zra18tMW1XVTBXb1U2U1IxUzNuN3FlODBZZVZ2UHfSAVxBVV95cUxQQW5UUVhPVEJqeHpnX005YkN3SlIxS0diMUJpNDQwWDZKclBlMmE1UFNxb0JxMFA0WV9xNDVYVTVhd0gxYVJrTGI4blpaWG9ncWVCVDFldnFDeVRsbQ?oc=5",
@@ -7154,17 +7061,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797423060.5027542,
-   "en": "जोखिमयुक्त कम्पनीको आईपीओमा सर्वसाधारणलाई लगानी गर्न नदिने धितोपत्र बोर्डको प्रस्ताव",
-   "ne": "जोखिमयुक्त कम्पनीको आईपीओमा सर्वसाधारणलाई लगानी गर्न नदिने धितोपत्र बोर्डको प्रस्ताव",
-   "link": "https://baahrakhari.com/detail/510309",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797423664.9680688,
    "en": "Nepal confirms 4,627 dead or missing from August flood after glacier collapse",
@@ -15909,9 +15805,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798028455.9169543,
+   "en": "बालेन सरकार गठनपछि वार्षिक महँगी दर ६.०८% पुगेको, खाद्य मूल्य ७.०७% बृद्धि",
+   "ne": "बालेन सरकार गठनपछि वार्षिक महँगी दर ६.०८% पुगेको, खाद्य मूल्य ७.०७% बृद्धि",
+   "link": "https://www.setopati.com/politics/405521",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798027859,
+ "updated": 1798028457,
  "pending_since": 1798027854.8005817,
  "fb_blocks": [
   1790350880.4125228,
