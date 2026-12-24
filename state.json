@@ -1896,7 +1896,11 @@
   "https://gorkhapatraonline.com/news/233791": 1798078851.739817,
   "https://risingnepaldaily.com/news/90139": 1798078851.739817,
   "http://english.ratopati.com/story/91977/raksha-bomb-sarcasm-to-prime-minister-balen-now-the-only-thing-left-to-solve-is-probably-the-army": 1798078851.739817,
-  "https://theannapurnaexpress.com/story/69894": 1798078851.739817
+  "https://theannapurnaexpress.com/story/69894": 1798078851.739817,
+  "https://english.khabarhub.com/2026/24/580792/": 1798079466.127617,
+  "https://gorkhapatraonline.com/news/233795": 1798079466.127617,
+  "https://theannapurnaexpress.com/story/69899": 1798079466.127617,
+  "https://theannapurnaexpress.com/story/69898": 1798079466.127617
  },
  "queue": [
   {
@@ -2061,7 +2065,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "नेटफ्लिक्स फिल्ममा १२ दिन काम गरेर फर्किएका किरण",
@@ -2931,29 +2935,6 @@
    "hits": 1
   },
   {
-   "title": "Prime Minister Balen Shah Extends Greetings on Yomari Punhi and Jyapu Day",
-   "summary": "Kathmandu. Prime Minister Balen Shah has extended heartfelt greetings to all Nepali sisters and brothers residing in the country and...",
-   "link": "http://english.ratopati.com/story/91973/original-practices-unite-a-diverse-society-prime-minister",
-   "source": "Ratopati EN",
-   "ts": 1798076302,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/balen-shah_X06tgA3ST4.jpg",
-   "lang": "en",
-   "hl": "Prime Minister Balen Shah Extends Greetings on Yomari Punhi and Jyapu Day",
-   "en": "Prime Minister Balen Shah Extends Greetings on Yomari Punhi and Jyapu Day",
-   "ne": "Prime Minister Balen Shah Extends Greetings on Yomari Punhi and Jyapu Day",
-   "imp": 3,
-   "tags": [
-    "BalenShah",
-    "YomariPunhi",
-    "JyapuDay"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "१०० वर्ष अघिको गोर्खापत्र",
    "summary": "",
    "link": "https://gorkhapatraonline.com/news/233786",
@@ -3225,7 +3206,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
@@ -12271,9 +12252,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798079469.9289865,
+   "en": "PM Balen Shah Extends Greetings on Yomari Punhi and Jyapu Day",
+   "ne": "PM Balen Shah Extends Greetings on Yomari Punhi and Jyapu Day",
+   "link": "http://english.ratopati.com/story/91973/original-practices-unite-a-diverse-society-prime-minister",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798078862,
+ "updated": 1798079470,
  "pending_since": 1798078851.739817,
  "fb_blocks": [
   1790350880.4125228,
