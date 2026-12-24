@@ -1968,54 +1968,6 @@
  },
  "queue": [
   {
-   "title": "Eight arrested for harassing tourists in Thamel",
-   "summary": "KATHMANDU: Police have arrested eight people and filed a case against them on charges of harassing tourists and causing inconvenience to them in Thamel, a major tourist destination in the federal capital. The District...",
-   "link": "https://english.khabarhub.com/2026/24/580886/",
-   "source": "Khabarhub EN",
-   "ts": 1798121809,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2025/09/pakrau-khabarhub-400x220.jpeg",
-   "lang": "en",
-   "hl": "Eight arrested for harassing tourists in Thamel",
-   "en": "Eight arrested for harassing tourists in Thamel",
-   "ne": "Eight arrested for harassing tourists in Thamel",
-   "imp": 2,
-   "tags": [
-    "Thamel",
-    "TouristHarassment",
-    "KathmanduPolice",
-    "पर्यटन"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "अन्तर्राष्ट्रिय खेलमा पदक जित्ने खेलाडीलाई काठमाडौं महानगरले सम्मान गर्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511173",
-   "source": "Baahrakhari",
-   "ts": 1798121831,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अन्तर्राष्ट्रिय खेलमा पदक जित्ने खेलाडीलाई काठमाडौं महानगरले सम्मान गर्ने",
-   "en": "अन्तर्राष्ट्रिय खेलमा पदक जित्ने खेलाडीलाई काठमाडौं महानगरले सम्मान गर्ने",
-   "ne": "अन्तर्राष्ट्रिय खेलमा पदक जित्ने खेलाडीलाई काठमाडौं महानगरले सम्मान गर्ने",
-   "imp": 2,
-   "tags": [
-    "KathmanduMetropolis",
-    "SportsAward",
-    "Players",
-    "खेलकुद"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "थन्डरबोल्ट्स कपमा जेम्स स्कुललाई चौथो उपाधि",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511176",
@@ -2571,30 +2523,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Nepal Government tables 15 ordinances as opposition pushes for Parliamentary debate",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZTd1MzhyVW82OHRFS3V2SUxQN01lT3ZIY1hzdWdoQVhMbFI3RnhDZGdtUFV5WXpmYUhHSDJwdnA2WjdyV09nM08tTzZYR0h0b014VURJSTM1dzFOS1F2ZGI1R1ZkSkQxUnpwdzNtUFVqOEdLQjNPRjU4aVVHempCZnBxajhZZjJXc3F1aHZKSWYta29kd0dLOGxPUWt5X1R6a2JFWWlNeFVHWjZ5MEVLN2VfbHdGazhDSXFTdnBwNDA?oc=5",
-   "source": "ANI News",
-   "ts": 1798132841,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Government tables 15 ordinances as opposition pushes for Parliamentary debate",
-   "en": "Nepal Government tables 15 ordinances as opposition pushes for Parliamentary debate",
-   "ne": "Nepal Government tables 15 ordinances as opposition pushes for Parliamentary debate",
-   "imp": 4,
-   "tags": [
-    "NepalGovernment",
-    "Parliament",
-    "Ordinances",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Nepal Police Club defeats Bishkek in thrilling four-set clash",
@@ -11423,9 +11351,20 @@
    "n_ig": 0,
    "brk": true,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798150853.4751275,
+   "en": "Nepal Government tables 15 ordinances as opposition pushes for Parliamentary debate",
+   "ne": "Nepal Government tables 15 ordinances as opposition pushes for Parliamentary debate",
+   "link": "https://www.aninews.in/videos/national/nepal-government-tables-15-ordinances-as-opposition-pushes-for-parliamentary-debate/",
+   "source": "ANI News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798150256,
+ "updated": 1798150853,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
