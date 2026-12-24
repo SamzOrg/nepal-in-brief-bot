@@ -1947,7 +1947,17 @@
   "http://english.ratopati.com/story/91997/city-policeman-dies-in-accident": 1798085457.0762777,
   "https://baahrakhari.com/detail/511101": 1798085457.0762777,
   "http://english.ratopati.com/story/91996/at-whose-behest-is-the-bagmati-provincial-assembly-being-run": 1798085457.0762777,
-  "http://english.ratopati.com/story/91995/nepali-congress-shashank-group-office-bearers-meeting-to-be-held-today": 1798085457.0762777
+  "http://english.ratopati.com/story/91995/nepali-congress-shashank-group-office-bearers-meeting-to-be-held-today": 1798085457.0762777,
+  "https://gorkhapatraonline.com/news/233810": 1798086053.5494409,
+  "http://english.ratopati.com/story/92001/udhauli-yamaripunhi-and-dhanya-purnima-strengthen-unity-and-harmony-speaker-aryal": 1798086053.5494409,
+  "https://gorkhapatraonline.com/news/233811": 1798086053.5494409,
+  "https://gorkhapatraonline.com/news/233809": 1798086053.5494409,
+  "https://gorkhapatraonline.com/news/233808": 1798086053.5494409,
+  "https://gorkhapatraonline.com/news/233807": 1798086053.5494409,
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE56OEg5YUdIc1laeF8xSlgyamJSU050SXJDaTdUMm5RRWtFZHJTODBKeENUbmxuNWJKbFZISV9pbnFTcE9lc3VGMTFBZUloODlNdHZjeEZIZk1LbjNhLW9EYlp0Zl9qc25VMkZiYUEzQnV4RVYwSWhjTW1JZw?oc=5": 1798086053.5494409,
+  "https://theannapurnaexpress.com/story/69904": 1798086053.5494409,
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWFRWnlQcHdyNTJFYmZfcUVsdXU5dlBJV1B6RUhWWTFhcUZrcG9weV9HU3l5T2RZTEg5RXAzQ3A4Q3hkVExNeWVEWWxQRkFoWGp1allVVGRCWWhsbGdpMnZLNnhCMHZNYW5leEI2X052eDI2QkVqRW0wRnd2Q2dPMXMxUGNObFhSb0JCX1QtMFVQUU9kYno4Q1JtYkdUQUJmVmU4VHlB?oc=5": 1798086053.5494409,
+  "http://english.ratopati.com/story/92000/11-killed-eight-injured-in-bus-accident-in-mexico": 1798086053.5494409
  },
  "queue": [
   {
@@ -2065,7 +2075,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेपालकै पहिलो जलविद्युत् केन्द्र फर्पिङमा 'ग्रिन ड्राइभ कार्निभल' हुँदै",
@@ -2411,29 +2421,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "हेटौँडामा शंकास्पद तास प्रशोधन कारखाना फेला",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511090",
-   "source": "Baahrakhari",
-   "ts": 1798073545,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "हेटौँडामा शंकास्पद तास प्रशोधन कारखाना फेला",
-   "en": "हेटौँडामा शंकास्पद तास प्रशोधन कारखाना फेला",
-   "ne": "हेटौँडामा शंकास्पद तास प्रशोधन कारखाना फेला",
-   "imp": 3,
-   "tags": [
-    "Hetauda",
-    "Police",
-    "हेटौँडा"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "परम्परागत सिपबाट फलामका औजार बनाउँदै रामबहादुर",
@@ -3001,7 +2988,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "आजको राशिफल",
@@ -4240,7 +4227,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Bus Driver Fatally Shot by Police in Singapore After Causing Accidents",
@@ -4447,7 +4434,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "Hetauda Launches 240 Smart Street Lights",
@@ -4583,6 +4570,29 @@
     "Politics"
    ],
    "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "11 Dead, 8 Injured in Chiapas Minibus Accident",
+   "summary": "Chiapas. At least 11 people died and eight were injured when a minibus met with an accident in the hilly...",
+   "link": "http://english.ratopati.com/story/92000/11-killed-eight-injured-in-bus-accident-in-mexico",
+   "source": "Ratopati EN",
+   "ts": 1798085411,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/maxico_Th949qa2yh.webp",
+   "lang": "en",
+   "hl": "11 Dead, 8 Injured in Chiapas Minibus Accident",
+   "en": "11 Dead, 8 Injured in Chiapas Minibus Accident",
+   "ne": "11 Dead, 8 Injured in Chiapas Minibus Accident",
+   "imp": 1,
+   "tags": [
+    "Chiapas",
+    "Accident",
+    "Mexico"
+   ],
+   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -13322,10 +13332,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798086062.7986732,
+   "en": "हेटौँडामा अवैध तास प्रशोधन कारखाना फेला, एक चिनियाँसहित पाँच पक्राउ",
+   "ne": "हेटौँडामा अवैध तास प्रशोधन कारखाना फेला, एक चिनियाँसहित पाँच पक्राउ",
+   "link": "https://baahrakhari.com/detail/511090",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798085464,
- "pending_since": null,
+ "updated": 1798086064,
+ "pending_since": 1798086053.5494409,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
