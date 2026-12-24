@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQnFnODkycC0zVUQ5bTRjWTBqZzA2aXVVVzl0QzBvanFVSkFLRHNTd1pHNDNDZG02R2hfRmY0MnlrV0N5M1dnSld0a3FZSUVDMjQ3NlZ4R2tCNkhHc1Fnd0daT29BQmhCTzQ0eVdhWmFmMGs0Q1FBTjNidGF0U1dGcmFfOXA1VWpwRDJ1ZkdQQ1FkNzdTdk5iWVpMdkhqSEpWM0hNWjVfMkFKSDA?oc=5": 1797900075.003379,
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlJOMDh4UURLZGVZMXA2c1BCVUxjR3FaZlJYOVZ4UVlYN296R1gzMEVMRGVwNXB5YS0zS3VuRE1YZ0FXc28xZEhxazFyNUV6U0NrTW04Y0EyZnJrY2ZENGdjVGxpcWo4N1lwRGk4UHQwbU53OGI0WjVKOFVUalpSTEM1cTRpZGVOa2h3Z3VvYVhuMlN2Z0FRM0RGUHZDalNC0gGmAUFVX3lxTFBkM21oMURNeTczUENETjBzVC1RTDFFSGtxZ0p3TEpURkJSdUlQLXg2Q0FCZ2lVNFJDaXFleldjUmlqcFVOWkduWkpCZG55LXZzWHhMTjBEcjFNVHN6RTVvRkZRR0ozclZ6alZIakg4elNIeXdiV2ZoTkN4Q3ZHbWJhQmNnYlZ6anZzZ1VvWno0WWlXTjBQcFJzaTRwcFR3LUIwYkQ5cnc?oc=5": 1797900658.7823129,
   "https://english.khabarhub.com/2026/22/580380/": 1797900658.7823129,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN2lIeUtxVkMxdXA3SmN1dHlEaHUtTFlZWnVKLXRBekE4cFppcjBkTnZqT2U0THM5aTAyVnM4QXZyMVhMU0xfMlZ4YVRxQ3NCZ25uQ0dMajVJOUpmMk80bm1tRGVKNzdZWkRxdC1fQWFjWkxSVHFlRDFMNDZRVjBnZmhpaDFveThqMlZmRkw5blBiUngzOEoxMFYxUDZYV2VVdk1VenV3?oc=5": 1797900658.7823129,
@@ -1866,7 +1865,13 @@
   "https://baahrakhari.com/detail/511086": 1798072853.4837568,
   "https://gorkhapatraonline.com/news/233769": 1798072853.4837568,
   "http://english.ratopati.com/story/91924/contractors-are-stronger-than-the-government-3-years-have-passed-since-the-deadline-the-bridge-worth-rs-40-million-is-limited-to-pillars": 1798072853.4837568,
-  "https://gorkhapatraonline.com/news/233768": 1798072853.4837568
+  "https://gorkhapatraonline.com/news/233768": 1798072853.4837568,
+  "https://english.khabarhub.com/2026/24/580694/": 1798073449.0380023,
+  "https://www.gorkhapatraonline.com/news/233774": 1798073449.0380023,
+  "https://www.gorkhapatraonline.com/news/233772": 1798073449.0380023,
+  "https://www.gorkhapatraonline.com/news/233770": 1798073449.0380023,
+  "https://www.gorkhapatraonline.com/news/233769": 1798073449.0380023,
+  "https://www.gorkhapatraonline.com/news/233768": 1798073449.0380023
  },
  "queue": [
   {
@@ -2121,7 +2126,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Cristiano Ronaldo Scores 992nd Career Goal as Al-Nassr Wins Saudi Super Cup",
@@ -2191,29 +2196,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Udhauli festival reflects the Kirat community's unique philosophy of life: President Paudel",
-   "summary": "KATHMANDU: President Ram Chandra Paudel has said that the Udhauli festival plays an important role in strengthening social harmony, national unity, and a shared Nepali identity by celebrating the country's cultural,...",
-   "link": "https://english.khabarhub.com/2026/24/580771/",
-   "source": "Khabarhub EN",
-   "ts": 1798071819,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/09/ramchandra-paudel-rashtra-ka-naam-maa-sambodhan-e1797253925443-400x220.png",
-   "lang": "en",
-   "hl": "Udhauli festival reflects the Kirat community's unique philosophy of life: President Paudel",
-   "en": "Udhauli festival reflects the Kirat community's unique philosophy of life: President Paudel",
-   "ne": "Udhauli festival reflects the Kirat community's unique philosophy of life: President Paudel",
-   "imp": 3,
-   "tags": [
-    "UdhauliFestival",
-    "Kirat",
-    "RamchandraPaudel"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "नेटफ्लिक्स फिल्ममा १२ दिन काम गरेर फर्किएका किरण",
@@ -2328,7 +2310,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एकीकृत आमसञ्चार कानुन ल्याउने तयारी",
@@ -2351,7 +2333,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Salma Khola Bridge Construction In Jaajarkot Remains Incomplete After Three Years",
@@ -2397,21 +2379,10 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1797468053.8287246,
-   "en": "Indian Ambassador Sudhakar Dalela meets Nepal Chamber of Commerce delegation to discuss bilateral trade",
-   "ne": "Indian Ambassador Sudhakar Dalela meets Nepal Chamber of Commerce delegation to discuss bilateral trade",
-   "link": "https://newsonair.gov.in/indian-ambassador-sudhakar-dalela-meets-nepal-chamber-of-commerce-delegation-to-discuss-bilateral-trade/",
-   "source": "News On AIR",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797469291.4621985,
    "en": "431 Rescued from Human Trafficking Risk in Kailali in One Year",
@@ -11145,10 +11116,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798073453.1665683,
+   "en": "President Paudel says Udhauli festival strengthens social harmony and national unity",
+   "ne": "President Paudel says Udhauli festival strengthens social harmony and national unity",
+   "link": "https://english.khabarhub.com/2026/24/580771/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798072861,
- "pending_since": null,
+ "updated": 1798073455,
+ "pending_since": 1798073449.0380023,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
