@@ -1954,7 +1954,11 @@
   "http://english.ratopati.com/story/92023/ddc-scam-cib-concludes-that-rs-2462-million-was-embezzled": 1798095688.183885,
   "https://english.onlinekhabar.com/operators-seize-overload-indian-trucks.html": 1798095688.183885,
   "https://baahrakhari.com/detail/511118": 1798095688.183885,
-  "https://www.setopati.com/sports/football/405566": 1798095688.183885
+  "https://www.setopati.com/sports/football/405566": 1798095688.183885,
+  "https://baahrakhari.com/detail/511121": 1798096251.1410644,
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYmJjZmxkZTBuU1AxYWJSVWdrLVg0UndKOXJZVkM2RGJ1cHAwMVVOeEdlQTZPck4xc1pLUU5mbWttaVRDRVFabVUzSDVmdV8wZEhIZ2I4MXphZXVGQmFoMGtiN0lmSHNxTmpSc1MxZlRMQWFKX211TXpsRjhvaUI4WGhmMVlKQlhBeFZoNnc3VjRRLWN1WkpCcE84ZW9SanZpQlpoNndDY2VoZmlJc2NWRVpYRXZyb2NPWGppN3hB0gHDAUFVX3lxTE1yejI4WkpZUGhSVVlNODlEVzlhZDFvWmU4amxrdDA1MTJUS0VNaDNlcFpuNEZpczVMRzdjdXUzd2tZblBrdGc4NkRMTzJtcFdxMVIzQTFWVUJBV3RKLVVtek1Falh6bG1nTnZOdjd0T2FDN0pCSV8tM0I1QVlDelFJWXdvd0N6cVpIRkVqOWFET193MXR0Y0tfWkIwZjlSYUxaM3J3a2RnVkVjRVd2d1RxZElWc1ZsYzVmeXJueDZUMnI1dw?oc=5": 1798096251.1410644,
+  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3VTMlJRcVhmME15QVR1aUlfRXpCaUQtV19jMGFsYVpGT3dHczRhY3Ftd0lEUlRPM2tqaFpZUmFPU3Fna3RnVW9vWWhPdDQzYVdrdEpTQUM5YjFhUVg0SFZwaEpqTXplOVJOUDV4LVV1Y1lYaHdoWGxwR0FfNDBhanlaWTFXVmZhQ2NFMF9iRWVid1kwUGNERElYMGlNZW8?oc=5": 1798096251.1410644,
+  "http://english.ratopati.com/story/92030/finance-secretary-stresses-linking-economic-activity-and-employment-to-long-term-rehabilitation-of-bhotekoshi-disaster-victims": 1798096251.1410644
  },
  "queue": [
   {
@@ -3491,7 +3495,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "कञ्चनपुरमा पाँच महिनामै ८४ करोड राजस्व",
@@ -6203,7 +6207,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal expects $21.6mn climate funding after March 2027",
@@ -6245,28 +6249,6 @@
    ],
    "cat": "culture",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Police recommend criminal charges against former Chief Justice Rana",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS0xXM1pXSmRZZVRvTWhaUk9GTWl5WHZST1ZJZHVmMUhUN0RnYWZrRGl4MXczckhsclMwQXlkaGZoRkJNUmRBOGVGOVhjU05xSWdUQkRScEFTTnVJbjhQVEQyQzdHQmRuMWprVklpMnNrSDNlTDZtYlpLbEZpZ2gyQURERXRTT0N3NDNJazc4VnhDb2NvZXpmcHl1a19SenpKcTZZOUI0Q3JtZ0s4MTNYTWxjYXlDcmdpMGlZX24yMA?oc=5",
-   "source": "myRepublica",
-   "ts": 1798090200,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police recommend criminal charges against former Chief Justice Rana",
-   "en": "Police recommend criminal charges against former Chief Justice Rana",
-   "ne": "Police recommend criminal charges against former Chief Justice Rana",
-   "imp": 4,
-   "tags": [
-    "ChiefJusticeRana",
-    "PoliceCharges"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -6512,20 +6494,33 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Finance Secretary Emphasizes Long-Term Economic Recovery for Flood Victims",
+   "summary": "Kathmandu. Finance Secretary Ghanashyam Upadhyay has stated that the long-term rehabilitation of citizens affected by the Bhote Koshi disaster should...",
+   "link": "http://english.ratopati.com/story/92030/finance-secretary-stresses-linking-economic-activity-and-employment-to-long-term-rehabilitation-of-bhotekoshi-disaster-victims",
+   "source": "Ratopati EN",
+   "ts": 1798095766,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/ghanashyam-uphdaya_wx7npEM4nQ.webp",
+   "lang": "en",
+   "hl": "Finance Secretary Emphasizes Long-Term Economic Recovery for Flood Victims",
+   "en": "Finance Secretary Emphasizes Long-Term Economic Recovery for Flood Victims",
+   "ne": "Finance Secretary Emphasizes Long-Term Economic Recovery for Flood Victims",
+   "imp": 4,
+   "tags": [
+    "FinanceSecretary",
+    "EconomicRecovery",
+    "Flood",
+    "अर्थतन्त्र"
+   ],
+   "cat": "economy",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797490896.175819,
-   "en": "CPN-UML GS Shankar Pokharel Condemns Attack on Nepali Peacekeepers in Syria",
-   "ne": "CPN-UML GS Shankar Pokharel Condemns Attack on Nepali Peacekeepers in Syria",
-   "link": "http://english.ratopati.com/story/91257/uml-general-secretary-shankar-pokharel-draws-the-governments-attention-to-take-initiative-regarding-the-syria-incident",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797491459.9835668,
    "en": "COAS Ashok Raj Sigdel briefs PM Balendra Shah on Syrian attack that killed 4 Nepali peacekeepers, injured 8",
@@ -15259,10 +15254,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798096260.2837536,
+   "en": "Nepal police recommend criminal charges against former CJ Cholendra Shumsher Rana",
+   "ne": "Nepal police recommend criminal charges against former CJ Cholendra Shumsher Rana",
+   "link": "https://myrepublica.nagariknetwork.com/news/police-recommend-criminal-charges-against-former-chief-justice-rana-10-95.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798095695,
- "pending_since": null,
+ "updated": 1798096260,
+ "pending_since": 1798096251.1410644,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
