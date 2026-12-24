@@ -1881,7 +1881,10 @@
   "http://english.ratopati.com/story/91963/armed-forces-and-locals-conduct-joint-exercise-to-control-wildfires": 1798075268.832284,
   "https://gorkhapatraonline.com/news/233777": 1798075268.832284,
   "https://gorkhapatraonline.com/news/233776": 1798075268.832284,
-  "https://gorkhapatraonline.com/news/233775": 1798075268.832284
+  "https://gorkhapatraonline.com/news/233775": 1798075268.832284,
+  "https://www.setopati.com/social/405549": 1798075867.0315442,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS1lxUXdBNnBrUDcyZ1dfRFFfM0tDX3FEUzNidDBwN0JaYXp0VzkzOEZwcWYwVEdTMXZrNFZLaWpTVXpPYnotbTNCNXIzYTFVbk4wQ0hiS1d1UmtwYmRrMllVQlB6am5JbkgwMmJmTGhMOHpGVklRbnUzUTNFRjl2SWlPVmd1TU56VmQ2bjBTMzlKYmRCU1o1TXg4LXl1THVuOVVGcmRsZFp0ejVCM2tQaVhhYUF3M0RJbXpaZlpQcjZzT3NPODNfYnJn?oc=5": 1798075867.0315442,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQlV2VDZ2T0xvNkJITllpQ18zc0JxRHpsRVFNNHNjTi1LTG9zNUxRSTdtMS12MzVTVUJWRmU5dUpWT3hoMjZQMUpKelJBaWtZOGFnZy15dm9hYzV2Z29GcU4wUHpSTWF4dXFKTFB3SEZLZk9ILV80clVLZzF4LUgxMGVlU3k5WWdhcmpYRU9nV2w4X2JZWXNHZXZ3S0dQRXFjbHRybGUwb3FKaG0wU21mTFdDY3NEUFh5WFhPMEdZZ1hLNXZEby11UkZR?oc=5": 1798075867.0315442
  },
  "queue": [
   {
@@ -1905,29 +1908,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
-   "summary": "सिराज खान बाँके, पुस ८ गते । बाँकेको नेपालगन्जमा प्रथम कृषि, पर्यटन, व्यापार, सांस्कृतिक तथा सांगीतिक महामेला महोत्सव २०८३ बुधबारदेखि सुरु भएको छ । आदिवासी जनजातिको भाषा, भेषभूषा,...",
-   "link": "https://gorkhapatraonline.com/news/233767",
-   "source": "Gorkhapatra",
-   "ts": 1798046892,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397910/conversions/mahotsaw-udghatan-gardai-mantri-khatri-original.jpg",
-   "lang": "ne",
-   "hl": "नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
-   "en": "नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
-   "ne": "नेपालगन्जमा कृषि, पर्यटन तथा सांस्कृतिक महोत्सव सुरु",
-   "imp": 2,
-   "tags": [
-    "Nepalgunj",
-    "Tourism",
-    "महोत्सव"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "थन्डर बोल्ट्स कप : जेम्सको वर्चस्व",
@@ -2114,7 +2094,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेटफ्लिक्स फिल्ममा १२ दिन काम गरेर फर्किएका किरण",
@@ -2341,28 +2321,6 @@
    "tags": [
     "PressCouncil",
     "Media"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Parliament's Moment of Accountability",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUnk2MVZsNEtxTzYtRmgtYW84Q1ZvYVRDd1locmU1VGJKLWFjSFJ2dEtVTzI3VF8zTTFtMjdrallGdjFYeEt2NFYtVVZtRzVTSUdZcDM5RnY0aC0wWEs5OUJrLWNnWEE4QlBIR0M3V2lxYTZhVzFBVDhRMmR3aXdyUXVNbDZPQThVUFZjVDBqbkFWNE5sNUE?oc=5",
-   "source": "myRepublica",
-   "ts": 1798071655,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Parliament's Moment of Accountability",
-   "en": "Parliament's Moment of Accountability",
-   "ne": "Parliament's Moment of Accountability",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "Accountability"
    ],
    "cat": "politics",
    "val": 1,
@@ -11457,10 +11415,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798075890.192793,
+   "en": "Special session of Nepal's Parliament begins following opposition request",
+   "ne": "Special session of Nepal's Parliament begins following opposition request",
+   "link": "https://myrepublica.nagariknetwork.com/news/parliaments-moment-of-accountability-87-30.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798075278,
- "pending_since": null,
+ "updated": 1798075890,
+ "pending_since": 1798075867.0315442,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
