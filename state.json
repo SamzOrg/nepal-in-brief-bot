@@ -1957,7 +1957,8 @@
   "https://gorkhapatraonline.com/news/233812": 1798087252.0245879,
   "https://risingnepaldaily.com/news/90152": 1798087862.6844733,
   "https://theannapurnaexpress.com/story/69906": 1798087862.6844733,
-  "http://english.ratopati.com/story/92003/el-nino-causes-severe-flooding-and-landslides-in-south-america-displacing-hundreds-of-thousands": 1798087862.6844733
+  "http://english.ratopati.com/story/92003/el-nino-causes-severe-flooding-and-landslides-in-south-america-displacing-hundreds-of-thousands": 1798087862.6844733,
+  "https://risingnepaldaily.com/news/90155": 1798088483.9951274
  },
  "queue": [
   {
@@ -3193,7 +3194,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
@@ -4793,29 +4794,6 @@
     "Saka"
    ],
    "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Janamat Party backs sugarcane farmers' protest in Madhesh",
-   "summary": "The party has urged the government to set a minimum support price of Rs1,025 per quintal and ensure sugar mills clear outstanding payments to farmers.",
-   "link": "https://kathmandupost.com/province-no-2/2026/12/24/janamat-party-backs-sugarcane-farmers-protest-in-madhesh",
-   "source": "Kathmandu Post",
-   "ts": 1798072853.1082804,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Janamat Party backs sugarcane farmers' protest in Madhesh",
-   "en": "Janamat Party backs sugarcane farmers' protest in Madhesh",
-   "ne": "Janamat Party backs sugarcane farmers' protest in Madhesh",
-   "imp": 3,
-   "tags": [
-    "JanamatParty",
-    "SugarcaneFarmers",
-    "Madhesh"
-   ],
-   "cat": "politics",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -13843,9 +13821,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798088487.8046327,
+   "en": "Janamat Party backs protesting sugarcane farmers in Madhesh",
+   "ne": "Janamat Party backs protesting sugarcane farmers in Madhesh",
+   "link": "https://kathmandupost.com/province-no-2/2026/12/24/janamat-party-backs-sugarcane-farmers-protest-in-madhesh",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798087867,
+ "updated": 1798088489,
  "pending_since": 1798087862.6844733,
  "fb_blocks": [
   1790350880.4125228,
