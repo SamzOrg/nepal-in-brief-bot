@@ -1922,7 +1922,16 @@
   "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SejdKc01OMGw5bjR5aFNJT2JLOXhodGdaZmRXYXpCOXlNaXN1QnZlN01jRi0yRGhKSWNFMk9tTmFVaVZXcm9JVkZNU19GLTdYaFBaUXFkSFJRTkVuS2xoUkxZOVFOb1JFcUE?oc=5": 1798083653.5027673,
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0JMNGRacWNPWlJLT29lbTF6cmlfQ2xDdnRFdGlXeXFqSEl2d0F4VkswUXBHcGUyRkxKd3lRaG95NjMtSkd3Q3hUdEpXaHU1R3BBS2JRNUh3X0h2bXZlUTR5cVpqX3JRYlVZQkwyVzd6SEFoV2pwYUVfT2ptRmV2OUNESTlWNkZqUk16LWFMTXA3V0E4bWExNzJlMkdkSk9hRXJxalREalFrZUpBY0luMG53?oc=5": 1798084252.0557315,
   "https://theannapurnaexpress.com/story/69902": 1798084252.0557315,
-  "https://www.setopati.com/social/405556": 1798084252.0557315
+  "https://www.setopati.com/social/405556": 1798084252.0557315,
+  "https://www.gorkhapatraonline.com/news/233808": 1798084886.3316069,
+  "https://www.gorkhapatraonline.com/news/233807": 1798084886.3316069,
+  "https://www.gorkhapatraonline.com/news/233806": 1798084886.3316069,
+  "https://www.gorkhapatraonline.com/news/233805": 1798084886.3316069,
+  "https://www.gorkhapatraonline.com/news/233804": 1798084886.3316069,
+  "https://www.gorkhapatraonline.com/news/233803": 1798084886.3316069,
+  "https://www.gorkhapatraonline.com/news/233802": 1798084886.3316069,
+  "https://theannapurnaexpress.com/story/69903": 1798084886.3316069,
+  "https://www.setopati.com/sports/football/405557": 1798084886.3316069
  },
  "queue": [
   {
@@ -3712,30 +3721,6 @@
    "hits": 1
   },
   {
-   "title": "Udhauli, Yomari Punhi and Jyapu Diwas are more than celebrations: Vice President Yadav",
-   "summary": "KATHMANDU: Vice President Ram Sahay Prasad Yadav has said that Udhauli, Yomari Punhi (Dhanya Purnima), and Jyapu Diwas are more than cultural celebrations, as they serve as important means of promoting social...",
-   "link": "https://english.khabarhub.com/2026/24/580775/",
-   "source": "Khabarhub EN",
-   "ts": 1798066254.0745525,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Ram-Sahay-Prasad-Yadav-400x220.jpg",
-   "lang": "en",
-   "hl": "Udhauli, Yomari Punhi and Jyapu Diwas are more than celebrations: Vice President Yadav",
-   "en": "Udhauli, Yomari Punhi and Jyapu Diwas are more than celebrations: Vice President Yadav",
-   "ne": "Udhauli, Yomari Punhi and Jyapu Diwas are more than celebrations: Vice President Yadav",
-   "imp": 3,
-   "tags": [
-    "Udhauli",
-    "YomariPunhi",
-    "JyapuDiwas",
-    "VicePresident"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Elon Musk's Wealth Surges by $203 Billion, Exceeding Belgium's GDP",
    "summary": "New York. The wealth of the world's richest person, Elon Musk, has increased by a record $203 billion this year....",
    "link": "http://english.ratopati.com/story/91985/musks-wealth-increases-by-a-record-203-billion",
@@ -3871,7 +3856,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Dadeldhura Hospital Launches Isolated Burn Ward",
@@ -4010,7 +3995,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "UN General Assembly Appoints Catherine Pollard Acting Secretary-General",
@@ -4078,7 +4063,7 @@
    "cat": "disaster",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Vishnumati River Bridge Nears Operation After Years of Delay",
@@ -4148,7 +4133,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "South Korean Electric Company Data Breach Leaks Classified Military Documents",
@@ -4217,7 +4202,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दुर्घटनामा नगर प्रहरीको मृत्यु",
@@ -4240,21 +4225,33 @@
    "cat": "crime",
    "val": 1,
    "teaser": true,
+   "hits": 2
+  },
+  {
+   "title": "अल नासरले जित्यो साउदी सुपर कपको उपाधि",
+   "summary": "क्रिस्टियानो रोनाल्डोको कप्तानीमा रहेको अल नासरले अल अहलीलाई ३-१ गोलले हराउँदै साउदी सुपर कपको उपाधि जितेको छ।",
+   "link": "https://www.setopati.com/sports/football/405557",
+   "source": "Setopati",
+   "ts": 1798084560,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "अल नासरले जित्यो साउदी सुपर कपको उपाधि",
+   "en": "अल नासरले जित्यो साउदी सुपर कपको उपाधि",
+   "ne": "अल नासरले जित्यो साउदी सुपर कपको उपाधि",
+   "imp": 1,
+   "tags": [
+    "AlNassr",
+    "SaudiSuperCup",
+    "Football"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
    "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797479455.2793303,
-   "en": "Gen Z protest survivor Prakash Bohara faces seventh surgery in Kathmandu",
-   "ne": "Gen Z protest survivor Prakash Bohara faces seventh surgery in Kathmandu",
-   "link": "https://asianews.network/nepals-gen-z-protest-survivor-faces-seventh-surgery-mounting-medical-bills/",
-   "source": "Asia News Network",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1797480089.1303864,
    "en": "Development expenditure lags at 9% as fiscal year nears halfway mark",
@@ -12988,9 +12985,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798084906.4542024,
+   "en": "Vice President Yadav: Udhauli, Yomari Punhi and Jyapu Diwas promote social responsibility",
+   "ne": "Vice President Yadav: Udhauli, Yomari Punhi and Jyapu Diwas promote social responsibility",
+   "link": "https://english.khabarhub.com/2026/24/580775/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798084275,
+ "updated": 1798084907,
  "pending_since": 1798083653.5027673,
  "fb_blocks": [
   1790350880.4125228,
