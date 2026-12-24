@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/233564": 1797915052.899897,
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOEQ1Y1RZR0pDcHNlR0N4X2U1V1o3VzZoRXJlZDQxZ3IxMkkyRldXN0x6aTNBOTZfaTVkRTRjbDJ1YkhuQXlYX3MyQmVKLVRGR3JKZnZGcjh1X3ZQczY4Yno2R0NZaURZS05OWGZzQ1B3dmllY21ES2kyMHdkbThpeTN4allOQXJfeEVPMnJDdTQ3aTBPbVpQU3RIZ3F0Z3F5czBFRW0xVE54eDNUaDZTbkRSS1dZUHVkWDVodU9NT2lIdw?oc=5": 1797915052.899897,
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZYmJocDZRMUEybG84azdIamU0Q21QU3R0V0xJU09UNWtUamJGcXF1OVNVaXNkZHpTbS15NDM2czA5QzlkLWJueU9iWVZMOVlWQXp2cmhEUjRrQzFJSVJqd1lvUTY?oc=5": 1797915052.899897,
-  "https://kathmandupost.com/national/2026/12/22/masta-rural-municipality-vice-chair-dies-of-suspected-heart-attack": 1797915052.899897,
   "https://risingnepaldaily.com/news/90054": 1797915689.0420175,
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5UDlaY0k2YlpqZlh3aXRnYkd0TGloNW8tRzNrR2ZMQ0lRYmlueE93R3pLaVlRR0s2aEpncVZCdm5GdU5ubF9KMGRUTWhhQmU1enROTEM1NA?oc=5": 1797915689.0420175,
   "https://english.onlinekhabar.com/doctors-black-armband-govinda-kc.html": 1797915689.0420175,
@@ -1958,7 +1954,10 @@
   "https://baahrakhari.com/detail/511105": 1798087252.0245879,
   "https://gorkhapatraonline.com/news/233814": 1798087252.0245879,
   "https://gorkhapatraonline.com/news/233813": 1798087252.0245879,
-  "https://gorkhapatraonline.com/news/233812": 1798087252.0245879
+  "https://gorkhapatraonline.com/news/233812": 1798087252.0245879,
+  "https://risingnepaldaily.com/news/90152": 1798087862.6844733,
+  "https://theannapurnaexpress.com/story/69906": 1798087862.6844733,
+  "http://english.ratopati.com/story/92003/el-nino-causes-severe-flooding-and-landslides-in-south-america-displacing-hundreds-of-thousands": 1798087862.6844733
  },
  "queue": [
   {
@@ -4910,28 +4909,6 @@
    "hits": 1
   },
   {
-   "title": "Police question former CJ for the first time in history; preparations underway to name him as defendant",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTc1UjNkZjM0OUw5Z0xvN09YR1pKSWh0bmhoNlNOS3hjcnBQbVNLWmJNMVB0TlU0X1pDWGM3dy1RMUQ2c0ZNY0RaNDZfX3lHRzZ3dWhUZjJ4clpNZ2FpRkliV3A3QWtYaktmLTZjTko4S3dacWM1WjMyaWJEZ3VvMGgzOWVRaW1ZcGVzb1BMZ2FQU0pnTkNYd1Z5X0pMWF9uSkhQcTRsMTNUWDM4WUlrX192aGExU2ZGai1DZ3o5VTN1LW5IU2dOVFlB?oc=5",
-   "source": "myRepublica",
-   "ts": 1798074926,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police question former CJ for the first time in history; preparations underway to name him as defendant",
-   "en": "Police question former CJ for the first time in history; preparations underway to name him as defendant",
-   "ne": "Police question former CJ for the first time in history; preparations underway to name him as defendant",
-   "imp": 3,
-   "tags": [
-    "FormerChiefJustice",
-    "PoliceQuestion"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "बगैँचाबाटै सुन्तला बिक्री हुँदा किसान खुसी",
    "summary": "तिलाचन पाण्डेगुल्मी, पुस ९ गते । बगैँचाबाटै सुन्तला बिक्री हुन थालेपछि गुल्मीका सुन्तला कृषक बजारको चिन्ताबाट मुक्त भएका छन् । गुल्मीको कालीगण्डकी गाउँपालिका-१, बान्द्रेका सुन्तला...",
    "link": "https://gorkhapatraonline.com/news/233816",
@@ -5107,31 +5084,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "El Nino Triggers Devastating Floods and Landslides Across South America",
+   "summary": "Heavy rains, floods, and landslides in various South American countries have caused significant loss of life and property due to...",
+   "link": "http://english.ratopati.com/story/92003/el-nino-causes-severe-flooding-and-landslides-in-south-america-displacing-hundreds-of-thousands",
+   "source": "Ratopati EN",
+   "ts": 1798087595,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/n-nino_7Vy2SRyMYn.webp",
+   "lang": "en",
+   "hl": "El Nino Triggers Devastating Floods and Landslides Across South America",
+   "en": "El Nino Triggers Devastating Floods and Landslides Across South America",
+   "ne": "El Nino Triggers Devastating Floods and Landslides Across South America",
+   "imp": 1,
+   "tags": [
+    "ElNino",
+    "SouthAmerica",
+    "Floods"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797482453.0650353,
-   "en": "Nepal govt yet to complete ambassadorial appointments after eight months in office",
-   "ne": "Nepal govt yet to complete ambassadorial appointments after eight months in office",
-   "link": "https://kathmandupost.com/national/2026/12/17/eight-months-in-office-government-yet-to-complete-ambassadorial-appointments",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1797483057.2978218,
-   "en": "प्रा. डा. गोविन्द केसी महोत्तरीको बर्दिबासमा २६औँ सत्याग्रहमा",
-   "ne": "प्रा. डा. गोविन्द केसी महोत्तरीको बर्दिबासमा २६औँ सत्याग्रहमा",
-   "link": "https://baahrakhari.com/detail/510359",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797483694.4898896,
    "en": "निष्क्रिय कर्जा व्यवस्थापन गर्न २० अर्ब चुक्ता पुँजीको सम्पत्ति पुनःसंरचना कम्पनी स्थापना गर्ने प्रस्ताव",
@@ -13854,10 +13832,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798087866.762938,
+   "en": "Police question former CJ Cholendra Shumsher Rana for the first time in history",
+   "ne": "Police question former CJ Cholendra Shumsher Rana for the first time in history",
+   "link": "https://myrepublica.nagariknetwork.com/news/police-question-former-cj-for-the-first-time-in-history-preparations-underw-37-50.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798087266,
- "pending_since": null,
+ "updated": 1798087867,
+ "pending_since": 1798087862.6844733,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
