@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://theannapurnaexpress.com/story/69811": 1797905082.4934464,
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEI1cTZkM3VxZ2VRb0dkNG1hamQ2aDNYXzZBT1NRejNpcF81d3pLZFpBTkozbElBNWR4bjdLeUVZR1V4LWxtX1NEZHhKYXAyT3k2MmhpandlVHUxVlRYWUFFU05ObklqdHQ4NE13VmI4OFNVQUlfSjRFdmxvaVZhNGkzS2tnaUF0QVlwOGVqY1ZTdmNFMU9iQmVTUEN0aFFQSXpxLVFjT0xnOXAzYWRpZ2xNQTFEZw?oc=5": 1797905082.4934464,
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXJXQ0hrTldCWlBZV0M4Z2owSTNKV3FnekRBUk5KZUlPbndzR05SUDVoRmJjWElNU0FjYXc2OUpFd2ZseDF3SEpiN3JRaEp0MVE2cVpDcWhMWC1xQm1wYk45MWF5MGNBcW9tdTZSUHVuZU52azRCNFJ4dkM5cHNvTEFBcDQ2WnpxNEM1bkZfa1JmUTNRb1phNUJwMjhNY21ERmlEVDFJSmc?oc=5": 1797905450.717671,
   "http://english.ratopati.com/story/91802/landslides-and-road-repairs-affect-these-highways": 1797905450.717671,
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmdtVzZCcEp3bGV3alhsVmxNVnBOTHRPaXZkaU1SUnYxS1ppTXVjVDFWR3k2NFV4YkpDekNHMldfeF9Dam1IRVRFMXN6ZHNFa2txcTI5dExOVTR5QTVFN0swNWZ5VTNreEZGMnk1eXZqQVB2bXdpT3g4RWlQelZ1cTJrZ1FjV1Y0NUxLZFNEMi1rcTJPZi1yY1hLQ3daUHc?oc=5": 1797905450.717671,
@@ -1893,7 +1891,8 @@
   "http://english.ratopati.com/story/91971/goods-from-shivshikhar-cooperatives-branches-and-marts-in-pyuthan-and-chitwan-are-being-auctioned-off": 1798077107.7452455,
   "https://gorkhapatraonline.com/news/233784": 1798077107.7452455,
   "http://english.ratopati.com/story/91970/complaints-called-against-nine-proposed-ambassadors-10-day-deadline": 1798077107.7452455,
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFowb2JkOTQ4c1VjUUloeGVFQ0hmNlkybzM5bFdQcTRTS2FFemxrNGZWcDFHM3RLQ2VRTXFvMF8tckFVN3paSi1rSjZydzFhYVJnLTB2R3dRMncyX19PZnBGYzZXZTd3VUlwMUdyVlpYdTg3d3VMLXhwQVBZdi05c3hLSVc2dEdRdElmQi02NDJfOUx3bmVndW9lUmVpTnJ3WGE4SWd1c2w?oc=5": 1798077690.4395888
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaFowb2JkOTQ4c1VjUUloeGVFQ0hmNlkybzM5bFdQcTRTS2FFemxrNGZWcDFHM3RLQ2VRTXFvMF8tckFVN3paSi1rSjZydzFhYVJnLTB2R3dRMncyX19PZnBGYzZXZTd3VUlwMUdyVlpYdTg3d3VMLXhwQVBZdi05c3hLSVc2dEdRdElmQi02NDJfOUx3bmVndW9lUmVpTnJ3WGE4SWd1c2w?oc=5": 1798077690.4395888,
+  "https://theannapurnaexpress.com/story/69893": 1798078247.7871134
  },
  "queue": [
   {
@@ -2677,7 +2676,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विद्युतीय फोहोरको उचित व्यवस्थापन",
@@ -2722,28 +2721,6 @@
    "cat": "tech",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Litmus Test Of RPP",
-   "summary": "The Rastriya Prajatantra Party (RPP) is not the talk of the town, but its recently concluded general convention has brou...",
-   "link": "https://risingnepaldaily.com/news/90138",
-   "source": "Rising Nepal",
-   "ts": 1798075760,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Litmus Test Of RPP",
-   "en": "Litmus Test Of RPP",
-   "ne": "Litmus Test Of RPP",
-   "imp": 3,
-   "tags": [
-    "RPP",
-    "NepalPolitics"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -11878,9 +11855,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798078254.370437,
+   "en": "Rajendra Lingden re-elected RPP chair, defeating Gyanendra Bahadur Shahi at party's general convention",
+   "ne": "Rajendra Lingden re-elected RPP chair, defeating Gyanendra Bahadur Shahi at party's general convention",
+   "link": "https://risingnepaldaily.com/news/90138",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798077692,
+ "updated": 1798078257,
  "pending_since": 1798077690.4395888,
  "fb_blocks": [
   1790350880.4125228,
