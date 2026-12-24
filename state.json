@@ -1972,7 +1972,15 @@
   "https://risingnepaldaily.com/news/90164": 1798101655.3422456,
   "https://www.setopati.com/social/405571": 1798101655.3422456,
   "https://gorkhapatraonline.com/news/233850": 1798101655.3422456,
-  "https://english.onlinekhabar.com/locals-demand-contract-termination-for-khara-bridge-left-incomplete-for-5-years.html": 1798101655.3422456
+  "https://english.onlinekhabar.com/locals-demand-contract-termination-for-khara-bridge-left-incomplete-for-5-years.html": 1798101655.3422456,
+  "https://www.gorkhapatraonline.com/news/233854": 1798101872.4281878,
+  "https://www.gorkhapatraonline.com/news/233853": 1798101872.4281878,
+  "https://www.gorkhapatraonline.com/news/233852": 1798101872.4281878,
+  "https://www.gorkhapatraonline.com/news/233850": 1798101872.4281878,
+  "https://www.gorkhapatraonline.com/news/233849": 1798101872.4281878,
+  "https://www.gorkhapatraonline.com/news/233846": 1798101872.4281878,
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE42cFl4VktjZGhVMUtmQTlyX3BERzJFMmVWbWNKV0Q0a3FLeVdmMjNkTkIxZGh0RkpHdVhDVnV0Mks2REZFbUMyQUd6QUhmWWJnQkNtNFBkdml5RFMtdGd3VmtXUUZwWThsUEE?oc=5": 1798101872.4281878,
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TZE02UXd1Tk1DUXZYZTVoZkNYOUJJc0hqSk1RbEdpV2hpSm5qY1ZYV19wdzU2SzRiVXlxb3pSdFNxQk52WFZveGNjdllIMUh0cUZ4ckxWMk5QaEtCR21jT3FWQnBhVDhOSVdfbW94dw?oc=5": 1798101872.4281878
  },
  "queue": [
   {
@@ -2183,50 +2191,6 @@
    "hits": 1
   },
   {
-   "title": "1,000 students perform dance at Sophia school",
-   "summary": "By Our Correspondent,Nepalgunj, Dec. 24: All 1,000 students of Sophia English School in Nepalgunj performed a mass dance...",
-   "link": "https://risingnepaldaily.com/news/90134",
-   "source": "Rising Nepal",
-   "ts": 1798072891,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "1,000 students perform dance at Sophia school",
-   "en": "1,000 students perform dance at Sophia school",
-   "ne": "1,000 students perform dance at Sophia school",
-   "imp": 2,
-   "tags": [
-    "SophiaSchool",
-    "Dance"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "हसिनाको फिर्ती घोषणापछि १४० नेताद्वारा टिकट बुक",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511089",
-   "source": "Baahrakhari",
-   "ts": 1798072860,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "हसिनाको फिर्ती घोषणापछि १४० नेताद्वारा टिकट बुक",
-   "en": "हसिनाको फिर्ती घोषणापछि १४० नेताद्वारा टिकट बुक",
-   "ne": "हसिनाको फिर्ती घोषणापछि १४० नेताद्वारा टिकट बुक",
-   "imp": 1,
-   "tags": [
-    "Hasina",
-    "Bangladesh"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाली कांग्रेस दैलेखको सभापतिमा शाही निर्वाचित",
    "summary": "यामराज विष्टदैलेख, पुस ९ गते । नेपाली कांग्रेस दैलेखको जिल्ला सभापतिमा भूपेन्द्रबहादुर शाही निर्वाचित हुनुभएको छ । नेपाली कांग्रेसको १५औँ जिल्ला अधिवेशनअन्तर्गत जिल्ला नेतृत्व चयनक...",
    "link": "https://gorkhapatraonline.com/news/233780",
@@ -2268,29 +2232,6 @@
     "RSP"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Youth Participate in Forest Fire Control Practice in Waling",
-   "summary": "Syangja. Youth Narayanprasad Subedi of Waling-8 participated in practical exercises related to forest fire control. He says that he got...",
-   "link": "http://english.ratopati.com/story/91963/armed-forces-and-locals-conduct-joint-exercise-to-control-wildfires",
-   "source": "Ratopati EN",
-   "ts": 1798072888,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/zPtWh4wcRj.jpg",
-   "lang": "en",
-   "hl": "Youth Participate in Forest Fire Control Practice in Waling",
-   "en": "Youth Participate in Forest Fire Control Practice in Waling",
-   "ne": "Youth Participate in Forest Fire Control Practice in Waling",
-   "imp": 2,
-   "tags": [
-    "Waling",
-    "ForestFire",
-    "Youth"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2338,29 +2279,6 @@
     "व्यापार"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "वैदेशिक रोजगारीमा जाने महिला बढे",
-   "summary": "हेटौँडा समाचारदाताहेटौँडा, पुस ९ गते । मकवानपुरबाट वैदेशिक रोजगारीमा जान श्रम स्वीकृति लिनेको कुल सङ्ख्या घट्दै गए पनि महिलाको सङ्ख्या भने बढेको छ । पछिल्ला दुई आर्थिक वर्षको तथ्या...",
-   "link": "https://gorkhapatraonline.com/news/233775",
-   "source": "Gorkhapatra",
-   "ts": 1798073064,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/397918/conversions/yatrubides-original.jpg",
-   "lang": "ne",
-   "hl": "वैदेशिक रोजगारीमा जाने महिला बढे",
-   "en": "वैदेशिक रोजगारीमा जाने महिला बढे",
-   "ne": "वैदेशिक रोजगारीमा जाने महिला बढे",
-   "imp": 3,
-   "tags": [
-    "ForeignEmployment",
-    "Migration",
-    "वैदेशिकरोजगार"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4279,28 +4197,6 @@
    ],
    "cat": "culture",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Agriculture Ministry Joint Secretary Maheshwar Dhakal resigns",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWc2ekd0MGZ6Z2RhVEtocHB2cjAtajUzY0EwMVh0YlptWGx6Mml4cWZSSURJZGZIaG1SZ3N5Ml8xSzh6OHJtR3VVb1dyT1JmbGZjMHdVb0tPMkM0MlZScUh1UkpCMnM1OFZtYlJuS0hRQVozZFF2dUxOeFlfNjNVakpvNzVjQ3hyMk4zMW5JcUhwblhoTnhuQWU0dHFsSHYyb0ZISVg5ZUV3dWZTRjJ4WlBVcUg1YmM?oc=5",
-   "source": "myRepublica",
-   "ts": 1798072926,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Agriculture Ministry Joint Secretary Maheshwar Dhakal resigns",
-   "en": "Agriculture Ministry Joint Secretary Maheshwar Dhakal resigns",
-   "ne": "Agriculture Ministry Joint Secretary Maheshwar Dhakal resigns",
-   "imp": 3,
-   "tags": [
-    "MaheshwarDhakal",
-    "Resignation"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -6305,7 +6201,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Communist Party MP Tamang Demands Re-verification of Flood Victims for Relief",
@@ -6867,7 +6763,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "तिलोत्तमा-८ मा पुनः नापीपछि लालपुर्जा वितरण सुरु",
@@ -6889,7 +6785,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कांग्रेस लुम्बिनी अधिवेशन पुस १८ र १९ मा",
@@ -6910,29 +6806,6 @@
     "Convention"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Flood Victims in Rasuwa, Nuwakot, and Dhading Experience Lingering Trauma and Seek Psychosocial Support",
-   "summary": "Rasuwa, Nuwakot, and Dhading. The fear of floods has not yet subsided among the affected who lost their homes and...",
-   "link": "http://english.ratopati.com/story/92046/mental-panic-among-bhotekoshi-flood-victims-even-hearing-loud-noises-evokes-flashbacks-of-flood",
-   "source": "Ratopati EN",
-   "ts": 1798101465,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rasuwa-flood_mustang-gumba-holding-center--3149_ZONlHfp2LP.webp",
-   "lang": "en",
-   "hl": "Flood Victims in Rasuwa, Nuwakot, and Dhading Experience Lingering Trauma and Seek Psychosocial Support",
-   "en": "Flood Victims in Rasuwa, Nuwakot, and Dhading Experience Lingering Trauma and Seek Psychosocial Support",
-   "ne": "Flood Victims in Rasuwa, Nuwakot, and Dhading Experience Lingering Trauma and Seek Psychosocial Support",
-   "imp": 4,
-   "tags": [
-    "FloodVictims",
-    "Rasuwa",
-    "TraumaSupport"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -7072,7 +6945,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "China says US chip legislation 'severely damages' bilateral ties",
@@ -7184,7 +7057,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "Ward-level 6-Red Snooker Tournament to be held in Kathmandu",
@@ -7299,7 +7172,7 @@
    "cat": "sports",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Locals demand contract termination for Khara Bridge left incomplete for 5 years",
@@ -7326,17 +7199,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797496860.7489483,
-   "en": "Rabi Lamichhane says RSP will keep public trust during Baglung visit",
-   "ne": "Rabi Lamichhane says RSP will keep public trust during Baglung visit",
-   "link": "https://english.khabarhub.com/2026/17/579730/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797497456.7306516,
    "en": "Nepali Army demands probe into Israeli strike killing four peacekeepers in Syria",
@@ -16070,9 +15932,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798101876.242131,
+   "en": "Psychosocial teams provide trauma support to flood victims in Rasuwa, Nuwakot and Dhading",
+   "ne": "Psychosocial teams provide trauma support to flood victims in Rasuwa, Nuwakot and Dhading",
+   "link": "http://english.ratopati.com/story/92046/mental-panic-among-bhotekoshi-flood-victims-even-hearing-loud-noises-evokes-flashbacks-of-flood",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798101668,
+ "updated": 1798101877,
  "pending_since": 1798101655.3422456,
  "fb_blocks": [
   1790350880.4125228,
