@@ -1940,7 +1940,11 @@
   "http://english.ratopati.com/story/91990/cyber-attack-on-south-koreas-state-owned-power-company-military-secrets-leaked": 1798083067.1626785,
   "https://risingnepaldaily.com/news/90144": 1798083067.1626785,
   "https://gorkhapatraonline.com/news/233802": 1798083067.1626785,
-  "http://english.ratopati.com/story/91988/angdembe-urges-to-protect-nature-respect-food-and-value-labor": 1798083067.1626785
+  "http://english.ratopati.com/story/91988/angdembe-urges-to-protect-nature-respect-food-and-value-labor": 1798083067.1626785,
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DNEl1eEs2eGxKUHpiNi1sLUZUVXBlb2JCMm9mU0U4NGtLX3o2SF9zLXh4dlgzT3U5bFVyNWVJV3ZrOEdFUS1EaUItbUhid0V6RndRSTE2UnBxeDEwSmNBMXNEaFVfbFJ6aGdGR29JLUhobTIwcjE1aDJR?oc=5": 1798083653.5027673,
+  "https://www.ujyaaloonline.com/detail/134761": 1798083653.5027673,
+  "http://english.ratopati.com/story/91994/culture-unites-nepali-society": 1798083653.5027673,
+  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SejdKc01OMGw5bjR5aFNJT2JLOXhodGdaZmRXYXpCOXlNaXN1QnZlN01jRi0yRGhKSWNFMk9tTmFVaVZXcm9JVkZNU19GLTdYaFBaUXFkSFJRTkVuS2xoUkxZOVFOb1JFcUE?oc=5": 1798083653.5027673
  },
  "queue": [
   {
@@ -3018,7 +3022,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 4
   },
   {
    "title": "आजको राशिफल",
@@ -3155,7 +3159,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "सार्वजनिक यातायातको मापन",
@@ -4262,28 +4266,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797478276.8960388,
-   "en": "युवा खेलाडीको चम्किलो प्रदर्शन, बोर्नमाउथलाई हराउँदै लिभरपुल काराबाओ कपको सेमिफाइनलमा",
-   "ne": "युवा खेलाडीको चम्किलो प्रदर्शन, बोर्नमाउथलाई हराउँदै लिभरपुल काराबाओ कपको सेमिफाइनलमा",
-   "link": "https://www.setopati.com/sports/football/405013",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
-  {
-   "ts": 1797478852.8320735,
-   "en": "Nepal Electricity Authority Urges Safe Distances from Power Lines",
-   "ne": "Nepal Electricity Authority Urges Safe Distances from Power Lines",
-   "link": "http://english.ratopati.com/story/91215/are-you-building-a-house-under-a-power-line-nea-sets-safe-distance-and-right-of-way",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797479455.2793303,
    "en": "Gen Z protest survivor Prakash Bohara faces seventh surgery in Kathmandu",
@@ -13006,10 +12988,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798083665.494599,
+   "en": "Nepal Declares 541 More Dead From August Bhotekoshi Mudslide",
+   "ne": "Nepal Declares 541 More Dead From August Bhotekoshi Mudslide",
+   "link": "http://www.china.org.cn/2026-12/24/content_118826415.shtml",
+   "source": "China.org.cn",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798083078,
- "pending_since": null,
+ "updated": 1798083666,
+ "pending_since": 1798083653.5027673,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
