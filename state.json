@@ -2014,30 +2014,6 @@
    "hits": 1
   },
   {
-   "title": "नेवार र किराँतलाई जोड्ने यःमरि र उँधौली",
-   "summary": "नेवार र किराँतहरूको प्राचीन इतिहास साझा छ। दुवै समुदाय काठमाडौं उपत्यकाको साझा भूमिसँग जोडिएका छन्। र, दुवै समुदायले मनाउने पर्वको जरो पनि साझा छ।",
-   "link": "https://www.setopati.com/cover-story/katha-ye/405616",
-   "source": "Setopati",
-   "ts": 1798124760,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेवार र किराँतलाई जोड्ने यःमरि र उँधौली",
-   "en": "नेवार र किराँतलाई जोड्ने यःमरि र उँधौली",
-   "ne": "नेवार र किराँतलाई जोड्ने यःमरि र उँधौली",
-   "imp": 2,
-   "tags": [
-    "Newar",
-    "Kirat",
-    "Yomari",
-    "Udhauli"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bhimad Cultural Festival expected to see transactions worth Rs 2 million",
    "summary": "Damauli (Tanahu), Dec 24: A cultural festival that kicked off at Bhimad Municipality of Tanahu is expected the footfall...",
    "link": "https://risingnepaldaily.com/news/90177",
@@ -2339,29 +2315,6 @@
    "hits": 1
   },
   {
-   "title": "तीव्र गतिले युवाको ज्यान लिँदै",
-   "summary": "जनार्जन खत्रीसर्लाही, पुस ९ गते । मङ्गलबार साँझ बागमती नगरपालिका-४, जिरायत बजारमा दुईवटा मोटरसाइकल ठोक्किँदा तीन जनाको मृत्यु भयो । दुर्घटना के कारणले र कसरी भयो भन्ने यकीन छुट्याउ...",
-   "link": "https://gorkhapatraonline.com/news/233888",
-   "source": "Gorkhapatra",
-   "ts": 1798133995,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398056/conversions/Accident-Death-Badheko-Story-Photo-original.jpg",
-   "lang": "ne",
-   "hl": "तीव्र गतिले युवाको ज्यान लिँदै",
-   "en": "तीव्र गतिले युवाको ज्यान लिँदै",
-   "ne": "तीव्र गतिले युवाको ज्यान लिँदै",
-   "imp": 3,
-   "tags": [
-    "Youth",
-    "Health",
-    "स्वास्थ्य"
-   ],
-   "cat": "health",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "२२ वर्षपछि पोखरा फर्कियो डीडीसी",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511184",
@@ -2454,17 +2407,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797548497.348336,
-   "en": "मकवानपुरको मालपोत कार्यालय परिसरबाट विचौलियाको आरोपमा ५ जना पक्राउ",
-   "ne": "मकवानपुरको मालपोत कार्यालय परिसरबाट विचौलियाको आरोपमा ५ जना पक्राउ",
-   "link": "https://gorkhapatraonline.com/news/233063",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1797549078.8671718,
    "en": "Police Release 3 of 5 Arrested Middlemen from Makwanpur Land Office",
@@ -11198,9 +11140,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798153852.975053,
+   "en": "सर्लाहीमा मोटरसाइकल ठोक्किँदा ३ जनाको मृत्यु",
+   "ne": "सर्लाहीमा मोटरसाइकल ठोक्किँदा ३ जनाको मृत्यु",
+   "link": "https://gorkhapatraonline.com/news/233888",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798153298,
+ "updated": 1798153855,
  "pending_since": 1798152664.1492512,
  "fb_blocks": [
   1790350880.4125228,
