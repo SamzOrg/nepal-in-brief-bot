@@ -2038,30 +2038,6 @@
    "hits": 1
   },
   {
-   "title": "सिमेन्ट सस्तिँदा पनि महँगीयो निर्माण लागत",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511172",
-   "source": "Baahrakhari",
-   "ts": 1798124376,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सिमेन्ट सस्तिँदा पनि महँगीयो निर्माण लागत",
-   "en": "सिमेन्ट सस्तिँदा पनि महँगीयो निर्माण लागत",
-   "ne": "सिमेन्ट सस्तिँदा पनि महँगीयो निर्माण लागत",
-   "imp": 2,
-   "tags": [
-    "Cement",
-    "ConstructionCost",
-    "Inflation",
-    "सिमेन्ट"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bhimad Cultural Festival expected to see transactions worth Rs 2 million",
    "summary": "Damauli (Tanahu), Dec 24: A cultural festival that kicked off at Bhimad Municipality of Tanahu is expected the footfall...",
    "link": "https://risingnepaldaily.com/news/90177",
@@ -2472,53 +2448,6 @@
     "शिक्षा"
    ],
    "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Pakistan's ambassador to Nepal Khan calls on HoR's IR committee chair Udas",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03UVhOY3F2M3Q1cmoxbnROUTIzLUUyUm1kWXVDcFNOMGVTZ1ZhZUlvVEtfbmFXWldaY2dkMFZPQmc4cFR3aGFGMVJfTDV4NWdn?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798133364,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Pakistan's ambassador to Nepal Khan calls on HoR's IR committee chair Udas",
-   "en": "Pakistan's ambassador to Nepal Khan calls on HoR's IR committee chair Udas",
-   "ne": "Pakistan's ambassador to Nepal Khan calls on HoR's IR committee chair Udas",
-   "imp": 3,
-   "tags": [
-    "Pakistan",
-    "Nepal",
-    "ForeignRelations",
-    "Parliament"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Bangladesh CA Yunus, Nepal PM Oli discuss ties between two countries",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZakJQa1dseG0tNWQwVktUWER6Qmp0TU81Z245SjZmdkFYXzZUNW96SS1Rd0JkVm5fdUstWjhhbnhlMUJvS0pTZGJSWXNoRTJsMDlrbjJmUGdTS1drNjU1eEZrdVJjcGlGZDlqbG1GbVhKc2lVbHV5dFU5SThxM1U?oc=5",
-   "source": "New Age BD",
-   "ts": 1798125554,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Bangladesh CA Yunus, Nepal PM Oli discuss ties between two countries",
-   "en": "Bangladesh CA Yunus, Nepal PM Oli discuss ties between two countries",
-   "ne": "Bangladesh CA Yunus, Nepal PM Oli discuss ties between two countries",
-   "imp": 3,
-   "tags": [
-    "MuhammadYunus",
-    "KPSharmaOli",
-    "BangladeshNepal"
-   ],
-   "cat": "politics",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -11258,9 +11187,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798153297.8968182,
+   "en": "Bangladesh CA Yunus, Nepal PM Oli discuss ties between two countries",
+   "ne": "Bangladesh CA Yunus, Nepal PM Oli discuss ties between two countries",
+   "link": "https://www.newagebd.net/post/foreign-affairs/246220/articlelist/87/latest",
+   "source": "New Age BD",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798152667,
+ "updated": 1798153298,
  "pending_since": 1798152664.1492512,
  "fb_blocks": [
   1790350880.4125228,
