@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91952/iraq-forms-committee-to-investigate-tanker-attack": 1798041694.3198187,
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0JYNHN1SjlYVktSYnp6aHd6QTNuLW13SEZKNU1TOEVyS0J4UkNGRFNHUFhUTllhQ3BHVXlsaUhKWG5aQVoxdGljdXJjZjFmN0IwclFkakpVSXd4Y3JFWEhxZVY1SlljbXJESUl3UEE3V0xXekZyY3ExTFBNZWdLaS1QNG1ieXRMQXVheFJKZDctUFcwUEw5SEMxWWs?oc=5": 1798041694.3198187,
-  "https://kathmandupost.com/sports/2026/12/23/xtreme-nepal-football-league-unveils-brand-and-logo": 1798041694.3198187,
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BUkFSellFR3pyZEhSLWI3aWNSalp2TGwwbXlHSzhYVGhXLW9Db3UxYXVjOEc5czAxWXlsLTA0RF9pVExQaUdfS25OTXlWWE5tc1JoWklLckJtN081cE42aGxBQmhPaGta?oc=5": 1798042252.9621992,
   "https://baahrakhari.com/detail/511072": 1798042252.9621992,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODBpRzd4SGZxR2thOVNONmNBWlR3V2VjdFF4X1RQempVOVNMb3NtVHMxSndkcDlNWVJnMUtCUWp5V3NJTkNwQW1odTBhUjJZTm1hY0lJZEZtM0xMYm1GRjJtazNrekd6OU5xS1FGd0JfUzNLaHNULVE3c3hIYXludkhVVXUzTUVYODJ6UlNnTUNndmJQVE9HMUlHaGhqR3c2NFAybXJvMFE3ei1jM1hSaXZoZnlfNVRPcDdN?oc=5": 1798042853.3910387,
@@ -1770,7 +1767,8 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTmpUOTdSRVB1RHNBX19PVERiZW1yQnJJZ0JfR24tbGJPNUZjRVpHQmxhMlZqRFI5X2tVelN3S2FBanlDd2lHTktnYUQyUW5hUzVmZzZlWnlSclFhNzRYOHZjcWhYQjFpWWd4ZUVNZlZVdUVzMjZ4aVF0WXBmWEJ1SGlIZzBvalgzVU5VMzdBU0VWaXY4N3AwN1JrM2xvQkgtWDBjRkYwdFVZd3VmMFF2RjlNdW9OckN5LVZlZlFfUnJBUWJkdzR4YTh3?oc=5": 1798213267.8871114,
   "https://kathmandupost.com/money/2026/12/25/shares-change-hands-before-the-ipo-rules-fall-short": 1798213267.8871114,
   "https://kathmandupost.com/world/2026/12/25/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout": 1798213267.8871114,
-  "https://risingnepaldaily.com/news/90225": 1798214485.1739538
+  "https://risingnepaldaily.com/news/90225": 1798214485.1739538,
+  "https://risingnepaldaily.com/news/90226": 1798215051.1283004
  },
  "queue": [
   {
@@ -1911,29 +1909,6 @@
    "hits": 1
   },
   {
-   "title": "Mental-health startup DigiTherapy lands $5,220 Shark Tank Nepal deal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNXzNXbEdUX3EzRm5hems4WG9ic2ZjS1ZuVnp6a2NUSXFlbGpRZl9NZUdJM2V0NHBtbVVLWTZqT2RiVUM3RTE1V3lMN2dmTkk3WV9YZl9UZHptbWs4OHRzYmVqTm9mZDBvX2hVZElHM1p0c2R6T3FLcnoycEF3cnpocHlTb25ZaWRoaXYySk9mWVRfRHpZMEF6NV9sZVFFMVdoenQw?oc=5",
-   "source": "Dealroom",
-   "ts": 1798186018,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Mental-health startup DigiTherapy lands $5,220 Shark Tank Nepal deal",
-   "en": "Mental-health startup DigiTherapy lands $5,220 Shark Tank Nepal deal",
-   "ne": "Mental-health startup DigiTherapy lands $5,220 Shark Tank Nepal deal",
-   "imp": 2,
-   "tags": [
-    "DigiTherapy",
-    "SharkTankNepal",
-    "Startup"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेवार समुदायको सांस्कृतिक पहिचान योमरी",
    "summary": "म्याग्दी, पुस १० गते । नेवार समुदायको मौलिक संस्कृति र परम्परासँग जोडिएको योमरी पुन्ही पर्वको अवसरमा बेनीका नयाँ पुस्ताका युवतीहरू सडकमा योमरी बनाउन र बिक्री गर्न व्यस्त छन् । आमा...",
    "link": "https://gorkhapatraonline.com/news/233950",
@@ -1977,52 +1952,6 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Actor Barsha Raut announces first film as producer",
-   "summary": "Kathmandu, December 25 Actor Barsha Raut is all set to debut as a producer. She has announced that she will make a film titled 'Bhoot Tube'. The film, made under the banner of Kathaverse Pictures, is being jointly...",
-   "link": "https://english.onlinekhabar.com/barsha-raut-announces-as-producer.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798185958,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Barsha-Raut-Producer-1024x576-1.png",
-   "lang": "en",
-   "hl": "Actor Barsha Raut announces first film as producer",
-   "en": "Actor Barsha Raut announces first film as producer",
-   "ne": "Actor Barsha Raut announces first film as producer",
-   "imp": 2,
-   "tags": [
-    "BarshaRaut",
-    "Movie",
-    "Producer"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "माल्दिभ्समा क्रिसमस मनाउन रोक",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511235",
-   "source": "Baahrakhari",
-   "ts": 1798186185,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "माल्दिभ्समा क्रिसमस मनाउन रोक",
-   "en": "माल्दिभ्समा क्रिसमस मनाउन रोक",
-   "ne": "माल्दिभ्समा क्रिसमस मनाउन रोक",
-   "imp": 1,
-   "tags": [
-    "Maldives",
-    "Christmas",
-    "Ban"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3368,29 +3297,6 @@
    "hits": 1
   },
   {
-   "title": "'Behind the Passion' on Nepali workers' hardships screened at human rights festival",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOei1JeFRtWHRXWU9hUE9UUlZSRFJQVl8xT01SZDI1Uzh2VEVvdHQtZm02TE1YTFJfQXUxWTFzZmV3bUZZQUtvcmJtcWx1V2d4N2FuWnY0RmdlaHBhQUx0azhOOEJnd0txRGlUUExBdmgxTmJqTENjc0h0TGQ1bzYzTGF0Y1p5NGFxbmxibnFqeE1MVFpHVmtUOWpILW5CdlIyeFFITlpXMWltYTBUZDBIRFd2VU5xaGhJeFB3X2FuYUZibTZYdG5FSF93?oc=5",
-   "source": "myRepublica",
-   "ts": 1798185922,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "'Behind the Passion' on Nepali workers' hardships screened at human rights festival",
-   "en": "'Behind the Passion' on Nepali workers' hardships screened at human rights festival",
-   "ne": "'Behind the Passion' on Nepali workers' hardships screened at human rights festival",
-   "imp": 2,
-   "tags": [
-    "NepaliWorkers",
-    "Documentary",
-    "HumanRightsFestival"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Lived Hinduism, not political Hinduism: Nepal must reject the politics of religious identity :: Gaurav Ojha",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBTYnJhUHBoWWZlSFdwYk9tdkhaLXM3Q2txekptdnAtcGg3cTNKWlRlN3pzdElsWWxNcDN6VEl0Nks0bU5KdkM4czNraw?oc=5",
@@ -3973,29 +3879,6 @@
    "hits": 2
   },
   {
-   "title": "China Attempts to Arrange High-Profile Visits from National Independent Party Leaders Unsuccessful",
-   "summary": "Kathmandu. China's attempts to arrange visits for 'high-profile' leaders of the National Independent Party (NIP) have not been successful so...",
-   "link": "http://english.ratopati.com/story/92165/balen-and-lamichhanes-china-visit-in-doubt",
-   "source": "Ratopati EN",
-   "ts": 1798202700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rabi-balen_zXu2fIIJsc.jpg",
-   "lang": "en",
-   "hl": "China Attempts to Arrange High-Profile Visits from National Independent Party Leaders Unsuccessful",
-   "en": "China Attempts to Arrange High-Profile Visits from National Independent Party Leaders Unsuccessful",
-   "ne": "China Attempts to Arrange High-Profile Visits from National Independent Party Leaders Unsuccessful",
-   "imp": 3,
-   "tags": [
-    "China",
-    "RSP",
-    "Diplomacy"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "कोसीका किसानले मिललाई बेच्न थाले उखु, मधेसमा आन्दोलन",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511260",
@@ -4425,7 +4308,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "RSP Madhesh coordination committee prioritises organisational expansion at first meeting",
@@ -4476,17 +4359,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797609703.507394,
-   "en": "Education Ministry sends TVET bill to Law Ministry",
-   "ne": "Education Ministry sends TVET bill to Law Ministry",
-   "link": "https://english.onlinekhabar.com/education-ministry-tvet-bill-law-ministry.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "education"
-  },
   {
    "ts": 1797610277.5470939,
    "en": "Special measles-rubella and cholera vaccination drive launched in flood-hit Dhading areas",
@@ -13187,9 +13059,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798215057.1664407,
+   "en": "China's Attempts to Arrange High-Profile Visits from NIP Leaders Unsuccessful",
+   "ne": "China's Attempts to Arrange High-Profile Visits from NIP Leaders Unsuccessful",
+   "link": "http://english.ratopati.com/story/92165/balen-and-lamichhanes-china-visit-in-doubt",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798214495,
+ "updated": 1798215057,
  "pending_since": 1798213850.3996563,
  "fb_blocks": [
   1790350880.4125228,
