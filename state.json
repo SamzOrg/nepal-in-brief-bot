@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/405462": 1797990664.5811014,
-  "https://www.ujyaaloonline.com/detail/134718": 1797990664.5811014,
-  "https://kathmandupost.com/sports/2026/12/23/shukra-overtakes-rahul-bhuwan-to-lead-surya-nepal-central-open": 1797990664.5811014,
-  "https://kathmandupost.com/national/2026/12/23/government-prepares-to-grant-non-resident-nepalis-property-rights-on-par-with-nepali-citizens": 1797990664.5811014,
   "https://theannapurnaexpress.com/story/69853": 1797991283.5318503,
   "https://theannapurnaexpress.com/story/69855": 1797991283.5318503,
   "https://www.setopati.com/politics/405464": 1797991858.7514956,
@@ -1968,7 +1964,8 @@
   "http://english.ratopati.com/story/92090/gagans-appeal-to-the-government-show-love-to-the-squatters-and-flood-victims-not-to-me": 1798163126.2563825,
   "http://english.ratopati.com/story/92077/inflation-hits-kitchens-vegetable-prices-double-in-a-week": 1798163446.4222364,
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVdKN0FfZHdyTWRQRW1EN1djYVozbV94cENsWlJxMDFiREd2UEFQV1RHNHFKVDBJaElNQVhuVjY3Slc2UkhFYXpkVFlvd3owMWI2QUlMY0haR3R3MnhGa0JpUFRkMkZFTkVDQm4wd0E2R2hLUG1XMjJ6VGVncDVISTJLbmJjbGtid1ZiVHB3dWxFOUlVMlk1TG5IUHBkWWprNG1nQWhn?oc=5": 1798163446.4222364,
-  "https://kathmandupost.com/art-culture/2026/12/25/kuala-lumpur-exhibition-examines-the-far-reaching-impact-of-nepal-s-labour-migration": 1798163446.4222364
+  "https://kathmandupost.com/art-culture/2026/12/25/kuala-lumpur-exhibition-examines-the-far-reaching-impact-of-nepal-s-labour-migration": 1798163446.4222364,
+  "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation": 1798164081.143718
  },
  "queue": [
   {
@@ -2287,29 +2284,6 @@
     "काठमाडौँ"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "काभा महिला भलिबल लिगमा नेपाल पुलिसको विजयी शुरुवात",
-   "summary": "पुलिसले समूह चरणको दोस्रो खेल आज काजकिस्तानको क्वानीस भिसीसँग खेल्नेछ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134788",
-   "source": "Ujyaalo",
-   "ts": 1798159469,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/women-valleyball-1798159397.JPG",
-   "lang": "ne",
-   "hl": "काभा महिला भलिबल लिगमा नेपाल पुलिसको विजयी शुरुवात",
-   "en": "काभा महिला भलिबल लिगमा नेपाल पुलिसको विजयी शुरुवात",
-   "ne": "काभा महिला भलिबल लिगमा नेपाल पुलिसको विजयी शुरुवात",
-   "imp": 3,
-   "tags": [
-    "NepalPolice",
-    "KavaVolleyball",
-    "भलिबल"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2846,17 +2820,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797558676.11852,
-   "en": "नेपाल र नामिबिया आजको प्लेअफमा भिड्दै १० अंकको च्याम्पियन बनाउने प्रतिस्पर्धा",
-   "ne": "नेपाल र नामिबिया आजको प्लेअफमा भिड्दै १० अंकको च्याम्पियन बनाउने प्रतिस्पर्धा",
-   "link": "https://www.setopati.com/sports/cricket/405093",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797559288.5673163,
    "en": "High Medical Costs Push 500,000 Nepalis Into Poverty Every Year",
@@ -11568,9 +11531,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798164084.8667014,
+   "en": "काभा महिला भलिबल लिग: नेपाल पुलिसद्वारा कीर्गिस्तान पराजित",
+   "ne": "काभा महिला भलिबल लिग: नेपाल पुलिसद्वारा कीर्गिस्तान पराजित",
+   "link": "https://www.ujyaaloonline.com/detail/134788",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798163450,
+ "updated": 1798164085,
  "pending_since": 1798162850.922524,
  "fb_blocks": [
   1790350880.4125228,
