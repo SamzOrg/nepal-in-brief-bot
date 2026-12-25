@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSkF1elc0ajlQWUg5RmQxYnNQLXE1b05FRWhuTFRxaHgxeGFYYUc1VVhHZ1JiajlOMk1DTWxhT3JaSjBpd1VNQjNYb1MweTRUZkFJWnpYZENvTkNSUzlsczVBb2V2ZFRtVmlTS0R6QlNNTnd4UVc0QU1OQmpmRW9mOUMzbnZULTBXSkd4aUFnQ1htLU0tUHNqM0NuQVlCTjZYU2F1anhrSjJHQkRITnJtTWE3Qkt5SEg4?oc=5": 1798050676.2516184,
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQm9CdDlXYmlFdWVXT1dBM0JBNUJ5VER4YjVfZzFIZGx3TWtrNEJYakplc0ZUQUM2TTNrWHpmNzRXLW1zZlVRUXFoWDlxN1Q4N3M0dXFTZ2tjVS1BSi1nQnZoQ0NLR1BBQWZpQ3V1RjZUQnNYM0JrVTU5b3d3WV9pTkhvZWR5UQ?oc=5": 1798051252.8312254,
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV19jOW4zcmR4ck8ySERnQldWUlpIRXhnenR2OVJiQ2RLQ3lTRFpteFhFM3l2ckRPSG1CTGNZdUxlWlJ3TEUtbi1nVk42azF4SGZ5NkdMOTNmb3lBMnVYUXNHREMwbTQ5QnU2OVdyVzlvSHRMaS1qcDlNOTU2V3FXbVRiT25ZT1VzUm0yZWln?oc=5": 1798051867.1942425,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPcTZCYnNEb3NOSVVudmZPcHFRcVJZZzZ0N1ZPUk9sNGlJbFE2WUFCcFVlWUEzbjlpcmQ2djBXaUlpSkZDSTd4RGdIaDZoX19YaWFrXzBNQTVkbWxuSEZ2SWl5UEN1VFBEcFlQOWdoR1VMODkyZHhleUFjaWI4NmJKelhmRFJ2SlBtV3RldkZBLWJfd3hfZUZLLUdJei0tbExDYTRpY1Zzb0JQUQ?oc=5": 1798051867.1942425,
@@ -1756,29 +1755,6 @@
    "hits": 1
   },
   {
-   "title": "अमेरिकामा आप्रवासीलाई देश निकाला गर्न सैन्य विमान र पाँच हजार सेना परिचालन गरिने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511256",
-   "source": "Baahrakhari",
-   "ts": 1798194581,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अमेरिकामा आप्रवासीलाई देश निकाला गर्न सैन्य विमान र पाँच हजार सेना परिचालन गरिने",
-   "en": "अमेरिकामा आप्रवासीलाई देश निकाला गर्न सैन्य विमान र पाँच हजार सेना परिचालन गरिने",
-   "ne": "अमेरिकामा आप्रवासीलाई देश निकाला गर्न सैन्य विमान र पाँच हजार सेना परिचालन गरिने",
-   "imp": 1,
-   "tags": [
-    "USA",
-    "Immigration",
-    "Military"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विकास विकेन्द्रीकरण नभए काठमाडौंमा थेग्न नसक्ने भार थपिन्छ: गुणाकर भट्ट",
    "summary": "इन्स्टिच्युट फर इन्टिग्रेटेड डेभलपमेन्ट स्टडिज (आइआइडिएस) को वार्षिक पोलिसी कन्क्लेभमा बोल्दै उनले विकासको विकेन्द्रीकरणमा जोड दिए।",
    "link": "https://www.setopati.com/kinmel/economy/405666",
@@ -3059,29 +3035,6 @@
     "Energy"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-   "summary": "Hasina fled to India in 2024 after a student-led uprising toppled her government following a deadly crackdown on protesters.",
-   "link": "https://kathmandupost.com/world/2026/12/25/ousted-bangladeshi-pm-hasina-plans-to-return-on-december-28-despite-risks",
-   "source": "Kathmandu Post",
-   "ts": 1798194072.4879148,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-   "en": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-   "ne": "Ousted Bangladeshi PM Hasina plans to return on December 28 despite risks",
-   "imp": 1,
-   "tags": [
-    "Hasina",
-    "Bangladesh",
-    "Return"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -12211,7 +12164,7 @@
    "cat": "society"
   }
  ],
- "updated": 1798222856,
+ "updated": 1798223481,
  "pending_since": 1798221686.1597092,
  "fb_blocks": [
   1790350880.4125228,
