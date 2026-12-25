@@ -1823,7 +1823,8 @@
   "https://kathmandupost.com/national/2026/12/25/pm-balendra-shah-drives-himself-to-hetauda-on-visit-to-chitwan": 1798192886.7741222,
   "https://gorkhapatraonline.com/news/233958": 1798192886.7741222,
   "https://baahrakhari.com/detail/511247": 1798192886.7741222,
-  "https://thehimalayantimes.com/nepal/nepal-moves-to-reopen-solar-power-licensing-and-ppa-process": 1798194065.9409266
+  "https://thehimalayantimes.com/nepal/nepal-moves-to-reopen-solar-power-licensing-and-ppa-process": 1798194065.9409266,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4tbnJZZndRb0E0TmRoTWxERFpHQXNPQUJhak14VnhEcGltdkRLTUU4cTRubW9SejE4RVAzbGRNTmZBN2Iyem43MDdHNkJuZmpDSktiam81bw?oc=5": 1798194675.4552114
  },
  "queue": [
   {
@@ -1869,52 +1870,6 @@
    "cat": "world",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "समृद्धिको अवरोधक भ्रष्टाचार",
-   "summary": "सुशासन, भ्रष्टाचार नियन्त्रण र समृद्धिबिच अन्योन्याश्रित सम्बन्ध रहेको छ । सुशासनको स्थापना र भ्रष्टाचारको अन्त्य समृद्धिको पहिलो सर्त हो । नेपाललाई विसं २१०० सम्म विकासशील राष्ट्र...",
-   "link": "https://gorkhapatraonline.com/news/233908",
-   "source": "Gorkhapatra",
-   "ts": 1798165783,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398079/conversions/445-original.jpg",
-   "lang": "ne",
-   "hl": "समृद्धिको अवरोधक भ्रष्टाचार",
-   "en": "समृद्धिको अवरोधक भ्रष्टाचार",
-   "ne": "समृद्धिको अवरोधक भ्रष्टाचार",
-   "imp": 3,
-   "tags": [
-    "Corruption",
-    "Development",
-    "भ्रष्टाचार"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Boost Nepal's Exports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zY25qd0l0RnBfWEFqQTE3NlphLVhXbHRNaDllcng0a0s5ZklhS1lBTHhPSkxHZmVFdTNqMkc0Wkl2al9VenpZa1YwMXBCNXZlTVBMY3NR?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798165485,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Boost Nepal's Exports",
-   "en": "Boost Nepal's Exports",
-   "ne": "Boost Nepal's Exports",
-   "imp": 3,
-   "tags": [
-    "Exports",
-    "Trade",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -4336,7 +4291,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
@@ -6194,28 +6149,6 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सरकारले संवैधानिक अधिकार कटौती गर्न खोज्दै छ : माधव नेपाल",
-   "summary": "काठमाडौंमा आयोजित नेपाल शिक्षक संगठन एकताको सातौँ राष्ट्रिय महाधिवेशनमा सहसंयोजक नेपालले लोकतन्त्रको आधारभूत विषयको रूपमा रहेको संगठन खोल्ने अधिकारको प्रत्याभूति गराउने कुरामा पनि सरकारले अनेक समस्या खडा गरिरहेको बताए ।",
-   "link": "https://baahrakhari.com/detail/511248",
-   "source": "Baahrakhari",
-   "ts": 1798192020,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सरकारले संवैधानिक अधिकार कटौती गर्न खोज्दै छ : माधव नेपाल",
-   "en": "सरकारले संवैधानिक अधिकार कटौती गर्न खोज्दै छ : माधव नेपाल",
-   "ne": "सरकारले संवैधानिक अधिकार कटौती गर्न खोज्दै छ : माधव नेपाल",
-   "imp": 4,
-   "tags": [
-    "MadhavNepal",
-    "RightsCut"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -15020,9 +14953,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798194678.9996183,
+   "en": "सरकारले नागरिकको संवैधानिक अधिकार कटौती गर्न खोज्यो : नेता नेपाल",
+   "ne": "सरकारले नागरिकको संवैधानिक अधिकार कटौती गर्न खोज्यो : नेता नेपाल",
+   "link": "https://baahrakhari.com/detail/511248",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798194071,
+ "updated": 1798194680,
  "pending_since": 1798193449.306035,
  "fb_blocks": [
   1790350880.4125228,
