@@ -1953,7 +1953,11 @@
   "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3WEJveXB4UXduRjFZTDk3cElkUmlMeGxhVUhqc19iUTd4cjExZ2lQMFJlYUFHQUJLc1hXbmZMVTd2VXFDVWZaTW1DX0JYUUVpV3FPZjJNRVVUUjNBWFFlWWx0MVUyd0hvYVdKVzVkZVZpb2ZTQ1h4Yg?oc=5": 1798176670.0226612,
   "https://www.setopati.com/kinmel/jewellery/405633": 1798176670.0226612,
   "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTltSjVHVk9QNFlRNGhoLWxqMlE0R2tGbEEzVWdEU1hVOWRkMl9LWUtHNFBrR1FKZEJXXzdrenJ5TFFlYmFtT3ctY1Ffa0E4cHNqb3c5WVQzdVMydGxhb1FuWHlZaFVkRi1rd0p2N21xUVNndS1QOWZhTDRFUG9Da28ySWU3RTlMbVFDWkN4YXhKODlldmpaSGktclhKWVhfN3ZGVlhCU2g5cEpITGU4M3pJdlRWZ9IBXEFVX3lxTE9ZX2JDYkY2eDJkdFlEMUtfTktyZm51OHJnc1BpYnhsdkw4TXF4Yk1FSG1rVFJYMDZaSGI1NmNGc2JmMnpDcXdZNDBYZlRHcEtYeTUyYVdRX0RBaU5p?oc=5": 1798176670.0226612,
-  "https://theannapurnaexpress.com/story/69933": 1798176670.0226612
+  "https://theannapurnaexpress.com/story/69933": 1798176670.0226612,
+  "https://www.ujyaaloonline.com/detail/134800": 1798177247.9162402,
+  "https://www.ujyaaloonline.com/detail/134799": 1798177247.9162402,
+  "https://theannapurnaexpress.com/story/69935": 1798177247.9162402,
+  "https://theannapurnaexpress.com/story/69934": 1798177247.9162402
  },
  "queue": [
   {
@@ -2962,7 +2966,7 @@
    "cat": "infrastructure",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "निर्माणाधीन पुल",
@@ -5066,29 +5070,6 @@
    "hits": 1
   },
   {
-   "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5",
-   "source": "The Guardian",
-   "ts": 1798174800,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-   "en": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-   "ne": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
-   "imp": 3,
-   "tags": [
-    "Flood",
-    "Nepal",
-    "Survivors"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Six killed after lightning strikes soccer game in South Africa",
    "summary": "Six people were killed and 11 others injured after being struck by lightning while playing soccer in northern South Africa on Wednesday, local officials said, Reuters reported.",
    "link": "https://theannapurnaexpress.com/story/69933",
@@ -5113,17 +5094,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797571883.0255706,
-   "en": "मधेस प्रदेशमा महन्थ ठाकुरको निधनमा शुक्रबार शोक बिदा",
-   "ne": "मधेस प्रदेशमा महन्थ ठाकुरको निधनमा शुक्रबार शोक बिदा",
-   "link": "https://www.setopati.com/politics/405109",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797572463.581972,
    "en": "Nepali Congress Shashank Group to Sue Election Commission",
@@ -13835,9 +13805,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798177251.030999,
+   "en": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+   "ne": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+   "source": "The Guardian",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798176678,
+ "updated": 1798177251,
  "pending_since": 1798175450.1533957,
  "fb_blocks": [
   1790350880.4125228,
