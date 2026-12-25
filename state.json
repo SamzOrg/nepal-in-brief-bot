@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/233694": 1797999051.6451776,
-  "https://theannapurnaexpress.com/story/69862": 1797999051.6451776,
   "https://baahrakhari.com/detail/510977": 1798000290.146732,
   "https://gorkhapatraonline.com/news/233699": 1798000851.4502876,
   "https://thehimalayantimes.com/nepal/fog-mist-likely-across-tarai-and-valleys-as-nepal-remains-partly-cloudy": 1798000851.4502876,
@@ -1940,7 +1938,9 @@
   "http://english.ratopati.com/story/92106/finland-shoots-down-object-that-entered-its-airspace-investigates-border-violation-with-russia": 1798170652.12238,
   "http://english.ratopati.com/story/92105/letter-to-shaheed-dashrath-chand-university-of-health-sciences-geeta": 1798170652.12238,
   "https://english.khabarhub.com/2026/25/580914/": 1798171301.620212,
-  "https://baahrakhari.com/detail/511202": 1798171301.620212
+  "https://baahrakhari.com/detail/511202": 1798171301.620212,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc204U2dpZ1dXeEJMNDQ0M1hQVUw3N2s1bjN0MUk3eldGOVgxVUNNVkt4Njdjdm9hMzNua3dGTzRBUTRFTUFIODhfV2wydzBrV18xTG1SWmtfajN2eEdfZ2p6OF81TzZ4ZzlUZmpaX2lval9LWkF2Sjc0ZFdDVlVtU2otX0lqcE9mYXk4ZF8xOU8yWEhZVGRBb1lSLUJlbkJJM2ZMUXNIM2xxUzZnT25F?oc=5": 1798171853.6354468,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JU3JEaDdjUnBQZGRodENXRGs4WDdrM0ZlY3Y5bjJjOFRLVGkxVzhPTFZhSDhFN3pWMndYazludTYxTm5aV2duZVVVTWNmOUxFZjJYUzlydw?oc=5": 1798171853.6354468
  },
  "queue": [
   {
@@ -4096,29 +4096,6 @@
    "val": 1,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "सिंगटी-लामोसाँघु १३२ केभी प्रसारणलाइनको दोस्रो सर्किट सञ्चालनमा",
-   "summary": "डबल सर्किटका लागि आवश्यक पूर्वाधार यसअघि नै तयार भए पनि एउटा सर्किटको कन्डक्टर तान्न बाँकी थियो । कन्डक्टर तान्ने कामसँगै सिंगटी र लामोसाँघु सबस्टेसनका आवश्यक प्राविधिक कार्य पूरा गरी लाइन चार्ज गरिएको हो । यस...",
-   "link": "https://baahrakhari.com/detail/511200",
-   "source": "Baahrakhari",
-   "ts": 1798170136,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सिंगटी-लामोसाँघु १३२ केभी प्रसारणलाइनको दोस्रो सर्किट सञ्चालनमा",
-   "en": "सिंगटी-लामोसाँघु १३२ केभी प्रसारणलाइनको दोस्रो सर्किट सञ्चालनमा",
-   "ne": "सिंगटी-लामोसाँघु १३२ केभी प्रसारणलाइनको दोस्रो सर्किट सञ्चालनमा",
-   "imp": 3,
-   "tags": [
-    "Singati",
-    "Lamosanghu",
-    "TransmissionLine"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Smoking is fuelling heart attacks among young Nepalis",
@@ -12969,9 +12946,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798171858.2489722,
+   "en": "सिंगटी-लामोसाँघु १३२ केभी डबल सर्किटको दोस्रो सर्किट सञ्चालन, ३८ किमी लाइन चार्ज",
+   "ne": "सिंगटी-लामोसाँघु १३२ केभी डबल सर्किटको दोस्रो सर्किट सञ्चालन, ३८ किमी लाइन चार्ज",
+   "link": "https://baahrakhari.com/detail/511200",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798171324,
+ "updated": 1798171860,
  "pending_since": 1798171301.620212,
  "fb_blocks": [
   1790350880.4125228,
