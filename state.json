@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLTY4MXNBOGlLT1V0Q2RjMmxuMzZfVllWcmlRV1dacHRPTWxhSHhqRnY3UDJBTlgxS1UtNTlpQ3c5LWZORTlNVUI2bGdxUllDLTM3ZEdZeTA5aGtZZmRLekdMRkdWdkFwTVA4SUV6S0ZoVktUYjVGVTFidjNMVzdSOTY4a3hwY20xZVRRbGlOaDdEeVVmNzBjdGd6bWcybGp2Wm85dzdjTEh3bVBLbWNiZ0EyRVVBd25RMGNpQTNVNA?oc=5": 1798009291.995936,
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdTdBTEtkMUk1dmItRnVyYUt5QnZjbmlxUFVhWG1wYVhrZXFzRWtkT3dWM2VyUi1WN3ZvVHZYZFplVTF2bWt5dFk1NmRSNE12ZkRicFJZb1JNOEhKTUhZNzE2RDYxekZDalJ3cnVkeXRfc2M0MTRKZlh0SmhQSW02ZFVRTDNjaTdmc016N0ZfYWlNT2FsbHFyMklLaERFZW5OcktZSUtBbE1uQWJvLWtQNUM4dUcxeWJYNWNZdWZKcWhDUQ?oc=5": 1798009291.995936,
-  "http://english.ratopati.com/story/91894/massive-landslide-in-peru-at-least-23-dead": 1798009291.995936,
   "https://english.khabarhub.com/2026/23/580657/": 1798009852.8710794,
   "http://english.ratopati.com/story/91898/no-immediate-plans-to-attack-iran-trump": 1798009852.8710794,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcWpDU0RMNUp4QjROSlRkVGlRZlpqTElKRzEydlB4eDlpbjBDN0NOT1FUWWxNYU9WNldHb0Z1Z1RnejF4S3E5dEQ5a0pjcVlRVjZKcVBYVWhFWjFhUDVHRDNCWnMxX1VQVE5tLUZ1VDJiT1AzLTZwN2VyM3dkUEgwZHJHeS14YkpnYTF1aXNWMEJBYTFqOHRNRks4UWc5cUhPS0JHTnh4OA?oc=5": 1798009852.8710794,
@@ -1940,7 +1937,10 @@
   "https://english.onlinekhabar.com/rsp-forms-10-subject-committees-to-review-leadership-academy-curriculum.html": 1798182085.5079575,
   "https://baahrakhari.com/detail/511220": 1798182085.5079575,
   "https://english.onlinekhabar.com/world-class-education-home-chaudhary.html": 1798182085.5079575,
-  "https://english.onlinekhabar.com/76-7-million-himalayan-re-shares.html": 1798182085.5079575
+  "https://english.onlinekhabar.com/76-7-million-himalayan-re-shares.html": 1798182085.5079575,
+  "https://english.khabarhub.com/2026/25/580942/": 1798182652.4330013,
+  "https://english.onlinekhabar.com/death-toll-in-suicide-bombing-in-pakistan-rises-to-21.html": 1798182652.4330013,
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EbTlGejk5RTZKTFBnZndvMWRxRDZXZ1dmaUFwVnhZOFhkZlRSZVNRVTZBLTJneS1NVG5TU29oWFhJa09RcEdfWUtBTUdaaXBmdGstUk10aDZzZ0pwdnZoY1NpdzZmMDZ1SWdWUmFnNXF0QV9rU0ZZeklrcw?oc=5": 1798182652.4330013
  },
  "queue": [
   {
@@ -3776,29 +3776,6 @@
    "val": 1,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "23 Detained for Harassing Passengers and Offline Ride-Sharing in Pokhara",
-   "summary": "Kaski. Police have taken 23 people into custody who were harassing passengers and engaged in offline ride-sharing in the Prithvichowk...",
-   "link": "http://english.ratopati.com/story/92109/23-people-arrested-for-harassing-passengers-and-sharing-rides-offline",
-   "source": "Ratopati EN",
-   "ts": 1798170086,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/958204166_1194003796539737_6571161393749971076_n_DPmUUFQcBm.webp",
-   "lang": "en",
-   "hl": "23 Detained for Harassing Passengers and Offline Ride-Sharing in Pokhara",
-   "en": "23 Detained for Harassing Passengers and Offline Ride-Sharing in Pokhara",
-   "ne": "23 Detained for Harassing Passengers and Offline Ride-Sharing in Pokhara",
-   "imp": 3,
-   "tags": [
-    "Pokhara",
-    "Police",
-    "RideSharing"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "काठमाण्डौको जाडो मौसममा तात्तातो योमरी !",
@@ -6156,20 +6133,31 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Death toll in suicide bombing in Pakistan rises to 21",
+   "summary": "Kathmandu, December 25 The death toll from a suicide bombing in Khyber district of Pakistan's Khyber Pakhtunkhwa province has risen to 21. The explosion occurred during a funeral prayer (Namaz-e-Janaza) in the district....",
+   "link": "https://english.onlinekhabar.com/death-toll-in-suicide-bombing-in-pakistan-rises-to-21.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1798182505,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Pakistan-bisfot-1024x599-1.jpg",
+   "lang": "en",
+   "hl": "Death toll in suicide bombing in Pakistan rises to 21",
+   "en": "Death toll in suicide bombing in Pakistan rises to 21",
+   "ne": "Death toll in suicide bombing in Pakistan rises to 21",
+   "imp": 1,
+   "tags": [
+    "Pakistan",
+    "SuicideBombing"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797577295.3675525,
-   "en": "NC Leader Ramesh Lekhak Says Party Division Unavoidable After Split",
-   "ne": "NC Leader Ramesh Lekhak Says Party Division Unavoidable After Split",
-   "link": "http://english.ratopati.com/story/91412/i-tried-until-the-end-to-prevent-party-division-but-it-was-not-possible-to-reach-an-agreement-ramesh-lekhak",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797577867.047573,
    "en": "Nepal Banks Face Paradox of Abundant Capital and Concentrated Credit Access",
@@ -14870,10 +14858,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798182656.9884143,
+   "en": "23 Detained in Pokhara for Harassing Passengers and Offline Ride-Sharing",
+   "ne": "23 Detained in Pokhara for Harassing Passengers and Offline Ride-Sharing",
+   "link": "http://english.ratopati.com/story/92109/23-people-arrested-for-harassing-passengers-and-sharing-rides-offline",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798182095,
- "pending_since": null,
+ "updated": 1798182657,
+ "pending_since": 1798182652.4330013,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
