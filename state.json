@@ -1940,7 +1940,8 @@
   "https://english.khabarhub.com/2026/25/580914/": 1798171301.620212,
   "https://baahrakhari.com/detail/511202": 1798171301.620212,
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc204U2dpZ1dXeEJMNDQ0M1hQVUw3N2s1bjN0MUk3eldGOVgxVUNNVkt4Njdjdm9hMzNua3dGTzRBUTRFTUFIODhfV2wydzBrV18xTG1SWmtfajN2eEdfZ2p6OF81TzZ4ZzlUZmpaX2lval9LWkF2Sjc0ZFdDVlVtU2otX0lqcE9mYXk4ZF8xOU8yWEhZVGRBb1lSLUJlbkJJM2ZMUXNIM2xxUzZnT25F?oc=5": 1798171853.6354468,
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JU3JEaDdjUnBQZGRodENXRGs4WDdrM0ZlY3Y5bjJjOFRLVGkxVzhPTFZhSDhFN3pWMndYazludTYxTm5aV2duZVVVTWNmOUxFZjJYUzlydw?oc=5": 1798171853.6354468
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JU3JEaDdjUnBQZGRodENXRGs4WDdrM0ZlY3Y5bjJjOFRLVGkxVzhPTFZhSDhFN3pWMndYazludTYxTm5aV2duZVVVTWNmOUxFZjJYUzlydw?oc=5": 1798171853.6354468,
+  "https://english.onlinekhabar.com/nijgadh-airport-climate-justice.html": 1798172454.514566
  },
  "queue": [
   {
@@ -3964,28 +3965,6 @@
    "hits": 1
   },
   {
-   "title": "How AI is transforming Nepal's classrooms",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tR0FvVWt3ajJtcDZpMHpaQkVXM0ZNQm5SRjY2d3RqcUZ4dzAyZzRPYk1DSF8xSGY3cWZFd05RVmlWWHFNRHlhRXROZ3FWU1dUbzZXdmdRc3dKZFFKMnduV1YxcFdSMl81cXlSQVpUcFVVUQ?oc=5",
-   "source": "Nepali Times",
-   "ts": 1798170104,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "How AI is transforming Nepal's classrooms",
-   "en": "How AI is transforming Nepal's classrooms",
-   "ne": "How AI is transforming Nepal's classrooms",
-   "imp": 3,
-   "tags": [
-    "Education",
-    "Nepal"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "23 Detained for Harassing Passengers and Offline Ride-Sharing in Pokhara",
    "summary": "Kaski. Police have taken 23 people into custody who were harassing passengers and engaged in offline ride-sharing in the Prithvichowk...",
    "link": "http://english.ratopati.com/story/92109/23-people-arrested-for-harassing-passengers-and-sharing-rides-offline",
@@ -4232,20 +4211,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "The ghost of Nijgadh Airport and the death of climate justice",
+   "summary": "One fine day, in a coffee shop in 2017, a group of painfully unaware individuals gathered for their weekly satsang of venting. This group of women had a common topic to discuss that day. It was the recent news about...",
+   "link": "https://english.onlinekhabar.com/nijgadh-airport-climate-justice.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1798172100,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Nijgadh-International-Airport-1024x576.png",
+   "lang": "en",
+   "hl": "The ghost of Nijgadh Airport and the death of climate justice",
+   "en": "The ghost of Nijgadh Airport and the death of climate justice",
+   "ne": "The ghost of Nijgadh Airport and the death of climate justice",
+   "imp": 2,
+   "tags": [
+    "NijgadhAirport",
+    "ClimateJustice",
+    "Environment"
+   ],
+   "cat": "society",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797567056.8355024,
-   "en": "विश्वकप छनोट प्लेअफ: नामिबियाविरुद्ध नेपालको सामान्य सुरुआत, १० ओभरमा ३० रन",
-   "ne": "विश्वकप छनोट प्लेअफ: नामिबियाविरुद्ध नेपालको सामान्य सुरुआत, १० ओभरमा ३० रन",
-   "link": "https://baahrakhari.com/detail/510471",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797567660.1758385,
    "en": "PM Balen Shah Pays Tribute to Late Mahanta Thakur",
@@ -12957,9 +12948,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798172458.1494637,
+   "en": "How AI is transforming Nepal's classrooms",
+   "ne": "How AI is transforming Nepal's classrooms",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tR0FvVWt3ajJtcDZpMHpaQkVXM0ZNQm5SRjY2d3RqcUZ4dzAyZzRPYk1DSF8xSGY3cWZFd05RVmlWWHFNRHlhRXROZ3FWU1dUbzZXdmdRc3dKZFFKMnduV1YxcFdSMl81cXlSQVpUcFVVUQ?oc=5",
+   "source": "Nepali Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1798171860,
+ "updated": 1798172458,
  "pending_since": 1798171301.620212,
  "fb_blocks": [
   1790350880.4125228,
