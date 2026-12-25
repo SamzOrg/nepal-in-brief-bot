@@ -1938,52 +1938,6 @@
    "hits": 1
   },
   {
-   "title": "Nearly 1 Million Indians Renounced Citizenship in Five Years",
-   "summary": "New Delhi. In the last five years, about 10 lakh people have renounced Indian citizenship. According to data presented by...",
-   "link": "http://english.ratopati.com/story/92123/nearly-1-million-people-renounced-indian-citizenship-in-five-years",
-   "source": "Ratopati EN",
-   "ts": 1798176295,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kritibardhan-singh_eXght0EIK6.webp",
-   "lang": "en",
-   "hl": "Nearly 1 Million Indians Renounced Citizenship in Five Years",
-   "en": "Nearly 1 Million Indians Renounced Citizenship in Five Years",
-   "ne": "Nearly 1 Million Indians Renounced Citizenship in Five Years",
-   "imp": 1,
-   "tags": [
-    "India",
-    "Citizenship",
-    "Emigration"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "दार्चुलाको खरी भारत निर्यात",
-   "summary": "दार्चुला समाचारदातादार्चुला, पुस १० गते । नौ वर्षदेखि दार्चुलाको खरी छिमेकी भारत निर्यात हुँदै आएको छ । दार्चुला जिल्लाको उत्तरमा पर्ने दुहुँ गाउँपालिका-५ को नौमुणे क्षेत्रबाट निका...",
-   "link": "https://gorkhapatraonline.com/news/233935",
-   "source": "Gorkhapatra",
-   "ts": 1798176481,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398111/conversions/Kharidhunga-original.jpg",
-   "lang": "ne",
-   "hl": "दार्चुलाको खरी भारत निर्यात",
-   "en": "दार्चुलाको खरी भारत निर्यात",
-   "ne": "दार्चुलाको खरी भारत निर्यात",
-   "imp": 2,
-   "tags": [
-    "Darchula",
-    "Soapstone",
-    "Export"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "मृतकका परिवारले पाएनन् राहत",
    "summary": "धीरेन्द्रप्रसाद साहसप्तरी, पुस १० गते । वन्यजन्तुको आक्रमणबाट मृत्यु भएका व्यक्तिका परिवारलाई १० लाख रुपैयाँ राहत उपलब्ध गराउने कानुनी व्यवस्था छ । जङ्गली हात्तीको आक्रमणबाट ज्यान...",
    "link": "https://gorkhapatraonline.com/news/233938",
@@ -4575,28 +4529,6 @@
    "hits": 3
   },
   {
-   "title": "Police arrest large number of Chinese nationals in Kathmandu operation against illegal activities",
-   "summary": "Kathmandu, December 25 Police have launched an operation against Chinese nationals allegedly involved in illegal activities. Chinese nationals engaged in illegal activities have been arrested from various locations in...",
-   "link": "https://english.onlinekhabar.com/police-arrest-large-number-of-chinese-nationals-in-kathmandu-operation-against-illegal-activities.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798197498,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Aparadh-anusandhan-office-teku.jpg",
-   "lang": "en",
-   "hl": "Police arrest large number of Chinese nationals in Kathmandu operation against illegal activities",
-   "en": "Police arrest large number of Chinese nationals in Kathmandu operation against illegal activities",
-   "ne": "Police arrest large number of Chinese nationals in Kathmandu operation against illegal activities",
-   "imp": 3,
-   "tags": [
-    "ChineseNationals",
-    "Kathmandu"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "अदालतबाट दोषी ठहर भएका व्यक्तिलाई स्थायी कमिटीमा ल्याउनुहुँदैनथ्यो : भगवती न्यौपाने",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511262",
@@ -6037,17 +5969,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797600066.3202908,
-   "en": "PID accelerates water pipeline installation along Boudha-Jorpati road",
-   "ne": "PID accelerates water pipeline installation along Boudha-Jorpati road",
-   "link": "https://myrepublica.nagariknetwork.com/news/water-pipeline-installation-accelerated-along-boudha-jorpati-road-53-99.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797600686.945371,
    "en": "Four Nepali UN peacekeepers killed and 11 injured in Israeli projectile attack in Syria's Golan Heights",
@@ -14748,9 +14669,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798205477.141983,
+   "en": "Police arrest Chinese nationals in Kathmandu illegal activities raid",
+   "ne": "Police arrest Chinese nationals in Kathmandu illegal activities raid",
+   "link": "https://english.onlinekhabar.com/police-arrest-large-number-of-chinese-nationals-in-kathmandu-operation-against-illegal-activities.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798204866,
+ "updated": 1798205477,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
