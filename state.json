@@ -1845,73 +1845,6 @@
  },
  "queue": [
   {
-   "title": "Patient numbers rise at Hetauda Ayurveda Hospital",
-   "summary": "By Our Correspondent, Makawanpur, Dec. 25: The number of people seeking treatment at the Ayurveda and Alternative Medici...",
-   "link": "https://risingnepaldaily.com/news/90193",
-   "source": "Rising Nepal",
-   "ts": 1798166994,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Patient numbers rise at Hetauda Ayurveda Hospital",
-   "en": "Patient numbers rise at Hetauda Ayurveda Hospital",
-   "ne": "Patient numbers rise at Hetauda Ayurveda Hospital",
-   "imp": 2,
-   "tags": [
-    "Hetauda",
-    "AyurvedaHospital",
-    "Health"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "EU and Israel Relations Under Scrutiny Amid Gaza Conflict",
-   "summary": "Although the formation of the government led by Gadi Eisenkot in Israel has been presented as the beginning of a...",
-   "link": "http://english.ratopati.com/story/92092/first-a-massacre-in-gaza-now-an-attempt-at-a-cover-up",
-   "source": "Ratopati EN",
-   "ts": 1798166700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/gaja_71l8h7yyad.webp",
-   "lang": "en",
-   "hl": "EU and Israel Relations Under Scrutiny Amid Gaza Conflict",
-   "en": "EU and Israel Relations Under Scrutiny Amid Gaza Conflict",
-   "ne": "EU and Israel Relations Under Scrutiny Amid Gaza Conflict",
-   "imp": 1,
-   "tags": [
-    "Israel",
-    "GazaConflict"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Russia-Ukraine Ceasefire: Both Sides Accuse Each Other of Violations",
-   "summary": "Kyiv. Although the temporary ceasefire announced on the occasion of Christmas between Russia and Ukraine has started, both countries have...",
-   "link": "http://english.ratopati.com/story/92098/russia-and-ukraine-accuse-each-other-of-violations-despite-christmas-ceasefire",
-   "source": "Ratopati EN",
-   "ts": 1798166577,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/0bd30236-f8fc-4d79-ac00-5f7d0dcff439_718c2971_ZExOpGtsXQ.webp",
-   "lang": "en",
-   "hl": "Russia-Ukraine Ceasefire: Both Sides Accuse Each Other of Violations",
-   "en": "Russia-Ukraine Ceasefire: Both Sides Accuse Each Other of Violations",
-   "ne": "Russia-Ukraine Ceasefire: Both Sides Accuse Each Other of Violations",
-   "imp": 1,
-   "tags": [
-    "RussiaUkraineWar",
-    "Ceasefire"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "अमेरिकाको उत्तरपूर्वी क्षेत्रमा हिमआँधी र बाढी, ७ हजारभन्दा बढी उडान प्रभावित",
    "summary": "जर्जियाको कफी काउन्टीस्थित बेयर क्रिक मोबाइल होम समुदायका बासिन्दालाई पनि बाँध आंशिक रूपमा भत्किएपछि सुरक्षित स्थानमा जान सुझाव दिइएको छ। राज्यमा बाढीको जोखिम बढेपछि गभर्नर ब्रायन केम्पले क्रिसमस इभका दिन आपतकालीन...",
    "link": "https://www.setopati.com/social/405629",
@@ -6141,29 +6074,6 @@
    ],
    "cat": "crime",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सरकार आएको ९ महिनामा नौ पैसा भ्रष्टाचार भएको छैन, पूर्ण शून्य सहनशीलता छ: अर्थमन्त्री वाग्ले",
-   "summary": "भ्रष्टाचारप्रति शून्य सहनशीलताको मानक स्थापित भएपछि थप सुधारका काम गर्न सकिने उनले बताए।",
-   "link": "https://www.setopati.com/kinmel/economy/405665",
-   "source": "Setopati",
-   "ts": 1798195132,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सरकार आएको ९ महिनामा नौ पैसा भ्रष्टाचार भएको छैन, पूर्ण शून्य सहनशीलता छ: अर्थमन्त्री वाग्ले",
-   "en": "सरकार आएको ९ महिनामा नौ पैसा भ्रष्टाचार भएको छैन, पूर्ण शून्य सहनशीलता छ: अर्थमन्त्री वाग्ले",
-   "ne": "सरकार आएको ९ महिनामा नौ पैसा भ्रष्टाचार भएको छैन, पूर्ण शून्य सहनशीलता छ: अर्थमन्त्री वाग्ले",
-   "imp": 3,
-   "tags": [
-    "Wagle",
-    "Corruption",
-    "अर्थमन्त्रालय"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -15228,10 +15138,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798195854.6265762,
+   "en": "सरकार आएको ९ महिनामा नौ पैसा भ्रष्टाचार भएको छैन: अर्थमन्त्री वाग्ले",
+   "ne": "सरकार आएको ९ महिनामा नौ पैसा भ्रष्टाचार भएको छैन: अर्थमन्त्री वाग्ले",
+   "link": "https://www.setopati.com/kinmel/economy/405665",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798195307,
- "pending_since": null,
+ "updated": 1798195856,
+ "pending_since": 1798195851.0844743,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
