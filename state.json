@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/23/580525/": 1797985250.60119,
   "https://english.khabarhub.com/2026/23/580562/": 1797985886.9294708,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94WjhPbkRxS1VXVG1mcWdMZEJtdmdZOU1CQ0VZNGM3X1I5RVRZSE5HVnlkNVN3YW0tRWVrcGZfeng2dzllTjFRdWdUeDUwbVpkajdRb2tudHQ?oc=5": 1797985886.9294708,
   "https://gorkhapatraonline.com/news/233659": 1797985886.9294708,
@@ -1965,7 +1964,14 @@
   "https://gorkhapatraonline.com/news/233889": 1798157455.7022502,
   "https://risingnepaldaily.com/news/90182": 1798157455.7022502,
   "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ1ZkN1pILUNxdnlFU1FBSl9zUmE5U0UzNlNhaHg1MW1vTFNvYzF6bW5vS1Q0M0JYb1JLRE8yYkxUQjRQNnpMU3ZSRUdqUExQLTkxNmp2dzl4a3dzek9mQjJVMlRnN28zTTluZDh2THlnNUlXZ2hSTUYtTUVzTTFOcHMzWE51b3YxcGJwWA?oc=5": 1798157455.7022502,
-  "https://risingnepaldaily.com/news/90181": 1798157455.7022502
+  "https://risingnepaldaily.com/news/90181": 1798157455.7022502,
+  "https://www.ujyaaloonline.com/detail/134785": 1798158053.0248194,
+  "https://www.gorkhapatraonline.com/news/233889": 1798158053.0248194,
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxONzlPenQtZWVhTTNJS2xvTmhFVVdmS2ZSUHNmVl8yTUh3UFBXR1NKbVp1OFpxMkhkcDRHNm4wak4yeEFkNFBmakhCdUZfU3ZkX1hva0VpbVQxTGdqOGtMRF9SbFdGS1BhblZUU29SUmZWblNKUzlMdlJzN2s0aDhBb3ZHa3pSRE1YZTRSc3BR?oc=5": 1798158053.0248194,
+  "https://www.gorkhapatraonline.com/news/233887": 1798158053.0248194,
+  "https://www.gorkhapatraonline.com/news/233886": 1798158053.0248194,
+  "https://www.gorkhapatraonline.com/news/233885": 1798158053.0248194,
+  "https://www.gorkhapatraonline.com/news/233883": 1798158053.0248194
  },
  "queue": [
   {
@@ -1992,29 +1998,6 @@
    "hits": 1
   },
   {
-   "title": "येशुको जन्मोत्सवका रूपमा आज 'क्रिसमस डे' मनाइँदै",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511185",
-   "source": "Baahrakhari",
-   "ts": 1798129140,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "येशुको जन्मोत्सवका रूपमा आज 'क्रिसमस डे' मनाइँदै",
-   "en": "येशुको जन्मोत्सवका रूपमा आज 'क्रिसमस डे' मनाइँदै",
-   "ne": "येशुको जन्मोत्सवका रूपमा आज 'क्रिसमस डे' मनाइँदै",
-   "imp": 1,
-   "tags": [
-    "Christmas",
-    "Christianity",
-    "क्रिसमस"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 5
-  },
-  {
    "title": "गुल्मीका १३ वटा वडाको सेवा, सेवा केन्द्रमार्फत",
    "summary": "तिलाचन पाण्डेगुल्मी, पुस ९ गते । भौगोलिक विकटताका कारण मालिका गाउँपालिका वडा नं. २ दर्लिङ वडा कार्यालयमा पुग्न च्यानडाँडावासीलाई करिब तीन घण्टा पैदल यात्रा गर्नुपर्ने अवस्था थियो ।...",
    "link": "https://gorkhapatraonline.com/news/233883",
@@ -2035,7 +2018,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "२२ वर्षपछि पोखरा फर्कियो डीडीसी",
@@ -2103,7 +2086,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "3 months after Nepal built bridges for monkeys, no one has confirmed a monkey using them",
@@ -2126,7 +2109,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -10854,8 +10837,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798157464,
- "pending_since": null,
+ "updated": 1798158055,
+ "pending_since": 1798158053.0248194,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
