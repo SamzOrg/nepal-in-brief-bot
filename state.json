@@ -1947,7 +1947,9 @@
   "https://www.setopati.com/social/405637": 1798178490.8517053,
   "https://gorkhapatraonline.com/news/233940": 1798178490.8517053,
   "https://gorkhapatraonline.com/news/233938": 1798178490.8517053,
-  "http://english.ratopati.com/story/92125/lumbini-government-provides-rs-223-million-relief-to-families-of-those-missing-in-bhotekoshi-floods": 1798178490.8517053
+  "http://english.ratopati.com/story/92125/lumbini-government-provides-rs-223-million-relief-to-families-of-those-missing-in-bhotekoshi-floods": 1798178490.8517053,
+  "http://english.ratopati.com/story/92127/suspect-in-west-bengal-school-van-accident-shot-dead-by-police": 1798179050.0327747,
+  "https://kathmandupost.com/national/2026/12/25/families-claim-remains-of-bhotekoshi-flood-victims-after-dna-identification": 1798179050.0327747
  },
  "queue": [
   {
@@ -5014,29 +5016,6 @@
    "hits": 1
   },
   {
-   "title": "कांग्रेसले प्रदेशमा पनि बढायो पदाधिकारी संख्या",
-   "summary": "नेपाली कांग्रेसले प्रदेशमा पनि पदाधिकारी र कार्यसमितिको आकार वृद्धि गरेको छ।",
-   "link": "https://www.setopati.com/politics/405636",
-   "source": "Setopati",
-   "ts": 1798177621,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "कांग्रेसले प्रदेशमा पनि बढायो पदाधिकारी संख्या",
-   "en": "कांग्रेसले प्रदेशमा पनि बढायो पदाधिकारी संख्या",
-   "ne": "कांग्रेसले प्रदेशमा पनि बढायो पदाधिकारी संख्या",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Province",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Special Session of Parliament: Constitutional Provisions and Procedural Complexities",
    "summary": "The fundamental beauty of parliamentary democracy is the continuous oversight, control, and balance of the executive by the legislature. When...",
    "link": "http://english.ratopati.com/story/92122/the-silence-of-the-rules-and-the-complexity-of-the-special-session",
@@ -5356,20 +5335,32 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Truck Driver Dies in Police Custody After School Van Accident",
+   "summary": "Kolkata. Truck driver Rubel Sheikh, arrested on charges of involvement in a school van accident in Nadia district of West...",
+   "link": "http://english.ratopati.com/story/92127/suspect-in-west-bengal-school-van-accident-shot-dead-by-police",
+   "source": "Ratopati EN",
+   "ts": 1798178658,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/image_eAJcDz6xgB.webp",
+   "lang": "en",
+   "hl": "Truck Driver Dies in Police Custody After School Van Accident",
+   "en": "Truck Driver Dies in Police Custody After School Van Accident",
+   "ne": "Truck Driver Dies in Police Custody After School Van Accident",
+   "imp": 3,
+   "tags": [
+    "TruckDriver",
+    "PoliceCustody",
+    "Accident"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797573718.941373,
-   "en": "पोखरामा श्रीमतीको हत्या गरेको आरोपमा ५७ वर्षीय श्रीमान् पक्राउ",
-   "ne": "पोखरामा श्रीमतीको हत्या गरेको आरोपमा ५७ वर्षीय श्रीमान् पक्राउ",
-   "link": "https://gorkhapatraonline.com/news/233108",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1797574275.6362371,
    "en": "Him Parbat Hydropower Allots IPO Shares with 346,450 Winners",
@@ -14070,9 +14061,20 @@
    "n_ig": 0,
    "brk": true,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798179058.2598333,
+   "en": "कांग्रेसले प्रदेश कार्यसमितिमा पदाधिकारी संख्या वृद्धि, सुदूरपश्चिममा १६ पदाधिकारी, ६२ सदस्य",
+   "ne": "कांग्रेसले प्रदेश कार्यसमितिमा पदाधिकारी संख्या वृद्धि, सुदूरपश्चिममा १६ पदाधिकारी, ६२ सदस्य",
+   "link": "https://www.setopati.com/politics/405636",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798178498,
+ "updated": 1798179060,
  "pending_since": 1798178490.8517053,
  "fb_blocks": [
   1790350880.4125228,
