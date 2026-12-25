@@ -1958,7 +1958,12 @@
   "https://gorkhapatraonline.com/news/233890": 1798160481.4302871,
   "http://english.ratopati.com/story/92087/balen-modi-phone-conversation-will-lead-to-agreements-being-implemented": 1798161053.300328,
   "https://risingnepaldaily.com/news/90188": 1798161053.300328,
-  "https://www.setopati.com/politics/405622": 1798161053.300328
+  "https://www.setopati.com/politics/405622": 1798161053.300328,
+  "https://gorkhapatraonline.com/news/233900": 1798162266.6900673,
+  "https://english.khabarhub.com/2026/25/580908/": 1798162266.6900673,
+  "https://kathmandupost.com/province-no-2/2026/12/25/five-party-alliance-averts-madhesh-assembly-dissolution-saroj-kumar-yadav-named-new-chief-minister": 1798162266.6900673,
+  "https://kathmandupost.com/sudurpaschim-province/2026/12/25/indian-police-s-high-handedness-in-nepal-raises-serious-questions": 1798162266.6900673,
+  "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods": 1798162266.6900673
  },
  "queue": [
   {
@@ -2491,17 +2496,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797556853.1403897,
-   "en": "Janata Samajwadi Party Nepal Patron Mahanta Thakur Passes Away",
-   "ne": "Janata Samajwadi Party Nepal Patron Mahanta Thakur Passes Away",
-   "link": "https://www.hamropatro.com/en/news/detail/1797554493320780699-janata-samajwadi-party-nepal-patron-mahanta-thakur-passes-away",
-   "source": "Hamro Patro",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797557475.7717335,
    "en": "Nepal Rastra Bank sets US dollar buying rate at 147.38 rupees",
@@ -11202,9 +11196,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798162271.9369953,
+   "en": "Gokarneshwar Municipality to build 12-room hostel for flood-orphaned children",
+   "ne": "Gokarneshwar Municipality to build 12-room hostel for flood-orphaned children",
+   "link": "https://kathmandupost.com/national/2026/12/25/gokarneshwar-municipality-to-build-hostel-for-children-orphaned-by-floods",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798161656,
+ "updated": 1798162274,
  "pending_since": 1798161053.300328,
  "fb_blocks": [
   1790350880.4125228,
