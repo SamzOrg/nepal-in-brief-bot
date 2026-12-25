@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91862/12th-world-shitorio-karate-championship-to-be-held-in-nepal": 1797997253.0237322,
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEhhbTBOTE1mcjItak9ENU11Vzd3YlY1alFtczhBcXY1eERWc1lLUHk1Nk1JWVBLSG1Tc1VGUVZJS0R4ZzFvVjJ6SUlodGt1akk1ZWg2NWUwZjl6UXNjcHNVNkh3RjBJZnVfOHpSS2otMjV6UGFHeU1FRG42MndHeEZ2ZmRfbXdBX0V0d3pDT1NsTDBEZWp1cFhqeklhTHY1VW9WNlkyTVdDUQ?oc=5": 1797997253.0237322,
-  "https://theannapurnaexpress.com/story/69859": 1797997253.0237322,
   "https://www.setopati.com/social/405470": 1797997844.8642895,
   "https://www.gorkhapatraonline.com/news/233686": 1797997844.8642895,
   "https://www.gorkhapatraonline.com/news/233684": 1797997844.8642895,
@@ -1952,7 +1949,8 @@
   "https://gorkhapatraonline.com/news/233910": 1798168850.9155064,
   "http://english.ratopati.com/story/92104/respect-for-each-others-faith-and-traditions-is-the-true-basis-of-national-unity-vice-president": 1798169469.997687,
   "https://gorkhapatraonline.com/news/233916": 1798169469.997687,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnBaZFJwVkV1ZTVQQWFiUlVQTVZzbW9uanh5VEkwalIwejZqdUhEWmtBR2NBcm8xcXBSa29Hemp0c1B5SDRUMFhJY1JXd2hnSHdDeENZRWg1TUU1TGcwZHk3RDNxclRCb0RTdlZnNVV1WmkzRTVub2VoR2NlenF4YXpJQ2FzUTFFQXNxU2tJUWZTRWZPODhjeFBOYW9TdkdlSW05a29OVVJSWlBuLUhn?oc=5": 1798169469.997687
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnBaZFJwVkV1ZTVQQWFiUlVQTVZzbW9uanh5VEkwalIwejZqdUhEWmtBR2NBcm8xcXBSa29Hemp0c1B5SDRUMFhJY1JXd2hnSHdDeENZRWg1TUU1TGcwZHk3RDNxclRCb0RTdlZnNVV1WmkzRTVub2VoR2NlenF4YXpJQ2FzUTFFQXNxU2tJUWZTRWZPODhjeFBOYW9TdkdlSW05a29OVVJSWlBuLUhn?oc=5": 1798169469.997687,
+  "https://risingnepaldaily.com/news/90196": 1798170067.3348906
  },
  "queue": [
   {
@@ -2689,29 +2687,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Why Sebon needs to speed up IPO approvals",
-   "summary": "It must promptly approve eligible companies, turn away unfit ones and publish the yardstick for both.",
-   "link": "https://kathmandupost.com/editorial/2026/12/24/why-sebon-needs-to-speed-up-ipo-approvals",
-   "source": "Kathmandu Post",
-   "ts": 1798148452.0673983,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Why Sebon needs to speed up IPO approvals",
-   "en": "Why Sebon needs to speed up IPO approvals",
-   "ne": "Why Sebon needs to speed up IPO approvals",
-   "imp": 3,
-   "tags": [
-    "Sebon",
-    "IPO",
-    "ShareMarket"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "आज 'क्रिसमस डे' मनाइँदै",
@@ -3934,17 +3909,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797564690.191044,
-   "en": "Nepal urges UN Security Council to investigate Syria attack that killed 4 Nepali peacekeepers, injuring 11",
-   "ne": "Nepal urges UN Security Council to investigate Syria attack that killed 4 Nepali peacekeepers, injuring 11",
-   "link": "https://theannapurnaexpress.com/story/69697",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797565275.420245,
    "en": "Karnali Province Spends Only 5.12% of Capital Budget in Five Months",
@@ -12656,9 +12620,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798170078.3759227,
+   "en": "117 Companies Wait for SEBON IPO Approvals to Raise Over Rs71 Billion",
+   "ne": "117 Companies Wait for SEBON IPO Approvals to Raise Over Rs71 Billion",
+   "link": "https://kathmandupost.com/editorial/2026/12/24/why-sebon-needs-to-speed-up-ipo-approvals",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798169485,
+ "updated": 1798170080,
  "pending_since": 1798169469.997687,
  "fb_blocks": [
   1790350880.4125228,
