@@ -1762,28 +1762,6 @@
    "hits": 2
   },
   {
-   "title": "मन्त्री सुनिल लम्सालले गरे गृह जिल्लाको विकास आयोजनाको अनुगमन",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511276",
-   "source": "Baahrakhari",
-   "ts": 1798209341,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "मन्त्री सुनिल लम्सालले गरे गृह जिल्लाको विकास आयोजनाको अनुगमन",
-   "en": "मन्त्री सुनिल लम्सालले गरे गृह जिल्लाको विकास आयोजनाको अनुगमन",
-   "ne": "मन्त्री सुनिल लम्सालले गरे गृह जिल्लाको विकास आयोजनाको अनुगमन",
-   "imp": 2,
-   "tags": [
-    "SunilLamsal",
-    "GrihaDistrict"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors",
    "summary": "POKHARA: Preparations for the 28th Pokhara Street Festival, scheduled to welcome the English New Year 2027 and promote tourism in Pokhara, have reached their final stage. Organizers announced at a press conference today...",
    "link": "https://english.khabarhub.com/2026/25/580998/",
@@ -1895,30 +1873,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "कर्णाली र सुदूरपश्चिममा पर्याप्त दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री डा. तिमिल्सिना",
-   "summary": "कालिकोट, पुस १० गते । सूचना तथा सञ्चारमन्त्री डा. विक्रम तिमिल्सिनाले कर्णाली र सुदूरपश्चिम प्रदेशका सबै क्षेत्रमा भरपर्दो दूरसञ्चार सेवा पुर्‍याउन पर्याप्त पूर्वाधार निर्माण तथा व...",
-   "link": "https://gorkhapatraonline.com/news/233991",
-   "source": "Gorkhapatra",
-   "ts": 1798220998,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398195/conversions/1I0A1356-original.jpg",
-   "lang": "ne",
-   "hl": "कर्णाली र सुदूरपश्चिममा पर्याप्त दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री डा. तिमिल्सिना",
-   "en": "कर्णाली र सुदूरपश्चिममा पर्याप्त दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री डा. तिमिल्सिना",
-   "ne": "कर्णाली र सुदूरपश्चिममा पर्याप्त दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री डा. तिमिल्सिना",
-   "imp": 3,
-   "tags": [
-    "RekhaSharma",
-    "Telecom",
-    "Karnali",
-    "Sudurpashchim"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "हात्तीमाथि दुर्व्यवहार भइरहेको भन्दै प्लेकार्ड प्रदर्शन",
@@ -2154,17 +2108,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797633399.640383,
-   "en": "Private dairies raise processed milk price to Rs 110 per litre",
-   "ne": "Private dairies raise processed milk price to Rs 110 per litre",
-   "link": "https://myrepublica.nagariknetwork.com/news/private-dairy-firms-raise-milk-price-to-rs-110-per-litre-63-40.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797633668.328633,
    "en": "PM Shah tells UN chief compensation isn't enough over killing of Nepali peacekeepers in Syria",
@@ -10876,9 +10819,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798238456.3756862,
+   "en": "एक वर्षभित्र कर्णाली र सुदूरपश्चिममा दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री तिमिल्सिना",
+   "ne": "एक वर्षभित्र कर्णाली र सुदूरपश्चिममा दूरसञ्चार पूर्वाधार निर्माण गर्छौँ : सञ्चारमन्त्री तिमिल्सिना",
+   "link": "https://gorkhapatraonline.com/news/233991",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798237880,
+ "updated": 1798238459,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
