@@ -1921,30 +1921,6 @@
    "hits": 2
   },
   {
-   "title": "किराँत समुदायले धुमधामसँग मनाए उद्यौली पर्व",
-   "summary": "सङ्खुवासभा, पुस १० गते । पूर्वी पहाडी जिल्ला सङ्खुवासभाका किराँत राई समुदायले धुमधामसँग उद्यौली पर्व मनाएका छन् ।जिल्लाको खाँदबारी नगरपालिका-४ स्थित भगीवन्त रंगशालामा भेला भएर स्था...",
-   "link": "https://gorkhapatraonline.com/news/233987",
-   "source": "Gorkhapatra",
-   "ts": 1798218640,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398190/conversions/sakela-1-original.jpg",
-   "lang": "ne",
-   "hl": "किराँत समुदायले धुमधामसँग मनाए उद्यौली पर्व",
-   "en": "किराँत समुदायले धुमधामसँग मनाए उद्यौली पर्व",
-   "ne": "किराँत समुदायले धुमधामसँग मनाए उद्यौली पर्व",
-   "imp": 3,
-   "tags": [
-    "Udhauli",
-    "Kirat",
-    "Festival",
-    "उद्यौली"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Bank Interest Rates in Nepal: FD, Loan & Base Rate, Poush 2083",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkaXdMZVAtUVdDemlwQ09SUFF2MWFMWm5FallaN0F6RFpDTkZ5QkphX2Fhb09UaUhiSVBUZmxOZTVTU2MwaFBKLVl0bU9IUEY3dGMzNndndw?oc=5",
@@ -2108,17 +2084,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797633668.328633,
-   "en": "PM Shah tells UN chief compensation isn't enough over killing of Nepali peacekeepers in Syria",
-   "ne": "PM Shah tells UN chief compensation isn't enough over killing of Nepali peacekeepers in Syria",
-   "link": "https://theannapurnaexpress.com/story/69726",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797634260.7048378,
    "en": "PM Balen Shah discusses Israeli attack on Syria with UN chief Guterres",
@@ -10830,10 +10795,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798239051.5262806,
+   "en": "सङ्खुवासभामा किराँत समुदायले मनाए उद्यौली पर्व",
+   "ne": "सङ्खुवासभामा किराँत समुदायले मनाए उद्यौली पर्व",
+   "link": "https://gorkhapatraonline.com/news/233987",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798238459,
- "pending_since": null,
+ "updated": 1798239053,
+ "pending_since": 1798239045.436887,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
