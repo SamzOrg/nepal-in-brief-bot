@@ -1955,7 +1955,10 @@
   "http://english.ratopati.com/story/92096/raman-thapa-unanimously-elected-as-the-president-of-nepali-congress-palpa": 1798167048.0382347,
   "https://theannapurnaexpress.com/story/69927": 1798167048.0382347,
   "http://english.ratopati.com/story/92094/this-is-the-wholesale-price-of-vegetables-and-fruits-today": 1798167048.0382347,
-  "http://english.ratopati.com/story/92074/village-road-blocked-due-to-land-dispute-between-two-people": 1798167048.0382347
+  "http://english.ratopati.com/story/92074/village-road-blocked-due-to-land-dispute-between-two-people": 1798167048.0382347,
+  "https://risingnepaldaily.com/news/90195": 1798167681.0344768,
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMTJwRmhyRjFnakNIUTk4ZHJudjVkeXhlSm1Ddl9QOG9CbHVuVjlHRFZwMTJTYnhQNXZINEkyRXBydU4xRjhHVGpobVVRdHJjLU5tdTVYZm1Jc0otbC10Zkg2cndNcnhiSmFWSlg3aUpyVVNXMVVoaEh3WHl0QkQtNy13OXhpQzRpWlhfakVCRXd4T2FaTy12WjRWN0U2YVIxQ2R1SEVtNmtqbkJaZGt5MkFnbXhmUHhLWkJ0b9IBwgFBVV95cUxQSzBJWldCZzVDQmZkSjdEa3VDTzBfWVpQZ3JfSE02OFFSZERvbWNkMTlZRTU1QXo0NndoTXpvSmtkWXJIMDdXeHViLVRwTWtlZ2N2NXNZWjNlQUcwdElvUUZ2SnRpcGt5YU5FRGVpRzhKUVFuREJzdGZaY1g3M3lRU253Y28ycXU3SjBVNUtKWnhFb0JpRHR4WXZEZ0pMYnMxRVZQSFpnMFZlQjRVUHJSYmFRT1FnNGJmMTJMaXRtZDF2dw?oc=5": 1798167681.0344768,
+  "https://www.setopati.com/social/405629": 1798167681.0344768
  },
  "queue": [
   {
@@ -2966,29 +2969,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal's main opposition objects to alleged state surveillance on its chief",
-   "summary": "Nepali Congress (NC) President Gagan Kumar Thapa has objected to alleged growing state surveillance against him, urging state institutions to focus on serving the public rather than deploying resources to monitor him.In...",
-   "link": "https://theannapurnaexpress.com/story/69925",
-   "source": "Annapurna Express",
-   "ts": 1798150256.0737898,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal's main opposition objects to alleged state surveillance on its chief",
-   "en": "Nepal's main opposition objects to alleged state surveillance on its chief",
-   "ne": "Nepal's main opposition objects to alleged state surveillance on its chief",
-   "imp": 4,
-   "tags": [
-    "Opposition",
-    "StateSurveillance",
-    "Chief"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "मेहनतअनुसार आम्दानी, तर मल र सिँचाइको समस्या",
    "summary": "सुनसरी, पुस १० गते । समयमा मल र बीउ उपलब्ध नहुनुका साथै सिँचाइको अभाव हुँदा सुनसरीका व्यावसायिक तरकारीखेती गर्ने किसान समस्यामा पर्ने गरेका छन् ।हरिनगर गाउँपालिका-४ का किसान चन्देश...",
    "link": "https://gorkhapatraonline.com/news/233905",
@@ -3508,20 +3488,33 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "अमेरिकाको उत्तरपूर्वी क्षेत्रमा हिमआँधी र बाढी, ७ हजारभन्दा बढी उडान प्रभावित",
+   "summary": "जर्जियाको कफी काउन्टीस्थित बेयर क्रिक मोबाइल होम समुदायका बासिन्दालाई पनि बाँध आंशिक रूपमा भत्किएपछि सुरक्षित स्थानमा जान सुझाव दिइएको छ। राज्यमा बाढीको जोखिम बढेपछि गभर्नर ब्रायन केम्पले क्रिसमस इभका दिन आपतकालीन...",
+   "link": "https://www.setopati.com/social/405629",
+   "source": "Setopati",
+   "ts": 1798167167,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "अमेरिकाको उत्तरपूर्वी क्षेत्रमा हिमआँधी र बाढी, ७ हजारभन्दा बढी उडान प्रभावित",
+   "en": "अमेरिकाको उत्तरपूर्वी क्षेत्रमा हिमआँधी र बाढी, ७ हजारभन्दा बढी उडान प्रभावित",
+   "ne": "अमेरिकाको उत्तरपूर्वी क्षेत्रमा हिमआँधी र बाढी, ७ हजारभन्दा बढी उडान प्रभावित",
+   "imp": 1,
+   "tags": [
+    "USA",
+    "Snowstorm",
+    "Floods",
+    "हिमआँधी"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797562260.102134,
-   "en": "राष्ट्रिय कृषि आधुनिकीकरण कार्यक्रममा ५५ करोड ६२ लाख ७० हजार रुपैयाँ बेरुजु देखियो",
-   "ne": "राष्ट्रिय कृषि आधुनिकीकरण कार्यक्रममा ५५ करोड ६२ लाख ७० हजार रुपैयाँ बेरुजु देखियो",
-   "link": "https://www.ujyaaloonline.com/detail/134558",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797562894.4887197,
    "en": "Special Court delays corruption case, threatening Nepal passport services",
@@ -12233,10 +12226,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798167686.722897,
+   "en": "Nepali Congress objects to alleged state surveillance on party president Gagan Kumar Thapa",
+   "ne": "Nepali Congress objects to alleged state surveillance on party president Gagan Kumar Thapa",
+   "link": "https://theannapurnaexpress.com/story/69925",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798167055,
- "pending_since": null,
+ "updated": 1798167687,
+ "pending_since": 1798167681.0344768,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
