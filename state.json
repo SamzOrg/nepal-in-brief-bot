@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iZmRMazhfRXU5NVBDbmRXdnRlelJnMFI1UmxSaldIWXFhb2dwQjZnZVZUQU9peE42aHlLRG1jQjJXdHdwbFBkQUZFNWlGS2ZWLThqQ0s2OGtxNXNGV1RYVQ?oc=5": 1798066251.480055,
   "https://english.khabarhub.com/2026/24/580724/": 1798068051.3212776,
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRHlvLTBJdHVIQnFBclR4SF9PUGhfTlUwclNnZHhNLTR5Q1lTTjN3bk9XemNBNFJqR3RCYkVJYWpCdXdEMk9NTlBpX0piaUx1dmVsQUhiUlN3czJWajR3eE5nczRLU1RuLXFGUzQ0VkhudWhaU0dhLW5jZFFXaXFMTDNFZXh1QQ?oc=5": 1798068051.3212776,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTXRFbUJoQzNGbWZSTW9QbmIwX3N3TFBCUlR6V21XV2VILWZUS0JQUWpxVnMtLUJ1MGdxVllfQWRrUWQyaDlKMng5YUxhNHo4akJ0MENURHJReEh2TGw4UUwtZjdNSzE0NWROaTBwV1c2QXR5LVcydUFyOVd5QzdjZEdsTXpRZ2ttd3Vkb2pzMzJ3bkNqcS1KOFNYTzhCS3B0enBXRldUX1BzSjBwMVVEX2FzX2dCc3g1a3pJ?oc=5": 1798069865.177477,
@@ -1740,28 +1739,6 @@
  },
  "queue": [
   {
-   "title": "भैँसे-लामीडाँडा सडकखण्ड नौ दिनसम्म दैनिक चार घण्टा बन्द",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511277",
-   "source": "Baahrakhari",
-   "ts": 1798210320,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "भैँसे-लामीडाँडा सडकखण्ड नौ दिनसम्म दैनिक चार घण्टा बन्द",
-   "en": "भैँसे-लामीडाँडा सडकखण्ड नौ दिनसम्म दैनिक चार घण्टा बन्द",
-   "ne": "भैँसे-लामीडाँडा सडकखण्ड नौ दिनसम्म दैनिक चार घण्टा बन्द",
-   "imp": 2,
-   "tags": [
-    "BhaiseyLamideRoad",
-    "Landslide"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Pokhara Street Festival to welcome New Year 2027, targets 500,000 visitors",
    "summary": "POKHARA: Preparations for the 28th Pokhara Street Festival, scheduled to welcome the English New Year 2027 and promote tourism in Pokhara, have reached their final stage. Organizers announced at a press conference today...",
    "link": "https://english.khabarhub.com/2026/25/580998/",
@@ -2058,43 +2035,9 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "Australian charities raise $20 million for Nepal flood recovery",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHdfQlJoNE5vcVVTMkZDbXZsT211ZVVmQ3Ewa2dleGw3Y01mR3dKalRlLXJqVVExeGJ0aVdTSnNwSFo4b2pHVVJEY1BKRUlpVFBfakpDMGZfaGJHZmVQdFNYUFdzVHUyZEhZWGFBX0Jya3BCUGZkSDNHODVmVDVKYl9xZER1NU1WeHFaS0JKTnE3eFBPb1FOTWxQY0hIalVVNnZ1andlTy1wQQ?oc=5",
-   "source": "The Indian Sun",
-   "ts": 1798236011,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Australian charities raise $20 million for Nepal flood recovery",
-   "en": "Australian charities raise $20 million for Nepal flood recovery",
-   "ne": "Australian charities raise $20 million for Nepal flood recovery",
-   "imp": 3,
-   "tags": [
-    "FloodRecovery",
-    "Australia",
-    "Nepal"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797634260.7048378,
-   "en": "PM Balen Shah discusses Israeli attack on Syria with UN chief Guterres",
-   "ne": "PM Balen Shah discusses Israeli attack on Syria with UN chief Guterres",
-   "link": "http://english.ratopati.com/story/91489/peacekeeper-death-incident-telephone-conversation-between-prime-minister-shah-and-un-secretary-general",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797634899.6760855,
    "en": "Father in Nepal sprints to catch falling son mid-air from second floor",
@@ -10806,10 +10749,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1798239702.0439143,
+   "en": "Australian charities raise $20 million for Nepal flood recovery",
+   "ne": "Australian charities raise $20 million for Nepal flood recovery",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHdfQlJoNE5vcVVTMkZDbXZsT211ZVVmQ3Ewa2dleGw3Y01mR3dKalRlLXJqVVExeGJ0aVdTSnNwSFo4b2pHVVJEY1BKRUlpVFBfakpDMGZfaGJHZmVQdFNYUFdzVHUyZEhZWGFBX0Jya3BCUGZkSDNHODVmVDVKYl9xZER1NU1WeHFaS0JKTnE3eFBPb1FOTWxQY0hIalVVNnZ1andlTy1wQQ?oc=5",
+   "source": "The Indian Sun",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798239053,
- "pending_since": 1798239045.436887,
+ "updated": 1798239702,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
