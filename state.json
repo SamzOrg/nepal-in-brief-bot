@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/91869/hollywood-actor-clint-eastwood-dies": 1798003248.3853285,
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMUduTmZWTkRmZEJ0LVFKSFg2QTB2WnE4cENTZXlBa1haM3pWLXAtaDFZbzV4R3U3NDBqbkNCajl6ZkFxUFN0ellyVzk1MnNCN2k3YmhTVzc2SG1oX0ctS3Rtd3NDdVRlNFphTkRwcmFONTVKdjJpV2lfT09KUjlja3dyLUVhUzBGeUVWNlNGUlhvbFRwdEE?oc=5": 1798003248.3853285,
   "https://english.khabarhub.com/2026/23/580612/": 1798003867.9597683,
   "https://www.ujyaaloonline.com/detail/134726": 1798003867.9597683,
   "http://english.ratopati.com/story/91871/former-chief-justice-cholendra-reaches-kathmandu-district-police-complex-to-give-statement": 1798003867.9597683,
@@ -1953,7 +1951,9 @@
   "https://www.ujyaaloonline.com/detail/134797": 1798175450.1533957,
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVpucFVmN3EzMENDNlU1ZkdoYXlMRkJMWGtKanlrWVRYbUZRVDNmbkxCNjhDbklfZGZmNzBad1hJd3ZtX2lkZWljcTUyYmZwaUNidG05N19KZUJDdkRTVDBoQndFY0dsaHJHT2lYRVVDVFZHRnU5QW5zLXdCckhGSHJ6d29IMUEyNGJoV0NFRDFOZV9HRUNCcDJYNTZZUFFBSDVCM2pEb24?oc=5": 1798175450.1533957,
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWllTbFFOSkFzV0tZeGxoal9DYXJ5d3pDeXBLMTItYVVQS1pCdHhhS2duTVlleE43MVNNVTI4SV9KRUMyUzFUSFp3NlpSN2Qxa1FqU2tqTkd2MnZZWDhNSkVZOVF4ckpGdkpEbVRYRU5aY2V5cGZPS084ZUZxLWRnVVFn?oc=5": 1798175450.1533957,
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5": 1798175450.1533957
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5": 1798175450.1533957,
+  "https://www.ujyaaloonline.com/detail/134798": 1798176057.967988,
+  "https://risingnepaldaily.com/news/90200": 1798176057.967988
  },
  "queue": [
   {
@@ -5089,29 +5089,6 @@
    "hits": 1
   },
   {
-   "title": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWllTbFFOSkFzV0tZeGxoal9DYXJ5d3pDeXBLMTItYVVQS1pCdHhhS2duTVlleE43MVNNVTI4SV9KRUMyUzFUSFp3NlpSN2Qxa1FqU2tqTkd2MnZZWDhNSkVZOVF4ckpGdkpEbVRYRU5aY2V5cGZPS084ZUZxLWRnVVFn?oc=5",
-   "source": "The New York Times",
-   "ts": 1798174946,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
-   "en": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
-   "ne": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
-   "imp": 3,
-   "tags": [
-    "Flood",
-    "Nepal",
-    "Disaster"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPak00QVZsOEtIS24ySTBVSFB3WHE5R0xfNExWOERDVnBUTkFxRFFXZERndzdPUWg2dzllRm9leEtqRDd6WGlEY29ESTA3TXZ5Y2pXWG9qTlpqWDl3d1oyY21zMFRkWWI5RWFuSW1sVFM3UDFoeXdacUNkZTB0YjhKUTBUN3JhaWdIT1h4WFlVMVZqQQ?oc=5",
@@ -5136,28 +5113,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797570654.240858,
-   "en": "Police Recover 21.75 Kg Gold in Kathmandu and Detain Three Chinese Nationals",
-   "ne": "Police Recover 21.75 Kg Gold in Kathmandu and Detain Three Chinese Nationals",
-   "link": "http://english.ratopati.com/story/91390/we-are-trying-to-reach-the-main-smuggler-of-22-kg-gold-ssp-khadka",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
-  {
-   "ts": 1797571256.3879032,
-   "en": "Veteran Madhes leader and National Assembly member Mahantha Thakur dies at 87",
-   "ne": "Veteran Madhes leader and National Assembly member Mahantha Thakur dies at 87",
-   "link": "https://thehimalayantimes.com/nepal/mahantha-thakur-prominent-voice-of-madhes-rights-dies-at-87",
-   "source": "Himalayan Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797571883.0255706,
    "en": "मधेस प्रदेशमा महन्थ ठाकुरको निधनमा शुक्रबार शोक बिदा",
@@ -13858,9 +13813,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798176060.8477354,
+   "en": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
+   "ne": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
+   "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+   "source": "The New York Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798175456,
+ "updated": 1798176061,
  "pending_since": 1798175450.1533957,
  "fb_blocks": [
   1790350880.4125228,
