@@ -1762,28 +1762,6 @@
    "hits": 2
   },
   {
-   "title": "तोय-गाथा' पुस्तक लोकार्पित",
-   "summary": "गोरखापत्र अनलाइनकाठमाडौं, पुस १० गते । पर्वतका अगुवा राजनीतिक तथा सामाजिक व्यक्तित्व तोयनाथ चालिसेको आत्मकथा 'तोय-गाथा' आज यहाँ लोकार्पण गरिएको छ । हात्तीसारस्थित हिमालयन रेस्ट्रो...",
-   "link": "https://gorkhapatraonline.com/news/233983",
-   "source": "Gorkhapatra",
-   "ts": 1798208842,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398186/conversions/KP-gautam-original.jpg",
-   "lang": "ne",
-   "hl": "तोय-गाथा' पुस्तक लोकार्पित",
-   "en": "तोय-गाथा' पुस्तक लोकार्पित",
-   "ne": "तोय-गाथा' पुस्तक लोकार्पित",
-   "imp": 1,
-   "tags": [
-    "ToyGatha",
-    "BookLaunch"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "मन्त्री सुनिल लम्सालले गरे गृह जिल्लाको विकास आयोजनाको अनुगमन",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511276",
@@ -2013,29 +1991,6 @@
    "hits": 2
   },
   {
-   "title": "भैरहवा-बैंकक सिधा उडानका लागि पहल गरिने",
-   "summary": "रुपन्देही, पुस १० गते । गौतमबुद्ध अन्तर्राष्ट्रिय विमानस्थललाई नियमित सञ्चालनमा ल्याउने उद्देश्यसहित रुपन्देहीको सिद्धार्थनगर नगरपालिका र निजी क्षेत्रले अन्तर्राष्ट्रिय उडान विस्ता...",
-   "link": "https://gorkhapatraonline.com/news/233988",
-   "source": "Gorkhapatra",
-   "ts": 1798221568,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398191/conversions/gautambudha-int-airport-original.jpg",
-   "lang": "ne",
-   "hl": "भैरहवा-बैंकक सिधा उडानका लागि पहल गरिने",
-   "en": "भैरहवा-बैंकक सिधा उडानका लागि पहल गरिने",
-   "ne": "भैरहवा-बैंकक सिधा उडानका लागि पहल गरिने",
-   "imp": 3,
-   "tags": [
-    "Bhairahawa",
-    "Bangkok",
-    "Flight"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Bank Interest Rates in Nepal: FD, Loan & Base Rate, Poush 2083",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkaXdMZVAtUVdDemlwQ09SUFF2MWFMWm5FallaN0F6RFpDTkZ5QkphX2Fhb09UaUhiSVBUZmxOZTVTU2MwaFBKLVl0bU9IUEY3dGMzNndndw?oc=5",
@@ -2199,17 +2154,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797632466.3365302,
-   "en": "Protesters rally in Kathmandu after Israeli strike kills four Nepalese UN peacekeepers",
-   "ne": "Protesters rally in Kathmandu after Israeli strike kills four Nepalese UN peacekeepers",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797633399.640383,
    "en": "Private dairies raise processed milk price to Rs 110 per litre",
@@ -10921,10 +10865,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798237877.861019,
+   "en": "भैरहवा-बैंकक सिधा उडान सञ्चालन गर्न सिद्धार्थनगर नगरपालिका र निजी क्षेत्रद्वारा पहल सुरु",
+   "ne": "भैरहवा-बैंकक सिधा उडान सञ्चालन गर्न सिद्धार्थनगर नगरपालिका र निजी क्षेत्रद्वारा पहल सुरु",
+   "link": "https://gorkhapatraonline.com/news/233988",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798237259,
- "pending_since": 1798236647.575828,
+ "updated": 1798237880,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
