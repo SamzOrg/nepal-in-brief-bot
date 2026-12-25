@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TekM5WkdNQlJ6Q3ptbkpteXJ0UTNxaVY2S1IwRFV3UHJRRXB6dmROUE83bHZ2NHZiLUlEbWNiMHFueWVrdDJXSVBTMnZKT1lOclRYLXo4a0wtYzF6OUstZXNNM2lHaVMyWlE?oc=5": 1798010464.1509378,
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTE1McUFrNzlwTFptTjBKMGhDS2M3a3U0cVJWMGlPTlNSSnB3NVpVOHhpdXNtOFBMQ2w2MEpEa0ZVamRBQ1o5YzdVWGVrX1M1RWpxNTNmOERZa3RFZG5tdnBDdm1zZGd6ckota0RTemdVZHV2V1VodzhtNjVR?oc=5": 1798010464.1509378,
-  "https://gorkhapatraonline.com/news/233719": 1798010464.1509378,
-  "https://kathmandupost.com/world/2026/12/23/india-coal-mine-recovery-stalls-as-flooded-tunnels-pose-fresh-challenge": 1798010464.1509378,
   "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamFLU3lCbFRPVmNXMFFSMUoyVXpNRUVJZk5rWHpnYWszaVFoanhXX3VmdWVJYXZ4b3FvS2UwdEQ2QjRtTTNjc214OW9qcDB1ZkxZbTdNMEhZQVpxb2N2V2ZrTWx0bmpxRmsxQVpZVWZfa1JRSGJqeVVFWE16a0FUNEZFVG5WdHNydG91UHFsM3BNa01IMEFMSDNUelRXU3dETUw4?oc=5": 1798011076.2966864,
   "https://english.onlinekhabar.com/rsp-parliamentary-party-meeting-underway.html": 1798011076.2966864,
   "https://english.onlinekhabar.com/wildfire-damages-hillary-park.html": 1798011076.2966864,
@@ -1913,7 +1909,9 @@
   "https://english.onlinekhabar.com/death-toll-in-suicide-bombing-in-pakistan-rises-to-21.html": 1798182652.4330013,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EbTlGejk5RTZKTFBnZndvMWRxRDZXZ1dmaUFwVnhZOFhkZlRSZVNRVTZBLTJneS1NVG5TU29oWFhJa09RcEdfWUtBTUdaaXBmdGstUk10aDZzZ0pwdnZoY1NpdzZmMDZ1SWdWUmFnNXF0QV9rU0ZZeklrcw?oc=5": 1798182652.4330013,
   "https://english.onlinekhabar.com/18-year-old-dies-after-being-buried-under-collapsing-soil-mound-in-siraha.html": 1798183261.9188013,
-  "https://www.ujyaaloonline.com/detail/134804": 1798183261.9188013
+  "https://www.ujyaaloonline.com/detail/134804": 1798183261.9188013,
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOXVGNktDV1JtM1VsYkNCVVhFbTZnY3VJMFhPV2JKWll0akNNOVhST2JrUm94RlF0dDR1RW8yNzdLbmJJbVBZd2lsbjg4Y29aTG9QSDBOS0pNdWxrRVBvaE56R1RYY1k3ZXMxTkZSUE1fYzBpVkhpZ2xLNkNFeS1oajVQWWd1ZE80VVpKRjNVbVpBSmctYTRDR3pNZU1jZUZmWDBTNGpoZVZodm02?oc=5": 1798183871.2990294,
+  "https://theannapurnaexpress.com/story/69938": 1798183871.2990294
  },
  "queue": [
   {
@@ -5773,29 +5771,7 @@
    "cat": "tech",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Karnali to launch disability prevention programme in 20 local units",
-   "summary": "Surkhet, December 25 The Karnali Provincial Government is set to implement a disability prevention and rehabilitation programme in 20 local units across the province with a total budget of Rs 39.6 million. The programme...",
-   "link": "https://english.onlinekhabar.com/karnali-to-launch-disability-prevention-programme-in-20-local-units.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798181459,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/disable-people.jpg",
-   "lang": "en",
-   "hl": "Karnali to launch disability prevention programme in 20 local units",
-   "en": "Karnali to launch disability prevention programme in 20 local units",
-   "ne": "Karnali to launch disability prevention programme in 20 local units",
-   "imp": 3,
-   "tags": [
-    "Karnali",
-    "DisabilityPrevention"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कर्णाली स्वास्थ्य विज्ञान प्रतिष्ठानको ओपिडी सेवा सार्वजनिक बिदामा पनि सञ्चालन",
@@ -14853,9 +14829,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798183874.1644583,
+   "en": "Karnali to launch disability prevention programme in 20 local units",
+   "ne": "Karnali to launch disability prevention programme in 20 local units",
+   "link": "https://english.onlinekhabar.com/karnali-to-launch-disability-prevention-programme-in-20-local-units.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798183271,
+ "updated": 1798183874,
  "pending_since": 1798182652.4330013,
  "fb_blocks": [
   1790350880.4125228,
