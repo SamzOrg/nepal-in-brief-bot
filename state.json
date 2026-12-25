@@ -1965,7 +1965,10 @@
   "https://theannapurnaexpress.com/story/69922": 1798162850.922524,
   "https://kathmandupost.com/columns/2026/12/24/what-happens-when-ai-learns-patriarchy": 1798162850.922524,
   "https://risingnepaldaily.com/news/90187": 1798163126.2563825,
-  "http://english.ratopati.com/story/92090/gagans-appeal-to-the-government-show-love-to-the-squatters-and-flood-victims-not-to-me": 1798163126.2563825
+  "http://english.ratopati.com/story/92090/gagans-appeal-to-the-government-show-love-to-the-squatters-and-flood-victims-not-to-me": 1798163126.2563825,
+  "http://english.ratopati.com/story/92077/inflation-hits-kitchens-vegetable-prices-double-in-a-week": 1798163446.4222364,
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaVdKN0FfZHdyTWRQRW1EN1djYVozbV94cENsWlJxMDFiREd2UEFQV1RHNHFKVDBJaElNQVhuVjY3Slc2UkhFYXpkVFlvd3owMWI2QUlMY0haR3R3MnhGa0JpUFRkMkZFTkVDQm4wd0E2R2hLUG1XMjJ6VGVncDVISTJLbmJjbGtid1ZiVHB3dWxFOUlVMlk1TG5IUHBkWWprNG1nQWhn?oc=5": 1798163446.4222364,
+  "https://kathmandupost.com/art-culture/2026/12/25/kuala-lumpur-exhibition-examines-the-far-reaching-impact-of-nepal-s-labour-migration": 1798163446.4222364
  },
  "queue": [
   {
@@ -2653,29 +2656,6 @@
     "Terrorism"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Bagmati Province Government Faces Delays in Over 4,300 Project Contracts Due to Technical and Administrative Issues",
-   "summary": "Hetauda. More than 4,300 projects under the Ministry of Physical Infrastructure Development of the Bagmati Province Government have not been...",
-   "link": "http://english.ratopati.com/story/92072/break-on-development-budget-in-bagmati-contracts-for-over-4000-projects-halted",
-   "source": "Ratopati EN",
-   "ts": 1798161300,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bagmati-purbadhar-ministry_j8WoaaEpnK.webp",
-   "lang": "en",
-   "hl": "Bagmati Province Government Faces Delays in Over 4,300 Project Contracts Due to Technical and Administrative Issues",
-   "en": "Bagmati Province Government Faces Delays in Over 4,300 Project Contracts Due to Technical and Administrative Issues",
-   "ne": "Bagmati Province Government Faces Delays in Over 4,300 Project Contracts Due to Technical and Administrative Issues",
-   "imp": 3,
-   "tags": [
-    "BagmatiProvince",
-    "Infrastructure",
-    "Contracts"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11577,9 +11557,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798163450.2295945,
+   "en": "Bagmati Province Faces Bidding Delays in Over 4,300 Infrastructure Projects",
+   "ne": "Bagmati Province Faces Bidding Delays in Over 4,300 Infrastructure Projects",
+   "link": "http://english.ratopati.com/story/92072/break-on-development-budget-in-bagmati-contracts-for-over-4000-projects-halted",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798163147,
+ "updated": 1798163450,
  "pending_since": 1798162850.922524,
  "fb_blocks": [
   1790350880.4125228,
