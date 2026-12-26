@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE52V3ktWjJxdFVyRUNkN0ItUzhPeElHQmEzc0dBaDA2RHhOYWJtcl9ZMmkydVlKQ1hNaFVHMUVSS0NtaHRHQnYtRmhIQllqWl80ODlpUDdUV1h4VHlYR1dVSjBteWl4eW85VFdSOEllTGJBdU0?oc=5": 1798097480.1220264,
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM19IWXF0cWRfb2RlRVZTNnVmcHBveHZZSWZFUmRQWTVPRkpXRGtZMk0wa043TzVxRUFuRWtHa1cyS09oTGdicGY5M2c4c3I5U3RrQ0RiSjI5OWRNUllJX0JXeTlsU0FmaXVKVEZ5OFRJNmcxVUQ3MGNSRTZKTVI0QVBmN0FpbmhlUHpYbjl6NmxCa181NDZqZFA3c1NNMUhLWTRiRE9qUWR6a0FaSmRJMFU0ZjhDRDdnYjN5UTJYTlI0RlhfRk9xYVAzNFg?oc=5": 1798097480.1220264,
   "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVY1JtajAtd3FVYzBab0htNlUySHZfQnc5Q05wWHlQbUFRN0NRWTVJbmhGQUt2ZTRZZVo5bUJHcGRHdUZ3SDVGdy1qRXhfcUYtQ1RrelE5NEpLTmEtazlPNVVQY0hQSW1Xem4wdnd4YWxldEFvMVYwcEx3?oc=5": 1798098058.4069722,
   "https://english.onlinekhabar.com/khaptad-gold-cup-from-january-5.html": 1798098058.4069722,
   "http://english.ratopati.com/story/92036/chasok-tangnam-being-celebrated-with-great-pomp-in-the-eastern-hills-today": 1798098058.4069722,
@@ -4811,29 +4809,6 @@
    "hits": 1
   },
   {
-   "title": "घोप्टेभीरको पहिरो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511291",
-   "source": "Baahrakhari",
-   "ts": 1798269300,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "घोप्टेभीरको पहिरो",
-   "en": "घोप्टेभीरको पहिरो",
-   "ne": "घोप्टेभीरको पहिरो",
-   "imp": 4,
-   "tags": [
-    "GhopteBheer",
-    "Landslide",
-    "पहिरो"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "CPN-UML Central Member Bartaula Accuses PM Balendra Shah of Avoiding Parliament",
    "summary": "Hetauda. CPN-UML Central Member Mahesh Bartaula has accused Prime Minister Balendra Shah of being afraid to communicate with the parliament...",
    "link": "http://english.ratopati.com/story/92205/prime-minister-not-ready-to-talk-to-mps-bartaula",
@@ -4950,17 +4925,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797665477.4345112,
-   "en": "Malaysia Employment for Nepali Workers Halted Amid Syndicate and Fraud Disputes",
-   "ne": "Malaysia Employment for Nepali Workers Halted Amid Syndicate and Fraud Disputes",
-   "link": "http://english.ratopati.com/story/91514/malaysia-jobs-diplomatic-egos-raised-by-syndicate-and-biomedical-case",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797666074.2716424,
    "en": "Kathmandu Valley Power Supply Disruption Scheduled December 20-29",
@@ -13650,9 +13614,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "tech"
+  },
+  {
+   "ts": 1798270856.1833038,
+   "en": "घोप्टेभीरको पहिरो",
+   "ne": "घोप्टेभीरको पहिरो",
+   "link": "https://baahrakhari.com/detail/511291",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798270278,
+ "updated": 1798270857,
  "pending_since": 1798270271.9114025,
  "fb_blocks": [
   1790350880.4125228,
