@@ -2570,29 +2570,6 @@
    "hits": 1
   },
   {
-   "title": "Paddy output rises despite shrinking acreage",
-   "summary": "By Our Correspondent, Lamjung, Dec. 26: Paddy production has increased in Lamjung district this year despite a decline i...",
-   "link": "https://risingnepaldaily.com/news/90238",
-   "source": "Rising Nepal",
-   "ts": 1798248874,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Paddy output rises despite shrinking acreage",
-   "en": "Paddy output rises despite shrinking acreage",
-   "ne": "Paddy output rises despite shrinking acreage",
-   "imp": 3,
-   "tags": [
-    "Paddy",
-    "Agriculture",
-    "धान"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "जेनजी आन्दोलनमा फरार कैदी पक्राउ",
    "summary": "कास्की समाचारदाताकास्की, पुस ११ गते । जेनजी आन्दोलनको क्रममा कारागार कार्यालय कास्कीबाट फरार एक कैदीलाई प्रहरीले पक्राउ गरेको छ ।बर्दियाको बढैयाताल गाउँपालिका वडा नं. ६ का स्थायी ब...",
    "link": "https://gorkhapatraonline.com/news/234015",
@@ -2679,29 +2656,6 @@
     "बुकीफूल"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Western Low-Pressure System Affects Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYzFtUkZ5RS12RXpxUmVTS3dKWUlTb0pReTNnWmUxcDk3YjRwMnJKMDRJRE5mcVh1QW9NZFgyODBYSldyNnluTFd6TU13QmY4TC1ZbkVJbjN5a3NfYlVVUVBiNkljXzNrdUczcGVJLWZJTFdLZG1FT0l5Ny1iXzVZazhwRFdWR2N0Y05QU1dpcHd1RENKVVhOeEVzdnRsMnlEYnJNT2pR?oc=5",
-   "source": "Hamro Patro",
-   "ts": 1798246737,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Western Low-Pressure System Affects Nepal",
-   "en": "Western Low-Pressure System Affects Nepal",
-   "ne": "Western Low-Pressure System Affects Nepal",
-   "imp": 3,
-   "tags": [
-    "Weather",
-    "LowPressure",
-    "Climate"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2913,28 +2867,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797648656.60567,
-   "en": "Nepal's infrastructure lacks long-term planning, says Dr. Surya Raj Acharya",
-   "ne": "Nepal's infrastructure lacks long-term planning, says Dr. Surya Raj Acharya",
-   "link": "http://english.ratopati.com/story/91511/nepal-has-experienced-physical-development-but-the-foundation-for-the-future-has-not-been-laid-dr-suryaraj-acharya",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
-  {
-   "ts": 1797649286.6099734,
-   "en": "Nepal Private Sector Bank Lending Grew 3.4% in First Four Months",
-   "ne": "Nepal Private Sector Bank Lending Grew 3.4% in First Four Months",
-   "link": "https://risingnepaldaily.com/news/89937",
-   "source": "Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797649862.155331,
    "en": "निर्वाचनबाट सभापति, निर्देशनबाट नेतृत्व- देउवाको जुत्तामा शशांकको राजनीति",
@@ -11624,9 +11556,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798254094.757496,
+   "en": "Western Low-Pressure System Affects Nepal",
+   "ne": "Western Low-Pressure System Affects Nepal",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYzFtUkZ5RS12RXpxUmVTS3dKWUlTb0pReTNnWmUxcDk3YjRwMnJKMDRJRE5mcVh1QW9NZFgyODBYSldyNnluTFd6TU13QmY4TC1ZbkVJbjN5a3NfYlVVUVBiNkljXzNrdUczcGVJLWZJTFdLZG1FT0l5Ny1iXzVZazhwRFdWR2N0Y05QU1dpcHd1RENKVVhOeEVzdnRsMnlEYnJNT2pR?oc=5",
+   "source": "Hamro Patro",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798253463,
+ "updated": 1798254095,
  "pending_since": 1798252848.907485,
  "fb_blocks": [
   1790350880.4125228,
