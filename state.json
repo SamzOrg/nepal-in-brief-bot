@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVERpV1ZlQ2R0S0hfV1JMd2hMN2lTd3VrTkNsRXRBQW5ldjZVVGJ5WHkzRFBSUDZWdFpQNE11UzMydGtRQmwzUWhCeWV1YnhYak52X2dwckxUN2RlM2wtSkg3al9ydXNUSHAzTlp6SGlyeUwxT281czZRY0E3a0ltVmJNemNxWVMybHlqRzhLaDFDSzdiMGhsN1F5UXdpZW1BbGdrM1Q5TU1sckRXdGUzVGVaRExtS0RfTnZ6b3Nkc3JLWkd1SmxNZVdjTdIBvgFBVV95cUxPWjNWMWZNdjhLTk45WFJid2M1eGpZeUpESHBIem52YnE2U1B5cDFZY1k1aTZ1N1E4bTRMTlpuQjhTampCdXIxNkw3aDVFNFBZMXN4WU42M0FhWGtlcGhLTmxQWjA3R0ZRMHFEd3RKdjBNQW94b3VMcW1PT3g4STVqbzYyT0RrMGh0dThrUGZQaXgzZU5GSy0xdG14cDB4aUNyVnMzSXRhNE56blJDSnhaaEI0OXVadTJRM1pObHZR?oc=5": 1798089651.698265,
-  "https://www.ujyaaloonline.com/detail/134766": 1798089651.698265,
-  "https://risingnepaldaily.com/news/90158": 1798089651.698265,
   "https://baahrakhari.com/detail/511111": 1798090274.0952406,
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa3dtTFNYZmtQNDhsUU5VV0FMR2VGNmFDc3NQYnFITF9JUWNMRzJ3X3lObHNoWWFiTFJCSWx0dGtmeENreWVhN3lOaVRCOVcxaTVIcTRxNVJhWVVLMXlUYkpmVFc1RnhkNWtjUUsxZ204SG5nanAwbHhtMzNSRzJxbjZROHItNGlIVHpYUlpKZi05UC11blE0QkFBUWgyWGxKcWdpXzhPb3V5V0FwbVE?oc=5": 1798090274.0952406,
   "https://english.khabarhub.com/2026/24/580787/": 1798090274.0952406,
@@ -3285,29 +3282,6 @@
    "hits": 1
   },
   {
-   "title": "योगेश गुरुङ काठमाण्डू रेजर्समा अनुबन्धित",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511307",
-   "source": "Baahrakhari",
-   "ts": 1798259463,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "योगेश गुरुङ काठमाण्डू रेजर्समा अनुबन्धित",
-   "en": "योगेश गुरुङ काठमाण्डू रेजर्समा अनुबन्धित",
-   "ne": "योगेश गुरुङ काठमाण्डू रेजर्समा अनुबन्धित",
-   "imp": 3,
-   "tags": [
-    "YogeshGurung",
-    "KathmanduRazers",
-    "Football"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "13 Dead, 8 Injured in Nursing Home Fire in Brazil",
    "summary": "Santa Catarina. At least 13 people died and eight were injured when a fire broke out on Friday evening at...",
    "link": "http://english.ratopati.com/story/92192/13-dead-eight-injured-in-brazil-nursing-home-fire",
@@ -4526,17 +4500,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797657663.3839312,
-   "en": "Nepali peacekeepers to withdraw from Lebanon by end of 2027 after UNSC vote",
-   "ne": "Nepali peacekeepers to withdraw from Lebanon by end of 2027 after UNSC vote",
-   "link": "https://theannapurnaexpress.com/story/69729",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797658277.1339617,
    "en": "Man Dies After Being Hit With Beer Bottle in Rautahat",
@@ -13237,10 +13200,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "infrastructure"
+  },
+  {
+   "ts": 1798263076.043006,
+   "en": "योगेश गुरुङ नेपाल फुटबल लिगको पहिलो सिजनका लागि काठमाण्डू रेजर्समा अनुबन्धित",
+   "ne": "योगेश गुरुङ नेपाल फुटबल लिगको पहिलो सिजनका लागि काठमाण्डू रेजर्समा अनुबन्धित",
+   "link": "https://baahrakhari.com/detail/511307",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798262470,
- "pending_since": null,
+ "updated": 1798263077,
+ "pending_since": 1798263071.866182,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
