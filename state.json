@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmhCTU85V3ozQVl5VTJyRjdEaFZ5WGw1dXZuODVlbDduR0tNTG91WDVCalI5N1c4RnpRUjhPQzdyUU9odFNlMjl0b0QyVU9MQkxSMVdFOGZxOEJWamtsUU1tTzVBQ05wVThwVE5nTjRtbXh4cG9IVk9PWnRtRkoxQkV0UXpIYm5nOHFPY0dxQ1hlNm5LejRWU2FDN0xkeUt6MTEw?oc=5": 1798074109.2430925,
-  "https://gorkhapatraonline.com/news/233774": 1798074109.2430925,
   "https://www.setopati.com/social/405547": 1798075268.832284,
   "https://baahrakhari.com/detail/511049": 1798075268.832284,
   "https://gorkhapatraonline.com/news/233783": 1798075268.832284,
@@ -1998,29 +1996,6 @@
    "hits": 4
   },
   {
-   "title": "राष्ट्रिय गौरवका आयोजना : काम नगर्ने आयोजना सूचीबाट हटाइँदै",
-   "summary": "काठमाडौँ, पुस ११ गते । राष्ट्रिय गौरवका आयोजना बर्सौंसम्म कागजमै सीमित हुन थालेपछि सरकारले ती आयोजनाको औचित्यमाथि गम्भीर समीक्षा सुरु गरेको छ । लामो समयसम्म निर्माण कार्यको थालनीसम...",
-   "link": "https://gorkhapatraonline.com/news/233996",
-   "source": "Gorkhapatra",
-   "ts": 1798245257,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398201/conversions/sunkosi-daibharsan-news-original.jpg",
-   "lang": "ne",
-   "hl": "राष्ट्रिय गौरवका आयोजना : काम नगर्ने आयोजना सूचीबाट हटाइँदै",
-   "en": "राष्ट्रिय गौरवका आयोजना : काम नगर्ने आयोजना सूचीबाट हटाइँदै",
-   "ne": "राष्ट्रिय गौरवका आयोजना : काम नगर्ने आयोजना सूचीबाट हटाइँदै",
-   "imp": 4,
-   "tags": [
-    "NationalPrideProjects",
-    "Infrastructure",
-    "राष्ट्रियगौरव"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "AI App bridges deaf-hearing gap",
    "summary": "Kathmandu, Dec. 26: An AI-powered platform is being developed to convert written text into Nepali Sign Language, enablin...",
    "link": "https://risingnepaldaily.com/news/90228",
@@ -2160,17 +2135,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797642092.505351,
-   "en": "गण्डकी प्रदेशका हिमाली क्षेत्रमा हावाहुरीको सम्भावना",
-   "ne": "गण्डकी प्रदेशका हिमाली क्षेत्रमा हावाहुरीको सम्भावना",
-   "link": "https://www.ujyaaloonline.com/detail/134585",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797642677.618334,
    "en": "Promax Power wins Rs 21.89 crore work order from Nepal client for 132 KV transmission line",
@@ -10871,9 +10835,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798247461.5997722,
+   "en": "राष्ट्रिय गौरवका आयोजनाको पुनर्मूल्याङ्कन सुरु, काम नभएका हट्न सक्ने",
+   "ne": "राष्ट्रिय गौरवका आयोजनाको पुनर्मूल्याङ्कन सुरु, काम नभएका हट्न सक्ने",
+   "link": "https://gorkhapatraonline.com/news/233996",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798246889,
+ "updated": 1798247464,
  "pending_since": 1798246253.6909106,
  "fb_blocks": [
   1790350880.4125228,
