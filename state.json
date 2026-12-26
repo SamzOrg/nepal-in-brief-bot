@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/national/2026/12/24/nepal-s-press-watchdog-fields-youtube-complaints-under-a-print-era-law": 1798122054.5222027,
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeV9FLUptOU43OGxwUXhBSG5XQmNMLW55UmNwZzlDRVZpc1R4UGdtY2VlS2U3UHdnMTI5Tm5MVXFSblQxVHdRaE15aHMzMHMwQ21keTBfMl92WlBWNEZfcXdtSllfRlFtSlNUZHpDVFRRaGNCWmtscjd6UklRNDRCRVllcw?oc=5": 1798122054.5222027,
   "https://kathmandupost.com/money/2026/12/24/nepal-india-propose-january-talks-to-open-two-way-bhairahawa-air-route": 1798122691.0067952,
   "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDNmMmJsS2phNUdtcXV5enpEM21JRUxxX19ZUGhHRDZtSGpRMTA5NlYzMElPc0dEd3hCYmVHZGZUMnJOSVZjZEYxc0pUbzFKSjJfa3FSYW1aNGI5VjBDbFlLcXRWMjNYZ2dRcmdwMnBtR3RpYTVWT1J3TGI1S3FlMkpvVktSNDRqUWhXbWhkSDluYVlrUjd2em5ObklFNTFKTDN3MjlGNVBLWUFicGdMaG5fX3I0UHljZER3Vk1LWF95VFFjdGlRV250aWd0bmhvNE1jMndNU3FieE5sT2RxZlRYN05rakRyNGlv0gHwAUFVX3lxTE1IeE5DcjRNcFVQOXN6akk3NzFKeHJ6OXlyOHAwT0RMdzFsaTliVXFob21DNmhyT0RycTc1aWRuWEljbV9JNjMtTWh1SC1aR01sUW9BWHJTNjMwdWhTc1ppamFFS3hEQy1HeUt6aVNMcjAtcHpHVjN4bUIxX3doNnlPMDFTZnlwRnRnVXl1YTBMdFVkY3dpV2dJR0ZDRThWOHFBWkdYUFVrekI5OFpONm55YTFacVhleE12RWhpYzFkb1lHeXBNcDNoZUxHd0V6dEtzejBkM0ZFR2w0Yk1IVVpCcTE2cE9lUm0zLUo0aUhfZQ?oc=5": 1798122691.0067952,
   "https://baahrakhari.com/detail/511174": 1798122691.0067952,
@@ -1412,7 +1410,8 @@
   "https://gorkhapatraonline.com/news/234092": 1798293681.610212,
   "https://gorkhapatraonline.com/news/234091": 1798293681.610212,
   "https://english.khabarhub.com/2026/26/581092/": 1798293681.610212,
-  "https://kathmandupost.com/money/2026/12/26/two-dozen-banks-and-3-5-million-indian-merchants-ready-for-qr-payments-by-nepalis": 1798294267.6698287
+  "https://kathmandupost.com/money/2026/12/26/two-dozen-banks-and-3-5-million-indian-merchants-ready-for-qr-payments-by-nepalis": 1798294267.6698287,
+  "https://gorkhapatraonline.com/news/234095": 1798295477.845181
  },
  "queue": [
   {
@@ -1661,7 +1660,7 @@
    "cat": "infrastructure",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Al Jazeera slams Pakistan ban as 'serious escalation'",
@@ -2580,28 +2579,6 @@
    "hits": 1
   },
   {
-   "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-   "summary": "Attacks by Islamist groups, including Boko Haram and Islamic State West Africa Province (ISWAP), have intensified in recent months in Nigeria despite years of military operations aimed at containing the insurgency in...",
-   "link": "https://kathmandupost.com/world/2026/12/26/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-   "source": "Kathmandu Post",
-   "ts": 1798266073.502504,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-   "en": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-   "ne": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-   "imp": 1,
-   "tags": [
-    "BokoHaram",
-    "Chad"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "एनएफल खेल्न 'लक्की ड्र'बाट झापा एफसी पुगे पदम भट्टराई",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511365",
@@ -2662,28 +2639,6 @@
    "tags": [
     "UNIFIL",
     "Lebanon"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "US warship spotted off Cuba as fears of military strike mount",
-   "summary": "The US military has conducted a series of maritime and amphibious drills in the Caribbean in recent days, including near its naval base at Guantanamo Bay in Cuba.",
-   "link": "https://kathmandupost.com/world/2026/12/26/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount",
-   "source": "Kathmandu Post",
-   "ts": 1798266073.502504,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "US warship spotted off Cuba as fears of military strike mount",
-   "en": "US warship spotted off Cuba as fears of military strike mount",
-   "ne": "US warship spotted off Cuba as fears of military strike mount",
-   "imp": 2,
-   "tags": [
-    "USWarship",
-    "Cuba"
    ],
    "cat": "world",
    "val": 2,
@@ -3690,29 +3645,6 @@
    "hits": 1
   },
   {
-   "title": "Wildfires in Everest region expose challenges of high-altitude firefighting",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORl9ENlk3cG43UEdjSTJlSExLUVMyYzlYSERReHFHOWpXZmdock53di1jaEdCMlJ1cGpzTWVqR0JiNEJLTWQzeHpwQ2VnOENLX3dQTXRKRjRaZVR3ZWM5OFB0TGRnWTh2SzdJdkNOWDJkWVVjU1hLWTZCNThHcE9QTlUwRThKV1RSNUNqUUZuUjVKQ0JDMzhLT1VXcW9nZXRqWUpUd05Bcw?oc=5",
-   "source": "Everest Chronicle",
-   "ts": 1798290952,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Wildfires in Everest region expose challenges of high-altitude firefighting",
-   "en": "Wildfires in Everest region expose challenges of high-altitude firefighting",
-   "ne": "Wildfires in Everest region expose challenges of high-altitude firefighting",
-   "imp": 3,
-   "tags": [
-    "Wildfires",
-    "Everest",
-    "डढेलो"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "बुद्ध प्रतिमा निर्माणसम्बन्धी स्मारिका लोकार्पण",
    "summary": "शिवा तामाङ काठमाडौँ, पुस ११ गते । बुद्ध मूर्ति निर्माण समिति बौद्धको बुलेटिन-स्मारिका २०८३ को लोकार्पण गरिएको छ । बुद्ध मूर्ति निर्माण समितिद्वारा राजधानीमा आयोजित कार्यक्रममा समित...",
    "link": "https://www.gorkhapatraonline.com/news/234092",
@@ -3851,17 +3783,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797690057.2236776,
-   "en": "Syrian and Nepali FMs urge independent probe into UNDOF attack",
-   "ne": "Syrian and Nepali FMs urge independent probe into UNDOF attack",
-   "link": "https://hawarnews.com/en/al-shaibani-nepali-counterpart-call-for-undof-attack-probe",
-   "source": "ANHA",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797690687.3280904,
    "en": "Minister Gautam: Entrepreneurs are partners in economic development, not offenders",
@@ -12551,9 +12472,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798295480.9487433,
+   "en": "Wildfires in Everest region expose challenges of high-altitude firefighting",
+   "ne": "Wildfires in Everest region expose challenges of high-altitude firefighting",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORl9ENlk3cG43UEdjSTJlSExLUVMyYzlYSERReHFHOWpXZmdock53di1jaEdCMlJ1cGpzTWVqR0JiNEJLTWQzeHpwQ2VnOENLX3dQTXRKRjRaZVR3ZWM5OFB0TGRnWTh2SzdJdkNOWDJkWVVjU1hLWTZCNThHcE9QTlUwRThKV1RSNUNqUUZuUjVKQ0JDMzhLT1VXcW9nZXRqWUpUd05Bcw?oc=5",
+   "source": "Everest Chronicle",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798294859,
+ "updated": 1798295481,
  "pending_since": 1798293681.610212,
  "fb_blocks": [
   1790350880.4125228,
