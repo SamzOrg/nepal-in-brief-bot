@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQnFlOG5BRV9RcjkzRmFQRDFCenpSS1RRc0lncURpZ0ZObWhFSjcwN0EzbXJHYmYta2VNWnhLR1hzTWN4OWl1MmVmN0I5UHRMdmdPcU5hcXduOVZabE5wa0VyQzNBRjlNQjJBX3A1RC1hUTNZMkYtd0F0cllVaUJIc0NyY1dfUmtydXNrSnZ5dmQ1LURNZHBwMW0yTklzNlBfMGVTRTNmUWdfMm9Uaks0OdIBtAFBVV95cUxQS2xzYUdFbGIxUG9EUkRCTFV6Vm5UR0t5REJNNTZ0dmRqU09SSzRxNUVvYjlpRlh4WEpvQjM0WW5UM3drSU5odEdfZzZOOTN2UU9BR1IweUI4N2xIUEFlTDZwQU1DS3h3WXI0TkJYeUJGM1F4MGcwWU8zaWxNelRIVHVCUm1vdTBxZ2lKZlZNRUtfWnNqeG9Kc3otMXlwcy1CTmJWOEUyQlVJWGNHWUxXS2ZQbTE?oc=5": 1798155072.4599512,
   "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQkN5V3NBR0k4WkJuX2F3b3hqd1FRS2dfUTN3WkZRM3ZsWVFGbEJpUzNheFJJTElXdVRab1h0c3hidG00NlRyZUc3MDFSbndYWlcyMXhSNk0zWnE5NEhXeDJRc3ZuY3NPck5xaTlwV2VxSVB2V2RJdE5CbjV0RmZWb0pEVVZOR3V2Y2t5WEZLTGx0UzlJZGFuTVItRG5wR2xFMTl2c1VNOVU0aDVIUHJNUEJ5YVZNQTJyV3QwaXZ4Q3VkOTAxZDdMSnE1Tng1RXc1cDFuaGF2eV9SYm9tVU5xaGNIS20?oc=5": 1798155648.302107,
   "https://baahrakhari.com/detail/511185": 1798157455.7022502,
   "https://gorkhapatraonline.com/news/233889": 1798157455.7022502,
@@ -1410,28 +1409,6 @@
  },
  "queue": [
   {
-   "title": "Shankar Nath Rimal, engineer who standardised Nepal's national flag, dies at 91",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQenRheHl6QWJadGI3QlhaTVhSTkRnVnNJWHNUODJoUjhORVlIcDRnRkpFVHp1MGZ1b0tjMEMxb25IdlJRY0NLSlhIZzZsQ0lmbkY3MWxTcUtudTF5bmxNUk1jUC04MEM5bndPN3RSS2s0YmR3S2NIeVBIeTdnem5la2dBeVBXQTV2VjJUOHY3US00blJSZ0d3WDMwa1o2Sk5oYW5RYTNZdW9LeU5zc21NSFAzNkdQc1BSME05MEFmMzI?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798299159,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Shankar Nath Rimal, engineer who standardised Nepal's national flag, dies at 91",
-   "en": "Shankar Nath Rimal, engineer who standardised Nepal's national flag, dies at 91",
-   "ne": "Shankar Nath Rimal, engineer who standardised Nepal's national flag, dies at 91",
-   "imp": 2,
-   "tags": [
-    "ShankarNathRimal",
-    "NationalFlag"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "एनएफएल : चितवनले खेलाडी भित्र्याउन गर्‍यो सबैभन्दा बढी खर्च, १९ खेलाडीले पाए सर्वाधिक रकम",
    "summary": "पहिलो संस्करणको एक्सट्रिम एनर्जी ड्रिंक नेपाल फुटबल लिग (एनएफएल) का लागि खेलाडी भित्र्याउन चितवन एफसीले सबैभन्दा बढी रकम खर्च गरेको छ।",
    "link": "https://www.setopati.com/sports/football/405731",
@@ -1791,17 +1768,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797723072.5937672,
-   "en": "Golgotha Community Church Vandalized During Construction in Western Nepal on Dec. 3",
-   "ne": "Golgotha Community Church Vandalized During Construction in Western Nepal on Dec. 3",
-   "link": "https://persecution.org/2026/12/19/church-under-construction-vandalized-in-nepal/",
-   "source": "International Christian Concern",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797723655.8187287,
    "en": "Pokhara Airport Case: Special Court Orders 23 Witnesses to Testify",
@@ -10482,7 +10448,7 @@
    "cat": "society"
   }
  ],
- "updated": 1798327866,
+ "updated": 1798328243,
  "pending_since": 1798326654.2743444,
  "fb_blocks": [
   1790350880.4125228,
