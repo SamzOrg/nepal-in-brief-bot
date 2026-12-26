@@ -1,17 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0JMNGRacWNPWlJLT29lbTF6cmlfQ2xDdnRFdGlXeXFqSEl2d0F4VkswUXBHcGUyRkxKd3lRaG95NjMtSkd3Q3hUdEpXaHU1R3BBS2JRNUh3X0h2bXZlUTR5cVpqX3JRYlVZQkwyVzd6SEFoV2pwYUVfT2ptRmV2OUNESTlWNkZqUk16LWFMTXA3V0E4bWExNzJlMkdkSk9hRXJxalREalFrZUpBY0luMG53?oc=5": 1798084252.0557315,
-  "https://theannapurnaexpress.com/story/69902": 1798084252.0557315,
-  "https://www.setopati.com/social/405556": 1798084252.0557315,
-  "https://www.gorkhapatraonline.com/news/233808": 1798084886.3316069,
-  "https://www.gorkhapatraonline.com/news/233807": 1798084886.3316069,
-  "https://www.gorkhapatraonline.com/news/233806": 1798084886.3316069,
-  "https://www.gorkhapatraonline.com/news/233805": 1798084886.3316069,
-  "https://www.gorkhapatraonline.com/news/233804": 1798084886.3316069,
-  "https://www.gorkhapatraonline.com/news/233803": 1798084886.3316069,
-  "https://www.gorkhapatraonline.com/news/233802": 1798084886.3316069,
-  "https://theannapurnaexpress.com/story/69903": 1798084886.3316069,
-  "https://www.setopati.com/sports/football/405557": 1798084886.3316069,
   "https://baahrakhari.com/detail/511104": 1798085457.0762777,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZFlwRjZGVVpfSElEZERRTGdCRlNGM1dUOEZrT1FzdS1DQ24yYmFmRFJLN250YU1NNlpDeHdYTkVVaEdyaHM0azQ3T2luWjRNVEdkbkRmLU45N1VDbExNNHFJdEhFQW1HaFJKR1FqWGdrVmI5X3pDYlF2YWw4cjIxaWpGeTIwVDNENS01SVQ2VXVUOEo1SXBqLWVqUEhTYTVpbXJ6b0piQTBuWTlhVVZDZy1faFpqZkVPZUFTcDZB?oc=5": 1798085457.0762777,
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTXFGSEphbFZaSm8zelJhckM4aVltUUdpTFAtUVp1WXdHcWZEZXA5bjZKd3BwYTJjREtUR2JlR042UW5DQTRyaFhhSlIwZHEtUjRKUkE2RE1xRFJha0dIaUJENFRUU29oTXZBSTlmVF9IT2ZLRzVCd01XSUNMb1lTZXNLY0RpOUxFeFBUMTBlem4xUlNxbG5pNHMza25xeWlySkRiTnBBNUNQMVBNZ0REdjFhMkxyODlWREVaNEJqaw?oc=5": 1798085457.0762777,
@@ -1663,7 +1651,9 @@
   "https://gorkhapatraonline.com/news/234021": 1798257045.4143555,
   "https://risingnepaldaily.com/news/90241": 1798257045.4143555,
   "https://gorkhapatraonline.com/news/234020": 1798257045.4143555,
-  "https://risingnepaldaily.com/news/90240": 1798257045.4143555
+  "https://risingnepaldaily.com/news/90240": 1798257045.4143555,
+  "https://theannapurnaexpress.com/story/69948": 1798257696.898838,
+  "https://baahrakhari.com/detail/511301": 1798257696.898838
  },
  "queue": [
   {
@@ -3019,29 +3009,6 @@
    "hits": 1
   },
   {
-   "title": "Vice-Chancellor and Registrar to be Removed from Seti Health Science University",
-   "summary": "Kathmandu. The Vice-Chancellor of Shahid Dashrath Chand Health Science University located in Geta, Kailali, Prof. Dr. Sunil Kumar Joshi and...",
-   "link": "http://english.ratopati.com/story/92185/vice-chancellor-and-registrar-of-shaheed-dashrath-chand-university-of-health-sciences-to-be-removed",
-   "source": "Ratopati EN",
-   "ts": 1798256936,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/22_PWCmwyKiVh.webp",
-   "lang": "en",
-   "hl": "Vice-Chancellor and Registrar to be Removed from Seti Health Science University",
-   "en": "Vice-Chancellor and Registrar to be Removed from Seti Health Science University",
-   "ne": "Vice-Chancellor and Registrar to be Removed from Seti Health Science University",
-   "imp": 3,
-   "tags": [
-    "SetiHealthScienceUniversity",
-    "ViceChancellor",
-    "Education"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal-India border security meet ends",
    "summary": "By Our Correspondent,Sarlahi, Dec. 26: A meeting of the Nepal-India District Coordination Committee (DCC) was held in Si...",
    "link": "https://risingnepaldaily.com/news/90245",
@@ -3385,20 +3352,33 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "भारी वर्षाबीच भारतमा ट्याक्सीमाथि ढुंगा खस्दा चार पर्यटकको मृत्यु",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511301",
+   "source": "Baahrakhari",
+   "ts": 1798257150,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "भारी वर्षाबीच भारतमा ट्याक्सीमाथि ढुंगा खस्दा चार पर्यटकको मृत्यु",
+   "en": "भारी वर्षाबीच भारतमा ट्याक्सीमाथि ढुंगा खस्दा चार पर्यटकको मृत्यु",
+   "ne": "भारी वर्षाबीच भारतमा ट्याक्सीमाथि ढुंगा खस्दा चार पर्यटकको मृत्यु",
+   "imp": 1,
+   "tags": [
+    "India",
+    "Tourist",
+    "Landslide",
+    "पहिरो"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797652280.040263,
-   "en": "कोशीमा धान खेतीको क्षेत्रफल खुम्चिए पनि उत्पादन ३.८३ प्रतिशतले बढ्यो",
-   "ne": "कोशीमा धान खेतीको क्षेत्रफल खुम्चिए पनि उत्पादन ३.८३ प्रतिशतले बढ्यो",
-   "link": "https://www.ujyaaloonline.com/detail/134591",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797652905.552284,
    "en": "एभरेस्ट महिला भलिबल लिगको ड्राफ्टबाट ३५ खेलाडी अनुबन्ध",
@@ -12099,10 +12079,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798257704.2384458,
+   "en": "VC and Registrar of Seti Health Science University to be removed",
+   "ne": "VC and Registrar of Seti Health Science University to be removed",
+   "link": "http://english.ratopati.com/story/92185/vice-chancellor-and-registrar-of-shaheed-dashrath-chand-university-of-health-sciences-to-be-removed",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1798257052,
- "pending_since": null,
+ "updated": 1798257704,
+ "pending_since": 1798257696.898838,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
