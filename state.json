@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOG5kRnoxU0JTVVE3eDRmWmpQQWlQU2UzRlVabEhCbkR2S0RMVGRIVDQtYUdSbl90MVZ4ak9EMGNCMGxVaGNuWlVmWXA4X3JMdEl5VERtVERBeGdrZy1LRzFTMUNwLXF0bWpnSFlMaTNBOGdxTGw4dlFQZ1F4RTBFNnB6UTNGWjVqbGNQNWV1OERVNThnd2hiOFFqTnNmR2MxSWtqNQ?oc=5": 1798080048.000708,
-  "http://english.ratopati.com/story/91984/prime-ministers-best-wishes-in-undhauli-may-the-relationship-between-nature-and-humans-be-harmonious": 1798080048.000708,
-  "https://www.gorkhapatraonline.com/news/233795": 1798080048.000708,
-  "https://www.gorkhapatraonline.com/news/233794": 1798080048.000708,
-  "https://www.gorkhapatraonline.com/news/233793": 1798080048.000708,
-  "https://www.gorkhapatraonline.com/news/233792": 1798080048.000708,
-  "https://www.setopati.com/sports/cricket/405551": 1798080048.000708,
-  "https://www.gorkhapatraonline.com/news/233791": 1798080048.000708,
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQWVjdEw1LWdkRnNYNFV0VEMtZzBoN0NvNHpvcmE4SWN4NV95SmMxWTVXUjd2aXhtdl9jYzZCOUJlbTB3NDV1RFBqOS1lUmh4LUtmMkpZd1pUb0FMdngtSUw5N2NESW1iTnNRNzZjY21Ja3FWREFUanU1WFJ6RW93d201dHdpWkMwblJvaXlnMVc1elVUNEVZYlNyaTA1emI1d2NWaHlaVQ?oc=5": 1798080048.000708,
-  "https://www.gorkhapatraonline.com/news/233789": 1798080048.000708,
   "https://www.ujyaaloonline.com/detail/134758": 1798080652.575606,
   "https://gorkhapatraonline.com/news/233801": 1798080652.575606,
   "http://english.ratopati.com/story/91987/21-year-old-nepali-student-arrested-on-suspicion-of-mutilating-infants-body-in-tokyo": 1798080652.575606,
@@ -1700,7 +1690,8 @@
   "https://risingnepaldaily.com/news/90236": 1798252272.648431,
   "https://gorkhapatraonline.com/news/234012": 1798252272.648431,
   "https://gorkhapatraonline.com/news/234011": 1798252272.648431,
-  "https://gorkhapatraonline.com/news/234010": 1798252272.648431
+  "https://gorkhapatraonline.com/news/234010": 1798252272.648431,
+  "https://www.ujyaaloonline.com/detail/134826": 1798252848.907485
  },
  "queue": [
   {
@@ -1792,7 +1783,7 @@
    "cat": "society",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Beijing Rules in the Name of Global Influence",
@@ -2735,29 +2726,6 @@
    "hits": 1
   },
   {
-   "title": "Government pushes for early end to special session, opposition resists",
-   "summary": "The ruling RSP wants to conclude proceedings on Tuesday after two days of discussion, but opposition parties say their proposals need more time for deliberations.",
-   "link": "https://kathmandupost.com/politics/2026/12/26/government-pushes-for-early-end-to-special-session-opposition-resists",
-   "source": "Kathmandu Post",
-   "ts": 1798237873.3590634,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Government pushes for early end to special session, opposition resists",
-   "en": "Government pushes for early end to special session, opposition resists",
-   "ne": "Government pushes for early end to special session, opposition resists",
-   "imp": 4,
-   "tags": [
-    "Parliament",
-    "Government",
-    "Opposition"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "एआई, कला र सांस्कृतिक सार्वभौमिकता",
    "summary": "एआईले सबै जसो विधा र क्षेत्रमा नयाँ सम्भावनाका साथै चुनौती थपेको छ ।प्रविधिले सिर्जनाको प्रक्रिया छोट्याउन सक्छ । सिर्जनाको सामाजिक र सांस्कृतिक अर्थलाई त्यसले स्वतः बुझ्दैन । एआई...",
    "link": "https://gorkhapatraonline.com/news/234014",
@@ -2987,17 +2955,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797647480.2484977,
-   "en": "Nepal Delegation Departs for Syria and Israel to Seek Investigation into Peacekeeper Killing",
-   "ne": "Nepal Delegation Departs for Syria and Israel to Seek Investigation into Peacekeeper Killing",
-   "link": "https://ekantipur.com/news/2026/12/18/en/nepal-to-demand-international-investigation-into-killing-of-peacekeepers-29-55.html",
-   "source": "Ekantipur",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797648059.6875339,
    "en": "रसुवा-भोटेकोशी बाढीपीडितलाई राहत दिन १ अर्ब निकासा, प्रतिपरिवार १ लाख दिइने",
@@ -11698,10 +11655,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798252852.631957,
+   "en": "Govt plans Tuesday end to House session; opposition demands extended debate",
+   "ne": "Govt plans Tuesday end to House session; opposition demands extended debate",
+   "link": "https://kathmandupost.com/politics/2026/12/26/government-pushes-for-early-end-to-special-session-opposition-resists",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798252278,
- "pending_since": null,
+ "updated": 1798252854,
+ "pending_since": 1798252848.907485,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
