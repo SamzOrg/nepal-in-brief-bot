@@ -3009,29 +3009,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal-India border security meet ends",
-   "summary": "By Our Correspondent,Sarlahi, Dec. 26: A meeting of the Nepal-India District Coordination Committee (DCC) was held in Si...",
-   "link": "https://risingnepaldaily.com/news/90245",
-   "source": "Rising Nepal",
-   "ts": 1798256893,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal-India border security meet ends",
-   "en": "Nepal-India border security meet ends",
-   "ne": "Nepal-India border security meet ends",
-   "imp": 3,
-   "tags": [
-    "NepalIndia",
-    "BorderSecurity",
-    "Diplomacy"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पाकिस्तानद्वारा इस्लामाबादमा अल जजिराको कार्यालय सञ्चालन अनुमति रद्द",
    "summary": "पत्रमा सन् २०१६ र सन् २०१७ मा जारी गरिएका कार्यालय सञ्चालन अनुमतिपत्रको म्याद सकिएको उल्लेख छ ।",
    "link": "https://www.ujyaaloonline.com/detail/134829",
@@ -3144,29 +3121,6 @@
    "cat": "education",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Prabhu Sah Criticizes Democratic System as Party-Centric",
-   "summary": "Kathmandu. Chairman of the Aam Janata Party and former minister Prabhu Sah has commented that although they fought for democracy,...",
-   "link": "http://english.ratopati.com/story/92184/the-party-should-not-dominate-those-who-win-now-the-central-committee-of-the-rashtriya-swayamsevak-sangh-has-dominated-the-government-prabhu-sah",
-   "source": "Ratopati EN",
-   "ts": 1798256614,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/prabhu-shah_XCLzrhG31V.jpg",
-   "lang": "en",
-   "hl": "Prabhu Sah Criticizes Democratic System as Party-Centric",
-   "en": "Prabhu Sah Criticizes Democratic System as Party-Centric",
-   "ne": "Prabhu Sah Criticizes Democratic System as Party-Centric",
-   "imp": 3,
-   "tags": [
-    "PrabhuSah",
-    "DemocraticSystem",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3379,17 +3333,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797652905.552284,
-   "en": "एभरेस्ट महिला भलिबल लिगको ड्राफ्टबाट ३५ खेलाडी अनुबन्ध",
-   "ne": "एभरेस्ट महिला भलिबल लिगको ड्राफ्टबाट ३५ खेलाडी अनुबन्ध",
-   "link": "https://www.ujyaaloonline.com/detail/134587",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797653458.1857085,
    "en": "इन्टर्न डाक्टरलाई आठौँ तहको आधा निर्वाह भत्ता दिन तोसिमा कार्कीको माग",
@@ -12090,9 +12033,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1798258255.1407084,
+   "en": "AJP Chair Prabhu Sah Says Nepal's Democracy Has Become Party-ocracy",
+   "ne": "AJP Chair Prabhu Sah Says Nepal's Democracy Has Become Party-ocracy",
+   "link": "http://english.ratopati.com/story/92184/the-party-should-not-dominate-those-who-win-now-the-central-committee-of-the-rashtriya-swayamsevak-sangh-has-dominated-the-government-prabhu-sah",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798257704,
+ "updated": 1798258255,
  "pending_since": 1798257696.898838,
  "fb_blocks": [
   1790350880.4125228,
