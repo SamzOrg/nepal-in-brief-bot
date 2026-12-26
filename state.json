@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92021/socialist-party-nepal-registered-with-the-election-commission": 1798094460.5009024,
-  "https://baahrakhari.com/detail/511117": 1798094460.5009024,
-  "https://theannapurnaexpress.com/story/69910": 1798094460.5009024,
   "http://english.ratopati.com/story/92025/un-urges-india-bangladesh-to-cooperate-on-hasinas-return": 1798095059.4916844,
   "https://english.onlinekhabar.com/syafrubesi-bridge-in-seven-days.html": 1798095059.4916844,
   "https://kathmandupost.com/national/2026/12/24/malaysia-arrests-diplomat-over-bribes-linked-to-nepali-worker-fees": 1798095059.4916844,
@@ -1615,7 +1612,9 @@
   "https://www.setopati.com/social/405635": 1798267254.7662761,
   "https://baahrakhari.com/detail/511336": 1798267254.7662761,
   "http://english.ratopati.com/story/92199/indigenous-skills-and-self-reliance": 1798267254.7662761,
-  "https://baahrakhari.com/detail/511335": 1798267254.7662761
+  "https://baahrakhari.com/detail/511335": 1798267254.7662761,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4TUNwOVdNWXJJaWRaM1pzUFBGckVfbnhIcUlIOEpCQ2pOX1A3TGJHZm5jcTdCSDNNdzNaaWVJTVRwdzVva1AyREhabndkcFlHVDNHR3VrSQ?oc=5": 1798267856.8371873,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTXNvQ1QtNW4tNkZFTEFPbDFPZHJHSFc2MFJQVEhhU0s2dVNrYkdPY01PN0QxT3Jab1pGRk5pOTludllhMEd2OE0tMF9LalFqUHY3Y2o2ejVwamxBOUU2YTBfd0JNalpMQ1JtN3BobFFYV3haR1lFcXRPNTBGLTFERWhYQkdIbmJoSkRZVDBGQVRSNmV4QVNsU3VjakRsOUZ3elk4S2poblZGVUZwd3lF?oc=5": 1798267856.8371873
  },
  "queue": [
   {
@@ -4623,29 +4622,6 @@
    "hits": 1
   },
   {
-   "title": "From protests to polls: Nepal votes in high-stakes general election",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2JyUHd5aVRMdlMwVmp6Rk9SY0RKaWZZa0xfUWFJTnhuZExjbm1HN21VNmlpSGgzdVVFWjBLc1h2RkpNdnhDc3M4dDBMZ1dpVXVHQVZzY21ocUkzU2lrSkV4bUVhYTBMWnU2MGwtRHpaN3VVYTJRNmxOVkJPNHczcFpzYUxORWVNRzZ1MHFac2tCSmNhZXFz?oc=5",
-   "source": "DD News",
-   "ts": 1798263123,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "From protests to polls: Nepal votes in high-stakes general election",
-   "en": "From protests to polls: Nepal votes in high-stakes general election",
-   "ne": "From protests to polls: Nepal votes in high-stakes general election",
-   "imp": 4,
-   "tags": [
-    "NepalElection",
-    "GeneralElection",
-    "Polls"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Japan approves a record $82.8B defense budget, ramping up drones and stealth strike",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUi1yd3BKckRCZGdlR1hSRDJhQjZIWnlnRVphQVM3Q05EN0toYndKbGpWbGlwQzlZTHlZVnpYNWl1UzMyS01PYzBtbU5ONzZJUGUtQW5kYW11anY4dHhyWGo0SVB2TnNKVEhGaFB5VUhxYmx4R3ZRWW5tRWt3blVYMHFobjM4TllZT1RaY3lhMG1jZlR1MDBpZkZiUmgyZS1XakVQdFJMYlFwS3BaTmd0aXZWX2Z3dW1SRGQ1VEVVOHVHVHpaamR0eUZ3?oc=5",
@@ -4785,17 +4761,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797662456.592537,
-   "en": "Nepal's Kumari tradition faces legal questions over child rights",
-   "ne": "Nepal's Kumari tradition faces legal questions over child rights",
-   "link": "https://english.onlinekhabar.com/kumari-tradition-legal-contradiction.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797663067.469347,
    "en": "Nepal PM Balendra Shah Concludes First India Visit on Nov 22-23, 2026",
@@ -13496,10 +13461,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798267860.2863154,
+   "en": "From protests to polls: Nepal votes in high-stakes general election",
+   "ne": "From protests to polls: Nepal votes in high-stakes general election",
+   "link": "https://ddnews.gov.in/en/from-protests-to-polls-nepal-votes-in-high-stakes-general-election/",
+   "source": "DD News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798267262,
- "pending_since": null,
+ "updated": 1798267862,
+ "pending_since": 1798267856.8371873,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
