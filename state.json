@@ -1432,28 +1432,6 @@
    "hits": 1
   },
   {
-   "title": "Three arrested in Dhulikhel with over 80 kg of cannabis",
-   "summary": "BANEPA: Police have arrested three people and seized 80.26 kilograms of cannabis from three separate houses in Eklekhet, Dhulikhel Municipality-12, Kavrepalanchok. According to Deputy Superintendent of Police (DSP) Him...",
-   "link": "https://english.khabarhub.com/2026/26/581095/",
-   "source": "Khabarhub EN",
-   "ts": 1798296188,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/04/pakrau-arrest-3-400x220.jpg",
-   "lang": "en",
-   "hl": "Three arrested in Dhulikhel with over 80 kg of cannabis",
-   "en": "Three arrested in Dhulikhel with over 80 kg of cannabis",
-   "ne": "Three arrested in Dhulikhel with over 80 kg of cannabis",
-   "imp": 2,
-   "tags": [
-    "CannabisBust",
-    "Dhulikhel"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "राखेपले अवैधानिक भनेपछि ओलम्पिक कमिटीको साधारणसभा स्थगित",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511386",
@@ -1539,28 +1517,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Photo display marks Nepal-Russia ties",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BZnZLMjdBN2JtUEFCWmsyeGNROGh1SW9MVGtzX3hZX3l1RW1IV3hBRElCYkJSalk2elpsektnbUhtTmRwNV9udkowWGVhZjFLcjQw?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798296136,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Photo display marks Nepal-Russia ties",
-   "en": "Photo display marks Nepal-Russia ties",
-   "ne": "Photo display marks Nepal-Russia ties",
-   "imp": 1,
-   "tags": [
-    "NepalRussia",
-    "Exhibition"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -1715,28 +1671,6 @@
     "Football"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Constituent Assembly member and former rural municipality chairperson joins Ujyalo Nepal Party",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVUtlNmFJdmlycjY0RzRmRWFPdFppREhiVmRnejhpU25NakZMdkpKWU9QRFFyczZZQWF5UXRvLUZ6Ym5TM09kZWh6YWt2ZnNSYWpMMU45UlJ3RWM3R3ZSYTNJbHVaZUZpZGpMaXI2YjhLMjY0STI0NFVSRVNvQlUzZWZ5UGVmZ2IyUUY2REtiN2VXdm4wTTlVeVFiYml3TVJXdUo2V1NERlZMUEpqSlJiZlBodmxPZ1I2S0ZOVFNDTldGbnN4cmV4cXg0WHQxNU85Umg0bU9GZ1I?oc=5",
-   "source": "Ekantipur",
-   "ts": 1798301921,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Constituent Assembly member and former rural municipality chairperson joins Ujyalo Nepal Party",
-   "en": "Constituent Assembly member and former rural municipality chairperson joins Ujyalo Nepal Party",
-   "ne": "Constituent Assembly member and former rural municipality chairperson joins Ujyalo Nepal Party",
-   "imp": 3,
-   "tags": [
-    "UjyaloNepalParty",
-    "Politics"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10666,9 +10600,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "culture"
+  },
+  {
+   "ts": 1798325452.8994746,
+   "en": "Former rural municipality chief and CA member joins Ujyalo Nepal Party",
+   "ne": "Former rural municipality chief and CA member joins Ujyalo Nepal Party",
+   "link": "https://ekantipur.com/politics/2026/12/26/en/constituent-assembly-member-and-former-village-council-chair-joins-ujjaya-nepal-party-28-51.html",
+   "source": "Ekantipur",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798324878,
+ "updated": 1798325453,
  "pending_since": 1798324874.318247,
  "fb_blocks": [
   1790350880.4125228,
