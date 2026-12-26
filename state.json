@@ -1711,7 +1711,9 @@
   "https://gorkhapatraonline.com/news/234000": 1798248046.980158,
   "https://english.khabarhub.com/2026/26/581035/": 1798249252.9751575,
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DaVFEM1FONVJCaVlwTTFvbWtTNFMyeUtZZjVha2xKZjNjbUZncWVESS1aelpRMFVQYzJSdXNXbVB0SS1JUlR0ejVSZlBKbWhM?oc=5": 1798249252.9751575,
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmVlhsWEsyamk2aWJyeTZXV01LaGtlTl90MzUzNDdWTnpjOW1DTHpSRUFPMUVUbXR2bmJvakoyM3kwRUl0SVUyeXBUYnRyYzBSMzBB?oc=5": 1798249252.9751575
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmVlhsWEsyamk2aWJyeTZXV01LaGtlTl90MzUzNDdWTnpjOW1DTHpSRUFPMUVUbXR2bmJvakoyM3kwRUl0SVUyeXBUYnRyYzBSMzBB?oc=5": 1798249252.9751575,
+  "https://english.khabarhub.com/2026/26/581038/": 1798249470.6972675,
+  "https://gorkhapatraonline.com/news/234007": 1798249470.6972675
  },
  "queue": [
   {
@@ -1802,29 +1804,6 @@
    ],
    "cat": "society",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Turning the Himalayas Into South Asia's Clean-Power Battery",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNVdYQWVpTUVlMW50eko1Tjd5MDJBd1RLaHp4Sks0S0tUVF90cFBQc0FHRmxVdDdIQ2tzWTNCOXIxNE8xcHEwY2twVGtPY0QwR2ZUN05Td0lHd3diUkxlM0xLbWMwNnhkQTlrVjl6RzdqQmRzMUtPU0xiYzNMMnpJLV8tUG9yWjhqQi1OQ0ZXSDJoVEZoWTdRTU8tZ3dET1FURnZ3Sg?oc=5",
-   "source": "India Narrative",
-   "ts": 1798245060,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Turning the Himalayas Into South Asia's Clean-Power Battery",
-   "en": "Turning the Himalayas Into South Asia's Clean-Power Battery",
-   "ne": "Turning the Himalayas Into South Asia's Clean-Power Battery",
-   "imp": 3,
-   "tags": [
-    "Himalayas",
-    "Hydropower",
-    "CleanEnergy"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2100,7 +2079,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "रेबिज नियन्त्रणका लागि म्याङ्लुङमा २१० पशुलाई खोप र बन्ध्याकरण",
@@ -2287,29 +2266,6 @@
    "hits": 1
   },
   {
-   "title": "Best Nepali, legendary players of NFL to receive cars",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1KMnlCaHBNcmJwaTZ4azdnZmJFcnI1dFR5ZHBDNUFMdFFCc1JYek5GaW1aQnF6UlFKTG5vY0Rra3VtYm9TcnBVQ296c1ZFSjF6?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798246911,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Best Nepali, legendary players of NFL to receive cars",
-   "en": "Best Nepali, legendary players of NFL to receive cars",
-   "ne": "Best Nepali, legendary players of NFL to receive cars",
-   "imp": 3,
-   "tags": [
-    "NFL",
-    "Football",
-    "NepaliPlayers"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Gothe Sing Homestay puts Bhojpur's local cuisine on map",
    "summary": "BHOJPUR: 'Gothe Sing Homestay,' established by Prakash Rai, a resident of Chhinamkhu in Temkemaiyung Rural Municipality-2, Bhojpur, has emerged as a popular destination for domestic and international tourists. Rai...",
    "link": "https://english.khabarhub.com/2026/26/581008/",
@@ -2428,17 +2384,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797644457.647386,
-   "en": "Sanga-Dhulikhel road construction accelerates with final asphalt paving",
-   "ne": "Sanga-Dhulikhel road construction accelerates with final asphalt paving",
-   "link": "https://english.khabarhub.com/2026/19/579968/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797645061.2436612,
    "en": "4 Nepali UN Peacekeepers Killed in Israeli Strike in Syria's Golan Heights",
@@ -11128,9 +11073,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798249478.2415032,
+   "en": "Modi and Shah Review $1.62B India-Nepal Energy Pact on Dec 24, 2026",
+   "ne": "Modi and Shah Review $1.62B India-Nepal Energy Pact on Dec 24, 2026",
+   "link": "https://www.indianarrative.com/environment/turning-the-himalayas-into-south-asias-clean-power-battery/",
+   "source": "India Narrative",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798249260,
+ "updated": 1798249479,
  "pending_since": 1798248046.980158,
  "fb_blocks": [
   1790350880.4125228,
