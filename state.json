@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://theannapurnaexpress.com/story/69893": 1798078247.7871134,
   "https://english.khabarhub.com/2026/24/580746/": 1798078851.739817,
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTd4UEFTV1ZWVE9YYzNiajc5aEs0NWpoZExXajUyNWtHb2tMWjJLZDNqOUZCQVY4czRsWFVFaW5LVi16Z2RiQmhDZzd0TzNydkNMS1B3S1U1LUZwbUhOaXRFVGpkYUQyZEZXMVViNGUyU2FlakpyWm1PQ2l4ekhzb2RsbTEtaDc0eGs2SmoxV0FWT28wVEdpdXdJbFNQeUExMGcxbmdRaE5FM1E?oc=5": 1798078851.739817,
   "https://www.setopati.com/social/405552": 1798078851.739817,
@@ -1709,7 +1708,8 @@
   "https://gorkhapatraonline.com/news/234006": 1798249849.8842633,
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGllUXkwSEdvS1VlbE5FUzRuNDkwdm5DcGVsRTB6VUtvVElyUFVaLWZUUVFNMW1MTE9sNmM4UmxGNmliTkc0XzZhMUtfcDV5SEduM2lDZEtnRGhkaDNoWGtNMWJrVXhUUy1HQWxJZmtqOHg2WlZLWHNDU2ZodkRfMW1Za3FUTWdaeFNXQnp6MklGTTBjVFBRMVY0djQ4N3dwSXVRRTgyLTY0VmhRZGFtekR6OXJxcjF6RUZPcQ?oc=5": 1798250496.2953146,
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YYmROS1hZVk01dmllLTIxemNTZU1uV2VWZGlTblRmcEZpVktBak1kQnRPR2RUMDM5VmlZdk9wN05kU3UtRDJhclNWTDkzeDdkdXRjbUhR?oc=5": 1798250496.2953146,
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVvbWJvSG9ZN29qbUlpZVlwSWhpWG9ETUh1V2xyMXBPdGVTSGFUTGp0dDl2WWIwSjdhX0FCeDNTQVl1ZTluN2M1Q0xIVUl5QWU5NURsY3dSOURkcWpHdjhBQmpmN3p0b19UZllPYWkteHdRdTNRbHJwNEtmWTJDamtqRUVtb0gwaFlJZll3?oc=5": 1798250496.2953146
+  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcDVvbWJvSG9ZN29qbUlpZVlwSWhpWG9ETUh1V2xyMXBPdGVTSGFUTGp0dDl2WWIwSjdhX0FCeDNTQVl1ZTluN2M1Q0xIVUl5QWU5NURsY3dSOURkcWpHdjhBQmpmN3p0b19UZllPYWkteHdRdTNRbHJwNEtmWTJDamtqRUVtb0gwaFlJZll3?oc=5": 1798250496.2953146,
+  "https://kathmandupost.com/national/2026/12/26/nepal-plans-legal-framework-for-citizens-abroad-to-vote-in-elections": 1798251049.0877745
  },
  "queue": [
   {
@@ -1916,29 +1916,6 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "'Govt committed to resolving landless squatters' problems'",
-   "summary": "By Our Correspondent, Dailekh, Dec. 26: Minister for Information and Communication Dr. Bikram Timilsina has said the gov...",
-   "link": "https://risingnepaldaily.com/news/90227",
-   "source": "Rising Nepal",
-   "ts": 1798243429,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "'Govt committed to resolving landless squatters' problems'",
-   "en": "'Govt committed to resolving landless squatters' problems'",
-   "ne": "'Govt committed to resolving landless squatters' problems'",
-   "imp": 3,
-   "tags": [
-    "LandlessSquatters",
-    "Government",
-    "Sukumbasi"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -2420,29 +2397,6 @@
    ],
    "cat": "economy",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "El Niño Peaks, Threatening Global Climate and Himalayas",
-   "summary": "The powerful El Niño is reaching its peak. Its effects are estimated to last until 2027. Changing rainfall patterns and...",
-   "link": "http://english.ratopati.com/story/92176/powerful-el-nino-and-the-raging-himalayas",
-   "source": "Ratopati EN",
-   "ts": 1798249500,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/himalaya-glacier_InJXf0At1L.webp",
-   "lang": "en",
-   "hl": "El Niño Peaks, Threatening Global Climate and Himalayas",
-   "en": "El Niño Peaks, Threatening Global Climate and Himalayas",
-   "ne": "El Niño Peaks, Threatening Global Climate and Himalayas",
-   "imp": 3,
-   "tags": [
-    "ElNino",
-    "Himalayas",
-    "ClimateChange"
-   ],
-   "cat": "world",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -11423,9 +11377,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798251057.376378,
+   "en": "El Niño Peaks in December 2026, Threatening Global Climate and Himalayas",
+   "ne": "El Niño Peaks in December 2026, Threatening Global Climate and Himalayas",
+   "link": "http://english.ratopati.com/story/92176/powerful-el-nino-and-the-raging-himalayas",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798250507,
+ "updated": 1798251058,
  "pending_since": 1798250496.2953146,
  "fb_blocks": [
   1790350880.4125228,
