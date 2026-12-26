@@ -1,25 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134758": 1798080652.575606,
-  "https://gorkhapatraonline.com/news/233801": 1798080652.575606,
-  "http://english.ratopati.com/story/91987/21-year-old-nepali-student-arrested-on-suspicion-of-mutilating-infants-body-in-tokyo": 1798080652.575606,
-  "https://baahrakhari.com/detail/511096": 1798080652.575606,
-  "https://www.ujyaaloonline.com/detail/134757": 1798080652.575606,
-  "https://risingnepaldaily.com/news/90143": 1798080652.575606,
-  "https://www.setopati.com/special-stories/international-feature/405546": 1798080652.575606,
-  "https://theannapurnaexpress.com/story/69901": 1798080652.575606,
-  "https://gorkhapatraonline.com/news/233800": 1798080652.575606,
-  "http://english.ratopati.com/story/91986/this-is-the-wholesale-price-of-vegetables-and-fruits-today": 1798080652.575606,
-  "https://baahrakhari.com/detail/511095": 1798080652.575606,
-  "https://risingnepaldaily.com/news/90142": 1798080652.575606,
-  "https://theannapurnaexpress.com/story/69900": 1798080652.575606,
-  "https://gorkhapatraonline.com/news/233799": 1798080652.575606,
-  "http://english.ratopati.com/story/91985/musks-wealth-increases-by-a-record-203-billion": 1798080652.575606,
-  "https://theannapurnaexpress.com/story/69892": 1798080652.575606,
-  "https://gorkhapatraonline.com/news/233797": 1798080652.575606,
-  "http://english.ratopati.com/story/91983/tribhuvan-universitys-52nd-convocation-final-list-of-medal-winners-released": 1798080652.575606,
-  "https://gorkhapatraonline.com/news/233796": 1798080652.575606,
-  "http://english.ratopati.com/story/91976/in-which-areas-is-bank-lending-expanding-as-interest-rates-fall": 1798080652.575606,
   "https://www.setopati.com/politics/405554": 1798081299.5854623,
   "https://baahrakhari.com/detail/511097": 1798081299.5854623,
   "https://www.gorkhapatraonline.com/news/233801": 1798081299.5854623,
@@ -1691,7 +1671,8 @@
   "https://gorkhapatraonline.com/news/234012": 1798252272.648431,
   "https://gorkhapatraonline.com/news/234011": 1798252272.648431,
   "https://gorkhapatraonline.com/news/234010": 1798252272.648431,
-  "https://www.ujyaaloonline.com/detail/134826": 1798252848.907485
+  "https://www.ujyaaloonline.com/detail/134826": 1798252848.907485,
+  "https://kathmandupost.com/sports/2026/12/26/can-fapla-become-a-game-changer-for-far-western-nepal": 1798253455.8180745
  },
  "queue": [
   {
@@ -2816,29 +2797,6 @@
    "hits": 1
   },
   {
-   "title": "Infra minister's threats fail to get stalled projects moving",
-   "summary": "Sunil Lamsal has repeatedly threatened to jail, beat up, and punish contractors for delays, but progress on major projects remains dismal.",
-   "link": "https://kathmandupost.com/national/2026/12/26/infra-minister-s-threats-fail-to-get-stalled-projects-moving",
-   "source": "Kathmandu Post",
-   "ts": 1798237873.3590634,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Infra minister's threats fail to get stalled projects moving",
-   "en": "Infra minister's threats fail to get stalled projects moving",
-   "ne": "Infra minister's threats fail to get stalled projects moving",
-   "imp": 4,
-   "tags": [
-    "Infrastructure",
-    "Ministry",
-    "Development"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सम्मानित बुढ्यौली, सबैको जिम्मेवारी",
    "summary": "नेपालमा ज्येष्ठ नागरिकको सम्मान, सुरक्षा र सामाजिक सुरक्षाको विषयलाई राज्यको दायित्वसँग जोड्न थालिएको तीन दशकभन्दा बढी भयो । विसं २०५१ पुस ११ गते तत्कालीन सरकारले ७५ वर्ष उमेर पूरा...",
    "link": "https://gorkhapatraonline.com/news/234013",
@@ -2955,17 +2913,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797648059.6875339,
-   "en": "रसुवा-भोटेकोशी बाढीपीडितलाई राहत दिन १ अर्ब निकासा, प्रतिपरिवार १ लाख दिइने",
-   "ne": "रसुवा-भोटेकोशी बाढीपीडितलाई राहत दिन १ अर्ब निकासा, प्रतिपरिवार १ लाख दिइने",
-   "link": "https://www.setopati.com/politics/405185",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797648656.60567,
    "en": "Nepal's infrastructure lacks long-term planning, says Dr. Surya Raj Acharya",
@@ -11666,9 +11613,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798253461.118446,
+   "en": "Infra minister's threats fail to move stalled Nagdhunga-Mugling road upgrade",
+   "ne": "Infra minister's threats fail to move stalled Nagdhunga-Mugling road upgrade",
+   "link": "https://kathmandupost.com/national/2026/12/26/infra-minister-s-threats-fail-to-get-stalled-projects-moving",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798252854,
+ "updated": 1798253463,
  "pending_since": 1798252848.907485,
  "fb_blocks": [
   1790350880.4125228,
