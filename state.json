@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdUVLb01haE9yVm1zeUdsUTFKS3BMdWFqRnlCd1k2dl9NbWQxQk93SktHbGl6NXZQQ2k2WUZIQTJTTzRMd1NzZWJHbjNuOFFocnhSYXFrZ24wSGZpNWQ3LVJDc1doNlJob0NkcW9hNHV1WVlsWXNBcmNaQlRNaTVjMjNOUTBqbzBwQ3J0d0t3bEVzRVowNU4zOEluYUNSZmJPeGZIRWZB?oc=5": 1798129500.773698,
   "https://baahrakhari.com/detail/511180": 1798129874.4855623,
   "https://gorkhapatraonline.com/news/233885": 1798131055.8347948,
   "https://baahrakhari.com/detail/511181": 1798131055.8347948,
@@ -1496,29 +1495,6 @@
    ],
    "cat": "sports",
    "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "दुर्गम बस्तीमा यातायातको साधन अझै खच्चर",
-   "summary": "शेरबहादुर सार्कीबाजुरा, पुस ११ गते । बाजुराका ६९ वडामध्ये केही वडा अझै सडक सञ्जालको पहुँचभन्दा बाहिर रहेका छन् । यहाँका स्थानीय सरकारले आफ्नो क्षमताले भ्याएसम्म केही वडामा सडक सञ्ज...",
-   "link": "https://gorkhapatraonline.com/news/234063",
-   "source": "Gorkhapatra",
-   "ts": 1798273442,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398286/conversions/Bajura-original.jpg",
-   "lang": "ne",
-   "hl": "दुर्गम बस्तीमा यातायातको साधन अझै खच्चर",
-   "en": "दुर्गम बस्तीमा यातायातको साधन अझै खच्चर",
-   "ne": "दुर्गम बस्तीमा यातायातको साधन अझै खच्चर",
-   "imp": 2,
-   "tags": [
-    "Transportation",
-    "RemoteArea",
-    "यातायात"
-   ],
-   "cat": "society",
-   "val": 1,
    "teaser": false,
    "hits": 2
   },
@@ -3334,28 +3310,6 @@
    "tags": [
     "ShankarNathRimal",
     "NationalFlag"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "As AI takes over Nepal's signboards, local artists fear for their future",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQamlZVDlEMW5sLVBoOWViNjBnYlk1Y2tmTGVmUzVxcHZJVUdGVzFTWmI5UV9XS1pBUjNCdEVLRFh3SERiTWR1eFdVTWVpaF9kSlZzLWE3YUpIMXJ5X2RnVk5oTXp2clpnTHU5ajMyWmFFeHRON2lnTE93RWczU2ptTzNfRjJQeVRqTThTNmVDSU5zdHBfQW04aVN5Y0wxNXNlcmtSOENhR1lsYjJxNjBxR1RXak1SUl9YblBNVw?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798301172,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "As AI takes over Nepal's signboards, local artists fear for their future",
-   "en": "As AI takes over Nepal's signboards, local artists fear for their future",
-   "ne": "As AI takes over Nepal's signboards, local artists fear for their future",
-   "imp": 3,
-   "tags": [
-    "Nepal",
-    "Art"
    ],
    "cat": "culture",
    "val": 3,
@@ -12176,10 +12130,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798302676.042501,
+   "en": "AI-generated signboards and banners proliferate across Kathmandu, threatening local artists",
+   "ne": "AI-generated signboards and banners proliferate across Kathmandu, threatening local artists",
+   "link": "https://kathmandupost.com/art-culture/2026/12/26/as-ai-takes-over-nepal-s-signboards-local-artists-fear-for-their-future",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798302073,
- "pending_since": null,
+ "updated": 1798302680,
+ "pending_since": 1798302671.065875,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
