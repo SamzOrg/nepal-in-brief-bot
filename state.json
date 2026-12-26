@@ -1503,7 +1503,8 @@
   "https://gorkhapatraonline.com/news/234067": 1798278052.0912855,
   "https://gorkhapatraonline.com/news/234066": 1798278052.0912855,
   "https://gorkhapatraonline.com/news/234065": 1798278052.0912855,
-  "https://gorkhapatraonline.com/news/234074": 1798278662.823169
+  "https://gorkhapatraonline.com/news/234074": 1798278662.823169,
+  "https://www.setopati.com/sports/noc/405710": 1798279848.3524363
  },
  "queue": [
   {
@@ -1662,29 +1663,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कान्तिपुर थिएटरमा 'तीन घुम्ती'",
-   "summary": "काठमाडौँ, पुस ११ गते । उपन्यास 'तीन घुम्ती' नाटकका रूपमा मञ्चन भएको छ । साहित्यकार विश्वेश्वरप्रसाद कोइरालाद्वारा लिखित उक्त उपन्यासलाई कान्तिपुर फिल्म एकेडेमीले नाटकका रूपमा निर्म...",
-   "link": "https://gorkhapatraonline.com/news/234012",
-   "source": "Gorkhapatra",
-   "ts": 1798250626,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398218/conversions/teen-ghumtee-original.jpg",
-   "lang": "ne",
-   "hl": "कान्तिपुर थिएटरमा 'तीन घुम्ती'",
-   "en": "कान्तिपुर थिएटरमा 'तीन घुम्ती'",
-   "ne": "कान्तिपुर थिएटरमा 'तीन घुम्ती'",
-   "imp": 2,
-   "tags": [
-    "Theatre",
-    "Drama",
-    "Kantipur"
-   ],
-   "cat": "culture",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -4303,29 +4281,6 @@
    "hits": 1
   },
   {
-   "title": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511358",
-   "source": "Baahrakhari",
-   "ts": 1798277220,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
-   "en": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
-   "ne": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
-   "imp": 3,
-   "tags": [
-    "BusAccident",
-    "Gyaneshwor",
-    "Injured"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाल-भारत साहित्यिक सम्बन्ध विस्तारमा जोड दिँदै साङ्ग्रिला साहित्य महोत्सव सुरु",
    "summary": "ललितपुर, पुस ११ गते । पठन संस्कृतिको विकास गरी नयाँ पुस्तालाई साहित्यसँग जोड्दै नेपाली साहित्यलाई अन्तरराष्ट्रियस्तरमा प्रर्वद्धन गर्ने उद्देश्यले साङ्ग्रिला साहित्य महोत्सव सुरु ग...",
    "link": "https://gorkhapatraonline.com/news/234071",
@@ -4580,17 +4535,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797674497.6706848,
-   "en": "रोहितकुमार पौडेल बने ओडीआईमा १०० खेल खेल्ने पहिलो नेपाली खेलाडी",
-   "ne": "रोहितकुमार पौडेल बने ओडीआईमा १०० खेल खेल्ने पहिलो नेपाली खेलाडी",
-   "link": "https://baahrakhari.com/detail/510596",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797675055.7500541,
    "en": "NEPSE weekly drop: index closes at 2,571.38, turnover down 11% to Rs15.26 bn",
@@ -13291,9 +13235,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798279852.6268728,
+   "en": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
+   "ne": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
+   "link": "https://baahrakhari.com/detail/511358",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798279291,
+ "updated": 1798279854,
  "pending_since": 1798278662.823169,
  "fb_blocks": [
   1790350880.4125228,
