@@ -1476,29 +1476,6 @@
    "hits": 1
   },
   {
-   "title": "सान एन्टोनियोबाट मैले देखेको नेपाल",
-   "summary": "बिहानै आफूले पालेको ठूलो कुकुरलाई साङ्लोमा बाँधेर डुलाउन ल्याउँछन्। कहिले मेरो घरको गेटअगाडि त कहिले अर्का छिमेकीको गेटअगाडि कुकुरलाई शौच गराएर फर्कन्छन्। मनमनै लाग्यो, ती छिमेकीमा पनि कहिले यस्तो सभ्य सोच आउला?",
-   "link": "https://www.setopati.com/ghumphir/ghumphir-experience/405380",
-   "source": "Setopati",
-   "ts": 1798269750,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सान एन्टोनियोबाट मैले देखेको नेपाल",
-   "en": "सान एन्टोनियोबाट मैले देखेको नेपाल",
-   "ne": "सान एन्टोनियोबाट मैले देखेको नेपाल",
-   "imp": 2,
-   "tags": [
-    "SanAntonio",
-    "Nepal",
-    "लेख"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "उखुको मूल्य बढाउन सिरहाका किसान दस दिनदेखि रिले अनसनमा",
    "summary": "जीवछ यादवसिरहा, पुस ११ गते । उखुको समर्थन मूल्य बढाउन माग गर्दै सिरहाका उखु उत्पादक किसानले हिमालय सुगर मिल, चन्द्रअयोध्यापुरको प्रवेशद्वार अगाडि लगातार दस दिनदेखि रिले अनसन जारी र...",
    "link": "https://gorkhapatraonline.com/news/234059",
@@ -1590,30 +1567,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "क्रिसमस युद्धविराम सकिएलगत्तै रुसी आक्रमण, किएभका अधिकांश क्षेत्रमा खानेपानी अवरुद्ध",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511345",
-   "source": "Baahrakhari",
-   "ts": 1798269880,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "क्रिसमस युद्धविराम सकिएलगत्तै रुसी आक्रमण, किएभका अधिकांश क्षेत्रमा खानेपानी अवरुद्ध",
-   "en": "क्रिसमस युद्धविराम सकिएलगत्तै रुसी आक्रमण, किएभका अधिकांश क्षेत्रमा खानेपानी अवरुद्ध",
-   "ne": "क्रिसमस युद्धविराम सकिएलगत्तै रुसी आक्रमण, किएभका अधिकांश क्षेत्रमा खानेपानी अवरुद्ध",
-   "imp": 1,
-   "tags": [
-    "Russia",
-    "Ukraine",
-    "Kyiv",
-    "War"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "बोको हरामको आक्रमणमा चाडका ५६ सैनिकको मृत्यु, १४५ घाइते",
@@ -3179,29 +3132,6 @@
     "Committee"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Police ASI Kamal Singh Bisht Removed from Duty Over Bribery Allegations",
-   "summary": "Kathmandu. Police Assistant Inspector (ASI) Kamal Singh Bisht, working at Police Station Balaju, has been brought under action on the...",
-   "link": "http://english.ratopati.com/story/92226/balaju-asi-bista-faces-action-for-demanding-bribe-from-service-recipient-removed-from-responsibility",
-   "source": "Ratopati EN",
-   "ts": 1798288434,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/jiil-prahari-parisar-ktm_ewqfxviq7j_kwnXRe0KBw.webp",
-   "lang": "en",
-   "hl": "Police ASI Kamal Singh Bisht Removed from Duty Over Bribery Allegations",
-   "en": "Police ASI Kamal Singh Bisht Removed from Duty Over Bribery Allegations",
-   "ne": "Police ASI Kamal Singh Bisht Removed from Duty Over Bribery Allegations",
-   "imp": 3,
-   "tags": [
-    "Police",
-    "Bribery",
-    "Action"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -12409,9 +12339,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798299085.7280462,
+   "en": "Kathmandu Police ASI Kamal Singh Bisht Removed Over Bribery",
+   "ne": "Kathmandu Police ASI Kamal Singh Bisht Removed Over Bribery",
+   "link": "http://english.ratopati.com/story/92226/balaju-asi-bista-faces-action-for-demanding-bribe-from-service-recipient-removed-from-responsibility",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798298479,
+ "updated": 1798299086,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
