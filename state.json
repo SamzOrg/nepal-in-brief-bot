@@ -3981,29 +3981,6 @@
    "hits": 1
   },
   {
-   "title": "Persons with disabilities excluded from Nepal's political leadership despite constitutional guarantees",
-   "summary": "Janakpurdham - Despite constitutional guarantees and the transition to federalism, the representation of persons with disabilities in Nepal's provincial assemblies, local governments, and major political parties remains...",
-   "link": "https://theannapurnaexpress.com/story/69951",
-   "source": "Annapurna Express",
-   "ts": 1798246886.249407,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Persons with disabilities excluded from Nepal's political leadership despite constitutional guarantees",
-   "en": "Persons with disabilities excluded from Nepal's political leadership despite constitutional guarantees",
-   "ne": "Persons with disabilities excluded from Nepal's political leadership despite constitutional guarantees",
-   "imp": 3,
-   "tags": [
-    "Disability",
-    "Politics",
-    "Leadership"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Shah Rukh Khan's 'King' Earns 188.3 Crores in Two Days Worldwide",
    "summary": "Mumbai. Bollywood actor Shah Rukh Khan starrer highly anticipated action thriller film 'King' has collected a total (gross) of 188.30...",
    "link": "http://english.ratopati.com/story/92193/shahrukh-khans-king-nears-rs-200-crore-mark-in-two-days",
@@ -4166,17 +4143,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797656492.6398978,
-   "en": "Nepal defeats Oman by 10 runs in ICC Cricket World Cup League-2",
-   "ne": "Nepal defeats Oman by 10 runs in ICC Cricket World Cup League-2",
-   "link": "https://en.nepalkhabar.com/news/detail/20233/",
-   "source": "nepalkhabar",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797657065.0104535,
    "en": "Lumbini Province to Provide Free Treatment for Jenji Movement Injured",
@@ -12877,10 +12843,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798261857.2245352,
+   "en": "Persons with disabilities excluded from Nepal's political leadership",
+   "ne": "Persons with disabilities excluded from Nepal's political leadership",
+   "link": "https://theannapurnaexpress.com/story/69951",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798261292,
- "pending_since": null,
+ "updated": 1798261858,
+ "pending_since": 1798261853.267571,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
