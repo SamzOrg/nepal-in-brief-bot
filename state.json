@@ -1455,30 +1455,6 @@
    "hits": 1
   },
   {
-   "title": "कञ्चनपुरका किसानलाई उखु बिक्री गर्न भ्याइ नभ्याइ",
-   "summary": "रमेश प्रसाद भट्ट कञ्चनपुर, पुस ११ गते । कञ्चनपुर जिल्लामा सञ्चालित दुई ठुला चिनी उद्योगहरूले उखु क्रसिङ सुरु गरेसँगै किसानलाई यतिबेला उखु काट्न र बिक्री गर्न भ्याइनभ्याइ भएको छ । व...",
-   "link": "https://gorkhapatraonline.com/news/234094",
-   "source": "Gorkhapatra",
-   "ts": 1798294373,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398342/conversions/1000182503-(2)-original.jpg",
-   "lang": "ne",
-   "hl": "कञ्चनपुरका किसानलाई उखु बिक्री गर्न भ्याइ नभ्याइ",
-   "en": "कञ्चनपुरका किसानलाई उखु बिक्री गर्न भ्याइ नभ्याइ",
-   "ne": "कञ्चनपुरका किसानलाई उखु बिक्री गर्न भ्याइ नभ्याइ",
-   "imp": 2,
-   "tags": [
-    "Kanchanpur",
-    "Sugarcane",
-    "Agriculture",
-    "किसान"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "नेपाल पत्रकार मञ्चबाट पाँच पत्रकार सम्मानित",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511385",
@@ -1940,29 +1916,6 @@
    ],
    "cat": "education",
    "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "कुन्युमा लागेको आगोमा परी महिलाको निधन",
-   "summary": "त्रिशूली (नुवाकोट), पुस ११ गते । नुवाकोटको सामरीमा आज परालको कुन्युमा लागेको आगोमा परेर एक महिलाको मृत्यु भएको छ । परालको कुन्युमा लागेको आगो निभाउने क्रममा म्यागङ गाउँपालिका-५ टक्...",
-   "link": "https://gorkhapatraonline.com/news/234102",
-   "source": "Gorkhapatra",
-   "ts": 1798304826,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398351/conversions/death-1-original.jpg",
-   "lang": "ne",
-   "hl": "कुन्युमा लागेको आगोमा परी महिलाको निधन",
-   "en": "कुन्युमा लागेको आगोमा परी महिलाको निधन",
-   "ne": "कुन्युमा लागेको आगोमा परी महिलाको निधन",
-   "imp": 3,
-   "tags": [
-    "Fire",
-    "Kunyu",
-    "आगो"
-   ],
-   "cat": "disaster",
-   "val": 3,
    "teaser": false,
    "hits": 2
   },
@@ -10805,9 +10758,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798323656.1192584,
+   "en": "नुवाकोटको सामरीमा परालको आगो निभाउने क्रममा ३० वर्षीया महिलाको मृत्यु",
+   "ne": "नुवाकोटको सामरीमा परालको आगो निभाउने क्रममा ३० वर्षीया महिलाको मृत्यु",
+   "link": "https://gorkhapatraonline.com/news/234102",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798323052,
+ "updated": 1798323657,
  "pending_since": 1798322476.806347,
  "fb_blocks": [
   1790350880.4125228,
