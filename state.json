@@ -1402,7 +1402,8 @@
   "https://www.gorkhapatraonline.com/news/234102": 1798314084.3750732,
   "https://www.gorkhapatraonline.com/news/234100": 1798314084.3750732,
   "https://www.gorkhapatraonline.com/news/234099": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234098": 1798314084.3750732
+  "https://www.gorkhapatraonline.com/news/234098": 1798314084.3750732,
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sbGVDNXBkUFlSS2p1MXlKem1OSmFvN25LVWdLTDMwckR5SzFFMThUV1kyd2MxeGZpU2E3TXZxa1FteHR3SHlROHhGbmRLX2xLUlcyLVM3U3ROb1AtdU91anVWTm84YklXS1Y3MUE1UE1KVXJhbWFYWjZsYVhrQQ?oc=5": 1798317651.8921256
  },
  "queue": [
   {
@@ -1427,28 +1428,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Lodhi Garden: A Blend of History, Nature, and Biodiversity in Delhi",
-   "summary": "New Delhi. Amidst the busy urban life of India's capital Delhi, Lodhi Garden is a unique confluence of history, archaeology,...",
-   "link": "http://english.ratopati.com/story/92225/a-unique-confluence-of-history-archaeology-and-nature-delhis-lodi-gardens-photos",
-   "source": "Ratopati EN",
-   "ts": 1798288355,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/collage_rP16lSPxD3.webp",
-   "lang": "en",
-   "hl": "Lodhi Garden: A Blend of History, Nature, and Biodiversity in Delhi",
-   "en": "Lodhi Garden: A Blend of History, Nature, and Biodiversity in Delhi",
-   "ne": "Lodhi Garden: A Blend of History, Nature, and Biodiversity in Delhi",
-   "imp": 1,
-   "tags": [
-    "LodhiGarden",
-    "Delhi"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "हात्तीको पेनाल्टी",
@@ -2188,7 +2167,7 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "कान्तिपुर क्याम्पस सभा सम्पन्न",
@@ -11076,7 +11055,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1798317083,
+ "updated": 1798317653,
  "pending_since": 1798316454.279791,
  "fb_blocks": [
   1790350880.4125228,
