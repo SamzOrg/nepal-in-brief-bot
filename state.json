@@ -1406,74 +1406,6 @@
  },
  "queue": [
   {
-   "title": "जङ्गली बँदेलको आक्रमणबाट एक जना घाइते",
-   "summary": "तारामान खड्का अछाम, पुस ११ गते । अछाममा बँदेलको आक्रमणबाट एक जना गम्भीर घाइते भएका छन् । शनिबार बिहान मेल्लेख गाउँपालिका-७ नन्देगडाका ६५ वर्षीय बिरचन्द साउद घरबाट पराल लिन जाने क्र...",
-   "link": "https://gorkhapatraonline.com/news/234089",
-   "source": "Gorkhapatra",
-   "ts": 1798287269,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398333/conversions/1000220722-original.jpg",
-   "lang": "ne",
-   "hl": "जङ्गली बँदेलको आक्रमणबाट एक जना घाइते",
-   "en": "जङ्गली बँदेलको आक्रमणबाट एक जना घाइते",
-   "ne": "जङ्गली बँदेलको आक्रमणबाट एक जना घाइते",
-   "imp": 2,
-   "tags": [
-    "WildBoar",
-    "Attack",
-    "Injury"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "हसिना स्वदेश फर्कने तयारी गरिरहँदा बंगलादेशमा फेरि भड्कियो हिंसा",
-   "summary": "बंगलादेशमा पूर्वप्रधानमन्त्री शेख हसिनाको स्वदेश फिर्तीको तयारी भइरहेका बेला फेरि हिंसा भड्किएको छ।",
-   "link": "https://www.setopati.com/social/405720",
-   "source": "Setopati",
-   "ts": 1798287098,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "हसिना स्वदेश फर्कने तयारी गरिरहँदा बंगलादेशमा फेरि भड्कियो हिंसा",
-   "en": "हसिना स्वदेश फर्कने तयारी गरिरहँदा बंगलादेशमा फेरि भड्कियो हिंसा",
-   "ne": "हसिना स्वदेश फर्कने तयारी गरिरहँदा बंगलादेशमा फेरि भड्कियो हिंसा",
-   "imp": 1,
-   "tags": [
-    "Bangladesh",
-    "Hasina",
-    "Protest"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Flood Victims Face Bureaucratic Hurdles and Emotional Distress",
-   "summary": "Kathmandu. The devastating flood in the Lendekhola-Trishuli River on August 10 did not just wash away settlements and farmlands, but...",
-   "link": "http://english.ratopati.com/story/92216/the-flood-washed-away-everything-the-government-machinery-is-searching-for-solid-evidence-step-by-step",
-   "source": "Ratopati EN",
-   "ts": 1798287300,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/bb_wpvAhJE3yH.webp",
-   "lang": "en",
-   "hl": "Flood Victims Face Bureaucratic Hurdles and Emotional Distress",
-   "en": "Flood Victims Face Bureaucratic Hurdles and Emotional Distress",
-   "ne": "Flood Victims Face Bureaucratic Hurdles and Emotional Distress",
-   "imp": 3,
-   "tags": [
-    "FloodVictims",
-    "Bureaucracy"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "एनएफएल अक्सन : ७४ खेलाडी अनुबन्धित, ६४ खेलाडी बिक्न असफल",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511379",
@@ -1967,29 +1899,6 @@
    ],
    "cat": "culture",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWEyRGJNMWFMVlRzYjh0dVZtcVNweDRFYmFzall3VGdDajY0cHU1U3pRblF6bzYzX0VsZ0dkclg0blVHSGlyeXNtQms5cGhDWWE1S3RJQlMwRThUX0NHcjhSUVctNElGOFlVOFRxS3hvMURGSHJHd016WVhiMlJtbjN3YnNFVUFrd1pab1JOWkVZSXFSa1o2X2d3N1VOc083MHVTNVpYMzlLYTR3VUxKRg?oc=5",
-   "source": "myRepublica",
-   "ts": 1798287300,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
-   "en": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
-   "ne": "H5N1 outbreak prompts cull of 250,000 chickens in Germany",
-   "imp": 1,
-   "tags": [
-    "Germany",
-    "H5N1",
-    "BirdFlu"
-   ],
-   "cat": "world",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11212,8 +11121,8 @@
    "cat": "politics"
   }
  ],
- "updated": 1798315849,
- "pending_since": null,
+ "updated": 1798316456,
+ "pending_since": 1798316454.279791,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
