@@ -1460,7 +1460,9 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2YwdmtZNGlMYVlnV2FUMElUMGt6MlJpc2lQMmRkVlNQTGpMbUJxdkt0SGlLZWJhZXQ0UHE3ZG43VUZvSW1lS25jcl9yX3NXbk5JNWJkZ3hRSUMwVlZ6NF9NdzdPY2ZYZVhzT0RFVkV2dTFxU3h3ZW1McXJmQlJCT3lxTkM2VTFTam1IdGNlLXVyQXdPNVhsVTk2TnNEMzJaVGFfZFlCREp1dWQtdVBETndSQXlmOHRwT2U3aHJxcTU2TDczcWk3TXdB?oc=5": 1798404049.8565984,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RVDZOMVphZGNYeWhEMEdSMzhuU3QyT3R6QjdfT1ZoS3JDUldCZk5RaTdWdGp1Y3FQZEJfRVpSVjJwSnJ4SHpWUlBQSlpQSGx2TEk0eHBUSjJ6YmdPVHp6VUh4YlV4RDlENGhzSmlqc1FMZnRiWXhycQ?oc=5": 1798404649.3159478,
   "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oYXBqU0tva3BPa2lmUVB6dzUxeG9jU2ZESHJ3WndTX3VOVnJXVk5KWHh4UFhNcHNkSzFMNTdQRGJodmc5Wmc2VTFLUUxSRVZsTlhNM2l6X3ExcE1rb1BTbTFQaTdSRFU?oc=5": 1798404649.3159478,
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mV2FUeW56X1ZJLU4yODJaNlRjek1NRWZWYnBTTWVsZUE2Wm5oRVE2X01ZbkNIMEhGNHdtNmMydGJxTHNvYTVJOVhBWEhrU09zTmtRZ2N2QUd6cHg0SlZsUFpNdThTSUg5bktYZHZCdVNOSC1wTUgyYUU2eU1VUQ?oc=5": 1798404649.3159478
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mV2FUeW56X1ZJLU4yODJaNlRjek1NRWZWYnBTTWVsZUE2Wm5oRVE2X01ZbkNIMEhGNHdtNmMydGJxTHNvYTVJOVhBWEhrU09zTmtRZ2N2QUd6cHg0SlZsUFpNdThTSUg5bktYZHZCdVNOSC1wTUgyYUU2eU1VUQ?oc=5": 1798404649.3159478,
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wM1duR1ZYdXVPMHRibXdmZy1DUjBWdFg3N1pwTVFSb3FqQzJ4dUZ5WFRSQzlzYzY5MGkwRVkxVVdQYmFvTm9qQk1Jb1pNaE96MC1wdFlUbGJNN1ZnUVZBNjNCdDNOTlZTelZ4cFlBZXE?oc=5": 1798405278.3673964,
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1meHI2WWNlRmhGNGcydlFKSWwtX0RzQURsbG9RVDdnMXMxLVdnREl3MWxYN0dvVU53VlVkdkhxY2hvelBWbkFyUm5ueFZLdk9Bb0dacWh0aXFwVExWTWhYM3B5VFJ0MzJG?oc=5": 1798405278.3673964
  },
  "queue": [
   {
@@ -1529,30 +1531,6 @@
     "पत्रकार"
    ],
    "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "तीन प्रदेशमा भारी हिमपातको सम्भावना",
-   "summary": "काठमाडौँ, पुस १२ गते । नेपाल मौसम विज्ञान विभाग अन्तर्गतको मौसम पूर्वानुमान महाशाखाका अनुसार सोमबार राति गण्डकी, कर्णाली र सुदूरपश्चिम प्रदेशका हिमाली भूभागका एक, दुई स्थानमा भारी...",
-   "link": "https://gorkhapatraonline.com/news/234202",
-   "source": "Gorkhapatra",
-   "ts": 1798376094,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398495/conversions/Patihalne_Himpat_X5DBp2F7Er-original.jpg",
-   "lang": "ne",
-   "hl": "तीन प्रदेशमा भारी हिमपातको सम्भावना",
-   "en": "तीन प्रदेशमा भारी हिमपातको सम्भावना",
-   "ne": "तीन प्रदेशमा भारी हिमपातको सम्भावना",
-   "imp": 3,
-   "tags": [
-    "Snowfall",
-    "Weather",
-    "Himpat",
-    "हिमपात"
-   ],
-   "cat": "disaster",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -2094,7 +2072,7 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 4
+   "hits": 6
   },
   {
    "title": "Two reinsurers mobilize Rs 32.38 billion, main focus on govt bonds and fixed deposits",
@@ -10735,8 +10713,8 @@
    "cat": "society"
   }
  ],
- "updated": 1798404651,
- "pending_since": 1798404649.3159478,
+ "updated": 1798405280,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
