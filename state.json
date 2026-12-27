@@ -1370,7 +1370,10 @@
   "https://risingnepaldaily.com/news/90290": 1798346452.2500718,
   "https://gorkhapatraonline.com/news/234142": 1798346452.2500718,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxNelhLd2IyUmk2UkRiX2ZIT05Uc3RFMFFzcGdiOGFqUHQ2VkNKRlhYeXdfVVpvanJoOXdQZU9wWTNEVGZOQVpBTWtqc1B6UTVQaFJDWEgyZUZIVDY4OHJWZmxSeFBCTW9MVjlfSDdxb1FnTmlsQ3cxdkotUWg3ZnFtUXFmdDI0NHJBQzNIOUpieVJHdzVoSUthM2MyWVRUa09vVnhCbzQ0LS0tRG5ucUNWRm9maGdTb002UkUwRjluanBLT3FvN1JVV0lB?oc=5": 1798346452.2500718,
-  "https://baahrakhari.com/detail/511414": 1798346452.2500718
+  "https://baahrakhari.com/detail/511414": 1798346452.2500718,
+  "http://english.ratopati.com/story/92247/see-7-photos-of-the-week": 1798347051.820174,
+  "https://risingnepaldaily.com/news/90289": 1798347051.820174,
+  "https://www.setopati.com/social/405743": 1798347051.820174
  },
  "queue": [
   {
@@ -3216,30 +3219,6 @@
    "hits": 1
   },
   {
-   "title": "सुन सस्तिँदा कसलाई फाइदा, कसलाई घाटा?",
-   "summary": "सुनको मूल्य घट्दा सबैलाई एउटै असर पर्दैन। कसैका लागि सस्तोमा सुन किन्ने अवसर बनेको छ भने कसैको लगानी र मौज्दातको मूल्य घटेको छ। उपभोक्ता, लगानीकर्ता, व्यवसायी र सरकारमध्ये कसले के गुमाउँदै छ, कसले के पाइरहेको छ?",
-   "link": "https://www.setopati.com/kinmel/jewellery/405733",
-   "source": "Setopati",
-   "ts": 1798343356,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सुन सस्तिँदा कसलाई फाइदा, कसलाई घाटा?",
-   "en": "सुन सस्तिँदा कसलाई फाइदा, कसलाई घाटा?",
-   "ne": "सुन सस्तिँदा कसलाई फाइदा, कसलाई घाटा?",
-   "imp": 3,
-   "tags": [
-    "Gold",
-    "Economy",
-    "सुन",
-    "Market"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "नगर अस्पतालबाट स्वास्थ्यसेवा सुरु",
    "summary": "कपिलवस्तु समाचारदाता कपिलवस्तु, पुस १२ गते । कपिलवस्तुको बुद्धभूमि नगरपालिकामा निर्माण भएको बुद्धभूमि नगर आधारभूत अस्पतालबाट स्वास्थ्यसेवा सुरु भएको छ । आवश्यक जनशक्ति व्यवस्थापन ग...",
    "link": "https://gorkhapatraonline.com/news/234135",
@@ -3334,28 +3313,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797741657.1552255,
-   "en": "UK Home Office revokes Buckinghamshire New University licence, affecting 505 Nepali students",
-   "ne": "UK Home Office revokes Buckinghamshire New University licence, affecting 505 Nepali students",
-   "link": "https://english.onlinekhabar.com/uk-university-licence-revocation-nepalis.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "education"
-  },
-  {
-   "ts": 1797742181.6573825,
-   "en": "Nepal cuts mandatory teacher service period for transfers to one year",
-   "ne": "Nepal cuts mandatory teacher service period for transfers to one year",
-   "link": "https://kathmandupost.com/national/2026/12/20/under-new-rule-teachers-can-seek-transfer-after-serving-at-one-school-for-a-year",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797742259.075156,
    "en": "Cancer Treatment Services to Begin at Pokhara Health Sciences Academy",
@@ -11968,9 +11925,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798347056.3696456,
+   "en": "शुक्रबार सुनको भाउ घटेर प्रतितोला २ लाख ४८ हजार ४०० रूपैयाँ",
+   "ne": "शुक्रबार सुनको भाउ घटेर प्रतितोला २ लाख ४८ हजार ४०० रूपैयाँ",
+   "link": "https://www.setopati.com/kinmel/jewellery/405733",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798346463,
+ "updated": 1798347058,
  "pending_since": 1798345255.2136245,
  "fb_blocks": [
   1790350880.4125228,
