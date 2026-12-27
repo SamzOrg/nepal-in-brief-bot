@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQUE94V3JGN0Y3ZENOd1V2MmFTMjVZWlJCblBsdXU5Mjk2U2xST1cyRHZ3anpVLXBXdFZnS2ZrVEl4TUFWQV9oZ2ZqeTlwdmVlLTI1d3pMcy14ODZlRWdrN2stczUzQkFIdHgtcjQwUHpPWDFIVXpObzl4aDJRLXY0Ylg2M1lhQmZ2WEJMajRCNDVVWG9WLTViQnVrVUVYd9IBngFBVV95cUxNWG1lQmtDcTNXb0JhZ0lWcUNDV3FEejJfQ0IwQTktV29QMmdxZTNhdEt0WFVjYnNNc2UwWVo3T25yMzhpME10cEEwWlZWQU5iRERTcUlzUnJPT1NwWUJ6Wmg3eGstYkhWTDNVQVVVRUVpUVdLU3NubmxwSlBjNFc0SXhTSTNra3FkdHBId1Z6N1M2Q2JGWExtOFN0VE5Bdw?oc=5": 1798158672.2842844,
-  "http://english.ratopati.com/story/92083/this-is-the-foreign-currency-exchange-rate-for-today": 1798159253.9593873,
-  "https://risingnepaldaily.com/news/90183": 1798159253.9593873,
-  "https://www.ujyaaloonline.com/detail/134787": 1798159253.9593873,
   "https://risingnepaldaily.com/news/90185": 1798159846.5580702,
   "http://english.ratopati.com/story/92085/christmas-day-is-being-celebrated-around-the-world-today": 1798160481.4302871,
   "https://english.khabarhub.com/2026/25/580882/": 1798160481.4302871,
@@ -1406,7 +1402,10 @@
   "https://risingnepaldaily.com/news/90264": 1798330852.9708745,
   "https://risingnepaldaily.com/news/90263": 1798330852.9708745,
   "https://www.ujyaaloonline.com/detail/134848": 1798331471.7690408,
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE51ODBfMHF5U2JUYnNqVlpuWGZ4c1RNeF9Sd21lSUtONjhBMjlYVjMwTTg3bUdJYzA5VjVMT2l3R3EyRTR5NGpTTWdFYjREOE5GQVlaZG5NN0VNVjVtcUxCemp6SWhCZnNNRWxkNmFPMXpoM2ZpRXNfNWY2M08?oc=5": 1798331471.7690408
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE51ODBfMHF5U2JUYnNqVlpuWGZ4c1RNeF9Sd21lSUtONjhBMjlYVjMwTTg3bUdJYzA5VjVMT2l3R3EyRTR5NGpTTWdFYjREOE5GQVlaZG5NN0VNVjVtcUxCemp6SWhCZnNNRWxkNmFPMXpoM2ZpRXNfNWY2M08?oc=5": 1798331471.7690408,
+  "https://english.khabarhub.com/2026/27/581112/": 1798332055.3190618,
+  "https://english.khabarhub.com/2026/27/581109/": 1798332055.3190618,
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHRXFDZ3ptMEl0R2tTZllueUpFMG9tMVZEbTdZRVZfMlMydkNIdmJYRmVzSmJRWUU1ZktNU1hLbk5KeWpsQmg5bThEWU1URnFJUVMtbDJydm51QXkzOTVPNlFDR05mU2VSQlNmbjZEMmYwUkZXWmM4N21HZVU?oc=5": 1798332055.3190618
  },
  "queue": [
   {
@@ -1432,28 +1431,6 @@
    "hits": 2
   },
   {
-   "title": "अमेरिकी प्रतिबन्धकाबीच इरानले कसरी बेचिरहेको छ तेल ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511388",
-   "source": "Baahrakhari",
-   "ts": 1798303013,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अमेरिकी प्रतिबन्धकाबीच इरानले कसरी बेचिरहेको छ तेल ?",
-   "en": "अमेरिकी प्रतिबन्धकाबीच इरानले कसरी बेचिरहेको छ तेल ?",
-   "ne": "अमेरिकी प्रतिबन्धकाबीच इरानले कसरी बेचिरहेको छ तेल ?",
-   "imp": 1,
-   "tags": [
-    "IranOil",
-    "USSanctions"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "मिडिया कपको उपाधि फोटो पत्रकार समूहलाई",
    "summary": "गोरखापत्र अनलाइनकाठमाडौं, पुस ११ गते । चौथो सत्यनारायणबहादुर श्रेष्ठ स्मृति मिडिया कप फुटसल प्रतियोगिता-२०८३ को उपाधि राष्ट्रिय फोटो पत्रकार समूहले जितेको छ। प्रतियोगितामा उत्कृष्ट...",
    "link": "https://gorkhapatraonline.com/news/234099",
@@ -1471,28 +1448,6 @@
     "PhotoJournalists"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "बदाम खेतीमा आकर्षित हुँदै किसान",
-   "summary": "बाँके, पुस ११ गते । बाँकेको डुडुवा गाउँपालिका वडा नंं. ६ हिरमिनियाका किसानहरुले बदाम खेतीबाट राम्रो आम्दानी गरिरहेका छन् । नगदे बालीको रुपमा रहेको बदाम तीन महिनामै तयार हुने भएकोले...",
-   "link": "https://gorkhapatraonline.com/news/234098",
-   "source": "Gorkhapatra",
-   "ts": 1798303139,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398348/conversions/badam-kheti-ma-kissan-original.jpg",
-   "lang": "ne",
-   "hl": "बदाम खेतीमा आकर्षित हुँदै किसान",
-   "en": "बदाम खेतीमा आकर्षित हुँदै किसान",
-   "ne": "बदाम खेतीमा आकर्षित हुँदै किसान",
-   "imp": 2,
-   "tags": [
-    "AlmondFarming",
-    "Farmers"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 2
@@ -1611,29 +1566,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "With a bike on the edge of heaven - Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMkpleEdXRHZnbHlCWGtOUkpjT3ZWUWNOb1FjZ2toN0RxQWZlU2VpZHQzMXZGNWluY2YzVkpGYmhQLWZ4OWw4Tmk1UHcwQXFEbURtT1huMUVJWTgwcHktTVZ3YlZFbGxCY1Y4Z1Fxa2VsbjEwZFpQT1RsZlJoWEFvN3B3?oc=5",
-   "source": "magazinebike.com",
-   "ts": 1798302729,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "With a bike on the edge of heaven - Nepal",
-   "en": "With a bike on the edge of heaven - Nepal",
-   "ne": "With a bike on the edge of heaven - Nepal",
-   "imp": 1,
-   "tags": [
-    "Nepal",
-    "Travel",
-    "Motorcycle"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
   },
   {
    "title": "Former Leicester City star Ahmed Musa seals surprise move to Nepal",
@@ -1765,7 +1697,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Rastra Bank sets today's foreign exchange rates for major currencies",
@@ -1787,7 +1719,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Latest News",
@@ -10459,7 +10391,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1798331481,
+ "updated": 1798332058,
  "pending_since": 1798331471.7690408,
  "fb_blocks": [
   1790350880.4125228,
