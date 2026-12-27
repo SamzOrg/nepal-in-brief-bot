@@ -1,9 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92133/sugarcane-farmers-in-siraha-lock-the-main-gate-of-the-sugar-mill": 1798180853.005772,
-  "https://english.onlinekhabar.com/pokhara-police-hold-23.html": 1798180853.005772,
-  "https://kathmandupost.com/national/2026/12/25/sugarcane-farmers-padlock-siraha-sugar-mill-over-purchase-price": 1798180853.005772,
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHJXWTZNb2NlcEZaQldFTVVwVTJUd3NEdjlxamZVNm1Cejg0SkdubW9vQ2VqdjhxYkZQdzA2VW40QzdwZWZsdWxSMDdma0lSaFd4ZGV0UlZFOHNXeTFmZ1JzMGE3SG55eTAxSVVUdC1fdllHSXl5LXRCWUlNd3lIY1hzMU8wUm51RmR4Sk9iM0FTNDV2?oc=5": 1798180853.005772,
   "https://www.setopati.com/kinmel/others/405641": 1798181450.5412192,
   "https://english.onlinekhabar.com/sugarcane-farmers-padlock-himalayan-sugar-mills-over-price-demands.html": 1798182085.5079575,
   "https://english.onlinekhabar.com/78-year-old-woman-dies-after-catching-fire-while-warming-herself.html": 1798182085.5079575,
@@ -1366,7 +1362,14 @@
   "https://www.gorkhapatraonline.com/news/234155": 1798353073.6170053,
   "https://www.gorkhapatraonline.com/news/234156": 1798353073.6170053,
   "http://english.ratopati.com/story/92254/helicopter-crash-in-dolakha-police-confirm-all-four-dead": 1798353073.6170053,
-  "https://www.gorkhapatraonline.com/news/234157": 1798353073.6170053
+  "https://www.gorkhapatraonline.com/news/234157": 1798353073.6170053,
+  "https://gorkhapatraonline.com/news/234163": 1798353659.9495506,
+  "https://baahrakhari.com/detail/511429": 1798353659.9495506,
+  "https://gorkhapatraonline.com/news/234162": 1798353659.9495506,
+  "https://risingnepaldaily.com/news/90293": 1798353659.9495506,
+  "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdHFDNWRXOTQxY3NrWW5wdFUwUmZLQnZHMDRSaUhfcTh0MDIxNU04dU5DUGxNcGY2QnBYbEdMdEFtRGljV1BwWWFJV2c5SXIzbmFzVE9sSF8wb1VLVGNId2IyTFBZN09WUXZkS21QeV9FOVdjb3VBZC01WGU5aEhFNGZGM3NHakk5ZkhaQzIzdFhHTWk1aFhEZVlZVjNwODNpOUpSNFlDUXlqeHk1VDNWZFZ4VmFhOXFHWTNtMUJsOFlYdkNhZUMwUUNUalB5eEHSAdQBQVVfeXFMTnlrNWpSMDFJLU5SVHE4Z29nNkhadzJXc1lBMkF6Zzl2cFV1YVJLWEhrbS1XTVZZbVlRc2xpc2RFTGRUR3hlZk4yVmIySTVSa0hPQlNFamJfUGNZcUVnMU42YjNWWGdycmhRN1I1MzJFZGNnSWl4VjhWTjJoczlIYjhqcXNIOFBlektaVWpKR3ZOTHN2ZzRZbzRBVnZrVWIzTkNKSWVxMjNsRVRkVTlyb2ZFS05JemxRNUl1WDYwMlFWWkh0U3hQY251OUpqRGNiVzdZb3Q?oc=5": 1798353659.9495506,
+  "https://baahrakhari.com/detail/511430": 1798353659.9495506,
+  "http://english.ratopati.com/story/92258/all-four-victims-of-the-dolakha-helicopter-crash-identified-with-names": 1798353659.9495506
  },
  "queue": [
   {
@@ -1478,7 +1481,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 4
+   "hits": 5
   },
   {
    "title": "Traditional chautaras give way to modern shelters",
@@ -3030,29 +3033,6 @@
    "hits": 1
   },
   {
-   "title": "Seven years on, farmer registration system has yet to deliver promised benefits",
-   "summary": "Only 905,025 of the 2.7 million registered farm households have been verified, while farmers say they have received neither identity cards nor benefits linked to the system.",
-   "link": "https://kathmandupost.com/national/2026/12/27/seven-years-on-farmer-registration-system-has-yet-to-deliver-promised-benefits",
-   "source": "Kathmandu Post",
-   "ts": 1798330257.146841,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Seven years on, farmer registration system has yet to deliver promised benefits",
-   "en": "Seven years on, farmer registration system has yet to deliver promised benefits",
-   "ne": "Seven years on, farmer registration system has yet to deliver promised benefits",
-   "imp": 3,
-   "tags": [
-    "FarmerRegistration",
-    "Agriculture",
-    "Government"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "चीनले समुद्रबाट प्रक्षेपण गर्‍यो भूउपग्रह",
    "summary": "बेइजिङ समयानुसार बिहान ८ बजेर ५१ मिनेटमा प्रक्षेपण गरिएको उक्त रकेटले जिलि-०७ भूउपग्रह समूहलाई निर्धारित कक्षमा सफलतापूर्वक पुर्‍याएको छ ।",
    "link": "https://baahrakhari.com/detail/511409",
@@ -3213,7 +3193,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Triveni Cup grows; stadium remains a distant dream",
@@ -4147,31 +4127,32 @@
    "val": 3,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "डीआर कंगोमा इबोला प्रकोप : सात हजारभन्दा बढीको मृत्यु",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511430",
+   "source": "Baahrakhari",
+   "ts": 1798353646,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "डीआर कंगोमा इबोला प्रकोप : सात हजारभन्दा बढीको मृत्यु",
+   "en": "डीआर कंगोमा इबोला प्रकोप : सात हजारभन्दा बढीको मृत्यु",
+   "ne": "डीआर कंगोमा इबोला प्रकोप : सात हजारभन्दा बढीको मृत्यु",
+   "imp": 1,
+   "tags": [
+    "DRCongo",
+    "Ebola",
+    "इबोला"
+   ],
+   "cat": "health",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797748278.078011,
-   "en": "Assamese Macaque Faces Extinction Threat in Nepal",
-   "ne": "Assamese Macaque Faces Extinction Threat in Nepal",
-   "link": "https://www.hamropatro.com/en/news/detail/1797737402098188549-assamese-macaque-faces-extinction-threat-in-nepal",
-   "source": "Hamro Patro",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
-  {
-   "ts": 1797748857.8286192,
-   "en": "Nepal holds over a fifth of its foreign exchange reserves in Indian rupees",
-   "ne": "Nepal holds over a fifth of its foreign exchange reserves in Indian rupees",
-   "link": "https://english.onlinekhabar.com/indian-trade-foreign-exchange-reserves.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797749455.3024528,
    "en": "भोटेकोसी बाढीले घर बगायो, १७ आफन्त बेपत्ता",
@@ -12773,9 +12754,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798353664.1625092,
+   "en": "Nepal's farmer registration system fails to deliver promised subsidies 7 years on",
+   "ne": "Nepal's farmer registration system fails to deliver promised subsidies 7 years on",
+   "link": "https://kathmandupost.com/national/2026/12/27/seven-years-on-farmer-registration-system-has-yet-to-deliver-promised-benefits",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798353078,
+ "updated": 1798353665,
  "pending_since": 1798353073.6170053,
  "fb_blocks": [
   1790350880.4125228,
