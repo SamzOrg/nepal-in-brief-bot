@@ -1420,7 +1420,9 @@
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkVwU3ZTRVQtUHQ5Vkl2RE15QUhDUHhXdWxnNnJ5NjE4bFNUeGRhSDBQYXYydEhYUnFkUXFNSGxSNXBPbHJwSm4tS2xwd0dzc1VuZlFnZU9UTENSdHBLTkdLUTlTeHRSUHZ1VGl1M09sWWZNZXZpQTlWcm1jcXFabWxqUmJ6dmZESFlDenAtSTlCVzVFRFNjeWgzZjNBR3V6WmZBNTVPVmUxVWJjdUtKdkp1T0FoVVdoeFd6Sg?oc=5": 1798378848.9709558,
   "https://theannapurnaexpress.com/story/69980": 1798378848.9709558,
   "https://gorkhapatraonline.com/news/234203": 1798378848.9709558,
-  "https://gorkhapatraonline.com/news/234202": 1798378848.9709558
+  "https://gorkhapatraonline.com/news/234202": 1798378848.9709558,
+  "https://kathmandupost.com/politics/2026/12/27/madhesh-chief-minister-yadav-wins-confidence-vote": 1798380081.9196432,
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xVGlJeWJKVHVJUFRIdEFUNUo4aUIyNEJOSWk4Zm9QNUF5WV9Db0dMc2pRYXhqeW9kZ1VHbkFOS3hTTUZPeUpjd3VDWDFPRDlmX3ZzSnZQNFZJcmozYjVQdm1mNlNpbGZ0aXNyUHl3cTJ3NEdSZ05FQmx5eVfSAYIBQVVfeXFMUGo5V18yYUNidXdyOUJ4dGswOXlZYndtVEpPZm5qenpDTnpuRnQxaXl3d0VLbVI1Y0drVUgyNElqTUpCYVBEamRMY2VDMU5ZdE9sek44NGc1V0xRel9pSDI3TmxXUTUyUXFxSFhSWURLOE5SdkJsU2lRbWoySXJXU1lnQQ?oc=5": 1798380081.9196432
  },
  "queue": [
   {
@@ -1585,29 +1587,6 @@
    "hits": 1
   },
   {
-   "title": "यसरी बढ्दै छ लुम्दिङ च्यो हिमताल",
-   "summary": "सन् १९६३ मा करिब ०.१ वर्ग किलोमिटर मात्र रहेको यो ताल हाल एक वर्ग किलोमिटरभन्दा धेरै ठूलो भइसकेको शाखाले जनाएको छ ।",
-   "link": "https://baahrakhari.com/detail/511423",
-   "source": "Baahrakhari",
-   "ts": 1798350852,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "यसरी बढ्दै छ लुम्दिङ च्यो हिमताल",
-   "en": "यसरी बढ्दै छ लुम्दिङ च्यो हिमताल",
-   "ne": "यसरी बढ्दै छ लुम्दिङ च्यो हिमताल",
-   "imp": 3,
-   "tags": [
-    "GlacialLake",
-    "Lumding",
-    "ClimateChange"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "आवासीय चिकित्सकलाई सुरक्षित गर्भपतनसम्बन्धी तालिम",
    "summary": "ललितपुर, पुस १२ गते । पाटन स्वास्थ्य विज्ञान प्रतिष्ठानमा स्नातकोत्तर तहमा अध्ययनरत चिकित्सकलाई सुरक्षित गर्भपतन सेवामा दक्ष बनाउन विशेष तालिम सञ्चालन गरिने भएको छ ।प्रतिष्ठानमा प्...",
    "link": "https://gorkhapatraonline.com/news/234152",
@@ -1627,29 +1606,6 @@
    ],
    "cat": "health",
    "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "'वन्यजन्तुको बेवास्ता गरेर पर्यटन प्रवर्धन हुँदैन'",
-   "summary": "चितवन समाचारदाताचितवन, पुस १२ गते । संस्कृति, पर्यटन तथा नागरिक उड्डयनमन्त्री खडकराज पौडेलले वन्यजन्तुको हित र कल्याणलाई बेवास्ता गरेर पर्यटन प्रवर्धन गर्न नहुने बताउनुभएको छ । पर्...",
-   "link": "https://gorkhapatraonline.com/news/234155",
-   "source": "Gorkhapatra",
-   "ts": 1798351167,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398416/conversions/Untitled-1---2026-12-27T112923.300-original.jpg",
-   "lang": "ne",
-   "hl": "'वन्यजन्तुको बेवास्ता गरेर पर्यटन प्रवर्धन हुँदैन'",
-   "en": "'वन्यजन्तुको बेवास्ता गरेर पर्यटन प्रवर्धन हुँदैन'",
-   "ne": "'वन्यजन्तुको बेवास्ता गरेर पर्यटन प्रवर्धन हुँदैन'",
-   "imp": 2,
-   "tags": [
-    "Wildlife",
-    "Tourism",
-    "Conservation"
-   ],
-   "cat": "society",
-   "val": 2,
    "teaser": false,
    "hits": 2
   },
@@ -4065,29 +4021,6 @@
    "hits": 1
   },
   {
-   "title": "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
-   "summary": "KATHMANDU: Friends, families, partners and professional connections of KairosHelix contributed $7,500, which the company matched dollar for dollar. December 26, 2026: KairosHelix, a US-based company whose AI platform...",
-   "link": "https://english.khabarhub.com/2026/27/581204/",
-   "source": "Khabarhub EN",
-   "ts": 1798378212,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/3c9ffb96-6a3a-4e02-8b43-3fb71146b94f-400x220.jpg",
-   "lang": "en",
-   "hl": "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
-   "en": "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
-   "ne": "Clinical trial AI company KairosHelix and supporters raise $15,000 for Nepal flood relief",
-   "imp": 3,
-   "tags": [
-    "KairosHelix",
-    "NepalFlood",
-    "Relief"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "गृहमन्त्री गुरूङले भने- स्टुपिड नियमले व्यवसाय गर्न गाह्रो छ, दुई वर्ष पोखरामा खटिँदा पनि सकिनँ",
    "summary": "गृहमन्त्री सुधन गुरूङले फेवातालमा ढल मिसाउनेलाई तत्काल कारबाही गर्न कास्कीका प्रमुख जिल्ला अधिकारी कुमानसिंह गुरूङलाई निर्देशन दिएका छन्।",
    "link": "https://www.setopati.com/kinmel/tourism/405791",
@@ -4327,17 +4260,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797774688.304021,
-   "en": "Nepal govt designates eight labs for meat inspection and animal testing",
-   "ne": "Nepal govt designates eight labs for meat inspection and animal testing",
-   "link": "https://english.onlinekhabar.com/govt-designates-labs-meat-inspection.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797775285.3963602,
    "en": "Those who promised miracles in opposition now say governing is difficult, says Pun",
@@ -12950,9 +12872,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798380086.1264477,
+   "en": "KairosHelix and supporters raise $15,000 for Nepal flood relief",
+   "ne": "KairosHelix and supporters raise $15,000 for Nepal flood relief",
+   "link": "https://english.khabarhub.com/2026/27/581204/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798379474,
+ "updated": 1798380086,
  "pending_since": 1798379463.5985765,
  "fb_blocks": [
   1790350880.4125228,
