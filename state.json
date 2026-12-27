@@ -1462,32 +1462,10 @@
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wM1duR1ZYdXVPMHRibXdmZy1DUjBWdFg3N1pwTVFSb3FqQzJ4dUZ5WFRSQzlzYzY5MGkwRVkxVVdQYmFvTm9qQk1Jb1pNaE96MC1wdFlUbGJNN1ZnUVZBNjNCdDNOTlZTelZ4cFlBZXE?oc=5": 1798405278.3673964,
   "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1meHI2WWNlRmhGNGcydlFKSWwtX0RzQURsbG9RVDdnMXMxLVdnREl3MWxYN0dvVU53VlVkdkhxY2hvelBWbkFyUm5ueFZLdk9Bb0dacWh0aXFwVExWTWhYM3B5VFJ0MzJG?oc=5": 1798405278.3673964,
   "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpamRiOXVvLVRQb3pYU3ZHTWk4bm90MmNUWTRWcm5CM3kxOFhKd2wwUHFheXVNWlZ4LVU3UUVNVjI5dlNBRENiN1J6SGNheE14bFVTbm1sVmJuamhQYUNiYlBXTC1CZnlmRnZfa2J6dV8?oc=5": 1798406449.6159875,
-  "https://news.google.com/rss/articles/CBMieEFVX3lxTE01OGpabklxNVlrbkg0Sm5CcWE4bXJaTXdlcGhDeG1MT2V0QUx0NWowUU82STdRQkNEUWI2V05LcXdNbTFTUFV2VkdweU8xRHdzMmJHVVA0WVJ4U28wV25MV2tRV2Y2VG9sQjMwVFlsZC1GOTFROHlTSQ?oc=5": 1798406449.6159875
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTE01OGpabklxNVlrbkg0Sm5CcWE4bXJaTXdlcGhDeG1MT2V0QUx0NWowUU82STdRQkNEUWI2V05LcXdNbTFTUFV2VkdweU8xRHdzMmJHVVA0WVJ4U28wV25MV2tRV2Y2VG9sQjMwVFlsZC1GOTFROHlTSQ?oc=5": 1798406449.6159875,
+  "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1objJvbFp0empGRWJtcTI0R1ZXdnNBakphZEd0SVE2REFtVUJzWER6VWsxam1haU1yNmdYcFF4N1Atdl9OenlfMzhnclpsNXJfRUZ4blBpYmRHVnJsYnhHbtIBXEFVX3lxTFBDRWZkV05aRVgzRUNPT0Vnc21LSUR4WWo3X3VmS3pELUxFeXVHaFZQUkNzbmFJai1zandjbWhxWDI5QktiNXF0eFIxX2xkMGNiN0U3VnlnN0dULVY1?oc=5": 1798411846.6315815
  },
  "queue": [
-  {
-   "title": "'स्थानीय तह र प्रदेशसभाको निर्वाचन संविधान बमोजिम हुन्छ'",
-   "summary": "बाँके, पुस १२ गते । पूर्व प्रधानमन्त्री एवम् नेपाली कम्युनिष्ट पार्टीका संयोजक पुष्पकमल दाहाल प्रचण्डले स्थानीय तह र प्रदेशसभाको निर्वाचन एकै पटक नहुने बताउनुभएको छ । नेकपा बाँकेले...",
-   "link": "https://gorkhapatraonline.com/news/234211",
-   "source": "Gorkhapatra",
-   "ts": 1798386723,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398510/conversions/prachanda-sambodhan-gardai-original.jpg",
-   "lang": "ne",
-   "hl": "'स्थानीय तह र प्रदेशसभाको निर्वाचन संविधान बमोजिम हुन्छ'",
-   "en": "'स्थानीय तह र प्रदेशसभाको निर्वाचन संविधान बमोजिम हुन्छ'",
-   "ne": "'स्थानीय तह र प्रदेशसभाको निर्वाचन संविधान बमोजिम हुन्छ'",
-   "imp": 3,
-   "tags": [
-    "Election",
-    "Constitution",
-    "चुनाव"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "बंगलादेश फर्किन दृढ, हसिनाको उद्देश्य के छ ?",
    "summary": "",
@@ -10338,9 +10316,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798411850.6515841,
+   "en": "स्थानीय तह र प्रदेशसभाको निर्वाचन एकै पटक हुँदैन : संयोजक प्रचण्ड",
+   "ne": "स्थानीय तह र प्रदेशसभाको निर्वाचन एकै पटक हुँदैन : संयोजक प्रचण्ड",
+   "link": "https://gorkhapatraonline.com/news/234211",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798411256,
+ "updated": 1798411852,
  "pending_since": 1798411249.5191867,
  "fb_blocks": [
   1790350880.4125228,
