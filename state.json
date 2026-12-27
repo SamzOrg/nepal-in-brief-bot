@@ -1870,30 +1870,6 @@
    "hits": 1
   },
   {
-   "title": "Hetauda to host Int'l Women Football Competition from January 3",
-   "summary": "Hetauda, Dec 27: Hetauda is prepared to host the eighth edition of the Local-Level Martyrs' Memorial International Women...",
-   "link": "https://risingnepaldaily.com/news/90300",
-   "source": "Rising Nepal",
-   "ts": 1798366625,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Hetauda to host Int'l Women Football Competition from January 3",
-   "en": "Hetauda to host Int'l Women Football Competition from January 3",
-   "ne": "Hetauda to host Int'l Women Football Competition from January 3",
-   "imp": 3,
-   "tags": [
-    "Hetauda",
-    "WomenFootball",
-    "Sports",
-    "फुटबल"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "एनएफएल अक्सन : ६ करोड २४ लाख ५० हजारमा भित्रिए १९७ खेलाडी",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511448",
@@ -3257,29 +3233,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "वैभव सूर्यवंशीको अर्को कीर्तिमान : टी-२० अन्तर्राष्ट्रियमा पहिलो दुई ओभरमै बनाए ४२ रन",
-   "summary": "श्रीलंकाविरुद्ध आइतबार भएको तीन खेलको टी-२० अन्तर्राष्ट्रिय शृंखलाको अन्तिम खेलमा उनले सुरुवाती दुई ओभरमै ४२ रन प्रहार गर्दै इतिहास रचेका हुन्।",
-   "link": "https://www.setopati.com/sports/cricket/405793",
-   "source": "Setopati",
-   "ts": 1798385220,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "वैभव सूर्यवंशीको अर्को कीर्तिमान : टी-२० अन्तर्राष्ट्रियमा पहिलो दुई ओभरमै बनाए ४२ रन",
-   "en": "वैभव सूर्यवंशीको अर्को कीर्तिमान : टी-२० अन्तर्राष्ट्रियमा पहिलो दुई ओभरमै बनाए ४२ रन",
-   "ne": "वैभव सूर्यवंशीको अर्को कीर्तिमान : टी-२० अन्तर्राष्ट्रियमा पहिलो दुई ओभरमै बनाए ४२ रन",
-   "imp": 3,
-   "tags": [
-    "VaibhavSuryavanshi",
-    "Cricket",
-    "T20"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -12051,9 +12004,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798390894.797248,
+   "en": "वैभव सूर्यवंशीको कीर्तिमान : टी-२० अन्तर्राष्ट्रियमा पहिलो दुई ओभरमै बनाए ४२ रन",
+   "ne": "वैभव सूर्यवंशीको कीर्तिमान : टी-२० अन्तर्राष्ट्रियमा पहिलो दुई ओभरमै बनाए ४२ रन",
+   "link": "https://www.setopati.com/sports/cricket/405793",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798390670,
+ "updated": 1798390896,
  "pending_since": 1798390664.5970197,
  "fb_blocks": [
   1790350880.4125228,
