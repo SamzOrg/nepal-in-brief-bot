@@ -1419,32 +1419,12 @@
   "https://baahrakhari.com/detail/511394": 1798335077.692427,
   "https://gorkhapatraonline.com/news/234114": 1798335077.692427,
   "https://gorkhapatraonline.com/news/234113": 1798335077.692427,
-  "https://gorkhapatraonline.com/news/234112": 1798335077.692427
+  "https://gorkhapatraonline.com/news/234112": 1798335077.692427,
+  "https://www.ujyaaloonline.com/detail/134852": 1798335647.7591343,
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84LWc5VVhSY1MxNnd1MkxBTFhXUVlyc1pIU2NZaHdGeERBOXFXNjhFeXFQNm5yTXpUakhPM1pGczVHYmJtM1AzRUlPZG5Ya0oyRWJ0UzMzSW9jemZSd3NaNi1R?oc=5": 1798335647.7591343,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOU0zQjBTMHNpV2k0ekRNaE5ESlN5MU9OaTJzandaZ25oTDNyMWgtXzY2ZzRSbEhCakQ0dDBrTXZlZURYaS1zUGYyX2t2LUNadTF0eGJkTENmUkZxM014X0tpOGw1N2xpRm1mUHNPOF9ld1RYeElVSUlrMkR5YjUxb21qZnY3TG5HVmZWZEYzaVlSVVczR09DeGdFSlNnV0hFb3BPWFEzMVhRVHBTVnh4VA?oc=5": 1798335647.7591343
  },
  "queue": [
-  {
-   "title": "तीन महिनामा चार चितुवा नियन्त्रणमा",
-   "summary": "बर्दिया, पुस ११ गते । बर्दियाको राजापुर नगरपालिका क्षेत्रमा चितुवाको आक्रमण तथा मानव-वन्यजन्तु द्वन्द्वका घटना बढ्दै गएका छन् । पछिल्लो तीन महिनामा घरपालुवा जनावर तथा मानिसमाथि आक्...",
-   "link": "https://gorkhapatraonline.com/news/234105",
-   "source": "Gorkhapatra",
-   "ts": 1798306694,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398354/conversions/khor-ma-pareko-chituwa--original.jpg",
-   "lang": "ne",
-   "hl": "तीन महिनामा चार चितुवा नियन्त्रणमा",
-   "en": "तीन महिनामा चार चितुवा नियन्त्रणमा",
-   "ne": "तीन महिनामा चार चितुवा नियन्त्रणमा",
-   "imp": 2,
-   "tags": [
-    "Leopard",
-    "Tokha",
-    "Wildlife"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "सर्लाहीको नारायणखोलामा जुनार फल्छ, बिक्री गर्न बजार अभाव",
    "summary": "जनार्जन खत्रीनारायणखोला (सर्लाही), पुस ११ गते । प्रायः जुनार पहाडी जिल्लामा फल्ने फल हो तर तराईको जिल्ला सर्लाहीमा पनि यो फल फल्छ भन्दा धेरैलाई अनौठो लाग्न सक्छ । तपाई आफैलाई पनि प...",
@@ -1578,7 +1558,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Nepal Rastra Bank sets today's foreign exchange rates for major currencies",
@@ -2008,28 +1988,6 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Intra-party Feud Fuels Instability",
-   "summary": "Political instability has been one of the major factors behind Nepal's slow economic and social progress. If we observe...",
-   "link": "https://risingnepaldaily.com/news/90272",
-   "source": "Rising Nepal",
-   "ts": 1798335041,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Intra-party Feud Fuels Instability",
-   "en": "Intra-party Feud Fuels Instability",
-   "ne": "Intra-party Feud Fuels Instability",
-   "imp": 3,
-   "tags": [
-    "IntraPartyFeud",
-    "Instability"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -2474,17 +2432,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797730281.009685,
-   "en": "जुम्लामा यस वर्ष २२ हजार ३२३ मेट्रिक टन स्याउ उत्पादन, ६६ करोडभन्दा बढीको कारोबार",
-   "ne": "जुम्लामा यस वर्ष २२ हजार ३२३ मेट्रिक टन स्याउ उत्पादन, ६६ करोडभन्दा बढीको कारोबार",
-   "link": "https://baahrakhari.com/detail/510624",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797730868.2114456,
    "en": "BP Highway reconstruction hits 45 percent progress across Kavre and Sindhuli",
@@ -11097,10 +11044,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798335652.1569839,
+   "en": "Intra-party feuds and political infighting have repeatedly caused government collapses in Nepal",
+   "ne": "Intra-party feuds and political infighting have repeatedly caused government collapses in Nepal",
+   "link": "https://risingnepaldaily.com/news/90272",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798335089,
- "pending_since": null,
+ "updated": 1798335655,
+ "pending_since": 1798335647.7591343,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
