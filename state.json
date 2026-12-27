@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWUtWWVV3Vm11YXJmR3hWdkdOYXhmUkZ1ZEcteVI0UEdnU1djUklEM0RnV1BSSFcwbk1jMS0zeGhyYmduYmVwd0FLXzJ5Tnh4dUhUMzlfczVDZkZyWHZzcDNqZVdfZFAtRFFOWTJsM1kxWERfYjdVSFlPb1h4VEUyOHRPT1E4VmRrS0dXdXF6Nk10SF9XZ3pHV0tsYVc4MWRoOFU1N1RGWGNjTUMwRDlpNEJBN2NoZDgzalh3c0xqYV9qZVpK?oc=5": 1798201249.036058,
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWXdOQXZCOU12eU5jR3RDRThfRWlDM1lLNjBmdnh2Zzg4MkxnTnAtcV9wVU9TWFpPOVVBQllRazl4MlhBeFNSalFMRTkyWW9MRERFcktxSk9rRENRY0VIMUlXUkhTQVRwVFFqM1BJTjB3QTFBb2o5MXJXTU04Snp2WURoQlVoel9GSV84eWRQeGY2T2pwNUdEOFY1cXM2SUhSaFJuQXY3QkFWeUFvZVpZ?oc=5": 1798201874.2481003,
   "https://gorkhapatraonline.com/news/233976": 1798201874.2481003,
   "https://gorkhapatraonline.com/news/233977": 1798201874.2481003,
@@ -1407,7 +1406,9 @@
   "https://risingnepaldaily.com/news/90303": 1798374048.3624806,
   "http://english.ratopati.com/story/92274/olis-message-from-hetauda-unconstitutional-and-undemocratic-rule-is-unacceptable": 1798374048.3624806,
   "https://baahrakhari.com/detail/511464": 1798374048.3624806,
-  "https://baahrakhari.com/detail/511463": 1798374048.3624806
+  "https://baahrakhari.com/detail/511463": 1798374048.3624806,
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2xKNmF6MXJuQmtKN3piNFFGWjJRN29LRUVjYVNwT3IxM0tWYTBvMExxdE1fRFVkT0Q5WkhYQ2FBcmxrNjh2dGN1NmtsYV8tZEdOQ002bFpIUWRDMzNzdjFLekVSNzY4R2dJRXFORzdYOGRMd1hVRkxCaElGTlFVTjF4NWVRZmZaZ0gwb1B2QmljUmhGMEhVcld5eXZWN0Fp?oc=5": 1798374669.8652902,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOF9KMkZmUlhDbHZlNkNtYWNpMm9hWHAyRkItOS1rSjh1REh1RXFWUUxKeTdCRnhEajhfRS1pMDNHQ200RnJ1UXhldDBybGNtamFsVTNXV0I1WnR2X0k1M0pIRFVqSlBfejkxSHdPWmNYdm8wZ05tUktVVkdtbExPdFdGbTR4a0VIaTdQSndjWGVTdkxYZWVZOXNEbkVXbVM1WnBNTlVkWVhCMVQxMW9J?oc=5": 1798374669.8652902
  },
  "queue": [
   {
@@ -1565,29 +1566,6 @@
    "val": 2,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "पाकिस्तानमा अल जजिरालाई प्रतिबन्ध, इस्लामाबादस्थित कार्यालय बन्द",
-   "summary": "अल जजिराले सरकारको निर्णयको निन्दा गर्दै तत्काल फिर्ता लिन माग गरेको छ। 'यो प्रेस स्वतन्त्रता र पत्रकारिताको स्वायत्ततालाई कमजोर बनाउने गम्भीर कदम हो,' अल जजिराले भनेको छ।",
-   "link": "https://www.setopati.com/social/405742",
-   "source": "Setopati",
-   "ts": 1798345680,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "पाकिस्तानमा अल जजिरालाई प्रतिबन्ध, इस्लामाबादस्थित कार्यालय बन्द",
-   "en": "पाकिस्तानमा अल जजिरालाई प्रतिबन्ध, इस्लामाबादस्थित कार्यालय बन्द",
-   "ne": "पाकिस्तानमा अल जजिरालाई प्रतिबन्ध, इस्लामाबादस्थित कार्यालय बन्द",
-   "imp": 1,
-   "tags": [
-    "AlJazeera",
-    "Pakistan",
-    "Islamabad"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "त्रिपक्षीय साझेदारीमा दिवा खाजा",
@@ -1884,29 +1862,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Videos launched to teach Nepal Bhasa to children",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBfZGxzeDdPNXVSWXZYMHhVRGE1d3BYaUp0RV9JaTlrSkVGeDR1OWNCNEpjZEphWEdsWW8taXh3akN2RXYzbEhWMF9vemxNMk9l?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798345327,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Videos launched to teach Nepal Bhasa to children",
-   "en": "Videos launched to teach Nepal Bhasa to children",
-   "ne": "Videos launched to teach Nepal Bhasa to children",
-   "imp": 2,
-   "tags": [
-    "NepalBhasa",
-    "Children",
-    "LanguageLearning"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Mahottari emerges as drug trafficking route",
@@ -3534,29 +3489,6 @@
    "hits": 1
   },
   {
-   "title": "भारतलाई पत्र लेख्दै बंगलादेशले भन्यो- हसिनाको फिर्ती सुपुर्दगी सन्धिअन्तर्गत मात्र हुनुपर्छ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511447",
-   "source": "Baahrakhari",
-   "ts": 1798364520,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "भारतलाई पत्र लेख्दै बंगलादेशले भन्यो- हसिनाको फिर्ती सुपुर्दगी सन्धिअन्तर्गत मात्र हुनुपर्छ",
-   "en": "भारतलाई पत्र लेख्दै बंगलादेशले भन्यो- हसिनाको फिर्ती सुपुर्दगी सन्धिअन्तर्गत मात्र हुनुपर्छ",
-   "ne": "भारतलाई पत्र लेख्दै बंगलादेशले भन्यो- हसिनाको फिर्ती सुपुर्दगी सन्धिअन्तर्गत मात्र हुनुपर्छ",
-   "imp": 3,
-   "tags": [
-    "Bangladesh",
-    "India",
-    "SheikhHasina"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Single ward in Myagdi sells oranges worth over Rs 2 million",
    "summary": "MYAGDI: Farmers in a single ward of Myagdi district have sold oranges worth more than Rs 2 million this season, generating substantial income from commercial fruit farming. Farmers in Beni Municipality-4, particularly...",
    "link": "https://english.khabarhub.com/2026/27/581176/",
@@ -4567,17 +4499,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797769259.0246189,
-   "en": "Harka Sampang Proposes Mid-Term Elections and Direct PM Election in Kathmandu",
-   "ne": "Harka Sampang Proposes Mid-Term Elections and Direct PM Election in Kathmandu",
-   "link": "http://english.ratopati.com/story/91677/arrangements-should-be-made-to-directly-elect-the-prime-minister-through-mid-term-elections-hark-sampang",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797769878.1660883,
    "en": "काठमाडौंमा 'नेपालमा यौनजन्य अपराधहरु' पुस्तक सार्वजनिक",
@@ -13190,10 +13111,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798374675.3663135,
+   "en": "बंगलादेशले भारतलाई पठायो पत्र, हसिनाको फिर्ती सुपुर्दगी सन्धिअन्तर्गत मात्र हुनुपर्ने अडान",
+   "ne": "बंगलादेशले भारतलाई पठायो पत्र, हसिनाको फिर्ती सुपुर्दगी सन्धिअन्तर्गत मात्र हुनुपर्ने अडान",
+   "link": "https://baahrakhari.com/detail/511447",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798374054,
- "pending_since": null,
+ "updated": 1798374676,
+ "pending_since": 1798374669.8652902,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
