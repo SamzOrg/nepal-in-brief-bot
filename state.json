@@ -1452,7 +1452,8 @@
   "https://baahrakhari.com/detail/511477": 1798392693.1415231,
   "https://gorkhapatraonline.com/news/234219": 1798392693.1415231,
   "https://baahrakhari.com/detail/511476": 1798392693.1415231,
-  "https://gorkhapatraonline.com/news/234218": 1798392693.1415231
+  "https://gorkhapatraonline.com/news/234218": 1798392693.1415231,
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SYWJVNGpfNDVTYWROeTVtRGFmSUJGS3RGVXRCdFNOVEF2ZW42RDNCNDNhWTVhR2dIVFNnTXBEZkRiNk9GSWx4ZjhkNkNjUkVBT1dibGNnemRkUUdORW44Z0NsRTdocmdkU0ltMA?oc=5": 1798393847.2116666
  },
  "queue": [
   {
@@ -2330,29 +2331,6 @@
    "hits": 1
   },
   {
-   "title": "1,031 drivers penalised in 24 hours for traffic violations",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHBVeWNHRVpYRW5kV20yc1VsWVpiZkRIakJLUTZyNEJOZU9saVgzeW8zU2JvUGNhOHdhcUJGbjZNMy12dnV0UEVyWWZjNDQwVVIzUkdHUGUzUGxzenNMcmdEcENYYXZ1Yk1adXZBMDNWTkVkenFROXVHYjZPUzJJZlJYWmYwNGlmWGVTQWdNWkp4cnJEZ1RETklSSE1OOGtya0VQeTU4cTNGYTd6RDhHbnB2dHVVb3M?oc=5",
-   "source": "myRepublica",
-   "ts": 1798364640,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "1,031 drivers penalised in 24 hours for traffic violations",
-   "en": "1,031 drivers penalised in 24 hours for traffic violations",
-   "ne": "1,031 drivers penalised in 24 hours for traffic violations",
-   "imp": 2,
-   "tags": [
-    "Traffic",
-    "Police",
-    "Kathmandu"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "रोमानियामा अवैध बसिरहेकालाई मौका, टिआरसीका लागि पूरा गर्नुपर्छ यी सर्त",
    "summary": "रोमानियाको अध्यागमन महानिर्देशनालय (आइजिआई) ले त्यस्ता श्रमिकलाई बसोबास अनुमति थप गर्न आवेदन दिने समयसीमा सन् २०२७ मार्च ३१ सम्म बढाएको छ।",
    "link": "https://www.setopati.com/global/europe/405777",
@@ -2533,30 +2511,6 @@
     "Heritage"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "summary": "The Bekaa Valley has been a regular target for Israeli strikes, including earlier this month when the Israeli military said it had struck Hezbollah's underground infrastructure there.",
-   "link": "https://kathmandupost.com/world/2026/12/27/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander",
-   "source": "Kathmandu Post",
-   "ts": 1798364450.0451834,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "en": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "ne": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-   "imp": 1,
-   "tags": [
-    "Israel",
-    "Lebanon",
-    "Hezbollah",
-    "Airstrikes"
-   ],
-   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11918,7 +11872,7 @@
    "cat": "society"
   }
  ],
- "updated": 1798393252,
+ "updated": 1798393860,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
