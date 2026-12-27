@@ -1600,29 +1600,6 @@
    "hits": 2
   },
   {
-   "title": "दस हजारको आँखा परीक्षण गर्दा दुई हजार दुई सयमा मोतिबिन्दु",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौं, पुस १२ गते । काठमाडौंस्थित तिलगंगा आँखा प्रतिष्ठानअन्तर्गत सञ्चालित निजगढ तिलगंगा सामुदायिक आँखा अस्पतालले मधेस प्रदेशका चार जिल्लामा गरिएको आँखा परीक...",
-   "link": "https://gorkhapatraonline.com/news/234221",
-   "source": "Gorkhapatra",
-   "ts": 1798392437,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398521/conversions/WhatsApp-Image-2026-12-27-at-22.32.30-original.jpg",
-   "lang": "ne",
-   "hl": "दस हजारको आँखा परीक्षण गर्दा दुई हजार दुई सयमा मोतिबिन्दु",
-   "en": "दस हजारको आँखा परीक्षण गर्दा दुई हजार दुई सयमा मोतिबिन्दु",
-   "ne": "दस हजारको आँखा परीक्षण गर्दा दुई हजार दुई सयमा मोतिबिन्दु",
-   "imp": 3,
-   "tags": [
-    "HealthCamp",
-    "Cataract",
-    "स्वास्थ्य"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "भुटान भ्रमण जाने नेपाली राष्ट्रिय महिला टिम घोषणा",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511477",
@@ -1738,17 +1715,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797805896.288736,
-   "en": "Nepal floods: Family of missing Mumbai doctor Milind Chitley awaits miracle",
-   "ne": "Nepal floods: Family of missing Mumbai doctor Milind Chitley awaits miracle",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWkN3Q2RhNG9Bak92Q3hYLUd6V3RwbWYya0EwUkp6Z2R1dmlmcGoxUDRRRnF2enMtSmRPYkRzbE9qR1U4b2FyR2dWWndfdDF4R3h3MV80dFdBMXRFc21oZU9kM2FfM0hQb0RjWVRGQzlNSnRrX0RjWkVyRmVSWGxDa0ZESE1QSTBCQ2pFM05rcF9pdkpkUEZzMVZpWkJ4N3FFRDB5RTBuU1N6ZTJ3UzRFaXNod1hUbVQwaW43TDc2ekZQdDUtdVNKVjllV0J5YWwzeEh6cjZlTVltdGJfdEtUSWxhNFc?oc=5",
-   "source": "Mid-Day",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797808715.3340154,
    "en": "Grieving Nepal families receive first flood victims after DNA tests",
@@ -10361,10 +10327,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798411253.7777522,
+   "en": "निजगढ आँखा अस्पतालको शिविरमा १० हजारको परीक्षण, २२ सयमा मोतिबिन्दु",
+   "ne": "निजगढ आँखा अस्पतालको शिविरमा १० हजारको परीक्षण, २२ सयमा मोतिबिन्दु",
+   "link": "https://gorkhapatraonline.com/news/234221",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798410672,
- "pending_since": null,
+ "updated": 1798411256,
+ "pending_since": 1798411249.5191867,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
