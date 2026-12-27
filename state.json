@@ -1390,7 +1390,9 @@
   "https://www.setopati.com/social/405736": 1798339850.7941513,
   "https://theannapurnaexpress.com/story/69957": 1798339850.7941513,
   "https://baahrakhari.com/detail/511401": 1798339850.7941513,
-  "https://theannapurnaexpress.com/story/69956": 1798339850.7941513
+  "https://theannapurnaexpress.com/story/69956": 1798339850.7941513,
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GMVZFT2c3NlFLQWtBZ2ExTkdmOEh6eXNXY2R2VlJvU3E3TFJLMU1OemVwMThRbkY1MHpCT0Z3eHBtTTIzSTNtaWFWR0RwanB1RlBUWGMwdmEtUS1TQWFhVklpOVI?oc=5": 1798339917.4052913,
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTdLT0ZPVjctQlljNXU1Rm5HQmt3alBVRERCWGNBZy1LVWpUelVwTVBxcW5wdUVmcktUbUFWSjFXNnczeXdsR3lOQkwwUXVWWG9LbUxidTNpQko3V1JkX1JhU21jNUdvaGcteVN6elF0eGw0bG9MNUZsSDNEdm1UNDJfOTJlcWo0cnJTVlVySFV5YXNfUlVHSWR1SXg2bGU2Wmhra0R0VTZGUQ?oc=5": 1798339917.4052913
  },
  "queue": [
   {
@@ -1792,29 +1794,6 @@
     "Politics"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Why is Kathmandu restricting protests when security agencies see no major threat?",
-   "summary": "The administration calls it a routine extension, but security officials and experts question the need for restrictions when there is no major threat to public order.",
-   "link": "https://kathmandupost.com/national/2026/12/27/why-is-kathmandu-restricting-protests-when-security-agencies-see-no-major-threat",
-   "source": "Kathmandu Post",
-   "ts": 1798318878.2918794,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Why is Kathmandu restricting protests when security agencies see no major threat?",
-   "en": "Why is Kathmandu restricting protests when security agencies see no major threat?",
-   "ne": "Why is Kathmandu restricting protests when security agencies see no major threat?",
-   "imp": 3,
-   "tags": [
-    "Kathmandu",
-    "Protests",
-    "Security"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2995,20 +2974,31 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Nepal Confirms Death of Citizen in Saudi Arabia Amid Escalating Regional Attacks",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTdLT0ZPVjctQlljNXU1Rm5HQmt3alBVRERCWGNBZy1LVWpUelVwTVBxcW5wdUVmcktUbUFWSjFXNnczeXdsR3lOQkwwUXVWWG9LbUxidTNpQko3V1JkX1JhU21jNUdvaGcteVN6elF0eGw0bG9MNUZsSDNEdm1UNDJfOTJlcWo0cnJTVlVySFV5YXNfUlVHSWR1SXg2bGU2Wmhra0R0VTZGUQ?oc=5",
+   "source": "DD News",
+   "ts": 1798312017,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal Confirms Death of Citizen in Saudi Arabia Amid Escalating Regional Attacks",
+   "en": "Nepal Confirms Death of Citizen in Saudi Arabia Amid Escalating Regional Attacks",
+   "ne": "Nepal Confirms Death of Citizen in Saudi Arabia Amid Escalating Regional Attacks",
+   "imp": 2,
+   "tags": [
+    "SaudiArabia",
+    "CitizenDeath"
+   ],
+   "cat": "society",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797735056.0905986,
-   "en": "काठमाडौंका विभिन्न ठाउँमा आज ६ घण्टासम्म विद्युत् आपूर्ति बन्द हुने",
-   "ne": "काठमाडौंका विभिन्न ठाउँमा आज ६ घण्टासम्म विद्युत् आपूर्ति बन्द हुने",
-   "link": "https://www.ujyaaloonline.com/detail/134621",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797735713.9726217,
    "en": "मधेस प्रदेशका मुख्यमन्त्री सरोजकुमार यादवले आज विश्वासको मत लिँदै",
@@ -11621,10 +11611,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798339929.549066,
+   "en": "Kathmandu bans protests of over five people at six key locations for two months",
+   "ne": "Kathmandu bans protests of over five people at six key locations for two months",
+   "link": "https://kathmandupost.com/national/2026/12/27/why-is-kathmandu-restricting-protests-when-security-agencies-see-no-major-threat",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798339857,
- "pending_since": null,
+ "updated": 1798339931,
+ "pending_since": 1798339917.4052913,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
