@@ -1446,7 +1446,8 @@
   "https://gorkhapatraonline.com/news/234213": 1798390247.1165373,
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeHc4c1lFLVpLbGZVRmlhRUpzaFQ0X1FKa1hxc3EyY3FNUXpBY3dIS3YtamxBM3JMRHBKYTRCSUFuSDZ5VDFkY1B5SGZBd3FhWkd6OG5HU3BUUFA2V2xLR2NCUi1Qb25vUGo3RkFmTjdwTUV2Z1d0anQ4ZXFMa0k4aHNBUkZxcXpWTlE?oc=5": 1798390664.5970197,
   "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvNXlVd1ptYmJEZ05wdDFjSW5fSzFoY0pCTHJBR2tZdUR4LTRoRm5EOVgtWUlFYmxKRS1n?oc=5": 1798390664.5970197,
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qQ0dUUnQ0VUJ5LUNwampFdXVqT1RTZWVXSDhUYk8teWZTR1ZwdGNUYUlMaXZmaXBkaUVwcE14YVJmZVI0VXJhRHZzbFJBZWRya2FSMVJjampvX1p1SmRHb0NFdXJncHhiZ0EyaGxPaU9SUENCR2c4c3BlMloxWVE?oc=5": 1798391448.6658018
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qQ0dUUnQ0VUJ5LUNwampFdXVqT1RTZWVXSDhUYk8teWZTR1ZwdGNUYUlMaXZmaXBkaUVwcE14YVJmZVI0VXJhRHZzbFJBZWRya2FSMVJjampvX1p1SmRHb0NFdXJncHhiZ0EyaGxPaU9SUENCR2c4c3BlMloxWVE?oc=5": 1798391448.6658018,
+  "https://gorkhapatraonline.com/news/234220": 1798392050.876934
  },
  "queue": [
   {
@@ -1469,77 +1470,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Cyber Security Challenges Rise Globally and in Nepal",
-   "summary": "Kathmandu. In recent weeks, a series of cyber attacks on banking systems, misuse of artificial intelligence (AI), and data theft...",
-   "link": "http://english.ratopati.com/story/92266/cyber-attacks-on-banking-systems-around-the-world-how-safe-is-nepal",
-   "source": "Ratopati EN",
-   "ts": 1798362900,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cyber-attack-bank_sTL4QdGOff.webp",
-   "lang": "en",
-   "hl": "Cyber Security Challenges Rise Globally and in Nepal",
-   "en": "Cyber Security Challenges Rise Globally and in Nepal",
-   "ne": "Cyber Security Challenges Rise Globally and in Nepal",
-   "imp": 2,
-   "tags": [
-    "CyberSecurity",
-    "Nepal",
-    "Tech"
-   ],
-   "cat": "tech",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "चलचित्र 'पुरानो छाप' को ट्रेलर सार्वजनिक, मुगुमा मात्रै हुने प्रदर्शनी हुने",
-   "summary": "मुगुको मौलिक परिवेश र जनजीवनलाई समेटेको चलचित्रले फरक दलबाट चुनावी मैदानमा उत्रिएका दुई दाजुभाइको कथा भन्छ।",
-   "link": "https://www.setopati.com/art/art-activity/405772",
-   "source": "Setopati",
-   "ts": 1798363135,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "चलचित्र 'पुरानो छाप' को ट्रेलर सार्वजनिक, मुगुमा मात्रै हुने प्रदर्शनी हुने",
-   "en": "चलचित्र 'पुरानो छाप' को ट्रेलर सार्वजनिक, मुगुमा मात्रै हुने प्रदर्शनी हुने",
-   "ne": "चलचित्र 'पुरानो छाप' को ट्रेलर सार्वजनिक, मुगुमा मात्रै हुने प्रदर्शनी हुने",
-   "imp": 2,
-   "tags": [
-    "PuranoChhap",
-    "Movie",
-    "Mugu",
-    "चलचित्र"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "काभ्रेको बनेपा 'योग नगर' घोषणा",
-   "summary": "बागमतीमा यसअघि गोदावरी, चाँगुनारायण र गोकर्णेश्वर योग नगर घोषणा भइसकेका छन् ।",
-   "link": "https://www.ujyaaloonline.com/detail/134871",
-   "source": "Ujyaalo",
-   "ts": 1798362871,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/0-1798362779.jpeg",
-   "lang": "ne",
-   "hl": "काभ्रेको बनेपा 'योग नगर' घोषणा",
-   "en": "काभ्रेको बनेपा 'योग नगर' घोषणा",
-   "ne": "काभ्रेको बनेपा 'योग नगर' घोषणा",
-   "imp": 2,
-   "tags": [
-    "Banepa",
-    "YogaCity",
-    "Kavre",
-    "बनेपा"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2094,27 +2024,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hYkdzblVlTEVrZG1odmF3eHRmU21LYUI5ODFycXFkQ3MyX2Qxd0xYejU5S3VfdkJKazgtdVp1RzRHaGtzd0NIRHBpOFdkaDFWMDJBaDlGRXVBUnhFUENfTVRrTVJVbXlVUzlkLS1VWjhSMmNz?oc=5",
-   "source": "myRepublica",
-   "ts": 1798363209,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Test"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "५० प्रतिशतभन्दा बढी मतदाताले 'नो भोट' दिए निर्वाचन रद्द हुने प्रस्ताव",
@@ -2738,7 +2647,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "दुई पत्रकार सम्मानित",
@@ -3343,17 +3252,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797786666.5829751,
-   "en": "पुस ८ गतेबाट सुरु हुने प्रतिनिधिसभाको विशेष अधिवेशन कति दिन चल्छ र कसले अन्त्य गर्छ अन्योल",
-   "ne": "पुस ८ गतेबाट सुरु हुने प्रतिनिधिसभाको विशेष अधिवेशन कति दिन चल्छ र कसले अन्त्य गर्छ अन्योल",
-   "link": "https://www.setopati.com/politics/405280",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797805257.9921854,
    "en": "भोटेकोशी बाढी प्रभावितलाई टेन्ट छाडेर सुरक्षित स्थानमा सर्न गृहमन्त्री गुरुङको आग्रह",
@@ -11968,7 +11866,7 @@
    "cat": "society"
   }
  ],
- "updated": 1798391456,
+ "updated": 1798392053,
  "pending_since": 1798390664.5970197,
  "fb_blocks": [
   1790350880.4125228,
