@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation": 1798164081.143718,
   "http://english.ratopati.com/story/92093/junior-olympics-to-be-held-from-december-20-2006": 1798164654.4723449,
   "https://www.ujyaaloonline.com/detail/134790": 1798164654.4723449,
   "https://gorkhapatraonline.com/news/233906": 1798164654.4723449,
@@ -1390,7 +1389,8 @@
   "https://gorkhapatraonline.com/news/234112": 1798335077.692427,
   "https://www.ujyaaloonline.com/detail/134852": 1798335647.7591343,
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84LWc5VVhSY1MxNnd1MkxBTFhXUVlyc1pIU2NZaHdGeERBOXFXNjhFeXFQNm5yTXpUakhPM1pGczVHYmJtM1AzRUlPZG5Ya0oyRWJ0UzMzSW9jemZSd3NaNi1R?oc=5": 1798335647.7591343,
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOU0zQjBTMHNpV2k0ekRNaE5ESlN5MU9OaTJzandaZ25oTDNyMWgtXzY2ZzRSbEhCakQ0dDBrTXZlZURYaS1zUGYyX2t2LUNadTF0eGJkTENmUkZxM014X0tpOGw1N2xpRm1mUHNPOF9ld1RYeElVSUlrMkR5YjUxb21qZnY3TG5HVmZWZEYzaVlSVVczR09DeGdFSlNnV0hFb3BPWFEzMVhRVHBTVnh4VA?oc=5": 1798335647.7591343
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOU0zQjBTMHNpV2k0ekRNaE5ESlN5MU9OaTJzandaZ25oTDNyMWgtXzY2ZzRSbEhCakQ0dDBrTXZlZURYaS1zUGYyX2t2LUNadTF0eGJkTENmUkZxM014X0tpOGw1N2xpRm1mUHNPOF9ld1RYeElVSUlrMkR5YjUxb21qZnY3TG5HVmZWZEYzaVlSVVczR09DeGdFSlNnV0hFb3BPWFEzMVhRVHBTVnh4VA?oc=5": 1798335647.7591343,
+  "http://english.ratopati.com/story/92234/israeli-airstrike-targeting-hezbollah-military-chief": 1798336885.0613832
  },
  "queue": [
   {
@@ -1658,7 +1658,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अमेरिकी दबाबपछि माल्दिभ्सले फिर्ता लियो क्रिसमस समारोह रोक्ने आदेश",
@@ -2089,28 +2089,6 @@
    "hits": 1
   },
   {
-   "title": "Xtreme NFL auction sets the stage for Nepali football's revival",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcmRsYmZnczlFY2hvcUx6UEFOSDhvek5wSkcyaElaOE5tVGkwdWhmRjdnS0xtcFgybVktWUx4WGZ2SFlRelBiM0t3SzlST2lJcEdYN1U1VjZSbXFEZEJJX0p3Uk9DNkVCRmJ3dk5FM1JkQzhNbDlGQVNpLUh6aHJlNnYxamhUdUY2b1ZnNm1RaGctU2ZpS1VGT1ZiZWtDY3J3cnh0elVWQlpSdTQ?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798334331,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Xtreme NFL auction sets the stage for Nepali football's revival",
-   "en": "Xtreme NFL auction sets the stage for Nepali football's revival",
-   "ne": "Xtreme NFL auction sets the stage for Nepali football's revival",
-   "imp": 3,
-   "tags": [
-    "XtremeNFL",
-    "FootballRevival"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "लाभांश बाँड्दै नेपाल बैङ्क",
    "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १२ गते । नेपाल बैङ्क लिमिटेडले चार वर्षको अन्तरालपछि सेयरधनीलाई प्रतिफल दिने भएको छ । बैङ्कले गत आर्थिक वर्षको मुनाफाबाट सेयरधनीलाई कुल ६.७ प्रतिश...",
    "link": "https://gorkhapatraonline.com/news/234117",
@@ -2354,28 +2332,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797731450.8562207,
-   "en": "President Paudel summons Parliament for Dec 23 following opposition petition",
-   "ne": "President Paudel summons Parliament for Dec 23 following opposition petition",
-   "link": "https://kathmandupost.com/politics/2026/12/20/house-session-petitions-toppled-governments-this-one-will-try-to-hold-the-administration-to-account",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1797732084.7319133,
-   "en": "Nepal demands UN probe into Israeli shelling that killed four peacekeepers in Syria",
-   "ne": "Nepal demands UN probe into Israeli shelling that killed four peacekeepers in Syria",
-   "link": "https://www.vietnam.vn/en/nepal-yeu-cau-dieu-tra-vu-israel-phao-kich-khien-4-binh-si-gin-giu-hoa-binh-thiet-mang",
-   "source": "Vietnam.vn",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797732660.3761938,
    "en": "Tier 4 Data Center in Nepal: Rs 2.5B, Dates Unconfirmed",
@@ -10977,9 +10933,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798336888.8242834,
+   "en": "Xtreme Nepal Football League auction boosts hopes of domestic football revival",
+   "ne": "Xtreme Nepal Football League auction boosts hopes of domestic football revival",
+   "link": "https://kathmandupost.com/sports/2026/12/27/xtreme-nfl-auction-sets-the-stage-for-nepali-football-s-revival",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798336250,
+ "updated": 1798336890,
  "pending_since": 1798335647.7591343,
  "fb_blocks": [
   1790350880.4125228,
