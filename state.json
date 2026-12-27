@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHdfQlJoNE5vcVVTMkZDbXZsT211ZVVmQ3Ewa2dleGw3Y01mR3dKalRlLXJqVVExeGJ0aVdTSnNwSFo4b2pHVVJEY1BKRUlpVFBfakpDMGZfaGJHZmVQdFNYUFdzVHUyZEhZWGFBX0Jya3BCUGZkSDNHODVmVDVKYl9xZER1NU1WeHFaS0JKTnE3eFBPb1FOTWxQY0hIalVVNnZ1andlTy1wQQ?oc=5": 1798237248.5207856,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbmpTSzZ2Uk9Mb1VILVR5cFUxVUpadHhYS1lsNXNZeHE3ZjZnd182NUE5RnU4UDQ2VTVMbC05WWJ2X3FLNEZJbGVFRUY1c3JMR0xQQ1ZLc0EwUlB2UDVDMzNkSlVfTlJKcXNtcl83d1FlQkZfQ28zQjdLTGlYdmZGdDVSbUdaY1BkUGNJcGxaQjdmT2s?oc=5": 1798240850.225503,
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNUlxTlZDeXVhNmxpLVBqT0Z2a2pVQW9JMVFYamNiZEd1YkxET3V5ZHUyOGo0eG9MN0p2Z2QxR1Y0WmhMRGFYQ1Z5UXZXT3RUVmE3VUhSZlhZTmFFeVJpUzNpRTNMckxMUUpCQk9McmdUcXJKVkhMdVFCUnJQSDN3OXBOMzRTM0o4bGM2SER4UWFFUExPZFRkM2R0YzFCVWFTcTA5dm1qc1A3dGVDTTVBZGY5cHJlSkZyd0FPQVFPVWRyRDVWM2RFTTl6RjZaNGM?oc=5": 1798241464.7429585,
   "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU0hIQzNTcU9xS1RvV2NrdllBcUlMSkNFd1pFcXJyLUszTDZpRUZvMU1MNkQ2ZGt4eDZJbi02OHoyLXpPSWd1bWxpUl9RbWgxRkx6ZjFub0tvckNLMUUzTlZrUDJndWNwOEJQQmd6YUpnekZGaU95QVNQRmZhdEY1dllybE1ncGQxWXlZRnZVMk82dWZq?oc=5": 1798242066.109816,
@@ -1780,30 +1779,6 @@
     "Imports"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Asia",
-   "ts": 1798395517,
-   "weight": 3,
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-   "lang": "en",
-   "hl": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "en": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "ne": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-   "imp": 4,
-   "tags": [
-    "Himalayas",
-    "Snowfall",
-    "Landslide",
-    "हिमाल"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10443,9 +10418,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798410055.0671542,
+   "en": "Record Himalayan snow and rain cause 12 deaths and travel disruption",
+   "ne": "Record Himalayan snow and rain cause 12 deaths and travel disruption",
+   "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Asia",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798409464,
+ "updated": 1798410055,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
