@@ -1366,7 +1366,11 @@
   "https://www.gorkhapatraonline.com/news/234150": 1798350651.714456,
   "https://www.gorkhapatraonline.com/news/234147": 1798350651.714456,
   "https://www.gorkhapatraonline.com/news/234146": 1798350651.714456,
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LTmpkYjZWVnY5cFdrU3pPLTZ5ZTI5aktFbk5VQVNNSWtLNEFaTnBGU185bGcyNjNCdXExazQyZ1dBeDFXaGNfRTZKSzY2Tjlk?oc=5": 1798350651.714456
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LTmpkYjZWVnY5cFdrU3pPLTZ5ZTI5aktFbk5VQVNNSWtLNEFaTnBGU185bGcyNjNCdXExazQyZ1dBeDFXaGNfRTZKSzY2Tjlk?oc=5": 1798350651.714456,
+  "http://english.ratopati.com/story/92250/bodies-of-4-found-at-helicopter-crash-site-in-dolakha": 1798351279.726019,
+  "https://english.onlinekhabar.com/captain-bimal-sharma-was-flying.html": 1798351279.726019,
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlenNsdnZDN19OWU9mNDJ3dTZFb29DckNXOEx4NHlHZXdlTmZ4RzQ5bDlhU0EydHlvYWg4VVNlWlJ6LVdxTnZZMXl6bVdlLWlOVmN2UGdsSnZyc2dmcXRMZXp3TXhGelNvMzgyaEJrVXd2R2lDTDhPR0VPbkdqZw?oc=5": 1798351279.726019,
+  "https://gorkhapatraonline.com/news/234157": 1798351279.726019
  },
  "queue": [
   {
@@ -3643,29 +3647,6 @@
    "hits": 2
   },
   {
-   "title": "How Aussies are helping Nepal back from flood disaster",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclU5RTZ3YUhJWHZUZWpBc1RlNVZOeGJHZzdVZXptNWp5UUdhUFZjT3UxdExjdmNuYkZkX01Kb2N4T2ctS0FrVnpuaGtKNXEzbXYxYVc2YWoyNlFyQmlJTEFBVlVfcnpqUTcxRFB6YldVallGSXdXRlh2RGlkc0xfMEVPZ3N6d1pKcnkweng0OA?oc=5",
-   "source": "https://aapnews.aap.com.au/",
-   "ts": 1798349244,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "How Aussies are helping Nepal back from flood disaster",
-   "en": "How Aussies are helping Nepal back from flood disaster",
-   "ne": "How Aussies are helping Nepal back from flood disaster",
-   "imp": 3,
-   "tags": [
-    "Australia",
-    "FloodRelief",
-    "NepalFlood"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal's small community forests struggle to renew operational plans",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMHF0bFl1VllTWG1QODZja2c0NWJaSXBUN0d4c1NhZ0IxcEZ4anRfWmVhWEpNOW1FTV9wSFB4ejlyTzdHVnMyX3Z6Z3FMU3dJOVM5V3hZM09rT3RSanpOd19iaF9hM190eWN1WVlrbHFCY3cxcXZBdkk5cFpZNnFSVUlaNDJWTGhWcHJKUEtrUnE1Z05Ld0k2SjBNTQ?oc=5",
@@ -3897,17 +3878,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797745854.907487,
-   "en": "कांग्रेस अर्घाखाँचीको निर्वाचन रोकिएपछि सभापतिका उमेदवार खनाल अनशनमा",
-   "ne": "कांग्रेस अर्घाखाँचीको निर्वाचन रोकिएपछि सभापतिका उमेदवार खनाल अनशनमा",
-   "link": "https://baahrakhari.com/detail/510640",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797746486.1980412,
    "en": "Ujyaalo Nepal Party chief Kulman Ghising urges govt to finish its five-year term, nine months in",
@@ -12520,9 +12490,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798351284.602936,
+   "en": "How Aussies are helping Nepal back from flood disaster",
+   "ne": "How Aussies are helping Nepal back from flood disaster",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclU5RTZ3YUhJWHZUZWpBc1RlNVZOeGJHZzdVZXptNWp5UUdhUFZjT3UxdExjdmNuYkZkX01Kb2N4T2ctS0FrVnpuaGtKNXEzbXYxYVc2YWoyNlFyQmlJTEFBVlVfcnpqUTcxRFB6YldVallGSXdXRlh2RGlkc0xfMEVPZ3N6d1pKcnkweng0OA?oc=5",
+   "source": "https://aapnews.aap.com.au/",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798350660,
+ "updated": 1798351284,
  "pending_since": 1798350651.714456,
  "fb_blocks": [
   1790350880.4125228,
