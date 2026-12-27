@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/233909": 1798166446.9220912,
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQc0xmRW1JUW5oQTVxdWg0dEVmWTFFV2d3cDFXbU8tOFpndkdlclFSOU9ZNXdMWm5COEdmblE1UTVIUGo5cW5aclA4SEFyeWZiUUhmUWVXNmc?oc=5": 1798166446.9220912,
-  "https://www.ujyaaloonline.com/detail/134792": 1798166446.9220912,
-  "https://theannapurnaexpress.com/story/69929": 1798166446.9220912,
   "https://risingnepaldaily.com/news/90193": 1798167048.0382347,
   "http://english.ratopati.com/story/92092/first-a-massacre-in-gaza-now-an-attempt-at-a-cover-up": 1798167048.0382347,
   "https://www.ujyaaloonline.com/detail/134793": 1798167048.0382347,
@@ -2469,29 +2465,6 @@
    "hits": 1
   },
   {
-   "title": "Three killed in 19 road accidents across Kathmandu Valley in 24 hours",
-   "summary": "Kathmandu, December 27 Traffic police take action against 1,031 drivers for violating traffic rules, with most cases involving drunk driving Three people died in 19 road accidents across the Kathmandu Valley in the past...",
-   "link": "https://english.onlinekhabar.com/road-accident-in-kathmandu-2.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798336900,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2025/12/accident.jpg",
-   "lang": "en",
-   "hl": "Three killed in 19 road accidents across Kathmandu Valley in 24 hours",
-   "en": "Three killed in 19 road accidents across Kathmandu Valley in 24 hours",
-   "ne": "Three killed in 19 road accidents across Kathmandu Valley in 24 hours",
-   "imp": 3,
-   "tags": [
-    "RoadAccidents",
-    "KathmanduValley",
-    "Traffic"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "शिक्षामा रूपान्तरणका चुनौती",
    "summary": "मानव जीवनको सर्वाङ्गीण विकासको आधार हो शिक्षा । शिक्षामा गरिएको दूरदर्शी तथा दीर्घकालीन लगानीबाट मात्र समुन्नत र समृद्ध राष्ट्रनिर्माण सम्भव हुन्छ । शिक्षाको उद्देश्य पढ्न, लेख्न र...",
    "link": "https://gorkhapatraonline.com/news/234124",
@@ -2701,17 +2674,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797733879.7083209,
-   "en": "नेपाली कांग्रेसका १३ जिल्लामा जिल्ला अधिवेशन सम्पन्न, सभापतिहरू पनि चयन",
-   "ne": "नेपाली कांग्रेसका १३ जिल्लामा जिल्ला अधिवेशन सम्पन्न, सभापतिहरू पनि चयन",
-   "link": "https://www.setopati.com/politics/405221",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797734459.9654996,
    "en": "Finance Ministry proposes leasing Gorakhkali Rubber Udyog to private operator",
@@ -11324,9 +11286,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798339257.345134,
+   "en": "Three killed in 19 road accidents across Kathmandu Valley in 24 hours",
+   "ne": "Three killed in 19 road accidents across Kathmandu Valley in 24 hours",
+   "link": "https://english.onlinekhabar.com/road-accident-in-kathmandu-2.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798338677,
+ "updated": 1798339257,
  "pending_since": 1798338059.638509,
  "fb_blocks": [
   1790350880.4125228,
