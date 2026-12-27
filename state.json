@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134798": 1798176057.967988,
-  "https://risingnepaldaily.com/news/90200": 1798176057.967988,
   "https://gorkhapatraonline.com/news/233930": 1798176670.0226612,
   "https://english.khabarhub.com/2026/25/580919/": 1798176670.0226612,
   "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3WEJveXB4UXduRjFZTDk3cElkUmlMeGxhVUhqc19iUTd4cjExZ2lQMFJlYUFHQUJLc1hXbmZMVTd2VXFDVWZaTW1DX0JYUUVpV3FPZjJNRVVUUjNBWFFlWWx0MVUyd0hvYVdKVzVkZVZpb2ZTQ1h4Yg?oc=5": 1798176670.0226612,
@@ -1362,7 +1360,9 @@
   "https://kathmandupost.com/national/2026/12/27/helicopter-crashes-near-lamabagar-in-dolakha": 1798348247.268673,
   "https://english.onlinekhabar.com/youth-stabbed-to-death-morang-concert.html": 1798348247.268673,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sdHdSdTF6MFE4UW0tcW9nc1lCa3QzX2dWaGRMbmk5a0EzNjVscUZ6M3lnc2NiWFNKTHUxRzVYelMycUlpM08xblh6UFE3ZTJjQzZMX1dzMDdDUzltWVhCaVhacDVvWXdhMnBLOUMxTm5PQ0dCR0tiOGxXWjUwSE0?oc=5": 1798348847.5986807,
-  "http://english.ratopati.com/story/92249/helicopter-crash-in-biguma-dolakha": 1798348847.5986807
+  "http://english.ratopati.com/story/92249/helicopter-crash-in-biguma-dolakha": 1798348847.5986807,
+  "https://gorkhapatraonline.com/news/234151": 1798349468.5639603,
+  "https://baahrakhari.com/detail/511420": 1798349468.5639603
  },
  "queue": [
   {
@@ -3070,30 +3070,6 @@
    "hits": 1
   },
   {
-   "title": "India Imposes Countervailing Duty on Jute Products from Bangladesh and Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSWk2YWR3MGhZVk92UlBLVC1yVWkwenMteXFHQ3FPS0ZreTJmN21ydjNOSXRjUUpjRWpTclF5LWhoT2JpTWgzaWNfRTNBVF9VcDZnTmZSVHE2RlE0UndFM283dDNzVzgtSGdFYjhnSnlqd0FheTE2RmVfQXFxVHJOa1l6RGphVTlFc3Z3OEd1TW9GS3ZXZkUxOVJiVllmVEFTR2c?oc=5",
-   "source": "TaxGuru",
-   "ts": 1798343630,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "India Imposes Countervailing Duty on Jute Products from Bangladesh and Nepal",
-   "en": "India Imposes Countervailing Duty on Jute Products from Bangladesh and Nepal",
-   "ne": "India Imposes Countervailing Duty on Jute Products from Bangladesh and Nepal",
-   "imp": 3,
-   "tags": [
-    "India",
-    "Jute",
-    "Trade",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Seven years on, farmer registration system has yet to deliver promised benefits",
    "summary": "Only 905,025 of the 2.7 million registered farm households have been verified, while farmers say they have received neither identity cards nor benefits linked to the system.",
    "link": "https://kathmandupost.com/national/2026/12/27/seven-years-on-farmer-registration-system-has-yet-to-deliver-promised-benefits",
@@ -3546,20 +3522,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "बोलिभियामा गर्मीका कारण १३ जनाको मृत्यु",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511420",
+   "source": "Baahrakhari",
+   "ts": 1798349415,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "बोलिभियामा गर्मीका कारण १३ जनाको मृत्यु",
+   "en": "बोलिभियामा गर्मीका कारण १३ जनाको मृत्यु",
+   "ne": "बोलिभियामा गर्मीका कारण १३ जनाको मृत्यु",
+   "imp": 1,
+   "tags": [
+    "Bolivia",
+    "Heatwave",
+    "WorldNews"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797744071.763718,
-   "en": "भोटेकोशी बाढीपीडितलाई राहत पाउन कागजी झन्झट, सय दिनदेखि अस्थायी शिविरमा बास",
-   "ne": "भोटेकोशी बाढीपीडितलाई राहत पाउन कागजी झन्झट, सय दिनदेखि अस्थायी शिविरमा बास",
-   "link": "https://www.ujyaaloonline.com/detail/134629",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797744677.394072,
    "en": "Three South Korean firms seek Nepali partners for green technology projects",
@@ -12172,9 +12160,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798349476.0131385,
+   "en": "India Imposes Countervailing Duty on Jute Products from Bangladesh and Nepal",
+   "ne": "India Imposes Countervailing Duty on Jute Products from Bangladesh and Nepal",
+   "link": "https://taxguru.in/custom-duty/india-imposes-countervailing-duty-jute-products-bangladesh-nepal.html",
+   "source": "TaxGuru",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798348852,
+ "updated": 1798349476,
  "pending_since": 1798347703.9330356,
  "fb_blocks": [
   1790350880.4125228,
