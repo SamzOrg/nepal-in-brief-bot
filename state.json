@@ -1390,7 +1390,11 @@
   "https://gorkhapatraonline.com/news/234133": 1798344656.1318562,
   "https://risingnepaldaily.com/news/90286": 1798345255.2136245,
   "http://english.ratopati.com/story/92242/what-is-the-difference-between-the-nine-months-of-the-balen-government-and-the-nine-months-of-the-manmohan-government": 1798345255.2136245,
-  "http://english.ratopati.com/story/92246/two-killed-in-motorcycle-accident-in-kapan": 1798345255.2136245
+  "http://english.ratopati.com/story/92246/two-killed-in-motorcycle-accident-in-kapan": 1798345255.2136245,
+  "https://risingnepaldaily.com/news/90288": 1798345868.8954008,
+  "https://risingnepaldaily.com/news/90287": 1798345868.8954008,
+  "https://gorkhapatraonline.com/news/234140": 1798345868.8954008,
+  "https://gorkhapatraonline.com/news/234139": 1798345868.8954008
  },
  "queue": [
   {
@@ -1523,28 +1527,6 @@
    "val": 1,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Call for Applications: Study of the US Institutes for Scholars and Secondary Educators in Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMHJRLVNVazVvTTlERnFmRHM3UENoa3pWeTNhMUNhTGpjUTJ4c3AzYjRkekx6dl85ZV9pbGZKN25Ob3l4SHR0RUJlaDRhWUhZc3VDN2hyY2VfV21zWmFEUHdJdnk1WGxyczhnaVZocmhueUdoN21uVkpKVTBnWGlWRmtPRUtGeVc2OHFDQWpySVJkbW1teENhYXBPcElnTzcza1J4UGhFcDdFa1Y1X2laU0UyWlNxb29CdnpjakhFSFRMeG9JZEdlQ1J4M2drbTh3UTQ40gHYAUFVX3lxTFBMbVp2S0FHdDdfc0NEQXdmSlJfMUpiUHp5MzhDMGgzUFktWnU5YWUwZUZOcGNDdE53cmxWLVhhMG8yTjZFakxCdFlxYVNXeE45VmxQc3I0RFg1QmV6RXJuQkNSRXBjb0NwR09OMjNMUzAyVGFwUWxXMTdRczBqMm9BMDZOcFdJNjExVTJWYXVveHAwV3htLXZVa2d1TExIVmFFRlpiaE1lNGtMQXptTzdnV2o4MHltOUlFdHlOcFNjc0tWZXhzbWR0ZFBCUURWZ21LcDh5WWZaVA?oc=5",
-   "source": "fundsforNGOs",
-   "ts": 1798316746,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Call for Applications: Study of the US Institutes for Scholars and Secondary Educators in Nepal",
-   "en": "Call for Applications: Study of the US Institutes for Scholars and Secondary Educators in Nepal",
-   "ne": "Call for Applications: Study of the US Institutes for Scholars and Secondary Educators in Nepal",
-   "imp": 2,
-   "tags": [
-    "USInstitutes",
-    "Scholarship"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "दक्षिण सुडानमा सैनिक हेलिकोप्टर दुर्घटना, १५ जनाको मृत्यु",
@@ -1840,7 +1822,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Mustang packed with domestic tourists",
@@ -3352,23 +3334,22 @@
    "hits": 1
   },
   {
-   "title": "Two Dead in Gokarneshwor Motorcycle Accident",
-   "summary": "Kathmandu. Two people have died in a motorcycle accident in Faikachok, Gokarneshwor Municipality-12, Kopan, last night.According to Sunil Malla, Spokesperson...",
-   "link": "http://english.ratopati.com/story/92246/two-killed-in-motorcycle-accident-in-kapan",
-   "source": "Ratopati EN",
-   "ts": 1798344732,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kapan-map_hxeC5NFccx.webp",
-   "lang": "en",
-   "hl": "Two Dead in Gokarneshwor Motorcycle Accident",
-   "en": "Two Dead in Gokarneshwor Motorcycle Accident",
-   "ne": "Two Dead in Gokarneshwor Motorcycle Accident",
+   "title": "वैशाखयता भोटेकोसी बाढीबाहेक विपद्का आठ हजार ८१९ घटना, ४२८ जनाको मृत्यु",
+   "summary": "काठमाडौँ, पुस १२ गते । गत वैशाखदेखि हालसम्म भोटेकोसी बाढीबाहेक देशभर आठ हजार ८१९ वटा विपद्का घटना भएका छन् । ती घटनामा परी ४२८ जनाको मृत्यु भएको छ भने दुई हजार ७७५ जना घाइते भएका छ...",
+   "link": "https://gorkhapatraonline.com/news/234140",
+   "source": "Gorkhapatra",
+   "ts": 1798345663,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/398398/conversions/death-original.jpg",
+   "lang": "ne",
+   "hl": "वैशाखयता भोटेकोसी बाढीबाहेक विपद्का आठ हजार ८१९ घटना, ४२८ जनाको मृत्यु",
+   "en": "वैशाखयता भोटेकोसी बाढीबाहेक विपद्का आठ हजार ८१९ घटना, ४२८ जनाको मृत्यु",
+   "ne": "वैशाखयता भोटेकोसी बाढीबाहेक विपद्का आठ हजार ८१९ घटना, ४२८ जनाको मृत्यु",
    "imp": 4,
    "tags": [
-    "Gokarneshwor",
-    "Accident",
-    "Kathmandu",
-    "दुर्घटना"
+    "Bhotekoshi",
+    "Flood",
+    "विपद्"
    ],
    "cat": "disaster",
    "val": 3,
@@ -3377,17 +3358,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797740456.922741,
-   "en": "अन्तर्राष्ट्रिय बजारमा सुनको मूल्य लगातार दोस्रो साता घट्यो, डलर २१ महिनाकै उच्च",
-   "ne": "अन्तर्राष्ट्रिय बजारमा सुनको मूल्य लगातार दोस्रो साता घट्यो, डलर २१ महिनाकै उच्च",
-   "link": "https://www.setopati.com/kinmel/jewellery/405220",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797741077.4941669,
    "en": "धादिङको चौकीभिरमा पुस ५ देखि ६ दिनसम्म दैनिक चार घण्टा सवारी बन्द",
@@ -12011,9 +11981,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798345873.0410614,
+   "en": "Two Dead in Gokarneshwor Motorcycle Accident in Kathmandu",
+   "ne": "Two Dead in Gokarneshwor Motorcycle Accident in Kathmandu",
+   "link": "http://english.ratopati.com/story/92246/two-killed-in-motorcycle-accident-in-kapan",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798345262,
+ "updated": 1798345873,
  "pending_since": 1798345255.2136245,
  "fb_blocks": [
   1790350880.4125228,
