@@ -1362,7 +1362,11 @@
   "https://gorkhapatraonline.com/news/234145": 1798347703.9330356,
   "https://baahrakhari.com/detail/511413": 1798347703.9330356,
   "https://gorkhapatraonline.com/news/234144": 1798347703.9330356,
-  "https://gorkhapatraonline.com/news/234143": 1798347703.9330356
+  "https://gorkhapatraonline.com/news/234143": 1798347703.9330356,
+  "https://baahrakhari.com/detail/511418": 1798348247.268673,
+  "https://gorkhapatraonline.com/news/234148": 1798348247.268673,
+  "https://kathmandupost.com/national/2026/12/27/helicopter-crashes-near-lamabagar-in-dolakha": 1798348247.268673,
+  "https://english.onlinekhabar.com/youth-stabbed-to-death-morang-concert.html": 1798348247.268673
  },
  "queue": [
   {
@@ -1517,7 +1521,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Traditional chautaras give way to modern shelters",
@@ -3410,7 +3414,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "खप्तड गोल्डकपको खेलतालिका सार्वजनिक, विजेतालाई २१ लाख",
@@ -12205,9 +12209,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798348251.2568715,
+   "en": "Youth stabbed to death after clash at VTEN concert in Morang",
+   "ne": "Youth stabbed to death after clash at VTEN concert in Morang",
+   "link": "https://english.onlinekhabar.com/youth-stabbed-to-death-morang-concert.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798347711,
+ "updated": 1798348253,
  "pending_since": 1798347703.9330356,
  "fb_blocks": [
   1790350880.4125228,
