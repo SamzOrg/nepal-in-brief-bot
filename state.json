@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/nijgadh-airport-climate-justice.html": 1798172454.514566,
   "https://risingnepaldaily.com/news/90207": 1798173072.2897775,
   "https://www.gorkhapatraonline.com/news/233918": 1798173072.2897775,
   "https://www.gorkhapatraonline.com/news/233917": 1798173072.2897775,
@@ -1388,7 +1387,10 @@
   "https://www.setopati.com/politics/405740": 1798344656.1318562,
   "https://baahrakhari.com/detail/511407": 1798344656.1318562,
   "https://gorkhapatraonline.com/news/234134": 1798344656.1318562,
-  "https://gorkhapatraonline.com/news/234133": 1798344656.1318562
+  "https://gorkhapatraonline.com/news/234133": 1798344656.1318562,
+  "https://risingnepaldaily.com/news/90286": 1798345255.2136245,
+  "http://english.ratopati.com/story/92242/what-is-the-difference-between-the-nine-months-of-the-balen-government-and-the-nine-months-of-the-manmohan-government": 1798345255.2136245,
+  "http://english.ratopati.com/story/92246/two-killed-in-motorcycle-accident-in-kapan": 1798345255.2136245
  },
  "queue": [
   {
@@ -3280,30 +3282,6 @@
    "hits": 1
   },
   {
-   "title": "कपनमा मोटरसाइकल दुर्घटना, दुईजनाको मृत्यु",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511408",
-   "source": "Baahrakhari",
-   "ts": 1798344177,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कपनमा मोटरसाइकल दुर्घटना, दुईजनाको मृत्यु",
-   "en": "कपनमा मोटरसाइकल दुर्घटना, दुईजनाको मृत्यु",
-   "ne": "कपनमा मोटरसाइकल दुर्घटना, दुईजनाको मृत्यु",
-   "imp": 4,
-   "tags": [
-    "Kapan",
-    "Accident",
-    "Motorcycle",
-    "दुर्घटना"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नगर अस्पतालबाट स्वास्थ्यसेवा सुरु",
    "summary": "कपिलवस्तु समाचारदाता कपिलवस्तु, पुस १२ गते । कपिलवस्तुको बुद्धभूमि नगरपालिकामा निर्माण भएको बुद्धभूमि नगर आधारभूत अस्पतालबाट स्वास्थ्यसेवा सुरु भएको छ । आवश्यक जनशक्ति व्यवस्थापन ग...",
    "link": "https://gorkhapatraonline.com/news/234135",
@@ -3372,20 +3350,33 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Two Dead in Gokarneshwor Motorcycle Accident",
+   "summary": "Kathmandu. Two people have died in a motorcycle accident in Faikachok, Gokarneshwor Municipality-12, Kopan, last night.According to Sunil Malla, Spokesperson...",
+   "link": "http://english.ratopati.com/story/92246/two-killed-in-motorcycle-accident-in-kapan",
+   "source": "Ratopati EN",
+   "ts": 1798344732,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/kapan-map_hxeC5NFccx.webp",
+   "lang": "en",
+   "hl": "Two Dead in Gokarneshwor Motorcycle Accident",
+   "en": "Two Dead in Gokarneshwor Motorcycle Accident",
+   "ne": "Two Dead in Gokarneshwor Motorcycle Accident",
+   "imp": 4,
+   "tags": [
+    "Gokarneshwor",
+    "Accident",
+    "Kathmandu",
+    "दुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797739857.0303202,
-   "en": "खोटाङ कांग्रेस सभापतिमा बिमला राई निर्वाचित, पार्टी इतिहासमै पहिलोपटक महिला नेतृत्व",
-   "ne": "खोटाङ कांग्रेस सभापतिमा बिमला राई निर्वाचित, पार्टी इतिहासमै पहिलोपटक महिला नेतृत्व",
-   "link": "https://www.setopati.com/politics/405232",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797740456.922741,
    "en": "अन्तर्राष्ट्रिय बजारमा सुनको मूल्य लगातार दोस्रो साता घट्यो, डलर २१ महिनाकै उच्च",
@@ -12009,10 +12000,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798345260.645048,
+   "en": "काठमाडौंको कपनमा मोटरसाइकल दुर्घटना हुँदा दुईजनाको मृत्यु",
+   "ne": "काठमाडौंको कपनमा मोटरसाइकल दुर्घटना हुँदा दुईजनाको मृत्यु",
+   "link": "https://baahrakhari.com/detail/511408",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798344662,
- "pending_since": null,
+ "updated": 1798345262,
+ "pending_since": 1798345255.2136245,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
