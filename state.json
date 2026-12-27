@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92104/respect-for-each-others-faith-and-traditions-is-the-true-basis-of-national-unity-vice-president": 1798169469.997687,
-  "https://gorkhapatraonline.com/news/233916": 1798169469.997687,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSnBaZFJwVkV1ZTVQQWFiUlVQTVZzbW9uanh5VEkwalIwejZqdUhEWmtBR2NBcm8xcXBSa29Hemp0c1B5SDRUMFhJY1JXd2hnSHdDeENZRWg1TUU1TGcwZHk3RDNxclRCb0RTdlZnNVV1WmkzRTVub2VoR2NlenF4YXpJQ2FzUTFFQXNxU2tJUWZTRWZPODhjeFBOYW9TdkdlSW05a29OVVJSWlBuLUhn?oc=5": 1798169469.997687,
   "https://risingnepaldaily.com/news/90196": 1798170067.3348906,
   "https://www.setopati.com/kinmel/banking/405620": 1798170652.12238,
   "https://gorkhapatraonline.com/news/233918": 1798170652.12238,
@@ -1392,7 +1389,8 @@
   "https://baahrakhari.com/detail/511405": 1798342266.5196464,
   "https://gorkhapatraonline.com/news/234130": 1798342266.5196464,
   "https://risingnepaldaily.com/news/90281": 1798342266.5196464,
-  "https://theannapurnaexpress.com/story/69962": 1798342266.5196464
+  "https://theannapurnaexpress.com/story/69962": 1798342266.5196464,
+  "https://theannapurnaexpress.com/story/69964": 1798342851.018971
  },
  "queue": [
   {
@@ -2932,30 +2930,6 @@
    "hits": 1
   },
   {
-   "title": "अर्को चुनावसम्म रास्वपा टिक्दैन : पार्वत गुरुङ",
-   "summary": "उनले वर्तमान राजनीतिक परिस्थितिमा देशको राष्ट्रियता र लोकतन्त्रको रक्षाका निम्ति एमालेसहितका लोकतान्त्रिक शक्ति एकजुट हुनुपर्ने बताए ।",
-   "link": "https://baahrakhari.com/detail/511406",
-   "source": "Baahrakhari",
-   "ts": 1798341796,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अर्को चुनावसम्म रास्वपा टिक्दैन : पार्वत गुरुङ",
-   "en": "अर्को चुनावसम्म रास्वपा टिक्दैन : पार्वत गुरुङ",
-   "ne": "अर्को चुनावसम्म रास्वपा टिक्दैन : पार्वत गुरुङ",
-   "imp": 3,
-   "tags": [
-    "RSP",
-    "ParwatGurung",
-    "UML",
-    "राजनीति"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "पाल्पा गोल्डकपको उपाधि भगवती क्लब टोखालाई",
    "summary": "इमान सिं रानारामपुर (पाल्पा), पुस १२ गते । भगवती क्लब टोखा काठमाडौंले दोस्रो संस्करणको कर्णेल उजिरसिंह 'पाल्पा गोल्डकप' फुटबल प्रतियोगिताको च्याम्पियन बनेको छ । शनिबार तानसेन टुँडि...",
    "link": "https://gorkhapatraonline.com/news/234132",
@@ -3189,20 +3163,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
+   "summary": "Jack Hinshelwood scored twice as Brighton & Hove Albion hammered Fulham 4-0 on Saturday to move up second in the Premier League, once again displaying the skill and steel that have made Fabian Huerzeler's side a force...",
+   "link": "https://theannapurnaexpress.com/story/69964",
+   "source": "Annapurna Express",
+   "ts": 1798328452.3920426,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
+   "en": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
+   "ne": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
+   "imp": 1,
+   "tags": [
+    "Brighton",
+    "Fulham",
+    "PremierLeague"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797737473.6871445,
-   "en": "इजरायलमा नेतन्याहु समर्थकको प्रदर्शन र राजमार्ग अवरुद्ध, झडपमा १० प्रहरी घाइते",
-   "ne": "इजरायलमा नेतन्याहु समर्थकको प्रदर्शन र राजमार्ग अवरुद्ध, झडपमा १० प्रहरी घाइते",
-   "link": "https://baahrakhari.com/detail/510627",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797738068.469253,
    "en": "Education Ministry Reports Progress on Curriculum, Autism Schools, and Counseling Services",
@@ -11826,10 +11812,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798342855.161771,
+   "en": "अर्को चुनावसम्म रास्वपा टिक्दैन र चुनावमा भाग लिँदैन : पार्वत गुरुङ",
+   "ne": "अर्को चुनावसम्म रास्वपा टिक्दैन र चुनावमा भाग लिँदैन : पार्वत गुरुङ",
+   "link": "https://baahrakhari.com/detail/511406",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798342274,
- "pending_since": null,
+ "updated": 1798342856,
+ "pending_since": 1798342851.018971,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
