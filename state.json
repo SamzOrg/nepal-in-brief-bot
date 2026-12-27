@@ -1393,7 +1393,10 @@
   "https://theannapurnaexpress.com/story/69960": 1798340499.5516548,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UTVVFUWcwUFFYeWFsMHdkeU1LaVJnZkZPTzNKNkUwdjJWU0pwYWJ5SXFERnVMdFIyT0hMRzB2U2dNVDhKcGVJY3htR0F0NTlmd3hYTWR5VWx0Tkx0cGxEY29hckNUbFJrUmR3dnpGYU93d2c4MDFkVkI2c0tZSkk?oc=5": 1798340499.5516548,
   "https://gorkhapatraonline.com/news/234131": 1798341071.8844612,
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xLXBabU5pYlhmTHd0RW50YmxTT3Bza1dmLUl3RVpTRWo2ekhmR0lmQ0hRbHhGRFZsakdrdmtwbXJDaTE5Nlk4TGhoeFNOcUUzRDJIS3NLV2ZvUGRlak40cEpXTEZKdHVkMVNtYm9MUnhianNYR29Ua3hRZ3lMeE0?oc=5": 1798341071.8844612
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xLXBabU5pYlhmTHd0RW50YmxTT3Bza1dmLUl3RVpTRWo2ekhmR0lmQ0hRbHhGRFZsakdrdmtwbXJDaTE5Nlk4TGhoeFNOcUUzRDJIS3NLV2ZvUGRlak40cEpXTEZKdHVkMVNtYm9MUnhianNYR29Ua3hRZ3lMeE0?oc=5": 1798341071.8844612,
+  "https://www.ujyaaloonline.com/detail/134856": 1798341648.5500884,
+  "https://theannapurnaexpress.com/story/69961": 1798341648.5500884,
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlo1VDBVWkpST0VuaU5mS2lvSEZwdXl2NEI0amRQQ3pUbEpjbGhZSTQ0NGJjU3lDRTBXN1F3N2llNFBOdDBhTUQ3R0JzSkc2aUtSSlJ4NmhBbTlpcVZrMDhrczNzZDAzblBfWjlVcVdSM25jcDEtbGJSYmhCMGIzSTA4VDZPeExOQnUxZE13Q2VtOWxVNGRJajFjcjhlN19NR1p3?oc=5": 1798341648.5500884
  },
  "queue": [
   {
@@ -2880,6 +2883,52 @@
     "Airstrike"
    ],
    "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "प्रिमियर लिगमा म्यानचेस्टर सिटीले न्युकासललाई हरायो",
+   "summary": "म्यानचेस्टर सिटीले न्युकासल युनाइटेडलाई २-१ ले हराएको छ ।",
+   "link": "https://www.ujyaaloonline.com/detail/134856",
+   "source": "Ujyaalo",
+   "ts": 1798341266,
+   "weight": 2,
+   "img": "https://www.ujyaaloonline.com/uploads/posts/Manchestar-city-1798341195.jpg",
+   "lang": "ne",
+   "hl": "प्रिमियर लिगमा म्यानचेस्टर सिटीले न्युकासललाई हरायो",
+   "en": "प्रिमियर लिगमा म्यानचेस्टर सिटीले न्युकासललाई हरायो",
+   "ne": "प्रिमियर लिगमा म्यानचेस्टर सिटीले न्युकासललाई हरायो",
+   "imp": 1,
+   "tags": [
+    "ManchesterCity",
+    "Newcastle",
+    "PremierLeague"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Villa's deadly duo strike again in 2-0 win over Leeds",
+   "summary": "Aston Villa ended their Boxing Day jinx with a 2-0 Premier League win over Leeds United on Saturday as Nicolas Jackson benefited from another Johan Manzambi assist and Ilia Gruev scored a horror long-range own goal,...",
+   "link": "https://theannapurnaexpress.com/story/69961",
+   "source": "Annapurna Express",
+   "ts": 1798327250.0880415,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Villa's deadly duo strike again in 2-0 win over Leeds",
+   "en": "Villa's deadly duo strike again in 2-0 win over Leeds",
+   "ne": "Villa's deadly duo strike again in 2-0 win over Leeds",
+   "imp": 1,
+   "tags": [
+    "AstonVilla",
+    "LeedsUnited",
+    "PremierLeague"
+   ],
+   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11509,9 +11558,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1798341653.990874,
+   "en": "Nepal floods: PM Modi speaks to Balendra Shah, offers humanitarian assistance",
+   "ne": "Nepal floods: PM Modi speaks to Balendra Shah, offers humanitarian assistance",
+   "link": "https://ddnews.gov.in/en/nepal-floods-pm-modi-speaks-to-balendra-shah-offers-humanitarian-assistance/",
+   "source": "DD News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798341075,
+ "updated": 1798341669,
  "pending_since": 1798339917.4052913,
  "fb_blocks": [
   1790350880.4125228,
