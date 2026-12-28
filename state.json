@@ -1494,7 +1494,9 @@
   "https://theannapurnaexpress.com/story/69991": 1798426881.3644586,
   "https://risingnepaldaily.com/news/90321": 1798426881.3644586,
   "https://english.khabarhub.com/2026/28/581154/": 1798426881.3644586,
-  "https://gorkhapatraonline.com/news/234242": 1798426881.3644586
+  "https://gorkhapatraonline.com/news/234242": 1798426881.3644586,
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDNqWkJjWWVFeFYwem56YXhyZ0RJREJJUV9Hdnd4a0JFMkNDc0VUd0F3UEE3dC1nUHN2LUhMUk5ORVA4MU80M2dhenhadFk0R1FEU1ltcmVpbnU4bWJMVk40NG1zbThsVlljR1BQTTF6QURfdi00TGYyYWp3aEhlZ1FCU3lod2ZlU0lmaWVNSnp2clJZbVIwblpBS1hiTl93LUFRY3lsSEVpQQ?oc=5": 1798427448.8816595,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE83enl0T3BVcmtDaFdXRDgzZTRab0hoTkR1NjdzSUdmRkR4SE5udWtDckpTcW9JZld5Y2dWVjBPTHVjSWtGQ0I1SVFwUzFyLWw3N2ZpMHZvTVFQMmdoNHlVdVBkZXFfa08tOGlnTkRneFpxV1hnSHJzekN3WHV1TU0?oc=5": 1798427448.8816595
  },
  "queue": [
   {
@@ -2654,7 +2656,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Hundreds rally near India border for Hasina's planned return to Bangladesh",
@@ -3043,29 +3045,6 @@
    "hits": 1
   },
   {
-   "title": "समपूरक र विशेष अनुदानको लागि माघभित्र आयोजना पेस गर्न आग्रह",
-   "summary": "",
-   "link": "https://www.ujyaaloonline.com/detail/134888",
-   "source": "Ujyaalo",
-   "ts": 1798426502,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/yojana_aayog_sKBD5FxlG3.jpg",
-   "lang": "ne",
-   "hl": "समपूरक र विशेष अनुदानको लागि माघभित्र आयोजना पेस गर्न आग्रह",
-   "en": "समपूरक र विशेष अनुदानको लागि माघभित्र आयोजना पेस गर्न आग्रह",
-   "ne": "समपूरक र विशेष अनुदानको लागि माघभित्र आयोजना पेस गर्न आग्रह",
-   "imp": 3,
-   "tags": [
-    "Grants",
-    "LocalGovernment",
-    "अनुदान"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "लुम्बिनीमा एकद्वार सेवा केन्द्र स्थापनाका लागि प्रस्ताव माग",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511489",
@@ -3343,17 +3322,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797822093.5671248,
-   "en": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
-   "ne": "भोजपुर कांग्रेसको सभापतिमा कैलाशकुमार आले निर्वाचित",
-   "link": "https://www.setopati.com/politics/405302",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797822662.0201945,
    "en": "रत्नपार्क वितरण केन्द्रले काठमाडौंमा विद्युत् आपूर्ति बन्द नहुने जनायो",
@@ -11933,10 +11901,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798427454.761835,
+   "en": "आर्थिक वर्ष २०८४/८५ का लागि समपूरक र विशेष अनुदानका आयोजना माघभित्र पेस गर्न आग्रह",
+   "ne": "आर्थिक वर्ष २०८४/८५ का लागि समपूरक र विशेष अनुदानका आयोजना माघभित्र पेस गर्न आग्रह",
+   "link": "https://www.ujyaaloonline.com/detail/134888",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798426888,
- "pending_since": null,
+ "updated": 1798427455,
+ "pending_since": 1798427448.8816595,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
