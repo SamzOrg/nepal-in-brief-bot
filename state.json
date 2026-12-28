@@ -1482,30 +1482,10 @@
   "https://gorkhapatraonline.com/news/234242": 1798426881.3644586,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDNqWkJjWWVFeFYwem56YXhyZ0RJREJJUV9Hdnd4a0JFMkNDc0VUd0F3UEE3dC1nUHN2LUhMUk5ORVA4MU80M2dhenhadFk0R1FEU1ltcmVpbnU4bWJMVk40NG1zbThsVlljR1BQTTF6QURfdi00TGYyYWp3aEhlZ1FCU3lod2ZlU0lmaWVNSnp2clJZbVIwblpBS1hiTl93LUFRY3lsSEVpQQ?oc=5": 1798427448.8816595,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE83enl0T3BVcmtDaFdXRDgzZTRab0hoTkR1NjdzSUdmRkR4SE5udWtDckpTcW9JZld5Y2dWVjBPTHVjSWtGQ0I1SVFwUzFyLWw3N2ZpMHZvTVFQMmdoNHlVdVBkZXFfa08tOGlnTkRneFpxV1hnSHJzekN3WHV1TU0?oc=5": 1798427448.8816595,
-  "https://kathmandupost.com/world/2026/12/28/ousted-former-bangladesh-pm-hasina-nears-border-for-risky-return": 1798428049.3259225
+  "https://kathmandupost.com/world/2026/12/28/ousted-former-bangladesh-pm-hasina-nears-border-for-risky-return": 1798428049.3259225,
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJ4NkxTeGhUa2laYVM2LTNzNWZhSk9zMWVRNVFVMmRmS2JHOEpIV0FjOFNfQkJnTTh6NTJFNzc4WjZaMWZQcUE2NXF6bXlsV1hvSFVFcnJwaURKeS1HQU1ZY2ZGWXkwc21weVFBbC1WNXd4U2FjMjJHTnkwVW5LQVkzVllrQlVqREx6aHY2LXZLNlhVWFdZNE9tb3ZYdjM1Q2VsZmdRaFBHa2haYVg1QUMxd0VUSUxvZ0xPLXRyWE5fUnRVblhSeA?oc=5": 1798428667.8834996
  },
  "queue": [
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3c21Yd3B0dURBcTBNZERSdGhjZmY4dEV0TWhiTm83TTEtNDZCMzYwUWpobVRxeE1qUGdxNUloQW9iS3BLd1NPbDVsQWw4ZWpHNXc0aWRycnFpRkUwMnFBR1NDNmhUWmtsSWc?oc=5",
-   "source": "myRepublica",
-   "ts": 1798399649,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
-   "hits": 8
-  },
   {
    "title": "Flood Victim Recounts Ordeal with Police",
    "summary": "Last Bhadra 10, a nightmare came into my life, which washed away not only my present but also my ancestral...",
@@ -3100,29 +3080,6 @@
    "hits": 1
   },
   {
-   "title": "Manufacturer's share in GDP low",
-   "summary": "By A Staff Reporter, Kathmandu, Dec. 28: The Confederation of Nepalese Industries (CNI) expressed its concerns to the lo...",
-   "link": "https://risingnepaldaily.com/news/90322",
-   "source": "Rising Nepal",
-   "ts": 1798426091,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Manufacturer's share in GDP low",
-   "en": "Manufacturer's share in GDP low",
-   "ne": "Manufacturer's share in GDP low",
-   "imp": 3,
-   "tags": [
-    "Manufacturing",
-    "GDP",
-    "NepalEconomy"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "1,041 drivers penalized for violating traffic rules in Kathmandu Valley",
    "summary": "KATHMANDU: A total of 1,041 drivers have been penalized for violating traffic rules across the Kathmandu Valley. According to the Kathmandu Valley Traffic Police Office, 105 drivers were penalized for speeding, while...",
    "link": "https://english.khabarhub.com/2026/28/581240/",
@@ -3285,17 +3242,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797823256.8221414,
-   "en": "विश्वकप छनोट प्लेअफ: कुवेतविरूद्ध नेपालले पहिले ब्याटिङ गर्दै, टोलीमा तीन परिवर्तन",
-   "ne": "विश्वकप छनोट प्लेअफ: कुवेतविरूद्ध नेपालले पहिले ब्याटिङ गर्दै, टोलीमा तीन परिवर्तन",
-   "link": "https://www.setopati.com/sports/cricket/405306",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797823871.7801166,
    "en": "NEA Announces Daily Power Cuts in Kathmandu Until Dec 27",
@@ -11875,9 +11821,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798428705.1185513,
+   "en": "Manufacturer's share in GDP low",
+   "ne": "Manufacturer's share in GDP low",
+   "link": "https://risingnepaldaily.com/news/90322",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798428064,
+ "updated": 1798428720,
  "pending_since": 1798427448.8816595,
  "fb_blocks": [
   1790350880.4125228,
