@@ -1779,28 +1779,6 @@
    "hits": 1
   },
   {
-   "title": "असारे विकास रोक्ने योजना बनाउँदै अर्थ मन्त्रालय",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511614",
-   "source": "Baahrakhari",
-   "ts": 1798471145,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "असारे विकास रोक्ने योजना बनाउँदै अर्थ मन्त्रालय",
-   "en": "असारे विकास रोक्ने योजना बनाउँदै अर्थ मन्त्रालय",
-   "ne": "असारे विकास रोक्ने योजना बनाउँदै अर्थ मन्त्रालय",
-   "imp": 2,
-   "tags": [
-    "Asare",
-    "FinanceMinistry"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाली उम्मेदवारलाई समर्थन जुटाउन स्वास्थ्यमन्त्री मेहताको पहल",
    "summary": "काठमाडौं, पुस १३ गते । स्वास्थ्य तथा खाद्य स्वच्छतामन्त्री निशा मेहताले विश्व स्वास्थ्य सङ्गठन (डब्लूएचओ) को दक्षिण-पूर्वी एसिया क्षेत्रीय निर्देशक पदमा नेपालको उम्मेदवारलाई समर्थन...",
    "link": "https://gorkhapatraonline.com/news/234320",
@@ -2005,43 +1983,9 @@
    "val": 1,
    "teaser": false,
    "hits": 4
-  },
-  {
-   "title": "QR-based transactions surge 47.67 percent to Rs 155.74 billion in one year",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVY2eGtJaExweV9QdWhHM1RWS2lDN3JSTGYwNUozSWRYaUJhRW16ZnpyaTU5Sm1lQkVXQmRsQVZfOW1rNElON293dlUzMVBTR0ROaW1pdEhOckM1T2V1RzRxbkg4THZSLUhaMWxYY3hfZ0NSQXduQmUwVXFLZzdBS0htYVJ1eFRqQlZ4R1c1OTJicTZWNVBmQW9tQ0xnZTZVT2hOOFYxNkRDUXdYZVdkR3FWYThQOG5qSl9MQ1VPNC16LUk?oc=5",
-   "source": "myRepublica",
-   "ts": 1798473120,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "QR-based transactions surge 47.67 percent to Rs 155.74 billion in one year",
-   "en": "QR-based transactions surge 47.67 percent to Rs 155.74 billion in one year",
-   "ne": "QR-based transactions surge 47.67 percent to Rs 155.74 billion in one year",
-   "imp": 3,
-   "tags": [
-    "QRTransaction",
-    "Economy",
-    "NRB"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797894690.5293686,
-   "en": "टेन्टबाट सुरक्षित स्थानतर्फ सारिँदै बाढी प्रभावित",
-   "ne": "टेन्टबाट सुरक्षित स्थानतर्फ सारिँदै बाढी प्रभावित",
-   "link": "https://gorkhapatraonline.com/news/233532",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797895272.9942322,
    "en": "Nepal faces biometric passport disruption as govt delays $7.1 million payments to German suppliers Veridos and Mühlbauer",
@@ -10632,9 +10576,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798500058.4393613,
+   "en": "Nepal QR-based transactions surge 47.67% to Rs 155.74B in one year",
+   "ne": "Nepal QR-based transactions surge 47.67% to Rs 155.74B in one year",
+   "link": "https://myrepublica.nagariknetwork.com/news/qr-based-transaction-surges-47-percent-to-rs-15574-billion-in-one-year-74-77.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798499458,
+ "updated": 1798500059,
  "pending_since": 1798498891.9940472,
  "fb_blocks": [
   1790350880.4125228,
