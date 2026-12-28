@@ -1756,29 +1756,6 @@
    "hits": 3
   },
   {
-   "title": "चिकित्सा शिक्षाबारे बंगलादेशका प्रधानमन्त्रीसँग स्वास्थ्यमन्त्री मेहताको छलफल",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511615",
-   "source": "Baahrakhari",
-   "ts": 1798472089,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "चिकित्सा शिक्षाबारे बंगलादेशका प्रधानमन्त्रीसँग स्वास्थ्यमन्त्री मेहताको छलफल",
-   "en": "चिकित्सा शिक्षाबारे बंगलादेशका प्रधानमन्त्रीसँग स्वास्थ्यमन्त्री मेहताको छलफल",
-   "ne": "चिकित्सा शिक्षाबारे बंगलादेशका प्रधानमन्त्रीसँग स्वास्थ्यमन्त्री मेहताको छलफल",
-   "imp": 3,
-   "tags": [
-    "HealthMinister",
-    "Bangladesh",
-    "MedicalEducation"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाली उम्मेदवारलाई समर्थन जुटाउन स्वास्थ्यमन्त्री मेहताको पहल",
    "summary": "काठमाडौं, पुस १३ गते । स्वास्थ्य तथा खाद्य स्वच्छतामन्त्री निशा मेहताले विश्व स्वास्थ्य सङ्गठन (डब्लूएचओ) को दक्षिण-पूर्वी एसिया क्षेत्रीय निर्देशक पदमा नेपालको उम्मेदवारलाई समर्थन...",
    "link": "https://gorkhapatraonline.com/news/234320",
@@ -1986,17 +1963,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797895272.9942322,
-   "en": "Nepal faces biometric passport disruption as govt delays $7.1 million payments to German suppliers Veridos and Mühlbauer",
-   "ne": "Nepal faces biometric passport disruption as govt delays $7.1 million payments to German suppliers Veridos and Mühlbauer",
-   "link": "https://www.biometricupdate.com/202612/nepal-risks-biometric-passport-disruption-as-payments-to-vendors-stall",
-   "source": "Biometric Update",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797895897.4646885,
    "en": "\"WHO and the World Need Leaders Like Her\" - Dr. Gevorg Tamamyan on Nepal's Candidate for WHO Regional Director Dr. Sangeeta Mishra",
@@ -10587,9 +10553,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798500679.1292138,
+   "en": "स्वास्थ्यमन्त्री मेहता र बंगलादेशका प्रधानमन्त्री रहमानबीच चिकित्सा शिक्षाबारे छलफल",
+   "ne": "स्वास्थ्यमन्त्री मेहता र बंगलादेशका प्रधानमन्त्री रहमानबीच चिकित्सा शिक्षाबारे छलफल",
+   "link": "https://baahrakhari.com/detail/511615",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798500059,
+ "updated": 1798500681,
  "pending_since": 1798498891.9940472,
  "fb_blocks": [
   1790350880.4125228,
