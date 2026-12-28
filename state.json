@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90250": 1798260671.1735482,
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb2x4Uy0tYnhLNjZiZzVKc3lOdVZhWTNvTnZaZ3Q5QzBFdU4wVTdieFA5YTM3OXlZdEYwZG1oQnJGMDdYcS1ueFB6cE1yM0xzTTNCNGVwb2E5Mm92S3dYWDJXYjdXa2VTb0dkUlo4anhXZjlPczM0cXk1dENvdjdqRC1Kdjh2QXRaa3pIT3VqcjlWZVRpRy1YeWpkeF9UbTA0MkdtWlhBaWNYMFU5WU1SY1JtTQ?oc=5": 1798260671.1735482,
-  "http://english.ratopati.com/story/92194/warning-of-rain-heavy-snowfall-and-extreme-cold-for-four-days-from-today": 1798260671.1735482,
-  "http://english.ratopati.com/story/92195/confusion-over-receipt-of-loss-and-damage-fund-funds": 1798260671.1735482,
   "http://english.ratopati.com/story/92197/congress-okhaldhunga-demands-fair-investigation-into-gagan-thapas-surveillance-incident": 1798261284.8712943,
   "https://gorkhapatraonline.com/news/234030": 1798261284.8712943,
   "https://theannapurnaexpress.com/story/69952": 1798261284.8712943,
@@ -3633,28 +3629,6 @@
    "hits": 1
   },
   {
-   "title": "Koshi River shift disrupts irrigation",
-   "summary": "By Hari Prasad Koirala, Morang, Dec. 28: The flow of water reaching the intake of the Chatara main canal of the Sunsari-...",
-   "link": "https://risingnepaldaily.com/news/90328",
-   "source": "Rising Nepal",
-   "ts": 1798432144,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Koshi River shift disrupts irrigation",
-   "en": "Koshi River shift disrupts irrigation",
-   "ne": "Koshi River shift disrupts irrigation",
-   "imp": 3,
-   "tags": [
-    "KoshiRiver",
-    "Irrigation"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal-Bangladesh Youth Enclave marks 10th anniversary in Kathmandu",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmJMcnJXamZvdGVWY3ZXY2JWcTJCMlBIMVFycHoyWFlzbkJfcGJzT2M2ZEJaZ0h5ZWsyb0pjcFVMTVVaM2lwUFM2RlBhSW15QmF5bU9mNW1lWWNlaUIwU0lvWXQ3aW5yWThqMzNPYm1ERkJjVEZ5cE96akIxbFVpSldpRmRqazhYVU16dmRnOURUTFF3YTctalktTzlxMkZhYmhrV1U2V2VSUQ?oc=5",
@@ -3696,28 +3670,6 @@
    ],
    "cat": "sports",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Fourth tender issued for Bheri bridge stalled for 14 years",
-   "summary": "The previous contractor abandoned the project after completing only about 30 percent of the work, while two subsequent bidding rounds failed to attract any bidders.",
-   "link": "https://kathmandupost.com/national/2026/12/28/fourth-tender-issued-for-bheri-bridge-stalled-for-14-years",
-   "source": "Kathmandu Post",
-   "ts": 1798419051.9102995,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Fourth tender issued for Bheri bridge stalled for 14 years",
-   "en": "Fourth tender issued for Bheri bridge stalled for 14 years",
-   "ne": "Fourth tender issued for Bheri bridge stalled for 14 years",
-   "imp": 3,
-   "tags": [
-    "BheriBridge",
-    "Infrastructure"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3951,17 +3903,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797828691.9832866,
-   "en": "Nepal Halts Electricity System Maintenance Amid Winter Power Outage Complaints",
-   "ne": "Nepal Halts Electricity System Maintenance Amid Winter Power Outage Complaints",
-   "link": "http://english.ratopati.com/story/91728/electricity-system-maintenance-and-upgrading-work-in-the-valley-suspended-no-more-lights",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797829299.1050801,
    "en": "नवलपरासीमा अलकत्रा बोकेको ट्यांकर पल्टिँदा आगलागी, एकजनाको मृत्यु",
@@ -12552,10 +12493,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798434090.1297672,
+   "en": "Fourth tender issued for Bheri bridge stalled 14 years, estimated cost Rs247 million, deadline Jan 12",
+   "ne": "Fourth tender issued for Bheri bridge stalled 14 years, estimated cost Rs247 million, deadline Jan 12",
+   "link": "https://kathmandupost.com/national/2026/12/28/fourth-tender-issued-for-bheri-bridge-stalled-for-14-years",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798433457,
- "pending_since": null,
+ "updated": 1798434091,
+ "pending_since": 1798434083.0231347,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
