@@ -1590,7 +1590,11 @@
   "https://www.gorkhapatraonline.com/news/234290": 1798450908.7228525,
   "https://www.gorkhapatraonline.com/news/234289": 1798450908.7228525,
   "https://www.gorkhapatraonline.com/news/234287": 1798450908.7228525,
-  "https://www.gorkhapatraonline.com/news/234286": 1798450908.7228525
+  "https://www.gorkhapatraonline.com/news/234286": 1798450908.7228525,
+  "https://www.setopati.com/social/405859": 1798451451.5001998,
+  "https://baahrakhari.com/detail/511563": 1798451451.5001998,
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcXRtZUsxWUF4SHV2eERIZ19IVF95TVl1eWFMbTFXRFRoSjlWdzlOckRFNnZZcmVSY0pzMFVrYUxNeXJFVnY5ZmZJWU1sZENRa0FmZGxPYWo1TWdEaDVVN1M4ZTlYaThHMXRkclFzb25DS0dudHF4Z2F2S1VLNk4xRmtFaVl6VkFHVWxhYUtDOS11Uy1vRlRLdGZkekRra0YwT1EteW82emJ5dHVXTUhUR3FtTXFvMzZSWXZPRzRIVjZBOEZZMlJRdXRIWdIB0AFBVV95cUxOUjVaNnRoVjZlZTMtOXRpbHIyNDl1b1Q3UGFnNnJnMXAzSXIwOTVtS0ZVUmVVZEdwZERZdTlYZ2NUcVFYcE80VGJSTWswU0xpYmxsU2ViZ1VSVmVNVE9SbVBHZWJ6c2lLU2plLVJsdjFlLV9JTUNvYm1tY2hkSjRJTlppbWRTNzBBRHRHcWl4WFdPOXhNREZVRUJ2V2ZUeWgyM21ZcHdseF9lZHltWXZrMlAyQldOUEs3WDFpQzNhYWNuMXEwTlk4VnA3OFpiWXpW?oc=5": 1798451451.5001998,
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGFSNlYtOGxQcjM0Q1gtZm4tZk55aC02MkhqczJkckpESngwcElRaUZDZklqM0ZVczI5WWlsUFFERXRmZkxrakFvelNyOHYxUVNQR1hLaWdlSjRHQld0TnVaUXhtc0YzeUp4ZTZxbklzNU8tVkpvS3Z3RW1XUkFUT3VFdllZRXRQWXA1Vk1YYw?oc=5": 1798451451.5001998
  },
  "queue": [
   {
@@ -1865,28 +1869,6 @@
    "hits": 1
   },
   {
-   "title": "YouTube Implements New Policy to Curb AI-Generated Music",
-   "summary": "Kathmandu. As the trend of uploading AI-assisted new songs and music created with the help of AI on YouTube has...",
-   "link": "http://english.ratopati.com/story/92288/youtubes-reins-in-ai-music",
-   "source": "Ratopati EN",
-   "ts": 1798422300,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/youtube-ai_mtKhj6BPJG.webp",
-   "lang": "en",
-   "hl": "YouTube Implements New Policy to Curb AI-Generated Music",
-   "en": "YouTube Implements New Policy to Curb AI-Generated Music",
-   "ne": "YouTube Implements New Policy to Curb AI-Generated Music",
-   "imp": 1,
-   "tags": [
-    "YouTube",
-    "Music"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सुधारका नयाँ अभ्यास",
    "summary": "स्थानीय सरकारको सफलता राजनीतिक दलको प्रभाव विस्तारमा होइन, नागरिकका दैनिक समस्या समाधान गर्ने क्षमतामा मापन हुनु पर्छ ।दुवै तहका निर्वाचन एकै पटक गर्दा निर्वाचन व्यवस्थापनमा हुने द...",
    "link": "https://gorkhapatraonline.com/news/234244",
@@ -1904,29 +1886,6 @@
     "सुधार"
    ],
    "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "All That PhD Glitters Is Not Gold",
-   "summary": "The moment a society stops overvaluing academic credentials and begins to marvel at a person's intrinsic worth, the malp...",
-   "link": "https://risingnepaldaily.com/news/90317",
-   "source": "Rising Nepal",
-   "ts": 1798422225,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "All That PhD Glitters Is Not Gold",
-   "en": "All That PhD Glitters Is Not Gold",
-   "ne": "All That PhD Glitters Is Not Gold",
-   "imp": 1,
-   "tags": [
-    "PhD",
-    "Education",
-    "Research"
-   ],
-   "cat": "education",
    "val": 1,
    "teaser": true,
    "hits": 1
@@ -5922,7 +5881,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Room to Read Nepal to Launch 42 Children's Books to Promote Reading Culture",
@@ -6054,7 +6013,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सौराहमा हात्तीको वनभोज, खाए थरिथरि परिकार",
@@ -14857,9 +14816,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798451456.8818567,
+   "en": "Number of missing in Nepal floods soars to nearly 3,000",
+   "ne": "Number of missing in Nepal floods soars to nearly 3,000",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVGFSNlYtOGxQcjM0Q1gtZm4tZk55aC02MkhqczJkckpESngwcElRaUZDZklqM0ZVczI5WWlsUFFERXRmZkxrakFvelNyOHYxUVNQR1hLaWdlSjRHQld0TnVaUXhtc0YzeUp4ZTZxbklzNU8tVkpvS3Z3RW1XUkFUT3VFdllZRXRQWXA1Vk1YYw?oc=5",
+   "source": "Manila Standard",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": true,
+   "cat": "disaster"
   }
  ],
- "updated": 1798450915,
+ "updated": 1798451457,
  "pending_since": 1798450908.7228525,
  "fb_blocks": [
   1790350880.4125228,
