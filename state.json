@@ -1459,7 +1459,14 @@
   "https://kathmandupost.com/football/2026/12/28/football-fever-returns-to-palpa-after-decades-attracting-a-new-generation": 1798422051.8722458,
   "https://gorkhapatraonline.com/news/234237": 1798422051.8722458,
   "https://gorkhapatraonline.com/news/234236": 1798422051.8722458,
-  "https://gorkhapatraonline.com/news/234235": 1798422051.8722458
+  "https://gorkhapatraonline.com/news/234235": 1798422051.8722458,
+  "https://www.gorkhapatraonline.com/news/234241": 1798424448.3293786,
+  "https://www.gorkhapatraonline.com/news/234240": 1798424448.3293786,
+  "https://www.gorkhapatraonline.com/news/234239": 1798424448.3293786,
+  "https://www.gorkhapatraonline.com/news/234238": 1798424448.3293786,
+  "https://www.gorkhapatraonline.com/news/234237": 1798424448.3293786,
+  "https://www.gorkhapatraonline.com/news/234236": 1798424448.3293786,
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWXNqT0VhenY2RnMwYldBdk9VNGdjSTljUXZXVm5aZEJsYUhKaHdJcDVBRUVBeHVtY2pkRG5qT0M3VEpVVy1panAyVktQNVNvNjQzUzE5bUlFMFllZW0tOWZoaHhQczFub0hxc05PakV6MExOMGIwYm96MWJTZUdUc2gwSUhIR3NKazlHY0ZYODNySGlUT3ZQYURoX3IwVy1mWkpfZUpNTDZ0OGh6?oc=5": 1798424448.3293786
  },
  "queue": [
   {
@@ -1591,7 +1598,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "आज र भोलि वर्षासँगै बाक्लो हिउँ पर्ने सम्भावना",
@@ -1787,28 +1794,6 @@
     "Samriddhikali"
    ],
    "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "हिमाली क्षेत्रमा व्यापक हिमपात",
-   "summary": "काठमाडौँ, पुस १३ गते । पश्चिमी वायुको न्यूनचापीय प्रणालीको प्रभावका कारण देशभरको मौसममा आंशिकदेखि सामान्य बदली भइरहेको छ । आइतबार कर्णाली र सुदूरपश्चिम प्रदेशका हिमाली भूभागका केही...",
-   "link": "https://gorkhapatraonline.com/news/234223",
-   "source": "Gorkhapatra",
-   "ts": 1798416652,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398523/conversions/KaliBahadurThapaHumlaRSS_12_H3-original.jpg",
-   "lang": "ne",
-   "hl": "हिमाली क्षेत्रमा व्यापक हिमपात",
-   "en": "हिमाली क्षेत्रमा व्यापक हिमपात",
-   "ne": "हिमाली क्षेत्रमा व्यापक हिमपात",
-   "imp": 3,
-   "tags": [
-    "HeavySnow",
-    "Himalayas"
-   ],
-   "cat": "disaster",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -2281,7 +2266,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Bollywood Sequels of 2026: Box Office Performance Analysis",
@@ -2349,7 +2334,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nusrat Fateh Ali Khan's Enduring Legacy and Global Appeal",
@@ -2416,7 +2401,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Football fever returns to Palpa after decades, attracting a new generation",
@@ -2462,7 +2447,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "जोशीको 'गतिशील भौतिकवाद'",
@@ -2485,7 +2470,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "लगानीको दायरा बढ्यो",
@@ -11112,9 +11097,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798424452.7235105,
+   "en": "पश्चिमी वायुको प्रभावले हिमाली भूभागमा हिमपात, काठमाडौँको वायु प्रदूषण बढ्यो",
+   "ne": "पश्चिमी वायुको प्रभावले हिमाली भूभागमा हिमपात, काठमाडौँको वायु प्रदूषण बढ्यो",
+   "link": "https://gorkhapatraonline.com/news/234223",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798423879,
+ "updated": 1798424455,
  "pending_since": 1798422656.8864903,
  "fb_blocks": [
   1790350880.4125228,
