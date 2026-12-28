@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/234106": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234105": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234104": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234103": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234102": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234100": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234099": 1798314084.3750732,
-  "https://www.gorkhapatraonline.com/news/234098": 1798314084.3750732,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sbGVDNXBkUFlSS2p1MXlKem1OSmFvN25LVWdLTDMwckR5SzFFMThUV1kyd2MxeGZpU2E3TXZxa1FteHR3SHlROHhGbmRLX2xLUlcyLVM3U3ROb1AtdU91anVWTm84YklXS1Y3MUE1UE1KVXJhbWFYWjZsYVhrQQ?oc=5": 1798317651.8921256,
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdmtzNUpnWmluVmJ3QWlSOWw2SnB4cUJUWVYyTWp4c0Q1N1BtVW85YU5CUWdMdHRHbXhYNTYyNU1mY253RW05R010NEJlbnNlRFgyMHB4U0UyMnRUT0tiUlVsSjZtU3ZUXzJjMDNsdi1JMy1UazBEQk5SRzNtV0RDa011aWlVdTZITWR4SlRlQWNrenFoUzBiWDRLUmtORE9neVVBZXJBTFI1VG5zdlJKRDBtaFJsbDdob0VFVXFSeE1tMDBSYlZj?oc=5": 1798318255.3996284,
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Ma0xvV1JZTGFTU0VMNmw1QnlWdTBFRGY4MzQ3ci1hdmYtZV9KR3NXZEU0cThLbG1VR0lXSWl5MTdjeG5qTWNlYWZneHMxaldIeldOcmQ5eEN1NHFZNEYySVV5clJ2RDFuQVVPSlpIeDd4ME9oSWx4TkZ2WWw?oc=5": 1798318255.3996284,
@@ -1693,7 +1685,9 @@
   "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZTklQREIwN3BNR0NMRndIamlZMmdidHRKTTFXM0tDZjVOVzEzVmY0ZDFSM2czdERvN0tUM0V4dy1LSkUzWWpzRG9IZzhZVHRDQ1N0M1R6WFBFZHN1TkowWmtPT1ltQ1gzZWVSTENRWVZ0Zw?oc=5": 1798486854.0566845,
   "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WWTZ0TkdRenp0U2lfbXpSbjVNYWZwQnNScFM3ckZjNmpsTUF1VXVyWUZnT01hZFIxazNIbk5hVmJmS0RHX3pvXzZXeHVtZm9vOE9Qb05BRk14a0dvMzNwZDYtU1I2WDJIV281Yk1n?oc=5": 1798486854.0566845,
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVY2eGtJaExweV9QdWhHM1RWS2lDN3JSTGYwNUozSWRYaUJhRW16ZnpyaTU5Sm1lQkVXQmRsQVZfOW1rNElON293dlUzMVBTR0ROaW1pdEhOckM1T2V1RzRxbkg4THZSLUhaMWxYY3hfZ0NSQXduQmUwVXFLZzdBS0htYVJ1eFRqQlZ4R1c1OTJicTZWNVBmQW9tQ0xnZTZVT2hOOFYxNkRDUXdYZVdkR3FWYThQOG5qSl9MQ1VPNC16LUk?oc=5": 1798486854.0566845,
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd19tdVU5MGM1S2JiWDcxMjFNb2FELW0zZ3k0M25xREg5cGF2SmcxV2g1M2tGUkt0dGw3MU9UNkVwTFF3ZGhzcERKUFY2NzN5X29LNDNBZDFqZkY3M1dXVkIwX3dqNzNwU1pNdjBqREw1Tl9YMjZ3aV8xdy1ZQzRjY3FNUzJLbWVwaTNwZkdOa2d4TXBHd1RuLXZ1eFVKLU1rRm5rMzBwMmdlTk44MWZKcXFXcFMwaUFjcENWOFFIQkxZR3VNSVlSS19n?oc=5": 1798486854.0566845
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd19tdVU5MGM1S2JiWDcxMjFNb2FELW0zZ3k0M25xREg5cGF2SmcxV2g1M2tGUkt0dGw3MU9UNkVwTFF3ZGhzcERKUFY2NzN5X29LNDNBZDFqZkY3M1dXVkIwX3dqNzNwU1pNdjBqREw1Tl9YMjZ3aV8xdy1ZQzRjY3FNUzJLbWVwaTNwZkdOa2d4TXBHd1RuLXZ1eFVKLU1rRm5rMzBwMmdlTk44MWZKcXFXcFMwaUFjcENWOFFIQkxZR3VNSVlSS19n?oc=5": 1798486854.0566845,
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSDBEb0thMEVIcS04a0h1NzVWVlQyLVl3eHloeVd4VVVucFdGbU5QNDNZUDRSNkdidTBWNWFyTWN5YXI4YUVlX0JnWWdGZ0QtRzc3YTJWTGNsZlZ6NWRCQVpqOTE0YVlkUGk3ajZ3MVNzdlFqNXE1TE1zcUM4VHNZc0UxOVlhS3NGU2F5MHVqUzZCT3FsVHN1LTB2bUNHVUhQVU9v?oc=5": 1798487451.1241872,
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRlNLOU5ERmw1X29RaFV0TlZkX2JqOEVNY2Facm81Wno1TVFiRTZzeXBPMnpJZDUtalBQeGIzanZFQVY0Q1FNTXM0UUp0TUdVUlBOa0wtdzlIaTNlQlpSMk8wR2c1WEZkdlVua0Vqa2N0WHA4UjBDSjFHUmdVekNlVXVoM3ZtcUw3cmo3d0NxTzhnNjhTX0tmb3FiSQ?oc=5": 1798487451.1241872
  },
  "queue": [
   {
@@ -1765,29 +1759,6 @@
    "hits": 1
   },
   {
-   "title": "चार देशको लिग खेलेका लुकोभिच भित्रिए वीरगञ्जमा",
-   "summary": "वीरगञ्ज अल स्टार्स एफसीले सर्बियाका २५ वर्षीय सेन्टर ब्याक लुका लुकोभिचलाई अनुबन्ध गरेको छ। ६ फिट ७ इन्च अग्ला लुकोभिचले आगामी नेपाल फुटबल लिग (एनएफएल) मा वीरगञ्जबाट खेल्ने भएका हुन्।",
-   "link": "https://www.setopati.com/sports/football/405874",
-   "source": "Setopati",
-   "ts": 1798458360,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "चार देशको लिग खेलेका लुकोभिच भित्रिए वीरगञ्जमा",
-   "en": "चार देशको लिग खेलेका लुकोभिच भित्रिए वीरगञ्जमा",
-   "ne": "चार देशको लिग खेलेका लुकोभिच भित्रिए वीरगञ्जमा",
-   "imp": 2,
-   "tags": [
-    "Birgunj",
-    "Football",
-    "फुटबल"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "20th Chitwan Elephant festival concludes with a picnic",
    "summary": "Narayangadh (Chitwan), Dec 28: The 20th Chitwan Elephant and Tourism Festival organised at Sauraha of Chitwan concluded...",
    "link": "https://risingnepaldaily.com/news/90347",
@@ -1834,30 +1805,6 @@
    "hits": 2
   },
   {
-   "title": "क्युबामा अमेरिकी आक्रमणले विश्व राजनीतिमा तरङ्ग",
-   "summary": "यो आक्रमण सन् १९६१ यता अमेरिकाले क्युबामाथि गरेको सबैभन्दा ठूलो प्रत्यक्ष सैन्य कारबाही हो ।",
-   "link": "https://www.ujyaaloonline.com/detail/134908",
-   "source": "Ujyaalo",
-   "ts": 1798458511,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/1-1798458386.JPG",
-   "lang": "ne",
-   "hl": "क्युबामा अमेरिकी आक्रमणले विश्व राजनीतिमा तरङ्ग",
-   "en": "क्युबामा अमेरिकी आक्रमणले विश्व राजनीतिमा तरङ्ग",
-   "ne": "क्युबामा अमेरिकी आक्रमणले विश्व राजनीतिमा तरङ्ग",
-   "imp": 3,
-   "tags": [
-    "Cuba",
-    "USA",
-    "Geopolitics",
-    "क्युबा"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "ऋणको सदुपयोग गरी दिगो विकास, पुँजी निर्माण र उत्पादकत्व वृद्धि गर्नुपर्नेमा जोड",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511591",
@@ -1878,29 +1825,6 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Art and fashion exhibition 'Stroke and Thread' opens in Kathmandu",
-   "summary": "Kathmandu An art exhibition titled 'Stroke and Thread - Where Art Meets Fashion' has opened at the Nepal Art Council in Babarmahal, Kathmandu, bringing together visual artists and fashion designers to explore the...",
-   "link": "https://english.onlinekhabar.com/art-and-fashion-exhibition-stroke-and-thread-opens-in-kathmandu.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798458457,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Exhibition-6-1024x578.jpg",
-   "lang": "en",
-   "hl": "Art and fashion exhibition 'Stroke and Thread' opens in Kathmandu",
-   "en": "Art and fashion exhibition 'Stroke and Thread' opens in Kathmandu",
-   "ne": "Art and fashion exhibition 'Stroke and Thread' opens in Kathmandu",
-   "imp": 2,
-   "tags": [
-    "Art",
-    "Fashion",
-    "Kathmandu"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -1925,29 +1849,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Wagle says government working to change economic structures driving inflation",
-   "summary": "Kathmandu, December 28 Finance Minister Dr Swarnim Wagle has said the government is moving beyond merely speaking out against rising prices and is working to change the economic structures that contribute to inflation....",
-   "link": "https://english.onlinekhabar.com/govt-change-structures-drive-inflation.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798458127,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Swarnim-wagle-1.jpg",
-   "lang": "en",
-   "hl": "Wagle says government working to change economic structures driving inflation",
-   "en": "Wagle says government working to change economic structures driving inflation",
-   "ne": "Wagle says government working to change economic structures driving inflation",
-   "imp": 3,
-   "tags": [
-    "Wagle",
-    "Inflation",
-    "Government"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "National Poetry Festival on January 4",
@@ -2015,29 +1916,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Bandipur to welcome New Year 2027 with a street festival",
-   "summary": "Damauli (Tanahun), Dec 28: A street food festival is being organized in Bandipur to welcome New Year 2027. The two-day f...",
-   "link": "https://risingnepaldaily.com/news/90343",
-   "source": "Rising Nepal",
-   "ts": 1798458365,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Bandipur to welcome New Year 2027 with a street festival",
-   "en": "Bandipur to welcome New Year 2027 with a street festival",
-   "ne": "Bandipur to welcome New Year 2027 with a street festival",
-   "imp": 2,
-   "tags": [
-    "Bandipur",
-    "StreetFestival",
-    "NewYear"
-   ],
-   "cat": "culture",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2694,7 +2572,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 2
+   "hits": 4
   },
   {
    "title": "उखुको न्यूनतम खरिद मूल्य वृद्धि गर्ने सहमति",
@@ -11900,7 +11778,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1798486861,
+ "updated": 1798487453,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
