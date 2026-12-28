@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511369": 1798281652.9428082,
-  "https://baahrakhari.com/detail/511368": 1798281652.9428082,
   "https://kathmandupost.com/world/2026/12/26/congo-says-ebola-outbreak-death-toll-tops-7-000": 1798282256.2187946,
   "https://baahrakhari.com/detail/511372": 1798282884.5309067,
   "https://www.setopati.com/politics/405715": 1798282884.5309067,
@@ -1624,7 +1622,8 @@
   "https://www.setopati.com/social/405865": 1798454452.0080163,
   "https://baahrakhari.com/detail/511570": 1798454452.0080163,
   "https://english.onlinekhabar.com/ciaa-files-corruption-case-against-deepak-malhotra-and-4-others-over-udayapur-cement-equipment-purchase.html": 1798454452.0080163,
-  "https://baahrakhari.com/detail/511569": 1798454452.0080163
+  "https://baahrakhari.com/detail/511569": 1798454452.0080163,
+  "https://gorkhapatraonline.com/news/234296": 1798455055.2818096
  },
  "queue": [
   {
@@ -1740,75 +1739,6 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "1,041 drivers penalized for violating traffic rules in Kathmandu Valley",
-   "summary": "KATHMANDU: A total of 1,041 drivers have been penalized for violating traffic rules across the Kathmandu Valley. According to the Kathmandu Valley Traffic Police Office, 105 drivers were penalized for speeding, while...",
-   "link": "https://english.khabarhub.com/2026/28/581240/",
-   "source": "Khabarhub EN",
-   "ts": 1798426238,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2025/11/Traffic-police-checking-drink-9-400x220.jpg",
-   "lang": "en",
-   "hl": "1,041 drivers penalized for violating traffic rules in Kathmandu Valley",
-   "en": "1,041 drivers penalized for violating traffic rules in Kathmandu Valley",
-   "ne": "1,041 drivers penalized for violating traffic rules in Kathmandu Valley",
-   "imp": 2,
-   "tags": [
-    "TrafficPolice",
-    "KathmanduValley",
-    "TrafficFines"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "हात्ती सुन्दरीको उपाधि समृद्धिकलीलाई",
-   "summary": "",
-   "link": "https://www.ujyaaloonline.com/detail/134887",
-   "source": "Ujyaalo",
-   "ts": 1798425940,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/hatti-1798425897.jpg",
-   "lang": "ne",
-   "hl": "हात्ती सुन्दरीको उपाधि समृद्धिकलीलाई",
-   "en": "हात्ती सुन्दरीको उपाधि समृद्धिकलीलाई",
-   "ne": "हात्ती सुन्दरीको उपाधि समृद्धिकलीलाई",
-   "imp": 2,
-   "tags": [
-    "ElephantBeautyPageant",
-    "Chitwan",
-    "हात्तीसुन्दरी"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Revisiting last week: Diplomacy, politics and challenges",
-   "summary": "KATHMANDU: The past week was marked by a series of significant developments that brought national security, diplomatic accountability, political stability and governance into public focus. While the tragic deaths of...",
-   "link": "https://english.khabarhub.com/2026/28/581154/",
-   "source": "Khabarhub EN",
-   "ts": 1798425909,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/weekly-1-400x220.jpg",
-   "lang": "en",
-   "hl": "Revisiting last week: Diplomacy, politics and challenges",
-   "en": "Revisiting last week: Diplomacy, politics and challenges",
-   "ne": "Revisiting last week: Diplomacy, politics and challenges",
-   "imp": 2,
-   "tags": [
-    "Diplomacy",
-    "Review",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -2493,29 +2423,6 @@
     "Birgunj",
     "Kolkata",
     "HindTerminals"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Construction costs rise nearly 9 percent in first quarter as labour wages surge",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjJnYUc4UUF4aFd3cXBiYkQxZmRKLUR6UDk0NHc3czVWdE1uLXgwZ0tPNVZIb2NPeHAzNWNzamk1MUs1Q0dTdzZseWgzWDJUWFNmd2JlOC0wME8tUHZGYTNETWhXeVlZbXhpQkh2REk5aVFveTJKWEdSQWstalJUM3NDWWNUeS1tXzFiZ2NIZXMxREZwVnNSVkYtakY0VHFtNVhTWVFEaVpOMnJPX2tabGo2Z01WS0FuT0lYaGM3bnE?oc=5",
-   "source": "myRepublica",
-   "ts": 1798425900,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Construction costs rise nearly 9 percent in first quarter as labour wages surge",
-   "en": "Construction costs rise nearly 9 percent in first quarter as labour wages surge",
-   "ne": "Construction costs rise nearly 9 percent in first quarter as labour wages surge",
-   "imp": 3,
-   "tags": [
-    "ConstructionCosts",
-    "Inflation",
-    "LabourWages"
    ],
    "cat": "economy",
    "val": 3,
@@ -5721,29 +5628,6 @@
    "hits": 2
   },
   {
-   "title": "Four fugitives wanted by Nepal brought back from UAE",
-   "summary": "Kathmandu, December 28 Four fugitives facing Interpol Red Notices have been arrested in the United Arab Emirates (UAE) and brought back to Nepal. According to Nepal Police, they were arrested and returned through a...",
-   "link": "https://english.onlinekhabar.com/four-fugitives-wanted-by-nepal.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798452620,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Nepali-in-UAE-arrested-1.jpg",
-   "lang": "en",
-   "hl": "Four fugitives wanted by Nepal brought back from UAE",
-   "en": "Four fugitives wanted by Nepal brought back from UAE",
-   "ne": "Four fugitives wanted by Nepal brought back from UAE",
-   "imp": 3,
-   "tags": [
-    "Fugitives",
-    "UAE",
-    "Crime"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "अमेरिकी हमलापछि क्युबाले भन्यो- हामी जित्नेछौं",
    "summary": "क्युबाको सञ्चार मन्त्रालयले अमेरिकी आक्रमण अन्तर्राष्ट्रिय कानुनको उल्लंघन भएको जनाएको छ।",
    "link": "https://www.setopati.com/politics/405864",
@@ -6085,7 +5969,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Finance Committee seeks explanation from Investment Board over delayed projects",
@@ -6318,17 +6202,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797849661.9012363,
-   "en": "Nepali children born abroad face passport renewal hurdles due to ID rule",
-   "ne": "Nepali children born abroad face passport renewal hurdles due to ID rule",
-   "link": "https://theannapurnaexpress.com/story/69789",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797850260.4181828,
    "en": "विपक्षीको समावेदनमा प्रतिनिधिसभाको विशेष अधिवेशन बुधबार दिउँसो २ बजे बस्दै",
@@ -14919,10 +14792,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798455062.7442765,
+   "en": "Four Interpol Red Notice fugitives arrested in UAE and returned to Nepal on Dec 27",
+   "ne": "Four Interpol Red Notice fugitives arrested in UAE and returned to Nepal on Dec 27",
+   "link": "https://english.onlinekhabar.com/four-fugitives-wanted-by-nepal.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798454461,
- "pending_since": null,
+ "updated": 1798455064,
+ "pending_since": 1798455055.2818096,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
