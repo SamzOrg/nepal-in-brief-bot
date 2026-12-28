@@ -1492,32 +1492,10 @@
   "https://kathmandupost.com/columns/2026/12/27/ai-enters-the-maths-maze": 1798419684.9859207,
   "https://gorkhapatraonline.com/news/234229": 1798419684.9859207,
   "https://gorkhapatraonline.com/news/234228": 1798419684.9859207,
-  "https://gorkhapatraonline.com/news/234227": 1798419684.9859207
+  "https://gorkhapatraonline.com/news/234227": 1798419684.9859207,
+  "https://baahrakhari.com/detail/511482": 1798420247.3071313
  },
  "queue": [
-  {
-   "title": "पशु विज्ञान पठनपाठनका लागि छलफल",
-   "summary": "कैलाली, पुस १२ गते । कैलालीमा पशु विज्ञानको पठनपाठन सञ्चालन गर्नका लागि प्रदेश सरकार, सुदूरपश्चिम विश्वविद्यालय र पशु स्वास्थ्य तथा पशु व्यवसायी परिषद्बिच छलफल भएको छ । टीकापुरस्थि...",
-   "link": "https://gorkhapatraonline.com/news/234219",
-   "source": "Gorkhapatra",
-   "ts": 1798391112,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398518/conversions/Pashu-bigyan.-2222-original.jpg",
-   "lang": "ne",
-   "hl": "पशु विज्ञान पठनपाठनका लागि छलफल",
-   "en": "पशु विज्ञान पठनपाठनका लागि छलफल",
-   "ne": "पशु विज्ञान पठनपाठनका लागि छलफल",
-   "imp": 2,
-   "tags": [
-    "Veterinary",
-    "Education",
-    "पशुविज्ञान"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "Tag",
    "summary": "",
@@ -2185,29 +2163,6 @@
    "hits": 1
   },
   {
-   "title": "Police name former chief justice Rana as 'shadow operator' in alleged court-fixing network",
-   "summary": "Investigation report alleges Rana used Inam Sapkota to approach litigants, influence pending cases and collect money, but does not specify the amounts he received or his role in securing particular court orders.",
-   "link": "https://kathmandupost.com/national/2026/12/28/police-name-former-chief-justice-rana-as-shadow-operator-in-alleged-court-fixing-network",
-   "source": "Kathmandu Post",
-   "ts": 1798405285.9468682,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police name former chief justice Rana as 'shadow operator' in alleged court-fixing network",
-   "en": "Police name former chief justice Rana as 'shadow operator' in alleged court-fixing network",
-   "ne": "Police name former chief justice Rana as 'shadow operator' in alleged court-fixing network",
-   "imp": 3,
-   "tags": [
-    "Police",
-    "Rana",
-    "ShadowOperator"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "कञ्चनजङ्घा महिला गोल्डकप पुस २८ देखि",
    "summary": "ताप्लेजुङ, पुस १३ गते । ताप्लेजुङमा कञ्चनजङ्घा (सेसेलुङ) महिला गोल्डकप प्रतियोगिता आगामी पुस २८ गतेदेखि सञ्चालन हुने भएको छ । फुङलिङस्थित भानुजन माध्यमिक विद्यालयको खेलमैदानमा माघ...",
    "link": "https://gorkhapatraonline.com/news/234232",
@@ -2433,17 +2388,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797814899.6147616,
-   "en": "DoTM introduced 11 measures for safer public transport, but problems persist",
-   "ne": "DoTM introduced 11 measures for safer public transport, but problems persist",
-   "link": "https://kathmandupost.com/editorial/2026/12/20/nepalis-need-safer-more-reliable-public-transport-now",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797815454.4273365,
    "en": "विश्वकप ग्लोबल क्वालिफायर प्लेअफको अन्तिम खेलमा आज नेपाल र कुवेत भिड्दै",
@@ -11034,10 +10978,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798420260.5224657,
+   "en": "Police name ex-CJ Rana as shadow operator in alleged court-fixing network",
+   "ne": "Police name ex-CJ Rana as shadow operator in alleged court-fixing network",
+   "link": "https://kathmandupost.com/national/2026/12/28/police-name-former-chief-justice-rana-as-shadow-operator-in-alleged-court-fixing-network",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798419699,
- "pending_since": null,
+ "updated": 1798420262,
+ "pending_since": 1798420247.3071313,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
