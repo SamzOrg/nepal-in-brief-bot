@@ -1689,32 +1689,10 @@
   "https://baahrakhari.com/detail/511618": 1798479074.6329277,
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSjFqNVV4Q2lIYlJlS3dYT3F2c05VT3dFYzQ4UEZHMzc3TjUxMnRkRmNGWU0wZWgyUWRwaVE1THlaMEpjMnYtVGNBSVlfSFRxWVp2WXhielRydHM3ZGNQbEE0bFNVMFV2cWV4TnlwbENyRzdSMjlaMlgtQWkwRE8wdkhjR3Q3SjF4YzlXV1lxZ2hYQkVBTndlOXZwWVR4Q2dfa1ZYOU1KQTIzZEVOZWlDYkdDTE1IWXlVbG5DLXBSa1lRLTZHaExUVl93OUphcjA?oc=5": 1798479074.6329277,
   "https://gorkhapatraonline.com/news/234323": 1798479074.6329277,
-  "https://www.setopati.com/social/405894": 1798481456.754195
+  "https://www.setopati.com/social/405894": 1798481456.754195,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXlvaUs3Zk1lVXF5ZDUyQ1E5U1N3MUlwdXUzemFrZHhRSUhWX2JkLUppbE52YjBmbl9nMjRSaUhTSGZ3T1pfSDFZbmR3dVV3VF8wYUIwVnFTOHFmTTdPQ1lKREU1bXd4UzdxRHZqTVJJMEJCeW9NZjJEV0xGVEJsd0xCTG12QWJvekl1Z0pHTHRfSmxkYWJrSzJkcDdnTGQ1Si15QURLbktuWGs?oc=5": 1798482068.0137165
  },
  "queue": [
-  {
-   "title": "पहिरो पीडितलाई स्थानान्तरण गर्न मन्त्री लम्सालको निर्देशन",
-   "summary": "नवलपुर, पुस १३ गते । पूर्वाधार विकास मन्त्री सुनील लम्सालले पहिरोको उच्च जोखिममा रहेको हुप्सेकोट-५ को राम्चेका पहिरोपीडितलाई स्थानान्तरणको प्रक्रिया तत्काल अघि बढाउन स्थानीय तह र ज...",
-   "link": "https://gorkhapatraonline.com/news/234295",
-   "source": "Gorkhapatra",
-   "ts": 1798452835,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398624/conversions/Mintri-Sunil-Lamsal-original.jpg",
-   "lang": "ne",
-   "hl": "पहिरो पीडितलाई स्थानान्तरण गर्न मन्त्री लम्सालको निर्देशन",
-   "en": "पहिरो पीडितलाई स्थानान्तरण गर्न मन्त्री लम्सालको निर्देशन",
-   "ne": "पहिरो पीडितलाई स्थानान्तरण गर्न मन्त्री लम्सालको निर्देशन",
-   "imp": 3,
-   "tags": [
-    "Landslide",
-    "Lamsal",
-    "पहिरो"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "समाजवादी क्रान्तिको दिशामा अघि बढ्नुपर्नेमा झलनाथको जोड",
    "summary": "",
@@ -1780,29 +1758,6 @@
     "Nepal"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Remembering Mahanta Thakur: A Tribute on His Thirteenth Day",
-   "summary": "Today marks the thirteenth day since senior politician Mahanta Thakurji left his mortal body, which is his Punyatithi. In the...",
-   "link": "http://english.ratopati.com/story/92326/my-salvation-long-live-madhes",
-   "source": "Ratopati EN",
-   "ts": 1798452900,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/mahantha_j8glY2t4wc.webp",
-   "lang": "en",
-   "hl": "Remembering Mahanta Thakur: A Tribute on His Thirteenth Day",
-   "en": "Remembering Mahanta Thakur: A Tribute on His Thirteenth Day",
-   "ne": "Remembering Mahanta Thakur: A Tribute on His Thirteenth Day",
-   "imp": 2,
-   "tags": [
-    "MahantaThakur",
-    "Tribute",
-    "Nepal"
-   ],
-   "cat": "culture",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3504,7 +3459,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सूचना आयोगको प्रवक्तामा पाण्डे",
@@ -12823,8 +12778,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1798481460,
- "pending_since": null,
+ "updated": 1798482070,
+ "pending_since": 1798482068.0137165,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
