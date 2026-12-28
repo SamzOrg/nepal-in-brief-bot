@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511321": 1798263648.0408123,
-  "https://baahrakhari.com/detail/511320": 1798263648.0408123,
   "https://baahrakhari.com/detail/511322": 1798264251.6429102,
   "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1CSXZtN21ITVJPV2lRX3Y3N2kyV0dyMC1VSzJ6aFlmNE9Tdy1rX054T0NBSk8tLWVjZ0djWHpXNWlvWmNZMnR2eXJuQjRYNVpw?oc=5": 1798264251.6429102,
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYzNaX3ZSNjQ5WER4Y0NYSjJRUktueENIU2FPUWt4T3VnMWprc3ptc1V1cVBwb3plVmtWLTVlZEhacW9XVGU4cnh2REtZdVJWQ3I1WDVZbGJVdXRncHhyZllGOWU4RVhCeC1VUTJZeDhaTFNrODR4V2FhaGk2OThRNnljbWZvd3NPdHlJMFBlZ0JNQXVYNFlhYmNPaVVMeG1LbHFkMy0zOWluX0tpekJPSUZPNHRyZnVzMTg1eF91R3ZoYmozVlE?oc=5": 1798264251.6429102,
@@ -1460,7 +1458,8 @@
   "http://english.ratopati.com/story/92307/the-price-of-gold-and-silver-has-dropped-what-is-the-trading-price-today": 1798435872.1592627,
   "https://baahrakhari.com/detail/511504": 1798435872.1592627,
   "https://www.setopati.com/opinion/405794": 1798435872.1592627,
-  "http://english.ratopati.com/story/92306/hospitals-flooded-with-patients-after-four-day-holiday": 1798435872.1592627
+  "http://english.ratopati.com/story/92306/hospitals-flooded-with-patients-after-four-day-holiday": 1798435872.1592627,
+  "https://gorkhapatraonline.com/news/234271": 1798436448.6665423
  },
  "queue": [
   {
@@ -3770,29 +3769,6 @@
    "hits": 1
   },
   {
-   "title": "Surveillance of opposition leaders raises concerns over misuse of security agencies",
-   "summary": "Kathmandu, December 28 Nepali Congress president Gagan Kumar Thapa was followed by a motorcycle rider for several days in what his secretariat described as suspicious circumstances. Wherever Thapa went, the motorcyclist...",
-   "link": "https://english.onlinekhabar.com/surveillance-opposition-raises-concern.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798435303,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Gagan-Thapa-7-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "Surveillance of opposition leaders raises concerns over misuse of security agencies",
-   "en": "Surveillance of opposition leaders raises concerns over misuse of security agencies",
-   "ne": "Surveillance of opposition leaders raises concerns over misuse of security agencies",
-   "imp": 3,
-   "tags": [
-    "Surveillance",
-    "Opposition",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Petition calls for Rs 2.5 million insurance and social security for Nepal's high-altitude workers",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa0pQRXNEM1ZwZ05pLXJmeXE0QUVfZ1RiM0FWb2tCaDNPRl84cmVmLUE1M1dSZ0xVYzFmbTMwS3RyZHA2MmZJbXdIdFduSWsyRzRYekRNVmhHRy1raXJ5OVdnQ2NvcmNLcTgxNzFlQTYycU5KeVBZVHZ0U2lRV1BORUc0SUdBOEZBUEtIQ2w4a05NT2prVU5Gc05pZlJrLTlPOUh2WUpNWE9SMGUxdjA3bzlVS3Y3OHo3OG9pVVNqVkdlLUJkVWJla3pCRmZ3S1lDcTlv?oc=5",
@@ -3979,17 +3955,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797831076.266873,
-   "en": "सल्यानमा जिपको ठक्करले ३० वर्षीय खेमराज खत्रीलाई अण्डकोषको चोट, मध्यम अवस्था, उपचार जारी",
-   "ne": "सल्यानमा जिपको ठक्करले ३० वर्षीय खेमराज खत्रीलाई अण्डकोषको चोट, मध्यम अवस्था, उपचार जारी",
-   "link": "https://www.setopati.com/social/405312",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "accident"
-  },
   {
    "ts": 1797831661.3283157,
    "en": "Temporary vehicle crossing opened over Budhi Gandaki River in Gorkha",
@@ -12580,10 +12545,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798436454.7969337,
+   "en": "NC President Gagan Thapa Followed by Intelligence Officer on Motorcycle in Lalitpur",
+   "ne": "NC President Gagan Thapa Followed by Intelligence Officer on Motorcycle in Lalitpur",
+   "link": "https://english.onlinekhabar.com/surveillance-opposition-raises-concern.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798435898,
- "pending_since": null,
+ "updated": 1798436455,
+ "pending_since": 1798436448.6665423,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
