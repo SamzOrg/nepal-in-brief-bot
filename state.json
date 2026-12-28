@@ -1471,7 +1471,10 @@
   "http://english.ratopati.com/story/92297/15-year-old-vaibhav-breaks-sachin-tendulkars-record-again-indias-clean-sweep": 1798425071.1751006,
   "https://www.setopati.com/politics/405797": 1798425071.1751006,
   "https://baahrakhari.com/detail/511487": 1798425653.1454375,
-  "https://theannapurnaexpress.com/story/69990": 1798425653.1454375
+  "https://theannapurnaexpress.com/story/69990": 1798425653.1454375,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmdzbk9nSzJiNHVJWWp4NEd5WDhtcTFXbVBmWWRhNjlNV1VJLVRMWnlEeVMtdWhLSE1GZk1xYWw5eC0zT2hFZV9IUTNkLVBBaDFIMllnczBnNGVfUDMzTlZqLS1ncTBHRVpvOFVmdlUxcmozdXBiU0t3SWlUNDVWOVdaQkpWZUJrNEM1bFpqbmc2cFNqU2wwcDFIRmJHMVV0dFc0TzBQYlNDWThkV3dGM3ZB?oc=5": 1798426250.451881,
+  "https://english.khabarhub.com/2026/28/581208/": 1798426250.451881,
+  "https://gorkhapatraonline.com/news/234248": 1798426250.451881
  },
  "queue": [
   {
@@ -2975,17 +2978,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797820854.51682,
-   "en": "Balen Shah Wanted Nepal To Do It Alone: How Pride And China's Silence Worsened August Floods",
-   "ne": "Balen Shah Wanted Nepal To Do It Alone: How Pride And China's Silence Worsened August Floods",
-   "link": "https://www.news18.com/world/balen-shah-wanted-nepal-to-do-it-alone-how-pride-and-chinas-silence-worsened-august-floods-ws-l-10475900.html",
-   "source": "News18",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797821468.9748843,
    "en": "Surya Nepal Tour 2026-27 Announced With Rs8.66 Million Prize Pool",
@@ -11565,9 +11557,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798426256.1811798,
+   "en": "बाँकेको नरैनापुरमा ई-रिक्सा र मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु",
+   "ne": "बाँकेको नरैनापुरमा ई-रिक्सा र मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु",
+   "link": "https://gorkhapatraonline.com/news/234248",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798425656,
+ "updated": 1798426258,
  "pending_since": 1798425071.1751006,
  "fb_blocks": [
   1790350880.4125228,
