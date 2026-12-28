@@ -1893,29 +1893,6 @@
    "hits": 2
   },
   {
-   "title": "सार्वजनिक ऋण लिँदा उत्पादकत्वमा ध्यान दिइएन : विज्ञ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511616",
-   "source": "Baahrakhari",
-   "ts": 1798474012,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सार्वजनिक ऋण लिँदा उत्पादकत्वमा ध्यान दिइएन : विज्ञ",
-   "en": "सार्वजनिक ऋण लिँदा उत्पादकत्वमा ध्यान दिइएन : विज्ञ",
-   "ne": "सार्वजनिक ऋण लिँदा उत्पादकत्वमा ध्यान दिइएन : विज्ञ",
-   "imp": 3,
-   "tags": [
-    "PublicDebt",
-    "Productivity",
-    "ExpertComment"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "काठमाडौँमा गैरकानुनी बसोबास गरिरहेका १४ बङ्गलादेशी पक्राउ",
    "summary": "काठमाडौँ, पुस १३ गते । सशस्त्र प्रहरी बलले काठमाडौँ उपत्यकाका विभिन्न स्थानमा गैरकानुनी रुपमा बसोबास गरिरहेका १४ जना शङ्कास्पद बङ्गलादेशी नागरिकलाई आज नियन्त्रणमा लिएको छ ।नियन्त्र...",
    "link": "https://gorkhapatraonline.com/news/234325",
@@ -2054,17 +2031,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797894123.959496,
-   "en": "Manaj Gurung Elected President of Nepali Congress Kaski",
-   "ne": "Manaj Gurung Elected President of Nepali Congress Kaski",
-   "link": "http://english.ratopati.com/story/91791/manoj-gurung-elected-as-kaski-congress-president",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797894690.5293686,
    "en": "टेन्टबाट सुरक्षित स्थानतर्फ सारिँदै बाढी प्रभावित",
@@ -10655,9 +10621,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798499457.1649098,
+   "en": "सार्वजनिक ऋणको आकारभन्दा उत्पादकत्व र आयोजनाको तयारीमा ध्यान नदिएको विज्ञहरूको निष्कर्ष",
+   "ne": "सार्वजनिक ऋणको आकारभन्दा उत्पादकत्व र आयोजनाको तयारीमा ध्यान नदिएको विज्ञहरूको निष्कर्ष",
+   "link": "https://baahrakhari.com/detail/511616",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798498895,
+ "updated": 1798499458,
  "pending_since": 1798498891.9940472,
  "fb_blocks": [
   1790350880.4125228,
