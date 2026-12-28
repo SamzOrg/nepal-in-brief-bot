@@ -1468,7 +1468,9 @@
   "https://gorkhapatraonline.com/news/234227": 1798419684.9859207,
   "https://baahrakhari.com/detail/511482": 1798420247.3071313,
   "https://baahrakhari.com/detail/511483": 1798421469.1320362,
-  "http://english.ratopati.com/story/92296/preparations-to-remove-18-uncontacted-police-personnel-from-service": 1798421469.1320362
+  "http://english.ratopati.com/story/92296/preparations-to-remove-18-uncontacted-police-personnel-from-service": 1798421469.1320362,
+  "https://gorkhapatraonline.com/news/234240": 1798422014.097514,
+  "https://baahrakhari.com/detail/511484": 1798422014.097514
  },
  "queue": [
   {
@@ -1600,7 +1602,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "आज र भोलि वर्षासँगै बाक्लो हिउँ पर्ने सम्भावना",
@@ -2318,17 +2320,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797816683.122324,
-   "en": "Nepal Premier League 2025 Venues and Grounds",
-   "ne": "Nepal Premier League 2025 Venues and Grounds",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORXc5S2g3YkRYNmJYbHowOFZ1anlCZGxKYlVZSVE4LUk0ZmQ5aGpTX2JFVllZOVJ0Qm9UTEQzZGs3a1RHcVUzbzMxOTNZcGloYkJBWVVwbXB5dTZFclhYSFRzQ1B5dWJrb2s5bmp0bWg4RXRuUXVWMnZMR2tyOWZTV2FyNDg?oc=5",
-   "source": "Cricbuzz",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797817254.3755531,
    "en": "Kathmandu district court begins dedicated benches for cooperatives fraud cases",
@@ -10919,9 +10910,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798422022.042948,
+   "en": "बंगलादेशको जसोरमा गोली लागेर प्रहरी सब-इन्स्पेक्टरको मृत्यु, ६ घाइते",
+   "ne": "बंगलादेशको जसोरमा गोली लागेर प्रहरी सब-इन्स्पेक्टरको मृत्यु, ६ घाइते",
+   "link": "https://baahrakhari.com/detail/511484",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798421479,
+ "updated": 1798422023,
  "pending_since": 1798420247.3071313,
  "fb_blocks": [
   1790350880.4125228,
