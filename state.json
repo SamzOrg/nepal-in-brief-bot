@@ -1688,52 +1688,6 @@
  },
  "queue": [
   {
-   "title": "Government Efforts to Control Inflation Highlight Persistent Price Pressures",
-   "summary": "Kathmandu. Despite the long list of efforts made by the government to control inflation, the statistics presented by the Minister...",
-   "link": "http://english.ratopati.com/story/92338/the-ministers-data-shows-a-picture-of-inflation",
-   "source": "Ratopati EN",
-   "ts": 1798469100,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/dipak-shah_FW7zN9UTqU.webp",
-   "lang": "en",
-   "hl": "Government Efforts to Control Inflation Highlight Persistent Price Pressures",
-   "en": "Government Efforts to Control Inflation Highlight Persistent Price Pressures",
-   "ne": "Government Efforts to Control Inflation Highlight Persistent Price Pressures",
-   "imp": 3,
-   "tags": [
-    "Inflation",
-    "PricePressures",
-    "NepalEconomy"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "संकेत सुखद् छैन, लोकतन्त्र र यो सरकार सँगसँगै लामो जाने देखिँदैन",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511607",
-   "source": "Baahrakhari",
-   "ts": 1798468320,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "संकेत सुखद् छैन, लोकतन्त्र र यो सरकार सँगसँगै लामो जाने देखिँदैन",
-   "en": "संकेत सुखद् छैन, लोकतन्त्र र यो सरकार सँगसँगै लामो जाने देखिँदैन",
-   "ne": "संकेत सुखद् छैन, लोकतन्त्र र यो सरकार सँगसँगै लामो जाने देखिँदैन",
-   "imp": 3,
-   "tags": [
-    "लोकतन्त्र",
-    "सरकार",
-    "NepalPolitics"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "From Nepal to Venezuela, Devastating Natural Disasters Claimed Thousands of Lives in 2026",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZEhCcFl4YzZzQlV6YmZuQk5tZU41U2NsV1MxNUlfRGlfN19FUWpheVo3bk4tdkNMc0xZZGtmMFJ4QVI3WkRxTDBGT3doNnhZUFAzLXdNanhzdVczNVR2NThwdU1yQkkyYUI2MHF6dzViN1NaeldjQllHNUxsQnVCcGo0clg1ajhhWGNrNnJmQ2dPRFlzdkZrUVJ1SEg1Y3VFX1VKd3phclVWbG1kUjlkUzFnX2lwbHN1?oc=5",
@@ -2096,17 +2050,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797892304.018755,
-   "en": "Nepal's senior political leader Mahantha Thakur passes away",
-   "ne": "Nepal's senior political leader Mahantha Thakur passes away",
-   "link": "https://newsonair.gov.in/nepals-senior-political-leader-mahantha-thakur-passes-away/",
-   "source": "News On AIR",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797892898.672961,
    "en": "Supreme Court Orders Gandaki CM Pandey to Take Vote of Confidence Within 30 Days",
@@ -10697,9 +10640,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798497654.8959053,
+   "en": "Nepal's Annual Consumer Inflation Reaches 6.08 Percent, Says Minister Shah",
+   "ne": "Nepal's Annual Consumer Inflation Reaches 6.08 Percent, Says Minister Shah",
+   "link": "http://english.ratopati.com/story/92338/the-ministers-data-shows-a-picture-of-inflation",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798497079,
+ "updated": 1798497655,
  "pending_since": 1798495852.558743,
  "fb_blocks": [
   1790350880.4125228,
