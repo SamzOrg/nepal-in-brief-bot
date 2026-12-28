@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMifkFVX3lxTE5nWXJ4Nzhqb3B1U0E3TXZLSjFldUxlSjFlWnhPLThiVU5QRk5GeTdWTExkM0VsYmNKRTlsXzJFSXlmdURzUHp1TTBlY0JCNEk4WXRUWTRSaVUzU0pDZGVnRzBGNnZmVTU4ZHd3Z2llZGdiQU50eHZaWVZmWk5Bdw?oc=5": 1798319448.5005374,
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVGJGOTV6WnhvNzB2VVUzRnVoUTFQRnRadDc4dWpwd3NPai00SWhSdFpxd3h0dUF6bXlKRGpISVBvQUdVQ25VRGo1aGlzUkR5Nl9BeU5senFYNThJcHV4RUQ1Q1ZqYlZVTWc1Z0JZbGJlY1o2OTVvWm1qNnp0WFh2Q0hFanRXdkFKeFE?oc=5": 1798321851.624596,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE92TnV1NnZfVEFYcllDMkI2VzRzckJNcTYtVkRENXpJNklaWFN5MVl2QXdjNDlMdzNZQ3BJXzFjbVhzWEtSUFVmQVllSi1xd1ItdEc5SGE3TjZzTDFnTldhZ0VtRFYtSEFocXZOTnJraTJYZGRqR3ZLcmlJcy1IZw?oc=5": 1798324874.318247,
   "https://www.gorkhapatraonline.com/news/234096": 1798328472.5930104,
@@ -1779,29 +1778,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "शैक्षिक समानताका लागि गोल्छा ग्रुपको दीर्घकालीन प्रतिबद्धता, टिच फर नेपालसँगको सहकार्यलाई निरन्तरता",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511600",
-   "source": "Baahrakhari",
-   "ts": 1798463197,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "शैक्षिक समानताका लागि गोल्छा ग्रुपको दीर्घकालीन प्रतिबद्धता, टिच फर नेपालसँगको सहकार्यलाई निरन्तरता",
-   "en": "शैक्षिक समानताका लागि गोल्छा ग्रुपको दीर्घकालीन प्रतिबद्धता, टिच फर नेपालसँगको सहकार्यलाई निरन्तरता",
-   "ne": "शैक्षिक समानताका लागि गोल्छा ग्रुपको दीर्घकालीन प्रतिबद्धता, टिच फर नेपालसँगको सहकार्यलाई निरन्तरता",
-   "imp": 2,
-   "tags": [
-    "GolchhaGroup",
-    "TeachForNepal",
-    "Education"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Cholendra, Inam give conflicting accounts of relationship in money laundering case",
@@ -11321,8 +11297,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1798491688,
- "pending_since": null,
+ "updated": 1798492259,
+ "pending_since": 1798492257.9156024,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
