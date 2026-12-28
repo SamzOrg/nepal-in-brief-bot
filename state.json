@@ -1,23 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511325": 1798264882.2724977,
-  "https://baahrakhari.com/detail/511324": 1798264882.2724977,
-  "https://www.setopati.com/politics/405699": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234052": 1798264882.2724977,
-  "https://baahrakhari.com/detail/511323": 1798264882.2724977,
-  "https://risingnepaldaily.com/news/90248": 1798264882.2724977,
-  "https://english.khabarhub.com/2026/26/581054/": 1798264882.2724977,
-  "https://www.ujyaaloonline.com/detail/134833": 1798264882.2724977,
-  "https://kathmandupost.com/money/2026/12/26/commercial-banks-emerge-as-investors-shift-away-from-hydropower-stocks": 1798264882.2724977,
-  "https://www.setopati.com/kinmel/others/405698": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234051": 1798264882.2724977,
-  "https://www.ujyaaloonline.com/detail/134832": 1798264882.2724977,
-  "https://www.setopati.com/politics/405697": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234050": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234018": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234049": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234048": 1798264882.2724977,
-  "https://gorkhapatraonline.com/news/234047": 1798264882.2724977,
   "https://baahrakhari.com/detail/511328": 1798265447.6275272,
   "https://baahrakhari.com/detail/511326": 1798265447.6275272,
   "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zYzEyLV9ERlIxX0J1SWlUREFLSktoVFF2amNNaDQ4c2RnckhwRVgzYkxkd0hMalNVUV9UeF93Ml81N01DVGY3bGwtbnR6d3o3c2NDdXZyLVZjdw?oc=5": 1798265447.6275272,
@@ -1481,7 +1463,10 @@
   "https://gorkhapatraonline.com/news/234268": 1798437051.990052,
   "https://baahrakhari.com/detail/511507": 1798437051.990052,
   "https://gorkhapatraonline.com/news/234267": 1798437051.990052,
-  "https://gorkhapatraonline.com/news/234266": 1798437051.990052
+  "https://gorkhapatraonline.com/news/234266": 1798437051.990052,
+  "https://www.setopati.com/politics/405814": 1798437689.9627297,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tWFR4QnlUejJ1UFdGRkJ5N2UzWVJ4TllySG1heWszOFlzUzlNTVNmN1ludE9TZ2pXM0hYVi1ZbmpPWnlVMkY1SFQ4RVBVSkxEREhoa183M2RfVC1vMVhqMzljLVVZXy1MbkNMUXgxTDB6dmV3SlJQazNfb1FpT0k?oc=5": 1798437689.9627297,
+  "https://baahrakhari.com/detail/511514": 1798437689.9627297
  },
  "queue": [
   {
@@ -4023,29 +4008,6 @@
    "hits": 1
   },
   {
-   "title": "Kathmandu Ranks Second Most Polluted City Globally",
-   "summary": "Kathmandu. Kathmandu has ranked second in the list of the world's most polluted cities. According to the real-time data of...",
-   "link": "http://english.ratopati.com/story/92312/kathmandus-air-quality-reaches-extremely-unhealthy-level",
-   "source": "Ratopati EN",
-   "ts": 1798436420,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kathmandu-pollution_8PTSFrm8Qo.webp",
-   "lang": "en",
-   "hl": "Kathmandu Ranks Second Most Polluted City Globally",
-   "en": "Kathmandu Ranks Second Most Polluted City Globally",
-   "ne": "Kathmandu Ranks Second Most Polluted City Globally",
-   "imp": 4,
-   "tags": [
-    "Pollution",
-    "Kathmandu",
-    "AirQuality"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Chitwan National Park fits wild elephant Dhrube with satellite radio collar again",
    "summary": "Kathmandu, December 28 Chitwan National Park has fitted a satellite radio collar on Dhrube, a wild male elephant living in the park, after the animal discarded its previously installed collar. The elephant was darted...",
    "link": "https://english.onlinekhabar.com/chitwan-national-park-collar-dhurbe.html",
@@ -4113,7 +4075,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "CPN-UML Chairman KP Sharma Oli Expresses Dissatisfaction with Current Government's Performance",
@@ -4321,20 +4283,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "बंगलादेशमा गोलीबारी : मृतकको संख्या तीन पुग्यो",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511514",
+   "source": "Baahrakhari",
+   "ts": 1798437610,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "बंगलादेशमा गोलीबारी : मृतकको संख्या तीन पुग्यो",
+   "en": "बंगलादेशमा गोलीबारी : मृतकको संख्या तीन पुग्यो",
+   "ne": "बंगलादेशमा गोलीबारी : मृतकको संख्या तीन पुग्यो",
+   "imp": 1,
+   "tags": [
+    "Bangladesh",
+    "Protest",
+    "गोलीबारी"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797832259.16733,
-   "en": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली देशका ७५३ वटै पालिकामा विस्तार गरिने",
-   "ne": "प्रभावमा आधारित मौसम पूर्वानुमान प्रणाली देशका ७५३ वटै पालिकामा विस्तार गरिने",
-   "link": "https://www.ujyaaloonline.com/detail/134659",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797832891.592983,
    "en": "UN Peacekeeping Mission in Lebanon to End After 68 Years; 554 Nepali Soldiers to Return Home",
@@ -12925,10 +12899,21 @@
    "n_ig": 0,
    "brk": true,
    "cat": "politics"
+  },
+  {
+   "ts": 1798437697.0092924,
+   "en": "Kathmandu Ranks Second Most Polluted City Globally with AQI 244",
+   "ne": "Kathmandu Ranks Second Most Polluted City Globally with AQI 244",
+   "link": "http://english.ratopati.com/story/92312/kathmandus-air-quality-reaches-extremely-unhealthy-level",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798437062,
- "pending_since": null,
+ "updated": 1798437697,
+ "pending_since": 1798437689.9627297,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
