@@ -1547,7 +1547,8 @@
   "https://baahrakhari.com/detail/511544": 1798444907.9332428,
   "https://english.onlinekhabar.com/shangri-la-literature-festival-2.html": 1798444907.9332428,
   "https://baahrakhari.com/detail/511543": 1798444907.9332428,
-  "https://baahrakhari.com/detail/511542": 1798444907.9332428
+  "https://baahrakhari.com/detail/511542": 1798444907.9332428,
+  "https://www.setopati.com/politics/405838": 1798445450.2904136
  },
  "queue": [
   {
@@ -4550,7 +4551,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "बंगलादेशद्वारा सीमा नाकामा सेना र थुनुवा गाडी तैनाथ",
@@ -5436,30 +5437,6 @@
     "चलचित्र"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अध्यादेशबाट सरकार चलाउनु सदन र जनमतको अपमान हो : आरेन राई",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511546",
-   "source": "Baahrakhari",
-   "ts": 1798444799,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अध्यादेशबाट सरकार चलाउनु सदन र जनमतको अपमान हो : आरेन राई",
-   "en": "अध्यादेशबाट सरकार चलाउनु सदन र जनमतको अपमान हो : आरेन राई",
-   "ne": "अध्यादेशबाट सरकार चलाउनु सदन र जनमतको अपमान हो : आरेन राई",
-   "imp": 4,
-   "tags": [
-    "ArenRai",
-    "Ordinance",
-    "Parliament",
-    "संसद"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -14409,10 +14386,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798445453.725559,
+   "en": "अध्यादेशबाट सरकार चलाउनु जनमतको अपमान हो : आरेन राई",
+   "ne": "अध्यादेशबाट सरकार चलाउनु जनमतको अपमान हो : आरेन राई",
+   "link": "https://baahrakhari.com/detail/511546",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798444918,
- "pending_since": null,
+ "updated": 1798445455,
+ "pending_since": 1798445450.2904136,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
