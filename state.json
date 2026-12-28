@@ -1,13 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234100": 1798304485.6932318,
-  "https://baahrakhari.com/detail/511388": 1798304485.6932318,
-  "https://www.setopati.com/art/bollywood/405732": 1798304485.6932318,
-  "https://theannapurnaexpress.com/story/69954": 1798304485.6932318,
-  "https://kathmandupost.com/world/2026/12/26/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it": 1798304485.6932318,
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSHVPdHNGT3BUaHFHSm1ya3RkX1BXZnhTUFlrVUJELXlRYzFpWFREekFHeVN6cDZMNzlESFNURnBPX0pNOWJoOWtjXzI5ZG1CMUl0cXFTeE5qZDlSSGpMbnBFUlg1M0x0UTA0RjJubWtRZkxnOVhXVE9ScTJrUllwd1VSQl9wUGx5SVJ2MUhDRi1XTEE?oc=5": 1798304485.6932318,
-  "https://gorkhapatraonline.com/news/234099": 1798304485.6932318,
-  "https://gorkhapatraonline.com/news/234098": 1798304485.6932318,
   "https://gorkhapatraonline.com/news/234105": 1798306851.3973348,
   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNHJQZVM4QzUtUFNkd2RCbUhwSkdtcXhtaURQbHl1WEFPaXA5NXBmUnFWTjdEd2tDbmlPZkVzSmFwaGJpamRqVmRiT3pCak15eGladzFVWko4cDFrS3hFVGFWTHA1UjQxRmtERTdBVHpZc1JfajRULWdkS0hvdktXQ0pfeC1pNmdkcFAxX3VQanY5S2xiQk12MnJaeDlUZHNwQXZKbkxyOWNLcVExWlVsM3NULXNqNF9pbENYd3EwOVFoTTFWR2xIS1VLNjAxclRzV0xfNDhyOHnSAd4BQVVfeXFMUGxRMFVmWTVPVVBTaEVjbXJDM0kwaEU0VnJmQ2FNVElzYzBxQWs2TEVUbzRYUlZFcERhTjF6enBvWnM1Q3h3MXd1MXV3Q3V0M2wwaXdLRnhWenkxdWRBejhqTjZrc3I5Vkhrd1VfMlZLc1cyY09jM0ltWnVXTVg0eEtqcEZveWFtb3ZYbDEtVmlkR3JUNDVleGt5OE5PR3hVNWNTM2JmVVVGcGs5UkQ3TEMzTlBFX2pQSWt4aVFXS1VLbXg3eUQzX3d0X3pUQnoyV2hKZUdGNXptX3JVdmFB?oc=5": 1798306851.3973348,
   "https://baahrakhari.com/detail/511389": 1798306851.3973348,
@@ -1692,7 +1684,9 @@
   "https://gorkhapatraonline.com/news/234319": 1798476056.1286387,
   "https://baahrakhari.com/detail/511616": 1798476056.1286387,
   "https://kathmandupost.com/national/2026/12/28/vc-hopeful-alleges-rs50-million-bribe-sought-for-tribhuvan-university-top-post": 1798476056.1286387,
-  "https://gorkhapatraonline.com/news/234321": 1798476657.1349483
+  "https://gorkhapatraonline.com/news/234321": 1798476657.1349483,
+  "https://gorkhapatraonline.com/news/234322": 1798477291.9853284,
+  "https://theannapurnaexpress.com/story/70016": 1798477291.9853284
  },
  "queue": [
   {
@@ -1788,29 +1782,6 @@
    "hits": 1
   },
   {
-   "title": "बक्स अफिस: यति कमजोर पनि हुन्छ फिल्मको व्यापार!",
-   "summary": "यस्तै कमजोर व्यापार गर्ने फिल्मको सूचीमा परेको छ, 'प्रेम अध्याय'।",
-   "link": "https://www.setopati.com/art/art-activity/405845",
-   "source": "Setopati",
-   "ts": 1798447860,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "बक्स अफिस: यति कमजोर पनि हुन्छ फिल्मको व्यापार!",
-   "en": "बक्स अफिस: यति कमजोर पनि हुन्छ फिल्मको व्यापार!",
-   "ne": "बक्स अफिस: यति कमजोर पनि हुन्छ फिल्मको व्यापार!",
-   "imp": 2,
-   "tags": [
-    "BoxOffice",
-    "NepaliFilm",
-    "Movie"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "एघारौँ धादिङ महोत्सव हुँदै",
    "summary": "अस्मिता पोखरेलधादिङ, पुस १३ गते । एघारौँ धादिङ महोत्सव यही पुस २४ देखि माघ ४ गतेसम्म सञ्चालन हुने भएको छ । धादिङ उद्योग वाणिज्य सङ्घको आयोजनामा नीलकण्ठ नगरपालिका-३ स्थित खुलामञ्चमा...",
    "link": "https://gorkhapatraonline.com/news/234286",
@@ -1832,29 +1803,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "जय ट्रफी : मधेसविरुद्ध पहिलो इनिङमा २४१ रनमै समेटियो आर्मी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511553",
-   "source": "Baahrakhari",
-   "ts": 1798448264,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जय ट्रफी : मधेसविरुद्ध पहिलो इनिङमा २४१ रनमै समेटियो आर्मी",
-   "en": "जय ट्रफी : मधेसविरुद्ध पहिलो इनिङमा २४१ रनमै समेटियो आर्मी",
-   "ne": "जय ट्रफी : मधेसविरुद्ध पहिलो इनिङमा २४१ रनमै समेटियो आर्मी",
-   "imp": 2,
-   "tags": [
-    "Cricket",
-    "TribhuvanArmyClub",
-    "Madhesh"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Thapa urges to make special session of parliament meaningful",
@@ -2962,29 +2910,6 @@
     "SecurityPersonnel"
    ],
    "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Govt insulted parliament, speaker, MPs and public mandate through ordinance rule: MP Rai",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbDZnY1RBOUQzT2RTcnh6eEJsZlVEZHVaN3FXdTZ6d04yZGp4YmZwWWhiME85ZlBrZUVlUk1SXzNwdFRRcUJVV0xYdWwwMnJ6LTcxbW4yX0xPZzJaQTR2Z21nUGVSTFBYOGRST0llLXJxWEUwN2hBWW9SaHNhMTF1TFR4ZHV2N1FGRmJoV3pZMTJEdEl4RGxKOG9ScUwwWFd5enBRcnJrQXVRVGFDZmNYYjlHeEdGdmY4X280d0ppRjEwV1lXRW1sU0Vn?oc=5",
-   "source": "myRepublica",
-   "ts": 1798447906,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt insulted parliament, speaker, MPs and public mandate through ordinance rule: MP Rai",
-   "en": "Govt insulted parliament, speaker, MPs and public mandate through ordinance rule: MP Rai",
-   "ne": "Govt insulted parliament, speaker, MPs and public mandate through ordinance rule: MP Rai",
-   "imp": 3,
-   "tags": [
-    "OrdinanceRule",
-    "MPRai",
-    "Parliament"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4435,29 +4360,6 @@
    "hits": 2
   },
   {
-   "title": "BD, Nepal discuss stronger healthcare cooperation",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RcUxlZEx5VmRqX09TSnFqa2pub3hlYUZpVXlvTVJuM1FKSW42V1hfeFQ2QnMtRWlrWFVrbEZWVFpSd0UwTFViLU1n?oc=5",
-   "source": "Daily Observer",
-   "ts": 1798466729,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "BD, Nepal discuss stronger healthcare cooperation",
-   "en": "BD, Nepal discuss stronger healthcare cooperation",
-   "ne": "BD, Nepal discuss stronger healthcare cooperation",
-   "imp": 3,
-   "tags": [
-    "Bangladesh",
-    "Nepal",
-    "HealthcareCooperation"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepalese learn to disciple amid ongoing disaster recovery",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObl9jSTZCT2hVemdVTHBPTjZqbFIwNEVGeFRCN0x0WkRucFI2akZPMmhqSE9MZlJCWkhSWlNKdVZpQy04ZzR0d0NXS2tYR2NpZk9WT3l0Zm54V1lPMDZvVFR5QktnZUtUOEZZVE1vaU5KT0R1aUpoRDNvU2JXaTZEejRVOERVdFd5a1p2R1lOMlFRNVBNcmJHM0tqb2hONTcxUkNqdmpZQjJiR1JyQXc?oc=5",
@@ -5021,17 +4923,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797871881.5126731,
-   "en": "Kathmandu Nepali Congress committee burns effigy of Agriculture Minister Geeta Chaudhary, demands her resignation over price hikes",
-   "ne": "Kathmandu Nepali Congress committee burns effigy of Agriculture Minister Geeta Chaudhary, demands her resignation over price hikes",
-   "link": "https://english.onlinekhabar.com/congress-burns-effigy-agriculture-minister.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797872536.4874284,
    "en": "रास्वपाद्वारा मधेस प्रदेश र आठवटै जिल्ला कमिटी विघटन",
@@ -13622,9 +13513,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798477295.1892152,
+   "en": "BD, Nepal discuss stronger healthcare cooperation",
+   "ne": "BD, Nepal discuss stronger healthcare cooperation",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RcUxlZEx5VmRqX09TSnFqa2pub3hlYUZpVXlvTVJuM1FKSW42V1hfeFQ2QnMtRWlrWFVrbEZWVFpSd0UwTFViLU1n?oc=5",
+   "source": "Daily Observer",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798476660,
+ "updated": 1798477295,
  "pending_since": 1798476657.1349483,
  "fb_blocks": [
   1790350880.4125228,
