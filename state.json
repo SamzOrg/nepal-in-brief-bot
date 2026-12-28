@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511330": 1798266052.073985,
-  "https://baahrakhari.com/detail/511333": 1798266672.2138925,
   "https://baahrakhari.com/detail/511334": 1798267254.7662761,
   "https://www.setopati.com/social/405700": 1798267254.7662761,
   "https://english.khabarhub.com/2026/26/581059/": 1798267254.7662761,
@@ -1495,7 +1493,10 @@
   "https://www.setopati.com/politics/405816": 1798438851.8948622,
   "https://theannapurnaexpress.com/story/69995": 1798438851.8948622,
   "https://www.setopati.com/politics/405812": 1798438851.8948622,
-  "https://theannapurnaexpress.com/story/69994": 1798438851.8948622
+  "https://theannapurnaexpress.com/story/69994": 1798438851.8948622,
+  "https://english.khabarhub.com/2026/28/581256/": 1798439475.70979,
+  "https://english.onlinekhabar.com/hasina-vows-to-return-to-bangladesh.html": 1798439475.70979,
+  "https://gorkhapatraonline.com/news/234276": 1798439475.70979
  },
  "queue": [
   {
@@ -2503,29 +2504,6 @@
    "hits": 2
   },
   {
-   "title": "Hundreds rally near India border for Hasina's planned return to Bangladesh",
-   "summary": "Hundreds of supporters of Bangladesh's ousted former Prime Minister Sheikh Hasina prepared to travel on Monday to the Indian border for her planned return from exile, amid a surge in violence in Bangladesh, Reuters...",
-   "link": "https://theannapurnaexpress.com/story/69989",
-   "source": "Annapurna Express",
-   "ts": 1798410672.5268958,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Hundreds rally near India border for Hasina's planned return to Bangladesh",
-   "en": "Hundreds rally near India border for Hasina's planned return to Bangladesh",
-   "ne": "Hundreds rally near India border for Hasina's planned return to Bangladesh",
-   "imp": 2,
-   "tags": [
-    "SheikhHasina",
-    "Bangladesh",
-    "IndiaBorder"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "रेलिगेसन क्षेत्रबाट बाहिरियो म्यानचेस्टर युनाइटेड",
    "summary": "इंग्लिस प्रिमियर लिगमा म्यानचेस्टर युनाइटेडले नटिङ्घम फरेस्टलाई २-० गोलले पराजित गरेको छ।",
    "link": "https://www.setopati.com/sports/football/405799",
@@ -2618,29 +2596,6 @@
    "hits": 1
   },
   {
-   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "summary": "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles, BBC reported. The \"important\" operation targeted the...",
-   "link": "https://theannapurnaexpress.com/story/69988",
-   "source": "Annapurna Express",
-   "ts": 1798410672.5268958,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "en": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "ne": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-   "imp": 1,
-   "tags": [
-    "Zelensky",
-    "Ukraine",
-    "Russia"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'साथीभाइसँग भेट्न, बसेर हाँस्न रहर लाग्छ तर...'",
    "summary": "पक्षघात भएपछि २० वर्षदेखि मेरो हिँडडुल सीमित छ। औषधि खान र उपचार गराउन पनि अनेक दुःख झेल्नुपर्छ। सामान्य नागरिकले सहज उपचार पाउने दिन कहिले आउला?",
    "link": "https://www.setopati.com/special-stories/we-people/405774",
@@ -2722,28 +2677,6 @@
    "tags": [
     "YouTube",
     "Music"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "summary": "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship, BBC...",
-   "link": "https://theannapurnaexpress.com/story/69987",
-   "source": "Annapurna Express",
-   "ts": 1798410672.5268958,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "en": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "ne": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "imp": 1,
-   "tags": [
-    "Trump",
-    "Microchips"
    ],
    "cat": "tech",
    "val": 3,
@@ -3964,7 +3897,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "जिम्मेवार पत्रकारिताका लागि खुला बहस आवश्यक: मन्त्री डा. तिमिल्सिना",
@@ -4127,29 +4060,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Govt set to reject Opposition motion, wrap up special parliament session",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQkd6SWIzQ3dwM1UyTDB2U0NJd2RUN284Q0VuOTliZ0hNblNKejFURmdtbS1NRG9kejVvSU83SUVEYWpnMFd5U0JyM3d6R3VxOVhzdVBaMVZXdHRRR2YwMnJIT25LNkRCOUtnbElMYktLYVZodXI3NzFNQ0ZhOEVkcEpYNm9YeE1LT0NTWE9Cb3QwaTNfeXJWcHVNQ0pIUGNaNkhoMTZUQkk5aVdPTkgyU3dLTzBnNUZPSng4eUVJUUVicGM2OUEzYUVlVm5uRzg?oc=5",
-   "source": "myRepublica",
-   "ts": 1798436056,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt set to reject Opposition motion, wrap up special parliament session",
-   "en": "Govt set to reject Opposition motion, wrap up special parliament session",
-   "ne": "Govt set to reject Opposition motion, wrap up special parliament session",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "Government",
-    "Opposition"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "Parliament Meeting Disrupted by Opposition Protests",
@@ -4540,20 +4450,32 @@
    "val": 1,
    "teaser": true,
    "hits": 1
+  },
+  {
+   "title": "Hasina vows to return to Bangladesh despite death sentence",
+   "summary": "Kathmandu, December 28 Former Bangladeshi Prime Minister Sheikh Hasina has said she has decided to return to her country despite being sentenced to death. Addressing a press conference at Petrapole on the...",
+   "link": "https://english.onlinekhabar.com/hasina-vows-to-return-to-bangladesh.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1798439336,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Sheikh-hasina-1024x500-1.jpg",
+   "lang": "en",
+   "hl": "Hasina vows to return to Bangladesh despite death sentence",
+   "en": "Hasina vows to return to Bangladesh despite death sentence",
+   "ne": "Hasina vows to return to Bangladesh despite death sentence",
+   "imp": 1,
+   "tags": [
+    "SheikhHasina",
+    "Bangladesh",
+    "World"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1797834057.737092,
-   "en": "Nepal Sets 280-Run Target for Kuwait in ICC World Cup Qualifier Playoff",
-   "ne": "Nepal Sets 280-Run Target for Kuwait in ICC World Cup Qualifier Playoff",
-   "link": "http://english.ratopati.com/story/91746/nepal-sets-kuwait-a-target-of-280-runs",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797834691.128292,
    "en": "Kathmandu Police Arrest 819 People in One-Week Sweep Operation",
@@ -13144,10 +13066,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798439484.1953628,
+   "en": "Nepal Govt Set to Reject Opposition Motion and End Special Parliament Session",
+   "ne": "Nepal Govt Set to Reject Opposition Motion and End Special Parliament Session",
+   "link": "https://www.myrepublica.nagariknetwork.com/news/oppositions-resolution-motion-likely-to-be-rejected-as-govt-moves-to-wrap-u-93-73.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798438860,
- "pending_since": null,
+ "updated": 1798439485,
+ "pending_since": 1798439475.70979,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
