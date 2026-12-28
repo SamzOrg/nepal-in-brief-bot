@@ -1931,29 +1931,6 @@
    "hits": 1
   },
   {
-   "title": "यी स्थानमा हुनेछ आज भारी हिमपात र मध्यम वर्षा",
-   "summary": "कर्णाली र सुदूरपश्चिम प्रदेशको हिमाली भूभागका धेरै स्थानमा, गण्डकी प्रदेशको हिमाली क्षेत्रका केही स्थानमा तथा कोसी, वाग्मती र लुम्बिनी प्रदेशको हिमाली भूभागका थोरै स्थानमा मध्यमसम्मको वर्षा/हिमपातको सम्भावना छ ।",
-   "link": "https://baahrakhari.com/detail/511481",
-   "source": "Baahrakhari",
-   "ts": 1798418469,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "यी स्थानमा हुनेछ आज भारी हिमपात र मध्यम वर्षा",
-   "en": "यी स्थानमा हुनेछ आज भारी हिमपात र मध्यम वर्षा",
-   "ne": "यी स्थानमा हुनेछ आज भारी हिमपात र मध्यम वर्षा",
-   "imp": 3,
-   "tags": [
-    "HeavySnow",
-    "Rain",
-    "Forecast"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Pokhara Street Festival begins today",
    "summary": "POKHARA: The Pokhara Street Festival kicks off today in Lakeside, the city's popular tourist hub, under the theme \"Eat on the Street, Dance on the Street, and Revel on the Street\" to welcome the English New Year 2027. A...",
    "link": "https://english.khabarhub.com/2026/28/581229/",
@@ -11162,9 +11139,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798423286.5143342,
+   "en": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले आज देशका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "ne": "पश्चिमी न्यूनचापीय प्रणालीको प्रभावले आज देशका केही स्थानमा वर्षा र हिमपातको सम्भावना",
+   "link": "https://baahrakhari.com/detail/511481",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798422662,
+ "updated": 1798423288,
  "pending_since": 1798422656.8864903,
  "fb_blocks": [
   1790350880.4125228,
