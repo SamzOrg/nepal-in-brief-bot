@@ -1466,7 +1466,9 @@
   "https://gorkhapatraonline.com/news/234229": 1798419684.9859207,
   "https://gorkhapatraonline.com/news/234228": 1798419684.9859207,
   "https://gorkhapatraonline.com/news/234227": 1798419684.9859207,
-  "https://baahrakhari.com/detail/511482": 1798420247.3071313
+  "https://baahrakhari.com/detail/511482": 1798420247.3071313,
+  "https://baahrakhari.com/detail/511483": 1798421469.1320362,
+  "http://english.ratopati.com/story/92296/preparations-to-remove-18-uncontacted-police-personnel-from-service": 1798421469.1320362
  },
  "queue": [
   {
@@ -2111,7 +2113,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कञ्चनजङ्घा महिला गोल्डकप पुस २८ देखि",
@@ -2156,29 +2158,6 @@
    ],
    "cat": "sports",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Cable hazard flagged before, but helicopter strikes it again",
-   "summary": "The helicopter crashed into a circuit-crossing cable amid thick fog while flying equipment to a hydropower project, raising fresh concerns over aviation hazards in Nepal's remote mountain valleys.",
-   "link": "https://kathmandupost.com/national/2026/12/28/cable-hazard-flagged-before-but-helicopter-strikes-it-again",
-   "source": "Kathmandu Post",
-   "ts": 1798405285.9468682,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Cable hazard flagged before, but helicopter strikes it again",
-   "en": "Cable hazard flagged before, but helicopter strikes it again",
-   "ne": "Cable hazard flagged before, but helicopter strikes it again",
-   "imp": 3,
-   "tags": [
-    "CableHazard",
-    "Helicopter",
-    "Accident"
-   ],
-   "cat": "disaster",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -2339,17 +2318,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797816060.9122412,
-   "en": "Nepal and India seek to deepen ties through industrial and infrastructure cooperation",
-   "ne": "Nepal and India seek to deepen ties through industrial and infrastructure cooperation",
-   "link": "https://dailypioneer.com/opinion/nepal-time-for-a-new-india-partnership",
-   "source": "The Pioneer",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797816683.122324,
    "en": "Nepal Premier League 2025 Venues and Grounds",
@@ -10940,9 +10908,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798421474.4435728,
+   "en": "Four killed as Simrik Air helicopter crashes into cable in Dolakha",
+   "ne": "Four killed as Simrik Air helicopter crashes into cable in Dolakha",
+   "link": "https://kathmandupost.com/national/2026/12/28/cable-hazard-flagged-before-but-helicopter-strikes-it-again",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798420859,
+ "updated": 1798421479,
  "pending_since": 1798420247.3071313,
  "fb_blocks": [
   1790350880.4125228,
