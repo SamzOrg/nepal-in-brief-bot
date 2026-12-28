@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQTlOSm42MWNPWGxwN3E1Q3pVOVZUMGg4akZYa0Z3VkVDTEJIcWFXYkFrSmsxbWJvNmpwaVZhTnRzcFlSNjh2cVdnbVUtWUxYMnE5M2U1LVQycUlYaG5acXFleWNuZnJlWnZDRWNNQkp2TFJNWFlxWlNlWU42cHpFWDNsTzlIdWVNa2RLU2xjeHNIWE5uOHhRRDZyQ2RUbU92bmJNUGx1Sjk5dw?oc=5": 1798258849.237682,
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5iUnNuNERTVE9BYUEtYWcwS1dIZmlJb3lWZFVFZDNfS3pWUzFjdjgtbTRncXJLOERvdkpmT0xURHRVbS1sTlZraFJKaFlRcGRDRDFpVFdwQ21DQWVtTDNsYlNUTGJXcE9oV3ktZF9RUU1ER0pYWWxoQVVVSjQ4RnBnSUJENWtYUjRrZWlaZXBSVzFJQjctcF9sNnliZlI0SUFFVEJoelFTWTIxVURaVEpYckRpX0tTZ1YydQ?oc=5": 1798258849.237682,
   "https://www.setopati.com/social/405695": 1798259471.623545,
   "https://risingnepaldaily.com/news/90246": 1798259471.623545,
   "https://www.gorkhapatraonline.com/news/234025": 1798259471.623545,
@@ -1499,7 +1497,8 @@
   "https://gorkhapatraonline.com/news/234254": 1798431053.1728024,
   "https://baahrakhari.com/detail/511495": 1798431053.1728024,
   "https://risingnepaldaily.com/news/90324": 1798431053.1728024,
-  "https://baahrakhari.com/detail/511494": 1798431053.1728024
+  "https://baahrakhari.com/detail/511494": 1798431053.1728024,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUl2dERPQzhSYnlCaWpMX1F0dzZsR2JDUEpxWlpkeHd6MFVVRHFPcVZxYkY0RUhpdlF3YjFUaDViSjIwSW1SNjZLN1N2WDZDX09VMWxNTDg0Y2oxNzRBWS15a054NDZZRm13bjlxel9JNWdnMkpMby1PSDVLc243MkhFTndsWWZxaGVycGVhY2h6MFFXR3QzTlMwSjd5VE83Z2xkTGd2Z1JTWk5mN3k2cw?oc=5": 1798431654.5471911
  },
  "queue": [
   {
@@ -1987,28 +1986,6 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Nepal T20",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KTGppSWR3N3A0bWpPQi1NRjdRR3MyQURMb1VpX080N3V1bFUydEIwMDM4NHp3eFYyM3RlaU54SnM1Q3FfSHlGNjFlYUZEal9tcHJscXIzSU9UUXpZdWFaZ21hR0xUcHhIVE5MLTJBbWJBM2xXd3c?oc=5",
-   "source": "Cricinfo",
-   "ts": 1798402591,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal T20",
-   "en": "Nepal T20",
-   "ne": "Nepal T20",
-   "imp": 1,
-   "tags": [
-    "T20",
-    "Nepal"
-   ],
-   "cat": "sports",
-   "val": 1,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3531,29 +3508,6 @@
    "hits": 1
   },
   {
-   "title": "यी हुन् यो साता सेयर बजारमा हेर्नुपर्ने मुख्य ६ कुरा",
-   "summary": "चार दिनको बिदापछि आज सेयर बजार खुल्दैछ। बजार खुल्दा लगानीकर्ताको नजर कुन क्षेत्रमा पर्ला? अब यो साता समग्र बजारमा सुधार आउन थालेको छ कि छैन भन्ने के हेर्ने?",
-   "link": "https://www.setopati.com/kinmel/banking/405528",
-   "source": "Setopati",
-   "ts": 1798429765,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "यी हुन् यो साता सेयर बजारमा हेर्नुपर्ने मुख्य ६ कुरा",
-   "en": "यी हुन् यो साता सेयर बजारमा हेर्नुपर्ने मुख्य ६ कुरा",
-   "ne": "यी हुन् यो साता सेयर बजारमा हेर्नुपर्ने मुख्य ६ कुरा",
-   "imp": 3,
-   "tags": [
-    "ShareMarket",
-    "NepalStock",
-    "सेयरबजार"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "सुकाखोलामा पुल : असारमा सक्ने तयारी",
    "summary": "घोराही समाचारदाता घोराही, पुस १३ गते । दाङको घोराही उपमहानगरपालिका र बङ्गलाचुली गाउँपालिकालाई जोड्ने सुकाखोलामा निर्माणाधीन पुलको काम ६० प्रतिशत भएको छ । सडक पूर्वाधार विकास कार्या...",
    "link": "https://gorkhapatraonline.com/news/234255",
@@ -3670,17 +3624,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797826258.282288,
-   "en": "Nepal's capital spending hits just 9.05 percent of annual target in first five months",
-   "ne": "Nepal's capital spending hits just 9.05 percent of annual target in first five months",
-   "link": "https://kathmandupost.com/money/2026/12/21/capital-spending-reaches-just-9-05-percent-of-annual-target-in-five-months",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797826861.323041,
    "en": "Ruling RSP Secretariat meeting scheduled for today in Kathmandu",
@@ -12271,10 +12214,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798431677.9860036,
+   "en": "चार दिनको बिदापछि आज सेयर बजार खुल्दै, वाणिज्य बैंकहरूको सेयरमा लगानीकर्ताको आकर्षण",
+   "ne": "चार दिनको बिदापछि आज सेयर बजार खुल्दै, वाणिज्य बैंकहरूको सेयरमा लगानीकर्ताको आकर्षण",
+   "link": "https://www.setopati.com/kinmel/banking/405528",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798431078,
- "pending_since": null,
+ "updated": 1798431679,
+ "pending_since": 1798431654.5471911,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
