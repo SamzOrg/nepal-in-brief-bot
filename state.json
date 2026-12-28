@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/234096": 1798328472.5930104,
   "https://baahrakhari.com/detail/511391": 1798330852.9708745,
   "https://risingnepaldaily.com/news/90265": 1798330852.9708745,
   "https://gorkhapatraonline.com/news/234107": 1798330852.9708745,
@@ -1694,48 +1693,6 @@
  },
  "queue": [
   {
-   "title": "From Nepal to Venezuela, Devastating Natural Disasters Claimed Thousands of Lives in 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZEhCcFl4YzZzQlV6YmZuQk5tZU41U2NsV1MxNUlfRGlfN19FUWpheVo3bk4tdkNMc0xZZGtmMFJ4QVI3WkRxTDBGT3doNnhZUFAzLXdNanhzdVczNVR2NThwdU1yQkkyYUI2MHF6dzViN1NaeldjQllHNUxsQnVCcGo0clg1ajhhWGNrNnJmQ2dPRFlzdkZrUVJ1SEg1Y3VFX1VKd3phclVWbG1kUjlkUzFnX2lwbHN1?oc=5",
-   "source": "INDIA New England News",
-   "ts": 1798472849,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "From Nepal to Venezuela, Devastating Natural Disasters Claimed Thousands of Lives in 2026",
-   "en": "From Nepal to Venezuela, Devastating Natural Disasters Claimed Thousands of Lives in 2026",
-   "ne": "From Nepal to Venezuela, Devastating Natural Disasters Claimed Thousands of Lives in 2026",
-   "imp": 2,
-   "tags": [
-    "Disasters"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Today's News in a Nutshell",
-   "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Special session aims to hold govt accountable, not topple it:...",
-   "link": "https://english.khabarhub.com/2026/28/581290/",
-   "source": "Khabarhub EN",
-   "ts": 1798472738,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
-   "lang": "en",
-   "hl": "Today's News in a Nutshell",
-   "en": "Today's News in a Nutshell",
-   "ne": "Today's News in a Nutshell",
-   "imp": 1,
-   "tags": [
-    "NewsSummary"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाली उम्मेदवारलाई समर्थन जुटाउन स्वास्थ्यमन्त्री मेहताको पहल",
    "summary": "काठमाडौं, पुस १३ गते । स्वास्थ्य तथा खाद्य स्वच्छतामन्त्री निशा मेहताले विश्व स्वास्थ्य सङ्गठन (डब्लूएचओ) को दक्षिण-पूर्वी एसिया क्षेत्रीय निर्देशक पदमा नेपालको उम्मेदवारलाई समर्थन...",
    "link": "https://gorkhapatraonline.com/news/234320",
@@ -1775,29 +1732,6 @@
     "JaiTrophy",
     "Army",
     "APF"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बंगलादेश क्रिकेटका पूर्वकप्तान मुर्तजा पक्राउ",
-   "summary": "बंगलादेश क्रिकेट टोलीका पूर्वकप्तान तथा पूर्वसांसद मशरफे बिन मुर्तजा पक्राउ परेका छन्। उनलाई सोमबार राजधानी ढाकाबाट पक्राउ गरिएको ढाका मेट्रोपोलिटन प्रहरीले जनाएको छ।",
-   "link": "https://www.setopati.com/sports/cricket/405893",
-   "source": "Setopati",
-   "ts": 1798472820,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "बंगलादेश क्रिकेटका पूर्वकप्तान मुर्तजा पक्राउ",
-   "en": "बंगलादेश क्रिकेटका पूर्वकप्तान मुर्तजा पक्राउ",
-   "ne": "बंगलादेश क्रिकेटका पूर्वकप्तान मुर्तजा पक्राउ",
-   "imp": 2,
-   "tags": [
-    "BangladeshCricket",
-    "Murtaza",
-    "Arrest"
    ],
    "cat": "sports",
    "val": 2,
@@ -1966,17 +1900,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797896481.730251,
-   "en": "Nepal's Community Health Workers Aid Flood-Impacted Communities",
-   "ne": "Nepal's Community Health Workers Aid Flood-Impacted Communities",
-   "link": "https://helenkellerintl.org/newsroom/nepal-flood-recovery-community-health-heroes/",
-   "source": "Helen Keller Intl",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1797897074.9469056,
    "en": "लुम्बिनी प्रदेशस्तरीय भलिबलको उपाधि गुल्मीलाई, पाल्पा द्वितीय",
@@ -10569,7 +10492,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1798501262,
+ "updated": 1798501856,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
