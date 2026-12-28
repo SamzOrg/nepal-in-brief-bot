@@ -1469,31 +1469,12 @@
   "https://risingnepaldaily.com/news/90311": 1798417868.9067228,
   "https://gorkhapatraonline.com/news/234223": 1798417868.9067228,
   "https://gorkhapatraonline.com/news/234222": 1798417868.9067228,
-  "http://english.ratopati.com/story/92293/job-opportunity-at-himalayan-trust": 1798418470.993579
+  "http://english.ratopati.com/story/92293/job-opportunity-at-himalayan-trust": 1798418470.993579,
+  "https://www.setopati.com/politics/405795": 1798419049.4526615,
+  "https://english.khabarhub.com/2026/28/581233/": 1798419049.4526615,
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR3dIQWVrV2YxWnBZN0Vmekp6c2dzek54NXRhSzZFMkY0ZzlNeVFmaVBEM2dnTEZZNEUzQTRqSWdOTjA4YkUtNk1YdGhqeTNRNTlmT1Nkazk0OGdzSVh3c1FXYlJZNkwtbm5hVFFDakFUbVhNeENpWmVZS1Bqa2d5akVaS3diQW1KNlVvVjhDMmlybkEydUdWSjJPenNFTkhzUnVqODB2ZFJocXY5aEpBM2EzeHo?oc=5": 1798419049.4526615
  },
  "queue": [
-  {
-   "title": "नेपाल प्रत्यारोपण समाजको अध्यक्षमा डा. पुकारचन्द्र श्रेष्ठ",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौं, पुस १२ गते । नेपालमा अङ्गदान तथा प्रत्यारोपण सेवालाई विस्तार र सर्वसुलभ बनाउने उद्देश्यसहित गठित नेपाल प्रत्यारोपण समाजको अध्यक्षमा डा. पुकारचन्द्र श्...",
-   "link": "https://gorkhapatraonline.com/news/234212",
-   "source": "Gorkhapatra",
-   "ts": 1798389951,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398511/conversions/society-transplantt-original.jpg",
-   "lang": "ne",
-   "hl": "नेपाल प्रत्यारोपण समाजको अध्यक्षमा डा. पुकारचन्द्र श्रेष्ठ",
-   "en": "नेपाल प्रत्यारोपण समाजको अध्यक्षमा डा. पुकारचन्द्र श्रेष्ठ",
-   "ne": "नेपाल प्रत्यारोपण समाजको अध्यक्षमा डा. पुकारचन्द्र श्रेष्ठ",
-   "imp": 1,
-   "tags": [
-    "PukarChandraShrestha",
-    "TransplantSociety"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "पशु विज्ञान पठनपाठनका लागि छलफल",
    "summary": "कैलाली, पुस १२ गते । कैलालीमा पशु विज्ञानको पठनपाठन सञ्चालन गर्नका लागि प्रदेश सरकार, सुदूरपश्चिम विश्वविद्यालय र पशु स्वास्थ्य तथा पशु व्यवसायी परिषद्बिच छलफल भएको छ । टीकापुरस्थि...",
@@ -1626,29 +1607,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Govt, private sector join hands to boost job",
-   "summary": "By A Staff Reporter,Kathmandu, Dec. 28: The Ministry of Youth, Labour and Employment and the Federation of Nepalese Cham...",
-   "link": "https://risingnepaldaily.com/news/90314",
-   "source": "Rising Nepal",
-   "ts": 1798417820,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt, private sector join hands to boost job",
-   "en": "Govt, private sector join hands to boost job",
-   "ne": "Govt, private sector join hands to boost job",
-   "imp": 3,
-   "tags": [
-    "JobCreation",
-    "PublicPrivate"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "2027 Cinema Releases: Akshay Kumar's 'Samuk' to Prabhas's 'Spirit'",
@@ -1714,7 +1673,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आज र भोलि वर्षासँगै बाक्लो हिउँ पर्ने सम्भावना",
@@ -10572,9 +10531,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798419086.5681808,
+   "en": "Govt, private sector join hands to boost job",
+   "ne": "Govt, private sector join hands to boost job",
+   "link": "https://risingnepaldaily.com/news/90314",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798418495,
+ "updated": 1798419102,
  "pending_since": 1798418470.993579,
  "fb_blocks": [
   1790350880.4125228,
