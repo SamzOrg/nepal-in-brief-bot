@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511328": 1798265447.6275272,
-  "https://baahrakhari.com/detail/511326": 1798265447.6275272,
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zYzEyLV9ERlIxX0J1SWlUREFLSktoVFF2amNNaDQ4c2RnckhwRVgzYkxkd0hMalNVUV9UeF93Ml81N01DVGY3bGwtbnR6d3o3c2NDdXZyLVZjdw?oc=5": 1798265447.6275272,
   "https://baahrakhari.com/detail/511330": 1798266052.073985,
   "https://baahrakhari.com/detail/511333": 1798266672.2138925,
   "https://baahrakhari.com/detail/511334": 1798267254.7662761,
@@ -1466,7 +1463,13 @@
   "https://gorkhapatraonline.com/news/234266": 1798437051.990052,
   "https://www.setopati.com/politics/405814": 1798437689.9627297,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tWFR4QnlUejJ1UFdGRkJ5N2UzWVJ4TllySG1heWszOFlzUzlNTVNmN1ludE9TZ2pXM0hYVi1ZbmpPWnlVMkY1SFQ4RVBVSkxEREhoa183M2RfVC1vMVhqMzljLVVZXy1MbkNMUXgxTDB6dmV3SlJQazNfb1FpT0k?oc=5": 1798437689.9627297,
-  "https://baahrakhari.com/detail/511514": 1798437689.9627297
+  "https://baahrakhari.com/detail/511514": 1798437689.9627297,
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxObGZVeFFqMEMzUGNkWUFWM2JBWTNkRW50SE5PQThmVVRQQWttWWo3RzkxZ0dkNXZiU081VUczNGt4SlVmODhkcnRvNnptSGlla0I4VHkxYUd1RS1rLUtVcFJkUEhFZU5NYWlyUXpqVkVZclpic2JTV29UVTdmQWlrNnNYcWdTZ2R4MWZoZ0tLUXgxWURfMmY3ckFWU2M?oc=5": 1798438252.83579,
+  "https://theannapurnaexpress.com/story/69993": 1798438252.83579,
+  "https://kathmandupost.com/world/2026/12/28/ousted-bangladesh-pm-hasina-reaches-indian-side-of-border-for-risky-return-amid-unrest": 1798438252.83579,
+  "https://kathmandupost.com/national/2026/12/28/chitwan-s-notorious-dhurbe-fitted-with-new-satellite-collar": 1798438252.83579,
+  "https://baahrakhari.com/detail/511516": 1798438252.83579,
+  "https://baahrakhari.com/detail/511515": 1798438252.83579
  },
  "queue": [
   {
@@ -1909,7 +1912,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Nepal vs Ireland, 1st T20I Squads, Player Names | 2026",
@@ -4028,7 +4031,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "प्रतिनिधिसभा बैठक (प्रत्यक्ष प्रसारण)",
@@ -4052,30 +4055,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "प्रतिनिधि सभा बैठक सुरू हुनेबित्तिकै एमालेले जनायो विरोध",
-   "summary": "प्रतिपक्षी दल नेकपा (एमाले)ले प्रतिनिधि सभा बैठकमा विरोध जनाएको छ।",
-   "link": "https://www.setopati.com/politics/405810",
-   "source": "Setopati",
-   "ts": 1798436040,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "प्रतिनिधि सभा बैठक सुरू हुनेबित्तिकै एमालेले जनायो विरोध",
-   "en": "प्रतिनिधि सभा बैठक सुरू हुनेबित्तिकै एमालेले जनायो विरोध",
-   "ne": "प्रतिनिधि सभा बैठक सुरू हुनेबित्तिकै एमालेले जनायो विरोध",
-   "imp": 3,
-   "tags": [
-    "UML",
-    "Parliament",
-    "Protest",
-    "एमाले"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "CPN-UML Chairman KP Sharma Oli Expresses Dissatisfaction with Current Government's Performance",
@@ -4306,20 +4285,55 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "आङ्देम्बेको प्रश्न- बाढीपीडितको पुनर्स्थापनाका लागि स्रोत कहाँबाट जुटाउने ?",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511516",
+   "source": "Baahrakhari",
+   "ts": 1798437900,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "आङ्देम्बेको प्रश्न- बाढीपीडितको पुनर्स्थापनाका लागि स्रोत कहाँबाट जुटाउने ?",
+   "en": "आङ्देम्बेको प्रश्न- बाढीपीडितको पुनर्स्थापनाका लागि स्रोत कहाँबाट जुटाउने ?",
+   "ne": "आङ्देम्बेको प्रश्न- बाढीपीडितको पुनर्स्थापनाका लागि स्रोत कहाँबाट जुटाउने ?",
+   "imp": 2,
+   "tags": [
+    "Flood",
+    "आँडेम्बे",
+    "Relocation"
+   ],
+   "cat": "disaster",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "भीष्मराजको प्रश्न- भूकम्पको 'पीडीएनए' पाँच हप्तामा तयार भएको थियो, अहिले कति समय लाग्यो ?",
+   "summary": "सोमबार प्रतिनिधिसभा बैठकमा बोल्दै उनले २०७२ सालको भूकम्पबाट देशका धेरै जिल्ला प्रभावित भएको र तत्कालीन कांग्रेस नेतृत्वको सरकारले पाँच हप्ताभित्रै विपद्पछिको आवश्यकता पहिचान (पीडीएनए) प्रतिवेदन तयार पारेको स्मरण गराए ।",
+   "link": "https://baahrakhari.com/detail/511515",
+   "source": "Baahrakhari",
+   "ts": 1798437900,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "भीष्मराजको प्रश्न- भूकम्पको 'पीडीएनए' पाँच हप्तामा तयार भएको थियो, अहिले कति समय लाग्यो ?",
+   "en": "भीष्मराजको प्रश्न- भूकम्पको 'पीडीएनए' पाँच हप्तामा तयार भएको थियो, अहिले कति समय लाग्यो ?",
+   "ne": "भीष्मराजको प्रश्न- भूकम्पको 'पीडीएनए' पाँच हप्तामा तयार भएको थियो, अहिले कति समय लाग्यो ?",
+   "imp": 2,
+   "tags": [
+    "Earthquake",
+    "PDNA",
+    "भूकम्प"
+   ],
+   "cat": "disaster",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797832891.592983,
-   "en": "UN Peacekeeping Mission in Lebanon to End After 68 Years; 554 Nepali Soldiers to Return Home",
-   "ne": "UN Peacekeeping Mission in Lebanon to End After 68 Years; 554 Nepali Soldiers to Return Home",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOGVmT2JlSlp0Q0hBTWNIUUw4M1pKc004V3RLY3FZSjdRQUZlRHY5MEFEVTBCT0F1UFFyZkJxU2NsNnoxSDRUcmd5YXNRaElFOC0wQ2JxWkRjRGpEdjBhaFh0MllvdnZPNFRIRU5WWUd2cWRJYVRzQnJtMWRJeW9PMEdVdnQxTWZDNkVwU3czZnRiSnc?oc=5",
-   "source": "Hindusthan Samachar English",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797833471.6478965,
    "en": "Reliance Sugar Mill and Bara farmers reach 7-point deal, relay fast continues",
@@ -12910,9 +12924,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798438260.3968236,
+   "en": "प्रतिनिधि सभा बैठक सुरू हुनेबित्तिकै एमालेद्वारा विरोध",
+   "ne": "प्रतिनिधि सभा बैठक सुरू हुनेबित्तिकै एमालेद्वारा विरोध",
+   "link": "https://www.setopati.com/politics/405810",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798437697,
+ "updated": 1798438261,
  "pending_since": 1798437689.9627297,
  "fb_blocks": [
   1790350880.4125228,
