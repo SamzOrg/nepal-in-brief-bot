@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://theannapurnaexpress.com/story/69964": 1798342851.018971,
   "https://www.setopati.com/social/405739": 1798343462.854229,
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0xSNmdEX1MweFMyZ0t4UUo1MmtWTEhybTUxOVc1VWFKVXMzd1J5aHZEX1lKSGlIdWZZMVRMblJvcWdTZ2paSEhYTlhSOVJTNVJMRGJyN1lheWFpTnE4Umc3YWtzakFnNU1RRkpBRmtzZUpobHVhakVNTk5xSC15bjBnYzF5VmF5blVHUjhKUXl6ZFduOHF1ZWxLLTVEWkMwZ0Z6RjNseVFsWlV2QmtGS2tGY1FxcmFoWldPRTIzRmZ5Q3FpYXNOelpobUpXbWc?oc=5": 1798343462.854229,
   "http://english.ratopati.com/story/92245/two-killed-as-bus-hits-motorcycle": 1798344656.1318562,
@@ -3412,29 +3411,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Police question former vice-chancellor and man accused of seeking Rs50m bribe",
-   "summary": "Nanda Bahadur Singh alleges Pranaya Singh contacted him after the shortlist for the Tribhuvan University post was published and later visited his university quarters.",
-   "link": "https://kathmandupost.com/national/2026/12/29/police-question-former-vice-chancellor-over-rs50m-bribery-allegation",
-   "source": "Kathmandu Post",
-   "ts": 1798501122.6665971,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Police question former vice-chancellor and man accused of seeking Rs50m bribe",
-   "en": "Police question former vice-chancellor and man accused of seeking Rs50m bribe",
-   "ne": "Police question former vice-chancellor and man accused of seeking Rs50m bribe",
-   "imp": 3,
-   "tags": [
-    "NandaBahadurSingh",
-    "Police",
-    "Bريبه"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "निकुञ्जले दियो घाँस काट्ने अनुमति",
@@ -12041,10 +12017,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798515660.9206755,
+   "en": "Police question former Mid-West University VC Nanda Bahadur Singh and accused Pranaya Singh over Rs50 million bribe claim in Kathmandu",
+   "ne": "Police question former Mid-West University VC Nanda Bahadur Singh and accused Pranaya Singh over Rs50 million bribe claim in Kathmandu",
+   "link": "https://kathmandupost.com/national/2026/12/29/police-question-former-vice-chancellor-over-rs50m-bribery-allegation",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798515533,
- "pending_since": null,
+ "updated": 1798515662,
+ "pending_since": 1798515656.0168512,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
