@@ -1701,7 +1701,9 @@
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwcFlVbnZ0U0QxazZDb2p3ZFZ6LTlBS2UwR3VKQTlIeUJwWlZHNHdXV1gwZFlXSWtLWF9MSWhDRDd3ZnRMeHBhYXlKSGJfOW1HMnJxeGpzeDJKTjBIaW9aOHE5ajNfTkJKM3k1RUZ0OHBvbUxBdTgw?oc=5": 1798576272.662817,
   "https://gorkhapatraonline.com/news/234426": 1798576875.6951802,
   "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ0dJM1pxZExVUWhWakZ1Rm13Z0dFbEN3SFVnbUFPSzRha0dJc0R2VWtsTTZzMU85alRoVi0waGlRcmVJRkdDWGM0QU9iY0xJdnlKRThzeXJHSW5lRmN6OTF4MzFWTUlVRFgtdjREYnh1QzJSMXZyX2l0djd2VDk2UVNRQW5FMGVqaVpQTG5SSVZ0S3hROTllSld3?oc=5": 1798576875.6951802,
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUW5xMEljNkJxRVJRTDV4RHNpOTFBN3IxSlBtWWFnelFQWGZySFlsX1ZSOWJaaWtPbDhFcDM5U3F3M3FmQWVoUl93c3B1emJ1THRGVnd5cGNpM3ZrN0pkVlVBeWN2RmpndUR1eFRwbGFCd3lHVldTdnpTcGM1TDZ2VlJ4M2htTWl5X0JGT0FqLWxPQQ?oc=5": 1798576875.6951802
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUW5xMEljNkJxRVJRTDV4RHNpOTFBN3IxSlBtWWFnelFQWGZySFlsX1ZSOWJaaWtPbDhFcDM5U3F3M3FmQWVoUl93c3B1emJ1THRGVnd5cGNpM3ZrN0pkVlVBeWN2RmpndUR1eFRwbGFCd3lHVldTdnpTcGM1TDZ2VlJ4M2htTWl5X0JGT0FqLWxPQQ?oc=5": 1798576875.6951802,
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE53OWd3NnROOU1DcUJQUGJXOVd0UkRLbFlHTFdLU2NBRlpiZk1YN3lOcmxTTzg3cTRuZ1FCUWR5NEtJYXp6SWwyd3ZVZEFqY2ZxZU5YbUpwVkpVUWJpTXdPWFBmVXhwbExVWTlUOA?oc=5": 1798577448.635735,
+  "https://news.google.com/rss/articles/CBMickFVX3lxTE5PYVpBaGUxR3Y3dXJYQzhOdDQ1RFVKNmtmZ0tRSmkzaS1CUDFYa1BkclFxWmZ6R1lEWHVaeTZrMlpaUVN3SnpPRTNiU0NZZ0lnMjVobFltR0ducE9YSFZ5d3BCTWZDZlVCcUlCekRvVXdQdw?oc=5": 1798577448.635735
  },
  "queue": [
   {
@@ -1726,29 +1728,6 @@
    "val": 1,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "कैदीबन्दीलाई बाँझो जग्गामा खेतीमा लगाउने उद्योगमन्त्रीको प्रस्ताव",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511724",
-   "source": "Baahrakhari",
-   "ts": 1798548523,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कैदीबन्दीलाई बाँझो जग्गामा खेतीमा लगाउने उद्योगमन्त्रीको प्रस्ताव",
-   "en": "कैदीबन्दीलाई बाँझो जग्गामा खेतीमा लगाउने उद्योगमन्त्रीको प्रस्ताव",
-   "ne": "कैदीबन्दीलाई बाँझो जग्गामा खेतीमा लगाउने उद्योगमन्त्रीको प्रस्ताव",
-   "imp": 3,
-   "tags": [
-    "Prisoners",
-    "Agriculture",
-    "IndustryMinister"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "भोटेकोशी बाढीपीडितका परिवारलाई बाख्रापालन तालिम",
@@ -2480,7 +2459,7 @@
    "cat": "other",
    "val": 1,
    "teaser": false,
-   "hits": 4
+   "hits": 6
   },
   {
    "title": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
@@ -11510,7 +11489,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1798576883,
+ "updated": 1798577450,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
