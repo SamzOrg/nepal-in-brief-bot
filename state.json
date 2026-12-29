@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVkxsVUFQLU03cEZ5Um1vay1NVWozeXJwd1hFWWl5TmhFT1VUeXNLd1RjZWJ1VERkLXFYV3hDN0FOZzgwRzNoWk5QdTd2VDNWV3Z6eF9iYTJRMzRPUWEweEM0X3EtLVJYRUR0NWFaanp0Z3o0Uzh5dl8tbDJ3XzJkczNSTktPRjlUOS1UYzJ1NFFDb3I2WVp2cFNLV0dQQUE2QmVCT1ByZ3dGOXJRUGFhN3d0am1sUTYxYVNsQ1pYRU5pbHVvZzdxRUpNaFB3OUE?oc=5": 1798389075.4139044,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZlQzQ2FFdGQ0QjJWVFBiR2k1VjhaMmhDOHlHV3dCamNTcGxsS25fOVA3MEd5RjNXWVBtOXh4T1BrdnRqRjRzY0VMMl9TZndPT3dPNVdKT2MycFc3X2ViSUNNU1oxRDYxZm9qZmhxN2xia2F6X1FWcm90azZjQjQ?oc=5": 1798389645.3709884,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9pQl84dTB5M1FMS2Z4MEtTODY1X0RvVkowMXYyOWJGTGxPbVFzQUQ2Z1RGQmZ0dXpYdEROaWxIbWFKMmt0TDlkMTMtNEZMaUF2cGRrZlZNNVJzTWpJdUpnVUJCRmpKWU5JM0VIY1hPSUNOQS01MXpPeE1KUQ?oc=5": 1798389645.3709884,
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RX2QtdDl3QXZFMXA2djRLTk5WalQ1NndnNUJtT0pZX0Q2TUZBdnJ3NVBWS0ZMZlBVVUF6X0RQQjk4NkRoVG1iazhJeldtejlvVVJSOE94TzRDZVoyOVRqbTRR?oc=5": 1798390247.1165373,
@@ -1707,7 +1706,17 @@
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVBmLWRRck9DY3RINE1EYV95TDFqd1dkRlkxNkNidXR4aXlGV3N5QW8xcF9jZkJlZ3Iwc1FsbEd6bTZKRWtER3hoMG81VHdxdHNuWGRGMmRPUS1JUC00TlhweFBZdTFLalUwbU5KY3p6UGJMWlhjQUNfODBzQnFHbmNlZjYxYmNuUFRGd2FSTQ?oc=5": 1798558855.7662556,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzRDZ3ZWQktrci11TExCMXhkeWVJemIwVk9MOVllMUhPOElEekg4S3NsdU1fT2pSS201d094UXo2NHA4c3ZsbGJhRHcyY0hYTmhaWGJGbnN2MGJka2JnaTlDY1ZmZFc3eWx6OVlKTzhQOTZ3U3ZIQUwtUnZLRElTbzJybUpiQTRVTXhXalR1Mi1oRm8?oc=5": 1798558855.7662556,
   "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPY0F5UTl4dUJkM3dqcl9tUGlkVVU2TF9aaTdSR00tN2FfanJjRjBXSUhiOEpsTVFvT2ZPWDRRZktPUFB2UWNocVRFejh2d1RERG9qTXJkWm00Y25mNXdlMldDRWllZmJIbmVFeGFzT2NWVDdYdDJnLWdoYTBfWjNUZjhidjl2TUd2QUJIdlFZVG9mX3J3dUc2RTFFWVVOM0lBZjdmTXVDaXZpb3FGVFBqYkFNZXhaVW5saEJGVXhlcXpvRjZDLVRITEF4WFgyVmpJaXdsZHp30gHWAUFVX3lxTE9jQXlROXh1QmQzd2pyX21QaWRVVTZMX1ppN1JHTS03YV9qcmNGMFdJSGI4SmxNUW9PZk9YNFFmS09QUHZRY2hxVEV6OHZ3VEREb2pNcmRabTRjbmY1d2UyV0NFaWVmYkhuZUV4YXNPY1ZUN1h0MmctZ2hhMF9aM1RmOGJ2OXZNR3ZBQkh2UVlUb2Zfcnd1RzZFMUVZVU4zSUFmN2ZNdUNpdmlvcUZUUGpiQU1leFpVbmxoQkZVeGVxem9GNkMtVEhMQXhYWDJWaklpd2xkenc?oc=5": 1798559466.838626,
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEZQSFJRZ2Q3c3dLbS1zSmNCcWZLamp4UTZiYVBZcDA0YXU1d0dpSk13THRITVdBVW9uSGF0VThjRnNzQmJpdFZEN19nZlc2YnRHMzRlWU9Da0pvNnBZTDJHdi0wSVpUZWVFa0tUSXJsTFlNX1pNdlBMS1dCYUdrdDJ1cG9yYkNPUjNsRjVUNmk3Yjd4ZVJudk9TRmxPS25vNnpxXw?oc=5": 1798560653.6866257
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTEZQSFJRZ2Q3c3dLbS1zSmNCcWZLamp4UTZiYVBZcDA0YXU1d0dpSk13THRITVdBVW9uSGF0VThjRnNzQmJpdFZEN19nZlc2YnRHMzRlWU9Da0pvNnBZTDJHdi0wSVpUZWVFa0tUSXJsTFlNX1pNdlBMS1dCYUdrdDJ1cG9yYkNPUjNsRjVUNmk3Yjd4ZVJudk9TRmxPS25vNnpxXw?oc=5": 1798560653.6866257,
+  "https://baahrakhari.com/detail/511740": 1798561876.0134275,
+  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNdHAtb19VSURkZkczU05fcC1UNlRYTUtJOGs5dWxZMkV5aXZFdFBIcmN5Nk5ldTg1SThN?oc=5": 1798561876.0134275,
+  "https://english.khabarhub.com/2026/29/581484/": 1798561876.0134275,
+  "https://www.setopati.com/sports/cricket/405970": 1798561876.0134275,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMW9WYzhkYTROUHdIQm84SF9PYVdHTkNDczJOOUJJOGlPRENTaU8zYi1UZlN1YTF0cDhRbTFyNUs5aWFkWHZqR1huLU1TVlVwLWdhd1pOaGJrcUNIRGJFaDZLcWR6dExjUHMzOTd0MlRQajRJODQ1YmpEbXo3SXNGR0w3cVVqcG1ydE9oTjBxOGpBNWw1RGVQVWlUY2UyZURpLUFHWWpNRHlaeTQ4MElDVC1R?oc=5": 1798561876.0134275,
+  "https://baahrakhari.com/detail/511739": 1798561876.0134275,
+  "https://english.khabarhub.com/2026/29/581431/": 1798561876.0134275,
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnRTM3JXeWNJbnNrYU5FZFJWeXp2X0RGTFNXU0JReGI2MUVzREwxQlhpRXM5MXRBMGliSDdoVU5pNVgzSnhLMGprMGl6WWRMYTc3UDc5NnE0YWZtUUhkel9XWnRCN0dIZHRDblFwR0g2SXM2emI4TEY1NFdIRE5nNzJLMHBVQ0FtRV83ZEdJUE1RZVRrWERDRnBtc2tnMHViZHdURUpoN2N2WVd5blVZQnExTlMzd2pxcWZ5QXAzMXg?oc=5": 1798561876.0134275,
+  "https://baahrakhari.com/detail/511738": 1798561876.0134275,
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSWF5djJBMTZob2xYMnVheGQ2N2JpOW1TNU1RemJKS1VUWUQ1aFN2VzVteU1PcnFsb1o2bVR0N1I0ay1KUWsxWHYtZkRzajFtWmlEXzhKMUZuRk1ONVl2YUZQMUQ2WVd6Z0VzLTZ4c3otbVUzT3RjdnZBRkNrck90R0JYcnBaYnQyV0xOSHpXaExXZUdSTU16Q3dicVdLZUlFeW9QemtpbmoteVhCV3htMnVoQldFNG5fQlVOSw?oc=5": 1798561876.0134275
  },
  "queue": [
   {
@@ -1752,52 +1761,6 @@
     "Government"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal already tests its wastewater for polio. It should test it for antibiotic resistance as well",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbXk0bWZuaHRVYTJFVGFjVHVpLUZPVklCaUNaN052S00waVA4WDZ5bW5MMUtKVGNoX0JBWVhrMVlCdG8tRG10REZsV25xWEJId0oxaVFFUWxYNkMybndwNmZDWFpOOTBvOXc5WGlOVDNwTXpoZ2dtMXNTOVRBa0RiVkw5Q21PdlBPdHJMUXNqYWFDZXhwd0UtWVJzT3lmYUpkVGxIWHJ3OXY2aFUtbER1QzdiZEJfczF4VldlV1Q2SXhnSVI0UFZZbmxTaVA0RGvSAVxBVV95cUxOaloxdEx3aVdBQlctZmxUUUhCeUlTQ08wb3hGTUJpNzFJaXhpclZRajEwNnc5ZUNSQ2pvWEJsRHNhb0tRa3lybVh3ZlBGV2ZIQ25Ib2R0TVdKX18zVw?oc=5",
-   "source": "The Himalayan Times",
-   "ts": 1798533021,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal already tests its wastewater for polio. It should test it for antibiotic resistance as well",
-   "en": "Nepal already tests its wastewater for polio. It should test it for antibiotic resistance as well",
-   "ne": "Nepal already tests its wastewater for polio. It should test it for antibiotic resistance as well",
-   "imp": 2,
-   "tags": [
-    "Polio",
-    "Wastewater",
-    "AntibioticResistance"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Bagmati to print driving licences within 24 hours of trial exams",
-   "summary": "Hetauda, December 29 An agreement has been signed to print driving licences in Bagmati Province and send them to the relevant transport service offices within 24 hours of applicants taking their trial exams. The...",
-   "link": "https://english.onlinekhabar.com/driving-licences-within-24-hours.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798532951,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Bagmati-samjhauta-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "Bagmati to print driving licences within 24 hours of trial exams",
-   "en": "Bagmati to print driving licences within 24 hours of trial exams",
-   "ne": "Bagmati to print driving licences within 24 hours of trial exams",
-   "imp": 3,
-   "tags": [
-    "Bagmati",
-    "DrivingLicence",
-    "Transport"
-   ],
-   "cat": "society",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -1891,29 +1854,6 @@
    ],
    "cat": "sports",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepali Congress Whip Nischal Rai States Parliament, Not Cabinet, Holds Lawmaking Authority",
-   "summary": "Kathmandu. Nepali Congress Chief Whip Nischal Rai has stated that the authority to make laws rests with the parliament, not...",
-   "link": "http://english.ratopati.com/story/92387/parliament-is-the-place-for-making-laws-not-the-cabinet-meeting-room-niskal-rai",
-   "source": "Ratopati EN",
-   "ts": 1798532796,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/niskal-rai_Vc8PQEqR2Y.webp",
-   "lang": "en",
-   "hl": "Nepali Congress Whip Nischal Rai States Parliament, Not Cabinet, Holds Lawmaking Authority",
-   "en": "Nepali Congress Whip Nischal Rai States Parliament, Not Cabinet, Holds Lawmaking Authority",
-   "ne": "Nepali Congress Whip Nischal Rai States Parliament, Not Cabinet, Holds Lawmaking Authority",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "NischalRai",
-    "Parliament"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -3126,28 +3066,6 @@
    "hits": 1
   },
   {
-   "title": "Trump claims oil exports as justification to attack Cuba",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRFVhSDRMNllCWVZFQXFPd25yWkI0Q2w0Smg3NG1hemVFU0N2aTkzSEh3dzZ2dDFELWlzZF9NVWtwczdDUHRyUG43dzNKRXkxaVNDNC1ubVJIOTRyVzg0TVI1TFBocm1abXc0cm1RcjJVVGNwbjVncVNLeW9KNDVRRXFnYkJBSWdmU0gybjMwQXE5UHQzV0Rma2k5UU50bDBjOUNjOW4yNDJvLUl5UDVmZg?oc=5",
-   "source": "myRepublica",
-   "ts": 1798532644,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Trump claims oil exports as justification to attack Cuba",
-   "en": "Trump claims oil exports as justification to attack Cuba",
-   "ne": "Trump claims oil exports as justification to attack Cuba",
-   "imp": 2,
-   "tags": [
-    "Trump",
-    "CubaOil"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "राज्यशक्तिको दुरुपयोग रोक्न संसदीय छानबिन आवश्यक : हमाल",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511710",
@@ -3804,28 +3722,6 @@
    "hits": 2
   },
   {
-   "title": "इनम सापकोटाको खाताबाट गएको ५० लाख रूपैयाँ कसरी फर्कियो उनकै खातामा?",
-   "summary": "सापकोटाले अनुसन्धान क्रममा सृष्टिबाट ५० लाख रूपैयाँ सापटी लिएको बयान दिएका छन्। सृष्टिले पनि सापकोटालाई नयाँ व्यवसाय सुरू गर्न पैसा चाहिएकाले आफूले ऋण दिएको बताएकी छन्।",
-   "link": "https://www.setopati.com/politics/405923",
-   "source": "Setopati",
-   "ts": 1798551032,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "इनम सापकोटाको खाताबाट गएको ५० लाख रूपैयाँ कसरी फर्कियो उनकै खातामा?",
-   "en": "इनम सापकोटाको खाताबाट गएको ५० लाख रूपैयाँ कसरी फर्कियो उनकै खातामा?",
-   "ne": "इनम सापकोटाको खाताबाट गएको ५० लाख रूपैयाँ कसरी फर्कियो उनकै खातामा?",
-   "imp": 3,
-   "tags": [
-    "InamSapkota",
-    "Corruption"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Police investigate 45 foreign nationals arrested at alleged scam centre for crypto transactions and fraud",
    "summary": "Kathmandu, December 29 Police have launched an investigation into cryptocurrency transactions and fraud involving 45 foreign nationals arrested during raids on an alleged scam centre operating out of a rented resort....",
    "link": "https://english.onlinekhabar.com/scam-centre-crypto-transactions.html",
@@ -3977,7 +3873,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "अस्पताल भर्ना हुने बिरामीमध्ये १५ प्रतिशत विद्युतीय जलनका विरामी",
@@ -4667,31 +4563,168 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "रूपन्देहीमा भन्सार छलीका सामान बरामद",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511740",
+   "source": "Baahrakhari",
+   "ts": 1798561684,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "रूपन्देहीमा भन्सार छलीका सामान बरामद",
+   "en": "रूपन्देहीमा भन्सार छलीका सामान बरामद",
+   "ne": "रूपन्देहीमा भन्सार छलीका सामान बरामद",
+   "imp": 2,
+   "tags": [
+    "Rupandehi",
+    "Smuggling",
+    "Police"
+   ],
+   "cat": "crime",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal's political parties condemn US attack on Cuba, Nepali Congress looks silent",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBNdHAtb19VSURkZkczU05fcC1UNlRYTUtJOGs5dWxZMkV5aXZFdFBIcmN5Nk5ldTg1SThN?oc=5",
+   "source": "Howl.Link",
+   "ts": 1798561185,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal's political parties condemn US attack on Cuba, Nepali Congress looks silent",
+   "en": "Nepal's political parties condemn US attack on Cuba, Nepali Congress looks silent",
+   "ne": "Nepal's political parties condemn US attack on Cuba, Nepali Congress looks silent",
+   "imp": 3,
+   "tags": [
+    "Cuba",
+    "NepaliCongress",
+    "राजनीति"
+   ],
+   "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "दुई महिलामाथि दुर्व्यवहारको आरोपमा इंग्ल्याण्ड क्रिकेटका चर्चित व्यक्ति प्रहरी अनुसन्धानमा",
+   "summary": "इंग्ल्यान्ड क्रिकेटसँग सम्बन्धित एक चर्चित व्यक्तिमाथि दुई महिलालाई नशालु पदार्थ खुवाएको र एक महिलामाथि यौन दुर्व्यवहार गरेको आरोपमा प्रहरीले अनुसन्धान अघि बढाएको छ।",
+   "link": "https://www.setopati.com/sports/cricket/405970",
+   "source": "Setopati",
+   "ts": 1798558620,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "दुई महिलामाथि दुर्व्यवहारको आरोपमा इंग्ल्याण्ड क्रिकेटका चर्चित व्यक्ति प्रहरी अनुसन्धानमा",
+   "en": "दुई महिलामाथि दुर्व्यवहारको आरोपमा इंग्ल्याण्ड क्रिकेटका चर्चित व्यक्ति प्रहरी अनुसन्धानमा",
+   "ne": "दुई महिलामाथि दुर्व्यवहारको आरोपमा इंग्ल्याण्ड क्रिकेटका चर्चित व्यक्ति प्रहरी अनुसन्धानमा",
+   "imp": 1,
+   "tags": [
+    "England",
+    "Cricket",
+    "PoliceInvestigation"
+   ],
+   "cat": "world",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Tag",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMW9WYzhkYTROUHdIQm84SF9PYVdHTkNDczJOOUJJOGlPRENTaU8zYi1UZlN1YTF0cDhRbTFyNUs5aWFkWHZqR1huLU1TVlVwLWdhd1pOaGJrcUNIRGJFaDZLcWR6dExjUHMzOTd0MlRQajRJODQ1YmpEbXo3SXNGR0w3cVVqcG1ydE9oTjBxOGpBNWw1RGVQVWlUY2UyZURpLUFHWWpNRHlaeTQ4MElDVC1R?oc=5",
+   "source": "myRepublica",
+   "ts": 1798555441,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Tag",
+   "en": "Tag",
+   "ne": "Tag",
+   "imp": 1,
+   "tags": [
+    "Tag"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511739",
+   "source": "Baahrakhari",
+   "ts": 1798560835,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
+   "en": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
+   "ne": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
+   "imp": 2,
+   "tags": [
+    "BPKoirala",
+    "Literature",
+    "साहित्य"
+   ],
+   "cat": "culture",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Today's News in a Nutshell",
+   "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Federal Parliament session summoned for January 4 President Ram...",
+   "link": "https://english.khabarhub.com/2026/29/581431/",
+   "source": "Khabarhub EN",
+   "ts": 1798559109,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
+   "lang": "en",
+   "hl": "Today's News in a Nutshell",
+   "en": "Today's News in a Nutshell",
+   "ne": "Today's News in a Nutshell",
+   "imp": 2,
+   "tags": [
+    "NewsNutshell",
+    "NepalNews"
+   ],
+   "cat": "other",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "15 arrested from seven districts with brown sugar, marijuana and cash",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRnRTM3JXeWNJbnNrYU5FZFJWeXp2X0RGTFNXU0JReGI2MUVzREwxQlhpRXM5MXRBMGliSDdoVU5pNVgzSnhLMGprMGl6WWRMYTc3UDc5NnE0YWZtUUhkel9XWnRCN0dIZHRDblFwR0g2SXM2emI4TEY1NFdIRE5nNzJLMHBVQ0FtRV83ZEdJUE1RZVRrWERDRnBtc2tnMHViZHdURUpoN2N2WVd5blVZQnExTlMzd2pxcWZ5QXAzMXg?oc=5",
+   "source": "myRepublica",
+   "ts": 1798553100,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "15 arrested from seven districts with brown sugar, marijuana and cash",
+   "en": "15 arrested from seven districts with brown sugar, marijuana and cash",
+   "ne": "15 arrested from seven districts with brown sugar, marijuana and cash",
+   "imp": 3,
+   "tags": [
+    "Drugs",
+    "Police",
+    "Arrest",
+    "कुललागुऔषध"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797956468.497404,
-   "en": "Nepal hits record 6.07M tonnes paddy production in current fiscal year",
-   "ne": "Nepal hits record 6.07M tonnes paddy production in current fiscal year",
-   "link": "https://myrepublica.nagariknetwork.com/news/nepal-records-highest-ever-paddy-production-madhesh-accounts-for-a-quarter--30-58.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
-  {
-   "ts": 1797957074.678881,
-   "en": "नेपाल क्रिकेट संघको वार्षिक साधारण सभा जनकपुरमा माघ ४-५ (२०८३) मा स्थगित",
-   "ne": "नेपाल क्रिकेट संघको वार्षिक साधारण सभा जनकपुरमा माघ ४-५ (२०८३) मा स्थगित",
-   "link": "https://www.setopati.com/sports/cricket/405456",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1797957623.6902585,
    "en": "17 arrested from Dhulikhel resort including 14 foreigners for suspicious activities",
@@ -13238,10 +13271,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798561892.4949086,
+   "en": "Kathmandu District Court records Inam Sapkota's statement in high-profile fraud case",
+   "ne": "Kathmandu District Court records Inam Sapkota's statement in high-profile fraud case",
+   "link": "https://myrepublica.nagariknetwork.com/news/court-records-inams-statement-warrants-sought-for-five-absconders-87-78.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798561259,
- "pending_since": 1798559466.838626,
+ "updated": 1798561893,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
