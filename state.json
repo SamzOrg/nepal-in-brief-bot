@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE90UDNvUU9fQjU2TzMxWDBCVUJsNHctVnBxTlZYQlpIM3RZRW5DcHNUSXYwZS1mOXE4ZWtDdXVXNmI5U290aWR3TVdDazhMSFJ2Y3FOZ1hUWmd1M1ZIUzEzcF9aakM1R21LRi1rc2stTjlkcGVEUkR6eHc0em0?oc=5": 1798370452.679092,
-  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5Lc0s1SW9CYnh3WUtrMVA1Wk05YU5kczhpcmhaelBaSHp6VHp1bzhVVXFlQ2s1cnZwRE8tSnF1VllkMTFCUTdJZzd3?oc=5": 1798370452.679092,
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnRoNjZZVFNLazdJWXAzNTZnNzhpVE5RWTRnb3M1ZkxnNFI2UGtreUVoM3UybGdmTGJzWV9NRjFzS3U2Y0kwNzE0c1dEYnF6NUpvS242YWQ2SVNiVG5uM2VzbVdYWTdWVWVIRGN6RVJRV3BSS2FULXBWUFVLVUpxZmxrTnRuSGw5Qld3MGlBNV91UHBNdFc1SG80OVc?oc=5": 1798371073.2129571,
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96UHpoUVhGaTFWZnpYdlNXbXNJQkxmcUtGQWtTSFVjRUcxdm55WTRaWkRiYWtrXzNRQjkyWG5CUGZDRldRRWEtbEJjTjh6cWlyX3hr?oc=5": 1798371073.2129571,
   "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDQ4alBZRFRDMWRacHFta1dUc2dTNHNiX3JlR3ZSdk9UZm8xMWtHbEVPQzhsSWxoZzcyT0wybW55YVVQUjZhQmVCM2lqR0ZqNG9GVEk1ZW9MTUlFcVpRZm1hSkZyRTRiblNneEFuaWNxaXhwLXotM3FjaENDN1Z1ZjM2UlNma3RPMHNTRlh3RjBYSHdQRlhPbzc3YnpYQQ?oc=5": 1798371073.2129571,
@@ -1703,7 +1701,10 @@
   "https://www.setopati.com/kinmel/business/405943": 1798542655.7938707,
   "https://baahrakhari.com/detail/511701": 1798542655.7938707,
   "http://english.ratopati.com/story/92400/good-luck-gift-a-gold-chain-on-the-roosters-birthday": 1798542655.7938707,
-  "https://www.setopati.com/art/bollywood/405946": 1798542655.7938707
+  "https://www.setopati.com/art/bollywood/405946": 1798542655.7938707,
+  "https://risingnepaldaily.com/news/90389": 1798543253.5268288,
+  "http://english.ratopati.com/story/92372/tri-country-network-of-cattle-smuggling": 1798543253.5268288,
+  "https://baahrakhari.com/detail/511707": 1798543253.5268288
  },
  "queue": [
   {
@@ -1843,75 +1844,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Kathmandu Valley Traffic Fines 1,351 Vehicles in 24 Hours",
-   "summary": "Kathmandu. In Kathmandu Valley, 1,351 vehicles were booked for traffic violations in a 24-hour period. According to the details of...",
-   "link": "http://english.ratopati.com/story/92351/1351-vehicles-seized-in-kathmandu-valley-in-24-hours",
-   "source": "Ratopati EN",
-   "ts": 1798513963,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/trafic_zNxERUGQf6.png",
-   "lang": "en",
-   "hl": "Kathmandu Valley Traffic Fines 1,351 Vehicles in 24 Hours",
-   "en": "Kathmandu Valley Traffic Fines 1,351 Vehicles in 24 Hours",
-   "ne": "Kathmandu Valley Traffic Fines 1,351 Vehicles in 24 Hours",
-   "imp": 2,
-   "tags": [
-    "Traffic",
-    "Kathmandu",
-    "Fine"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "निकुञ्जले दियो घाँस काट्ने अनुमति",
-   "summary": "चितवन, पुस १४ गते । चितवनको सौराहामा निजी स्तरमा पालिएका हात्तीलाई आहार व्यवस्थापन गर्न कठिन भइरहेका बेला चितवन राष्ट्रिय निकुञ्जले घाँस काटेर ल्याउन अनुमति दिएको छ । हात्तीका लागि...",
-   "link": "https://gorkhapatraonline.com/news/234357",
-   "source": "Gorkhapatra",
-   "ts": 1798513887,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398713/conversions/2344-original.jpg",
-   "lang": "ne",
-   "hl": "निकुञ्जले दियो घाँस काट्ने अनुमति",
-   "en": "निकुञ्जले दियो घाँस काट्ने अनुमति",
-   "ne": "निकुञ्जले दियो घाँस काट्ने अनुमति",
-   "imp": 2,
-   "tags": [
-    "NationalPark",
-    "Forestry",
-    "निकुञ्ज"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सेताम्मे मुक्तिनाथ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511630",
-   "source": "Baahrakhari",
-   "ts": 1798513960,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सेताम्मे मुक्तिनाथ",
-   "en": "सेताम्मे मुक्तिनाथ",
-   "ne": "सेताम्मे मुक्तिनाथ",
-   "imp": 2,
-   "tags": [
-    "Muktinath",
-    "Snowfall",
-    "मुक्तिनाथ"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 3
   },
   {
    "title": "जलवायु परिवर्तनसम्बन्धी प्रतिबद्धता कार्यान्वयन गरिने",
@@ -2718,7 +2650,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Embassy of Sri Lanka organises business networking event in Kathmandu",
@@ -5166,30 +5098,6 @@
    "hits": 1
   },
   {
-   "title": "One arrested with 120 kg of marijuana in Sarlahi",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmtURWY5R2pFd0VleHlBcXpraWkzbDNaeTg0VV9uN3UyX2F0X29fY1c0b0VDUUV1MWVUVE9WOXBDcGJXaGtGMjktczkzSnIyQU00Y1pTenVnTlFGSHpadWlscFhGaDNQX0dVREN1d19qZUhwR1p1NVFKandRcFQwUDA2aENDQVpQZnppcmlnRE0wVUVsTVJTbThQd241eXI2ZjJxZ1Rn?oc=5",
-   "source": "myRepublica",
-   "ts": 1798535032,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "One arrested with 120 kg of marijuana in Sarlahi",
-   "en": "One arrested with 120 kg of marijuana in Sarlahi",
-   "ne": "One arrested with 120 kg of marijuana in Sarlahi",
-   "imp": 3,
-   "tags": [
-    "Sarlahi",
-    "Marijuana",
-    "Arrest",
-    "DrugSmuggling"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "लोगोबिनै रोष्टममा पुगे मन्त्री लम्साल, कांग्रेस सांसदको नियमापत्ति",
    "summary": "प्रतिनिधि सभा नियमावलीको नियम २४२ ले सांसदहरुले बैठकमा भाग लिँदा औपचारिक, मौलिक अथवा सांस्कृतिक मर्यादित पोशाक लगाउनुपर्ने र प्रतिक चिह्न (लोगो) लगाउनुपर्ने व्यवस्था गरेको छ।",
    "link": "https://www.setopati.com/politics/405947",
@@ -5211,7 +5119,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "फेरिँदै छ पाठ्यक्रम, विद्यालय शिक्षामा एआईदेखि रैथाने ज्ञान",
@@ -13971,10 +13879,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798543256.9255674,
+   "en": "26-year-old Santosh Pakhrin arrested with 120 kg marijuana in Sarlahi",
+   "ne": "26-year-old Santosh Pakhrin arrested with 120 kg marijuana in Sarlahi",
+   "link": "https://myrepublica.nagariknetwork.com/news/one-arrested-with-120-kg-of-marijuana-in-sarlahi-40-64.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798542665,
- "pending_since": null,
+ "updated": 1798543257,
+ "pending_since": 1798543253.5268288,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
