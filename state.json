@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/27/581150/": 1798351853.2403858,
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUmQ0WU04YTlZdzhrNnZYOEV3RXU4cU1jcy1jQnlIenA3N1d4SUZyb0lEOHVEMEtyRlhCLVhpWExrbmxheWExVXVfdGhXeEY1MEJSekQ3Y2JQYk5oejVvU0NydWhrNThXZTFoSGowdmJkTURUYWZKS19XeEl5SzBfRVZ5VHRPdE1LRzd2QWJLZnktOFRZd1JuclZ5YmFGZm5CaFV3TQ?oc=5": 1798351853.2403858,
-  "https://kathmandupost.com/national/2026/12/27/four-bodies-recovered-after-simrik-air-helicopter-crashes-in-dolakha": 1798351853.2403858,
-  "https://baahrakhari.com/detail/511424": 1798351853.2403858,
   "https://risingnepaldaily.com/news/90291": 1798352452.1168532,
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN2JfREN1RkJMN2w2cmotODFaQm51NEpXbEctTDR1QWJTZUtVZV9uWEFvaTU1SlZWTWFzQ2hnWTY0NVN4amJpSXY5VDFHWVlsSFBvUlpkenVHbHlvTElVbDg4RXl1QkVlWE1YY1I5QWJveFZIdWxIUmhwNklEVnBScTRmRlRyY2oyQXFYLVRMdVNoejN3SWRoRHRfczdNRmEzajVDODZSTGNLbUNEZGtrT3ZzWQ?oc=5": 1798352452.1168532,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0QwQy1ES3FnNVA4VjZRUUJqWlJrVHg5ZkFWNXR0UVRPYTQ3SnUyLTRsSHlBRVI1WjBpRWtnaTZCWHJ2cFJpR0s2b1FRQnY2TkZoOGZLRHlZa1V6UUNOMTlnY3dlNXB3cDYycDBqT3BZN2g2ZG1iVFRtTE9qNDJLY0tuUkRnLVBuWUI3VllzZ0ZYckt0Y0Z5UC1QcVctb1pJQ1EwdUtULWRXMUNmalFRNFBmWW44akx4SnNyS1Y2UzA0ZXc1enZRQzNR?oc=5": 1798352452.1168532,
@@ -1707,7 +1703,9 @@
   "https://www.setopati.com/politics/405910": 1798524091.51656,
   "https://gorkhapatraonline.com/news/234379": 1798524091.51656,
   "https://baahrakhari.com/detail/511643": 1798524091.51656,
-  "https://gorkhapatraonline.com/news/234375": 1798524091.51656
+  "https://gorkhapatraonline.com/news/234375": 1798524091.51656,
+  "https://english.onlinekhabar.com/snowfall-disrupts-flights-in-humla.html": 1798524670.9546568,
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ3E2NFR0ZDhPaVR6N2ZiTHNCZDJUTl9acUtNTnNGNmpqWV83ZjdyVGZ5U0pLZXo4dnZGTndCYzdzVFJhczFZQjAtaUtPTUFfWThOUklrS0doTGlrZ0t0OUtjM2hBR2dTQ3pBMmlwSUx3WVpLaFVxTXN6UFhBd3VoLUxJdDNpMC1FcXYxYVVvMEI2QQ?oc=5": 1798524670.9546568
  },
  "queue": [
   {
@@ -3659,7 +3657,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 6
+   "hits": 7
   },
   {
    "title": "इलाम चलायमान बनाउन लगानी गर्न तयार : मुख्यमन्त्री",
@@ -4265,29 +4263,6 @@
    "hits": 2
   },
   {
-   "title": "Citizenship Continuity for Ancestral Nepali Citizens Demanded in National Assembly Committee",
-   "summary": "Kathmandu. The demand to ensure the continuity of Nepali citizenship obtained on the basis of ancestry has been raised in...",
-   "link": "http://english.ratopati.com/story/92371/the-issue-of-continuity-of-nepali-citizenship-for-descendants-was-raised-in-the-parliamentary-committee",
-   "source": "Ratopati EN",
-   "ts": 1798523610,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hemraj-sharma_P47qwyiPHt.jpg",
-   "lang": "en",
-   "hl": "Citizenship Continuity for Ancestral Nepali Citizens Demanded in National Assembly Committee",
-   "en": "Citizenship Continuity for Ancestral Nepali Citizens Demanded in National Assembly Committee",
-   "ne": "Citizenship Continuity for Ancestral Nepali Citizens Demanded in National Assembly Committee",
-   "imp": 4,
-   "tags": [
-    "NationalAssembly",
-    "Citizenship",
-    "NepaliDiaspora"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "बङ्गलादेश त्रिकेट टोलीका पूर्वकप्तान मशरफे मुर्तजा पक्राउ",
    "summary": "बङ्गलादेशको राष्ट्रिय क्रिकेट टोलीका पूर्वकप्तान तथा पूर्वसांसद मशरफे बिन मुर्तजा पक्राउ परेका छन् ।",
    "link": "https://www.ujyaaloonline.com/detail/134926",
@@ -4476,28 +4451,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797919310.3588524,
-   "en": "UNICEF 2024 study finds adolescent-initiated love marriages driving child marriage in Nepal",
-   "ne": "UNICEF 2024 study finds adolescent-initiated love marriages driving child marriage in Nepal",
-   "link": "https://risingnepaldaily.com/news/90049",
-   "source": "Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
-  {
-   "ts": 1797919868.9531987,
-   "en": "मधेश प्रदेशमा चार वर्षमा चार मुख्यमन्त्री पदमुक्त, सरोजकुमार यादव अन्तिम",
-   "ne": "मधेश प्रदेशमा चार वर्षमा चार मुख्यमन्त्री पदमुक्त, सरोजकुमार यादव अन्तिम",
-   "link": "https://gorkhapatraonline.com/news/233582",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797920463.2845376,
    "en": "Nepal Telecom declares 32% cash dividend, AGM set for Jan 12 at Nepal Police Club",
@@ -13044,9 +12997,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798524675.5356398,
+   "en": "NRNA Demands Continuity of Ancestral Nepali Citizenship in National Assembly Committee",
+   "ne": "NRNA Demands Continuity of Ancestral Nepali Citizenship in National Assembly Committee",
+   "link": "http://english.ratopati.com/story/92371/the-issue-of-continuity-of-nepali-citizenship-for-descendants-was-raised-in-the-parliamentary-committee",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798524107,
+ "updated": 1798524675,
  "pending_since": 1798524091.51656,
  "fb_blocks": [
   1790350880.4125228,
