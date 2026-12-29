@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYnRoNjZZVFNLazdJWXAzNTZnNzhpVE5RWTRnb3M1ZkxnNFI2UGtreUVoM3UybGdmTGJzWV9NRjFzS3U2Y0kwNzE0c1dEYnF6NUpvS242YWQ2SVNiVG5uM2VzbVdYWTdWVWVIRGN6RVJRV3BSS2FULXBWUFVLVUpxZmxrTnRuSGw5Qld3MGlBNV91UHBNdFc1SG80OVc?oc=5": 1798371073.2129571,
-  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE96UHpoUVhGaTFWZnpYdlNXbXNJQkxmcUtGQWtTSFVjRUcxdm55WTRaWkRiYWtrXzNRQjkyWG5CUGZDRldRRWEtbEJjTjh6cWlyX3hr?oc=5": 1798371073.2129571,
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxOTDQ4alBZRFRDMWRacHFta1dUc2dTNHNiX3JlR3ZSdk9UZm8xMWtHbEVPQzhsSWxoZzcyT0wybW55YVVQUjZhQmVCM2lqR0ZqNG9GVEk1ZW9MTUlFcVpRZm1hSkZyRTRiblNneEFuaWNxaXhwLXotM3FjaENDN1Z1ZjM2UlNma3RPMHNTRlh3RjBYSHdQRlhPbzc3YnpYQQ?oc=5": 1798371073.2129571,
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUV1pZemZ4b2UzNlZiLVljNE5IYkVId20xRFd1VVY0WlVQRHJMWE9yUTY2ZDVYQlc3S0hncU5aNGVqQ3JwZ245X2o2UWFtUzlvYlpqZ2JiNl9lRTc3VEhOMnIzMGc?oc=5": 1798371652.040376,
   "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ZZDY0VnkwSjVqZzloYkhIZURkelNOeTE2U0lxbFd0WmpjNHZpZHZwWWlXcjF1UXgtY3NUYXRxQ0xwVi15U1ExY0JIQUR2TTZFUENUcGtkMm11SE9Wc1dsQzU3UDhmVmJubjBqb1N2Ui13c1E2YlI2WEp2VE4?oc=5": 1798371652.040376,
   "https://kathmandupost.com/money/2026/12/27/public-transport-contributes-rs307-billion-to-nepal-s-economy-employs-422-000": 1798371652.040376,
@@ -1704,7 +1701,11 @@
   "https://www.setopati.com/art/bollywood/405946": 1798542655.7938707,
   "https://risingnepaldaily.com/news/90389": 1798543253.5268288,
   "http://english.ratopati.com/story/92372/tri-country-network-of-cattle-smuggling": 1798543253.5268288,
-  "https://baahrakhari.com/detail/511707": 1798543253.5268288
+  "https://baahrakhari.com/detail/511707": 1798543253.5268288,
+  "https://risingnepaldaily.com/news/90393": 1798543874.4984045,
+  "https://gorkhapatraonline.com/news/234406": 1798543874.4984045,
+  "https://risingnepaldaily.com/news/90392": 1798543874.4984045,
+  "https://risingnepaldaily.com/news/90391": 1798543874.4984045
  },
  "queue": [
   {
@@ -1773,75 +1774,6 @@
    ],
    "cat": "economy",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नदी खोला किनारका संरचना हटाउन महानगरको माइकिङ",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १४ गते । काठमाडौँ महानगरपालिकाले सामाखुसी खोला किनारको करिडोर निर्माण तथा ढल व्यवस्थापनका लागि मापदण्डभित्र पर्ने स्थायी र अस्थायी संरचना एक साताभ...",
-   "link": "https://gorkhapatraonline.com/news/234359",
-   "source": "Gorkhapatra",
-   "ts": 1798514833,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398715/conversions/image_70832dba-original.jpg",
-   "lang": "ne",
-   "hl": "नदी खोला किनारका संरचना हटाउन महानगरको माइकिङ",
-   "en": "नदी खोला किनारका संरचना हटाउन महानगरको माइकिङ",
-   "ne": "नदी खोला किनारका संरचना हटाउन महानगरको माइकिङ",
-   "imp": 2,
-   "tags": [
-    "Kathmandu",
-    "Rivers",
-    "महानगर"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "जाडोमा बाथरोगको समस्या धेरै हुने भएकाले ख्याल गर्न डाक्टरको सुझाव",
-   "summary": "बाथरोग दीर्घकालीन समस्या भएकाले समय समयमा परीक्षण तथा उपचार गर्न डाक्टरको सल्लाह छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134920",
-   "source": "Ujyaalo",
-   "ts": 1798514747,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/doctor_fb5zZimO2P.jpg",
-   "lang": "ne",
-   "hl": "जाडोमा बाथरोगको समस्या धेरै हुने भएकाले ख्याल गर्न डाक्टरको सुझाव",
-   "en": "जाडोमा बाथरोगको समस्या धेरै हुने भएकाले ख्याल गर्न डाक्टरको सुझाव",
-   "ne": "जाडोमा बाथरोगको समस्या धेरै हुने भएकाले ख्याल गर्न डाक्टरको सुझाव",
-   "imp": 2,
-   "tags": [
-    "Health",
-    "Arthritis",
-    "बाथरोग"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "थ्वाइट्स हिमनदीको चेतावनी र नेपालको तयारी",
-   "summary": "नेपालले अब विपद् व्यवस्थापनको सोच बदल्नुपर्छ । सहायता र उद्धार आवश्यक भए पनि वैज्ञानिक अनुसन्धान, नियमित निगरानी, पूर्वसूचना, सुरक्षित पूर्वाधार र सामुदायिक पूर्वतयारीलाई राष्ट्रिय विकास नीतिको अभिन्न अङ्ग बनाउनुपर्छ ।",
-   "link": "https://baahrakhari.com/detail/511632",
-   "source": "Baahrakhari",
-   "ts": 1798514737,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "थ्वाइट्स हिमनदीको चेतावनी र नेपालको तयारी",
-   "en": "थ्वाइट्स हिमनदीको चेतावनी र नेपालको तयारी",
-   "ne": "थ्वाइट्स हिमनदीको चेतावनी र नेपालको तयारी",
-   "imp": 3,
-   "tags": [
-    "Glacier",
-    "ClimateChange",
-    "हिमनदी"
-   ],
-   "cat": "disaster",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -3710,7 +3642,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "पोखरा विश्वविद्यालयका नौ कार्यक्रम संयोजकको सामूहिक राजीनामा",
@@ -3756,7 +3688,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "बाँकेमा जुवातास खेलिरहेको अवस्थामा १४ जना पक्राउ",
@@ -3869,29 +3801,6 @@
     "Trade"
    ],
    "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Helicopter crash prompts CAAN push to map structures posing risks to aircraft",
-   "summary": "Regulator wants existing cables and other suspended structures mapped, marked and lit, with prior approval required for new construction.",
-   "link": "https://kathmandupost.com/national/2026/12/29/helicopter-crash-prompts-caan-push-to-map-structures-posing-risks-to-aircraft",
-   "source": "Kathmandu Post",
-   "ts": 1798519862.196766,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Helicopter crash prompts CAAN push to map structures posing risks to aircraft",
-   "en": "Helicopter crash prompts CAAN push to map structures posing risks to aircraft",
-   "ne": "Helicopter crash prompts CAAN push to map structures posing risks to aircraft",
-   "imp": 3,
-   "tags": [
-    "CAAN",
-    "Helicopter",
-    "Aviation"
-   ],
-   "cat": "disaster",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5333,17 +5242,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797938459.9064443,
-   "en": "विकासमा ढिलासुस्ती गर्नेलाई कानुनले झुण्ड्याउने हो: मन्त्री लम्साल",
-   "ne": "विकासमा ढिलासुस्ती गर्नेलाई कानुनले झुण्ड्याउने हो: मन्त्री लम्साल",
-   "link": "https://www.setopati.com/politics/405441",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797939083.239192,
    "en": "Opposition parties to table joint flood recovery motion and five separate proposals in House session on Dec 15",
@@ -13890,9 +13788,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798543879.4216707,
+   "en": "CAAN urges government to map cables, ropeways and zip lines after Dolakha helicopter crash",
+   "ne": "CAAN urges government to map cables, ropeways and zip lines after Dolakha helicopter crash",
+   "link": "https://kathmandupost.com/national/2026/12/29/helicopter-crash-prompts-caan-push-to-map-structures-posing-risks-to-aircraft",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798543257,
+ "updated": 1798543881,
  "pending_since": 1798543253.5268288,
  "fb_blocks": [
   1790350880.4125228,
