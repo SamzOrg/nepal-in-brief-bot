@@ -1755,28 +1755,6 @@
    "hits": 1
   },
   {
-   "title": "Today's News in a Nutshell",
-   "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Federal Parliament session summoned for January 4 President Ram...",
-   "link": "https://english.khabarhub.com/2026/29/581431/",
-   "source": "Khabarhub EN",
-   "ts": 1798559109,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
-   "lang": "en",
-   "hl": "Today's News in a Nutshell",
-   "en": "Today's News in a Nutshell",
-   "ne": "Today's News in a Nutshell",
-   "imp": 2,
-   "tags": [
-    "NewsNutshell",
-    "NepalNews"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "यात्रा संस्मरण 'रानीचुरी, रघुनाथ र भिमान' लोकार्पित",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511742",
@@ -1999,30 +1977,6 @@
     "Aviation"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal Autism Research Maps Care, Education and Evidence Gaps",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSjdwTnNIU3pRTWpvcnAtWWg4WU5NeWkyM0N2Ykw5TjFOSEF4MU5BR1g0NmFrOGN1a3kwVlp3cjdBeTc2ZW5yRUVZaFB6T1ZoZDJ6R1Vha0lHSGZyV2x0Y2dqSTE0S19TLVUyUHktWUUxcGFKTHhtYVJDdjVIN1B4bTRjQzg4czRqVDBkYQ?oc=5",
-   "source": "Bioengineer.org",
-   "ts": 1798578675,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Autism Research Maps Care, Education and Evidence Gaps",
-   "en": "Nepal Autism Research Maps Care, Education and Evidence Gaps",
-   "ne": "Nepal Autism Research Maps Care, Education and Evidence Gaps",
-   "imp": 3,
-   "tags": [
-    "Autism",
-    "Research",
-    "Nepal",
-    "Health"
-   ],
-   "cat": "health",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10622,10 +10576,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798588254.1493583,
+   "en": "Scoping review of 24 Nepal autism studies (2011-2025) maps care, education gaps and uneven evidence",
+   "ne": "Scoping review of 24 Nepal autism studies (2011-2025) maps care, education gaps and uneven evidence",
+   "link": "https://bioengineer.org/nepal-autism-research-maps-care-education-and-evidence-gaps/",
+   "source": "Bioengineer.org",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798587663,
- "pending_since": null,
+ "updated": 1798588256,
+ "pending_since": 1798588249.859197,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
