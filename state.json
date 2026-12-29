@@ -1674,7 +1674,8 @@
   "https://risingnepaldaily.com/news/90364": 1798509686.0934837,
   "https://kathmandupost.com/columns/2026/12/28/why-nepal-must-plan-to-win": 1798509686.0934837,
   "https://www.ujyaaloonline.com/detail/134916": 1798510256.222586,
-  "https://baahrakhari.com/detail/511626": 1798510256.222586
+  "https://baahrakhari.com/detail/511626": 1798510256.222586,
+  "https://english.khabarhub.com/2026/29/581314/": 1798510852.4760594
  },
  "queue": [
   {
@@ -2627,44 +2628,9 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "भोटेकोशी बाढी प्रभावित ऋणीले थप कर्जा पाउने, किस्ता तिर्ने समय पनि थप",
-   "summary": "नेपाल राष्ट्र बैंकले भोटेकोशी बाढीबाट प्रभावित ऋणीहरुका लागि विशेष राहत सुविधा घोषणा गरेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134916",
-   "source": "Ujyaalo",
-   "ts": 1798510185,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Nepal-Rastra-Bank_vev3nQXMVd-1791264946.jpg",
-   "lang": "ne",
-   "hl": "भोटेकोशी बाढी प्रभावित ऋणीले थप कर्जा पाउने, किस्ता तिर्ने समय पनि थप",
-   "en": "भोटेकोशी बाढी प्रभावित ऋणीले थप कर्जा पाउने, किस्ता तिर्ने समय पनि थप",
-   "ne": "भोटेकोशी बाढी प्रभावित ऋणीले थप कर्जा पाउने, किस्ता तिर्ने समय पनि थप",
-   "imp": 3,
-   "tags": [
-    "Bhotekoshi",
-    "Flood",
-    "Loan",
-    "कर्जा"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797905484.4538908,
-   "en": "Nepal parties prep for local polls as RSP gets 40,000 candidate applications",
-   "ne": "Nepal parties prep for local polls as RSP gets 40,000 candidate applications",
-   "link": "https://kathmandupost.com/politics/2026/12/22/here-s-how-nepal-s-major-political-parties-are-preparing-for-local-level-elections",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797906074.0322082,
    "en": "Three family members die crossing Kalanga river on a log in Bajhang",
@@ -11211,9 +11177,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798510856.4797688,
+   "en": "भोटेकोशी बाढी प्रभावित ऋणीले थप कर्जा पाउने, किस्ता तिर्ने समय असार मसान्तसम्म थप",
+   "ne": "भोटेकोशी बाढी प्रभावित ऋणीले थप कर्जा पाउने, किस्ता तिर्ने समय असार मसान्तसम्म थप",
+   "link": "https://www.ujyaaloonline.com/detail/134916",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798510268,
+ "updated": 1798510857,
  "pending_since": 1798509686.0934837,
  "fb_blocks": [
   1790350880.4125228,
