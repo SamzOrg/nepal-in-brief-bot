@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/sports/2026/12/27/xtreme-nfl-auction-sets-the-stage-for-nepali-football-s-revival": 1798334449.470275,
   "https://kathmandupost.com/art-culture/2026/12/27/shangrila-literature-festival-brings-nepali-and-foreign-literary-voices-together": 1798335077.692427,
   "https://risingnepaldaily.com/news/90272": 1798335077.692427,
   "https://www.ujyaaloonline.com/detail/134851": 1798335077.692427,
@@ -1691,7 +1690,9 @@
   "https://gorkhapatraonline.com/news/234330": 1798506665.2114422,
   "https://gorkhapatraonline.com/news/234329": 1798506665.2114422,
   "https://gorkhapatraonline.com/news/234328": 1798506665.2114422,
-  "https://gorkhapatraonline.com/news/234327": 1798506665.2114422
+  "https://gorkhapatraonline.com/news/234327": 1798506665.2114422,
+  "https://english.khabarhub.com/2026/29/581350/": 1798507254.5489175,
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDNadk13Y3BlM04tVGtxV2RNTGRLSml2Tjl1dTZGZHh1cGhVQkpDVW5kYmpCTFIzaTFtYS1VMFEzM2pGOWdpYWtNbmJyaTZVZ0RBMEV0M0RMVzl3cUNoR1pyMk56c1dVb09EaUpOdUEwZHFDOXkyX2w1OUhxX3NiVHp4SmVIXzVWMlNHS1ZPUjFYdVdTR3pDdWlPMGhSU2RpYmJJbGIteU15MlhkNnljVHVWZU9McEtuOFZHSnk0d1Vad2ZSWm9ZTA?oc=5": 1798507254.5489175
  },
  "queue": [
   {
@@ -1713,52 +1714,6 @@
     "Kathmandu"
    ],
    "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "प्रधानमन्त्री शाहद्वारा आङ्देम्बेकी आमाको निधनप्रति दुःख व्यक्त",
-   "summary": "काठमाडौँ, पुस १३ गते । प्रधानमन्त्री वालेन्द्र शाहले नेपाली कांग्रेस संसदीय दलका नेता भीष्मराज आङ्देम्बेकी आमा डम्बरकुमारी आङ्देम्बेको निधनप्रति दु:ख व्यक्त गर्नुभएको छ ।प्रधानमन्त...",
-   "link": "https://www.gorkhapatraonline.com/news/234323",
-   "source": "Gorkhapatra",
-   "ts": 1798478077,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398674/conversions/PM-Balendra-shah-gorkhapatra-cover-original.jpg",
-   "lang": "ne",
-   "hl": "प्रधानमन्त्री शाहद्वारा आङ्देम्बेकी आमाको निधनप्रति दुःख व्यक्त",
-   "en": "प्रधानमन्त्री शाहद्वारा आङ्देम्बेकी आमाको निधनप्रति दुःख व्यक्त",
-   "ne": "प्रधानमन्त्री शाहद्वारा आङ्देम्बेकी आमाको निधनप्रति दुःख व्यक्त",
-   "imp": 2,
-   "tags": [
-    "PrimeMinister",
-    "Condolence",
-    "प्रधानमन्त्री"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
-   "title": "मुस्ताङमा पर्यटन प्रवर्धन गर्न साहसिक साइक्लिङ ट्रेल",
-   "summary": "मुस्ताङ, पुस १३ गते । धार्मिक तथा पर्यटकीय जिल्ला मुस्ताङको घरपझोङ गाउँपालिकामा रहेको यारुझो भ्यूटावर जोड्ने साहसिक साइक्लिङ ट्रेल निर्माण सुरु भएको छ । घरपझोङ गाउँपालिका र एकीकृत...",
-   "link": "https://gorkhapatraonline.com/news/234324",
-   "source": "Gorkhapatra",
-   "ts": 1798478222,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398675/conversions/2026-12-28-at-16.27.43-original.jpg",
-   "lang": "ne",
-   "hl": "मुस्ताङमा पर्यटन प्रवर्धन गर्न साहसिक साइक्लिङ ट्रेल",
-   "en": "मुस्ताङमा पर्यटन प्रवर्धन गर्न साहसिक साइक्लिङ ट्रेल",
-   "ne": "मुस्ताङमा पर्यटन प्रवर्धन गर्न साहसिक साइक्लिङ ट्रेल",
-   "imp": 2,
-   "tags": [
-    "CyclingTrail",
-    "Mustang",
-    "Tourism"
-   ],
-   "cat": "sports",
    "val": 2,
    "teaser": false,
    "hits": 2
@@ -2105,28 +2060,6 @@
    "hits": 1
   },
   {
-   "title": "House of Representatives Meeting Today on Climate Change and National Interest",
-   "summary": "Kathmandu. The special meeting of the House of Representatives of the Federal Parliament is also meeting today. The meeting will...",
-   "link": "http://english.ratopati.com/story/92343/the-house-of-representatives-is-meeting-here-is-the-agenda",
-   "source": "Ratopati EN",
-   "ts": 1798506422,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/sansad_hMP5pX7lVY.webp",
-   "lang": "en",
-   "hl": "House of Representatives Meeting Today on Climate Change and National Interest",
-   "en": "House of Representatives Meeting Today on Climate Change and National Interest",
-   "ne": "House of Representatives Meeting Today on Climate Change and National Interest",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "ClimateChange"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "क्युबामाथि अमेरिकी आक्रमणको विश्व समुदायद्वारा निन्दा",
    "summary": "अमेरिकाले क्युबामा हवाई हमला गरेपछि अन्तर्राष्ट्रिय समुदायले निन्दा गरेका छन् ।",
    "link": "https://www.ujyaaloonline.com/detail/134914",
@@ -2428,20 +2361,55 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "UNSC to hold emergency meeting on Cuba after US strikes; Guterres calls for restraint",
+   "summary": "NEW YORK: The United Nations Security Council will hold an emergency meeting on Tuesday (local time) to discuss the situation in Cuba following US military strikes on the island, amid growing international criticism and...",
+   "link": "https://english.khabarhub.com/2026/29/581350/",
+   "source": "Khabarhub EN",
+   "ts": 1798507224,
+   "weight": 2,
+   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/UNSC-400x220.jpg",
+   "lang": "en",
+   "hl": "UNSC to hold emergency meeting on Cuba after US strikes; Guterres calls for restraint",
+   "en": "UNSC to hold emergency meeting on Cuba after US strikes; Guterres calls for restraint",
+   "ne": "UNSC to hold emergency meeting on Cuba after US strikes; Guterres calls for restraint",
+   "imp": 1,
+   "tags": [
+    "UNSC",
+    "Cuba",
+    "USA"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDNadk13Y3BlM04tVGtxV2RNTGRLSml2Tjl1dTZGZHh1cGhVQkpDVW5kYmpCTFIzaTFtYS1VMFEzM2pGOWdpYWtNbmJyaTZVZ0RBMEV0M0RMVzl3cUNoR1pyMk56c1dVb09EaUpOdUEwZHFDOXkyX2w1OUhxX3NiVHp4SmVIXzVWMlNHS1ZPUjFYdVdTR3pDdWlPMGhSU2RpYmJJbGIteU15MlhkNnljVHVWZU9McEtuOFZHSnk0d1Vad2ZSWm9ZTA?oc=5",
+   "source": "India Tribune - Chicago",
+   "ts": 1798494164,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
+   "en": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
+   "ne": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
+   "imp": 2,
+   "tags": [
+    "Disaster",
+    "Nepal",
+    "YearEnder"
+   ],
+   "cat": "disaster",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797901886.8746195,
-   "en": "CPN-UML Chairman Oli calls Standing Committee meeting for Tuesday in Lalitpur",
-   "ne": "CPN-UML Chairman Oli calls Standing Committee meeting for Tuesday in Lalitpur",
-   "link": "https://english.khabarhub.com/2026/22/580380/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797902472.1520674,
    "en": "India gains ground in Nepal's electric vehicle import market",
@@ -10999,10 +10967,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798507262.7208605,
+   "en": "House of Representatives Meets Today to Discuss Climate Change and National Interest",
+   "ne": "House of Representatives Meets Today to Discuss Climate Change and National Interest",
+   "link": "http://english.ratopati.com/story/92343/the-house-of-representatives-is-meeting-here-is-the-agenda",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798506674,
- "pending_since": null,
+ "updated": 1798507263,
+ "pending_since": 1798507254.5489175,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
