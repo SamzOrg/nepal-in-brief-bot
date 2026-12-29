@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GMVZFT2c3NlFLQWtBZ2ExTkdmOEh6eXNXY2R2VlJvU3E3TFJLMU1OemVwMThRbkY1MHpCT0Z3eHBtTTIzSTNtaWFWR0RwanB1RlBUWGMwdmEtUS1TQWFhVklpOVI?oc=5": 1798339917.4052913,
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTdLT0ZPVjctQlljNXU1Rm5HQmt3alBVRERCWGNBZy1LVWpUelVwTVBxcW5wdUVmcktUbUFWSjFXNnczeXdsR3lOQkwwUXVWWG9LbUxidTNpQko3V1JkX1JhU21jNUdvaGcteVN6elF0eGw0bG9MNUZsSDNEdm1UNDJfOTJlcWo0cnJTVlVySFV5YXNfUlVHSWR1SXg2bGU2Wmhra0R0VTZGUQ?oc=5": 1798339917.4052913,
   "https://risingnepaldaily.com/news/90277": 1798340499.5516548,
   "https://theannapurnaexpress.com/story/69960": 1798340499.5516548,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UTVVFUWcwUFFYeWFsMHdkeU1LaVJnZkZPTzNKNkUwdjJWU0pwYWJ5SXFERnVMdFIyT0hMRzB2U2dNVDhKcGVJY3htR0F0NTlmd3hYTWR5VWx0Tkx0cGxEY29hckNUbFJrUmR3dnpGYU93d2c4MDFkVkI2c0tZSkk?oc=5": 1798340499.5516548,
@@ -1667,7 +1665,8 @@
   "https://www.setopati.com/special-stories/international-feature/405892": 1798512051.5649953,
   "https://gorkhapatraonline.com/news/234346": 1798512051.5649953,
   "https://risingnepaldaily.com/news/90362": 1798512051.5649953,
-  "https://gorkhapatraonline.com/news/234339": 1798512051.5649953
+  "https://gorkhapatraonline.com/news/234339": 1798512051.5649953,
+  "https://kathmandupost.com/world/2026/12/29/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana": 1798513286.3872502
  },
  "queue": [
   {
@@ -2663,28 +2662,6 @@
    "hits": 1
   },
   {
-   "title": "Construction of exploration tunnel for Lower Seti hydropower project to resume",
-   "summary": "DAMAULI: Tanahun Hydropower Limited is preparing to resume construction of the exploration tunnel for the 126 MW Lower Seti Hydropower Project. Chhabi Gaire, managing director of Tanahun Hydropower Limited, said the...",
-   "link": "https://english.khabarhub.com/2026/29/581354/",
-   "source": "Khabarhub EN",
-   "ts": 1798510477,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Tunnel-400x220.jpeg",
-   "lang": "en",
-   "hl": "Construction of exploration tunnel for Lower Seti hydropower project to resume",
-   "en": "Construction of exploration tunnel for Lower Seti hydropower project to resume",
-   "ne": "Construction of exploration tunnel for Lower Seti hydropower project to resume",
-   "imp": 3,
-   "tags": [
-    "LowerSeti",
-    "Hydropower"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नेपाल प्रहरीमा संस्थागत सुधारका लागि नयाँ एकाइ स्थापना, आइजिपीको प्रत्यक्ष मातहत रहने",
    "summary": "नेपाल प्रहरीले संस्थागत सुधार र नवप्रवर्तनलाई प्रवर्द्धन गर्न संस्थागत मापदण्ड तथा नवप्रवर्तन एकाइ (आइएसआइयू) स्थापना गरेको छ।",
    "link": "https://www.setopati.com/social/405900",
@@ -2861,17 +2838,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797907901.7680867,
-   "en": "Madhesh Chief Minister Saroj Kumar Yadav loses confidence vote, collapsing government",
-   "ne": "Madhesh Chief Minister Saroj Kumar Yadav loses confidence vote, collapsing government",
-   "link": "https://kathmandupost.com/politics/2026/12/22/madhesh-government-collapses-again-as-parties-renew-coalition-talks",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797908504.320875,
    "en": "Major Roads Blocked Across Nepal Due to Landslides, Floods, and Upgrades",
@@ -11418,9 +11384,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798513290.558306,
+   "en": "Tanahun Hydropower to resume Lower Seti exploration tunnel work",
+   "ne": "Tanahun Hydropower to resume Lower Seti exploration tunnel work",
+   "link": "https://english.khabarhub.com/2026/29/581354/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798512668,
+ "updated": 1798513290,
  "pending_since": 1798512660.453362,
  "fb_blocks": [
   1790350880.4125228,
