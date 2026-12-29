@@ -1692,7 +1692,9 @@
   "https://www.gorkhapatraonline.com/news/234372": 1798522860.2286658,
   "https://www.gorkhapatraonline.com/news/234370": 1798522860.2286658,
   "https://www.gorkhapatraonline.com/news/234369": 1798522860.2286658,
-  "https://www.gorkhapatraonline.com/news/234368": 1798522860.2286658
+  "https://www.gorkhapatraonline.com/news/234368": 1798522860.2286658,
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1pTVkF5ZFhSMDNoaXFLbjVzelFHdFp6UTA4NGhRNnBLR0RYX3BrSTRpQ19PRXRhQjJ4Q1o3X0UtVHJtODRvaWp4YmU2c2RCRUJaT3gyTHFXRHBpYVVMQVRyVUpMZGhobzJJTDZoNktZYS1YeG9HT1NMZDg3NXhaYWhZWHFBY081dU5CUXVFV0dpUTBBRGc1SVpfdm9zb04zTGFiRVVQUFNGLTh4?oc=5": 1798523448.9369876,
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEdBUXN6eHdUbkkwWnI3RU5IdUxVMVdjYTJDZWZDamN6ZmxwRk02NHBHMTdxT016endFSGVqQWFpakhoVHZqbHBfUWVQWFRSZTl4d0pEeFlGZnl4bDVKOHhVOXNCREc5RmF2dDFQanVuZ2lDNGZRU3BMV05lMDNHY3NHaVJqajFLc2ZiUXdFdEVwMTQ2czNDTk8waFB6QkszQ01xYlp3cWkwR0Zab3NwVk5ldlpxMXJX?oc=5": 1798523448.9369876
  },
  "queue": [
   {
@@ -2203,29 +2205,6 @@
    "val": 3,
    "teaser": false,
    "hits": 5
-  },
-  {
-   "title": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbDNadk13Y3BlM04tVGtxV2RNTGRLSml2Tjl1dTZGZHh1cGhVQkpDVW5kYmpCTFIzaTFtYS1VMFEzM2pGOWdpYWtNbmJyaTZVZ0RBMEV0M0RMVzl3cUNoR1pyMk56c1dVb09EaUpOdUEwZHFDOXkyX2w1OUhxX3NiVHp4SmVIXzVWMlNHS1ZPUjFYdVdTR3pDdWlPMGhSU2RpYmJJbGIteU15MlhkNnljVHVWZU9McEtuOFZHSnk0d1Vad2ZSWm9ZTA?oc=5",
-   "source": "India Tribune - Chicago",
-   "ts": 1798494164,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
-   "en": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
-   "ne": "IANS Year Ender: From Nepal to Venezuela, shocking disasters killed thousands in 2026",
-   "imp": 2,
-   "tags": [
-    "Disaster",
-    "Nepal",
-    "YearEnder"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "21 Killed in Nigeria Gunmen Attack, Women Abducted",
@@ -3775,7 +3754,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 5
   },
   {
    "title": "इलाम चलायमान बनाउन लगानी गर्न तयार : मुख्यमन्त्री",
@@ -4262,29 +4241,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Opposition's Joint Resolution Proposal Not Included in Parliament Agenda",
-   "summary": "Kathmandu. The joint resolution proposal registered by the opposition parties has not been included in the agenda of the House...",
-   "link": "http://english.ratopati.com/story/92361/why-was-the-resolution-not-included-in-the-agenda-of-the-house-of-representatives",
-   "source": "Ratopati EN",
-   "ts": 1798519904,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/sansad_hMP5pX7lVY.webp",
-   "lang": "en",
-   "hl": "Opposition's Joint Resolution Proposal Not Included in Parliament Agenda",
-   "en": "Opposition's Joint Resolution Proposal Not Included in Parliament Agenda",
-   "ne": "Opposition's Joint Resolution Proposal Not Included in Parliament Agenda",
-   "imp": 4,
-   "tags": [
-    "Parliament",
-    "Opposition",
-    "Resolution"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "सामुदायिक वनबाट दुई थान भरुवा बन्दुक बरामद",
@@ -12869,9 +12825,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798523452.8948488,
+   "en": "Opposition's Joint Resolution Excluded from Tuesday's Parliament Agenda",
+   "ne": "Opposition's Joint Resolution Excluded from Tuesday's Parliament Agenda",
+   "link": "http://english.ratopati.com/story/92361/why-was-the-resolution-not-included-in-the-agenda-of-the-house-of-representatives",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798522863,
+ "updated": 1798523453,
  "pending_since": 1798522272.9591148,
  "fb_blocks": [
   1790350880.4125228,
