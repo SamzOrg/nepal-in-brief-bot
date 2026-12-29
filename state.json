@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPWl9KX3ZlaWV0eHIxRFZaeEt3YXVvTXc1ci00WFQ3di1rTWxNdVVZRjcwaTJ1UVZTWVJDcUEyMWNuSkdxc2tnNXlHeml3c0ljUHB3QTVIcWNqdExCeU9DODh5dnM3STkzX0l4VlZBRGZUVWNPd1dWYUFVNjhXMmwtZmxPVFFZX1JoZjA3OGNQcExoQ0FUSndMN0ZnQXRpaUNRU3VhdkFWYjExd05BRXJDNjhJeDNCZ2pSX3ZsR3FBd1pCRk5PeHFlU3d6anE0UXFiUklTMjVuOTQtdVpFQUUwOFU1NTNGSjlCcHc?oc=5": 1798362082.763785,
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQkt2OUUwNHlLRnBpMzI0V2NyZ0JQbTFIM0NFSU1LNFZfZWFBSWl1U01KdXdhVV9jU3BLMXUyQktqVnpaMkI0M0dWbEs2V1BmaWxrRHA2QXFwaFg0MzBJMnkxNnBTY3FhWks4MHBQSWdScUx2eldUdG5XWVM2VF9aQmNMWmE?oc=5": 1798362082.763785,
   "https://english.onlinekhabar.com/rabi-lamichhane-returns-to-kathmandu.html": 1798362650.979773,
   "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzbHE3SnRFellKQWFJd2kzcS1NX291T3NzUkc3ZHZxcm94X18zeDFBcWpUc1BkWHVrMDNUWlUwdm40MUgwVURNbWxRRHV6elVqaE9aM2pzcl9vek5MYnJXSnlGelY1aEwxU0RQbG84NUJpT0cxSTRKWFVsenA1QQ?oc=5": 1798362650.979773,
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV2ktV3djUElkYjkxbE9PLWxnNXZpRVYzdDJfWXFlSGI2MmV4RHpyWEVLR29mTndNeEx3OVVRMlE4alBNNE1NTnZ3c0E3U1BoNE10VGRCa2d6WEVZSEdxWWJoVFI0anR6UDhPdzNvd19IVkdyenZXY2hfcXpIY0kzTkFPNlNzMFQ1YWpLd0k3SjVwU3FPaVUw?oc=5": 1798362650.979773,
@@ -1680,7 +1678,11 @@
   "https://baahrakhari.com/detail/511673": 1798534261.4160066,
   "http://english.ratopati.com/story/92388/january-transfer-window-these-are-the-10-footballers-in-the-news": 1798534261.4160066,
   "https://english.onlinekhabar.com/aaren-rai-calls-for-better-management-of-nepal-india-open-border.html": 1798534261.4160066,
-  "http://english.ratopati.com/story/92387/parliament-is-the-place-for-making-laws-not-the-cabinet-meeting-room-niskal-rai": 1798534261.4160066
+  "http://english.ratopati.com/story/92387/parliament-is-the-place-for-making-laws-not-the-cabinet-meeting-room-niskal-rai": 1798534261.4160066,
+  "https://risingnepaldaily.com/news/90378": 1798534891.794822,
+  "https://kathmandupost.com/world/2026/12/29/sheikh-hasina-s-failed-return-threatens-india-s-bangladesh-reset": 1798534891.794822,
+  "https://baahrakhari.com/detail/511678": 1798534891.794822,
+  "https://theannapurnaexpress.com/story/70038": 1798534891.794822
  },
  "queue": [
   {
@@ -1728,29 +1730,6 @@
    "hits": 1
   },
   {
-   "title": "अमेरिकी आक्रमणको विरोधमा क्युबामा हजारौँ नागरिकसहित राष्ट्रपति पनि सडकमा",
-   "summary": "प्रदर्शनमा राष्ट्रपति मिगेल डियाज कनेल पनि उपस्थित हुनुहुन्छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134915",
-   "source": "Ujyaalo",
-   "ts": 1798505507,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Kuba-1798509323.jpg",
-   "lang": "ne",
-   "hl": "अमेरिकी आक्रमणको विरोधमा क्युबामा हजारौँ नागरिकसहित राष्ट्रपति पनि सडकमा",
-   "en": "अमेरिकी आक्रमणको विरोधमा क्युबामा हजारौँ नागरिकसहित राष्ट्रपति पनि सडकमा",
-   "ne": "अमेरिकी आक्रमणको विरोधमा क्युबामा हजारौँ नागरिकसहित राष्ट्रपति पनि सडकमा",
-   "imp": 1,
-   "tags": [
-    "Cuba",
-    "USA",
-    "क्युबा"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
-  },
-  {
    "title": "नीतिगत सुधारमार्फत औद्योगिक विकासमा जोड",
    "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १४ गते । उद्योग, वाणिज्य तथा आपूर्ति मन्त्रालयले समग्र उद्योग वाणिज्य क्षेत्रको विकासका लागि नीतिगत, कानुनी तथा संस्थागत सुधार गरेको जनाएको छ । उद...",
    "link": "https://gorkhapatraonline.com/news/234335",
@@ -1768,135 +1747,6 @@
    ],
    "cat": "economy",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कति छ आज काठमाडौंको न्यूनतम तापक्रम ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511622",
-   "source": "Baahrakhari",
-   "ts": 1798505665,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कति छ आज काठमाडौंको न्यूनतम तापक्रम ?",
-   "en": "कति छ आज काठमाडौंको न्यूनतम तापक्रम ?",
-   "ne": "कति छ आज काठमाडौंको न्यूनतम तापक्रम ?",
-   "imp": 1,
-   "tags": [
-    "KathmanduWeather"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Syanga's Kaligandaki Rural Municipality Establishes Koseli Ghar for Local Product Marketing",
-   "summary": "Syanga. With the objective of marketing local products, a Koseli Ghar has been constructed in Kaligandaki Rural Municipality of Syanga....",
-   "link": "http://english.ratopati.com/story/92342/construction-of-koseli-ghar-for-marketing-of-local-products",
-   "source": "Ratopati EN",
-   "ts": 1798505921,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/kaligandaki-gaunpalika_Mu2z56vTet.webp",
-   "lang": "en",
-   "hl": "Syanga's Kaligandaki Rural Municipality Establishes Koseli Ghar for Local Product Marketing",
-   "en": "Syanga's Kaligandaki Rural Municipality Establishes Koseli Ghar for Local Product Marketing",
-   "ne": "Syanga's Kaligandaki Rural Municipality Establishes Koseli Ghar for Local Product Marketing",
-   "imp": 2,
-   "tags": [
-    "KoseliGhar",
-    "Kaligandaki"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "'ऋणलाई उत्पादकत्व वृद्धिसँग जोडौँ'",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १४ गते । सार्वजनिक ऋणलाई मुलुकको समग्र उत्पादकत्व वृद्धिका लागि उपयोग गर्नुपर्नेमा सरोकारवालाले जोड दिएका छन् । नेपाल आर्थिक पत्रकार समाज (सेजन) ल...",
-   "link": "https://gorkhapatraonline.com/news/234334",
-   "source": "Gorkhapatra",
-   "ts": 1798506002,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398686/conversions/Untitled-1-original.jpg",
-   "lang": "ne",
-   "hl": "'ऋणलाई उत्पादकत्व वृद्धिसँग जोडौँ'",
-   "en": "'ऋणलाई उत्पादकत्व वृद्धिसँग जोडौँ'",
-   "ne": "'ऋणलाई उत्पादकत्व वृद्धिसँग जोडौँ'",
-   "imp": 2,
-   "tags": [
-    "Productivity",
-    "Loans"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नेपाल-भारत सीमा सुरक्षा व्यवस्थासम्बन्धी समन्वय बैठक",
-   "summary": "बाँके, पुस १४ गते । भारतको उत्तर प्रदेशमा हुने आगामी विधानसभा निर्वाचन-२०२७ लाई ध्यानमा राखेर नेपाल-भारत सीमामा सुरक्षा व्यवस्थाका साथै सुरक्षा निगरानी बढाउने उदेश्यले सीमापारी रुप...",
-   "link": "https://gorkhapatraonline.com/news/234333",
-   "source": "Gorkhapatra",
-   "ts": 1798505852,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398689/conversions/nepal-bharat-surakcha-adhikari-original.jpg",
-   "lang": "ne",
-   "hl": "नेपाल-भारत सीमा सुरक्षा व्यवस्थासम्बन्धी समन्वय बैठक",
-   "en": "नेपाल-भारत सीमा सुरक्षा व्यवस्थासम्बन्धी समन्वय बैठक",
-   "ne": "नेपाल-भारत सीमा सुरक्षा व्यवस्थासम्बन्धी समन्वय बैठक",
-   "imp": 3,
-   "tags": [
-    "BorderSecurity",
-    "India"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बत्तिस प्रतिशत बालबालिका आर्थिक क्रियाकलापमा",
-   "summary": "गोरखापत्र समाचारदाता काठमाडौँ, पुस १४ गते । बालश्रम अन्त्य गर्न सरकारले विभिन्न अभियान र दर्जनौँ कार्यक्रम सञ्चालन गरे पनि अझै पनि धेरै बालबालिका बाध्यात्मक रूपमा आर्थिक गतिविधिमा...",
-   "link": "https://gorkhapatraonline.com/news/234332",
-   "source": "Gorkhapatra",
-   "ts": 1798505643,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398684/conversions/baalbalika-ai-generated-original.jpg",
-   "lang": "ne",
-   "hl": "बत्तिस प्रतिशत बालबालिका आर्थिक क्रियाकलापमा",
-   "en": "बत्तिस प्रतिशत बालबालिका आर्थिक क्रियाकलापमा",
-   "ne": "बत्तिस प्रतिशत बालबालिका आर्थिक क्रियाकलापमा",
-   "imp": 3,
-   "tags": [
-    "ChildLabor"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "प्रवासी लगानी गर्न इच्छुक",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १४ गते । भारतमा विभिन्न व्यवसाय गरेर बसिरहेका प्रवासी नेपालीहरूले नेपालको ऊर्जा र पर्यटन क्षेत्रमा लगानी गर्न तयार रहेको बताएका छन् । ऊर्जा जलस्रो...",
-   "link": "https://gorkhapatraonline.com/news/234331",
-   "source": "Gorkhapatra",
-   "ts": 1798505485,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398683/conversions/Untitled-3-original.jpg",
-   "lang": "ne",
-   "hl": "प्रवासी लगानी गर्न इच्छुक",
-   "en": "प्रवासी लगानी गर्न इच्छुक",
-   "ne": "प्रवासी लगानी गर्न इच्छुक",
-   "imp": 2,
-   "tags": [
-    "DiasporaInvestment"
-   ],
-   "cat": "economy",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -2999,29 +2849,6 @@
    "cat": "economy",
    "val": 2,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Hind Terminals sends 90 Nepal-bound containers by rail from Kolkata to Birgunj",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd2I5Mnp5SkRISlhnOE9WNDhUMUc1QWhkZHBORHZpcV9heERoNGptejFna2hKUDJQMmdZM2VFbDdocXFlcDdMQU5HUlo3X0hlWnpyYU9leGxISmZhS0hzeWlXRng1eFJPMjdzWi1yeVZaZmlLLW9rbk9ESFJKRHo5bEM3eFdxRTZKdU15YlU5RXdma1ZwNnVIZ3d4X3UwZTM5U3drYWhPdGgwMmVSTzViTA?oc=5",
-   "source": "Maritime Gateway",
-   "ts": 1798505940,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Hind Terminals sends 90 Nepal-bound containers by rail from Kolkata to Birgunj",
-   "en": "Hind Terminals sends 90 Nepal-bound containers by rail from Kolkata to Birgunj",
-   "ne": "Hind Terminals sends 90 Nepal-bound containers by rail from Kolkata to Birgunj",
-   "imp": 3,
-   "tags": [
-    "HindTerminals",
-    "Containers",
-    "Birgunj"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -5264,29 +5091,6 @@
    "hits": 1
   },
   {
-   "title": "सीमाको विषय नेपाल भारतको संयुक्त वक्तव्यमा समावेश छ, स्पष्ट छ, क्रिस्टल क्लियर: स्वर्णिम वाग्ले",
-   "summary": "अर्थमन्त्री डा. स्वर्णिम वाग्लेले आठ वर्षपछि नेपाल-भारत प्रधानमन्त्रीस्तरीय भ्रमणमा संयुक्त वक्तव्य जारी भएको र त्यसमा सीमाको विषय स्पष्ट रूपमा समेटिएको बताएका छन्।",
-   "link": "https://www.setopati.com/politics/405920",
-   "source": "Setopati",
-   "ts": 1798532627,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सीमाको विषय नेपाल भारतको संयुक्त वक्तव्यमा समावेश छ, स्पष्ट छ, क्रिस्टल क्लियर: स्वर्णिम वाग्ले",
-   "en": "सीमाको विषय नेपाल भारतको संयुक्त वक्तव्यमा समावेश छ, स्पष्ट छ, क्रिस्टल क्लियर: स्वर्णिम वाग्ले",
-   "ne": "सीमाको विषय नेपाल भारतको संयुक्त वक्तव्यमा समावेश छ, स्पष्ट छ, क्रिस्टल क्लियर: स्वर्णिम वाग्ले",
-   "imp": 4,
-   "tags": [
-    "SwarnimWagle",
-    "NepalIndia",
-    "Border"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Envoy in Kathmandu highlights untapped potential for Bangladesh-Nepal bilateral trade and investment",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRkRHQmctbFhyYkx4Q21LWVB1YkdkX1Byc1hJR3ZCZlJNRS1XVlh6QUpVaDkwNmdGcXBlYlhKelVqS2RUdDFmZGxJMU1fNTlMSG41NWg0SG1NOHNpSWxCMmdhdFEyN3FRTnR4U0c4Rm0waFJXeFVjWWl5cUFfeWZKSjRjR1lCVjBzZlRiRmdqNkRjcUZPNXhlcDlDWExoWXJIeHdWa1k3Ml9veVA4WE9PdENrOURMVndi?oc=5",
@@ -5489,6 +5293,53 @@
     "Parliament"
    ],
    "cat": "politics",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "भोटेकोसी बाढीपीडित ऋणीलाई राष्ट्र बैंकको विशेष राहत",
+   "summary": "राष्ट्र बैंकले राहत तथा सहुलियत उपलब्ध गराउँदा बैंक तथा वित्तीय संस्था र लघुवित्त संस्थाले ऋणीको अवस्थाबारे आवश्यक विवरण अनिवार्य रूपमा अभिलेख राख्नुपर्ने व्यवस्था गरेको छ ।",
+   "link": "https://baahrakhari.com/detail/511678",
+   "source": "Baahrakhari",
+   "ts": 1798534560,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "भोटेकोसी बाढीपीडित ऋणीलाई राष्ट्र बैंकको विशेष राहत",
+   "en": "भोटेकोसी बाढीपीडित ऋणीलाई राष्ट्र बैंकको विशेष राहत",
+   "ne": "भोटेकोसी बाढीपीडित ऋणीलाई राष्ट्र बैंकको विशेष राहत",
+   "imp": 3,
+   "tags": [
+    "Bhotekoshi",
+    "NepalRastraBank",
+    "Flood",
+    "बाढीपीडित"
+   ],
+   "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "India strongly condemns Strait of Hormuz vessel attack that killed Indian seafarer",
+   "summary": "India on Tuesday strongly condemned the attack on the Antigua and Barbuda-flagged commercial vessel MV Ocean Freedom in the Strait of Hormuz, which killed one Indian seafarer on December 28.In an official statement,...",
+   "link": "https://theannapurnaexpress.com/story/70038",
+   "source": "Annapurna Express",
+   "ts": 1798520493.7743745,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "India strongly condemns Strait of Hormuz vessel attack that killed Indian seafarer",
+   "en": "India strongly condemns Strait of Hormuz vessel attack that killed Indian seafarer",
+   "ne": "India strongly condemns Strait of Hormuz vessel attack that killed Indian seafarer",
+   "imp": 1,
+   "tags": [
+    "India",
+    "StraitOfHormuz",
+    "Attack"
+   ],
+   "cat": "world",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -14041,10 +13892,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798534901.6524446,
+   "en": "सीमाको विषय संयुक्त वक्तव्यमा क्रिस्टल क्लियर रूपमा समेटिएको छ: अर्थमन्त्री वाग्ले",
+   "ne": "सीमाको विषय संयुक्त वक्तव्यमा क्रिस्टल क्लियर रूपमा समेटिएको छ: अर्थमन्त्री वाग्ले",
+   "link": "https://www.setopati.com/politics/405920",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798534273,
- "pending_since": null,
+ "updated": 1798534903,
+ "pending_since": 1798534891.794822,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
