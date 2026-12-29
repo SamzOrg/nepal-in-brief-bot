@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBIeFl2NEtJd3J1Vy14cjV3RVBsYTlPVHl2NmZSOE5DaV9wc0R2ZVkzckFDN0ZzcUZFcFk0?oc=5": 1798413050.869492,
   "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1objJvbFp0empGRWJtcTI0R1ZXdnNBakphZEd0SVE2REFtVUJzWER6VWsxam1haU1yNmdYcFF4N1Atdl9OenlfMzhnclpsNXJfRUZ4blBpYmRHVnJsYnhHbg?oc=5": 1798414279.17438,
   "https://risingnepaldaily.com/news/90310": 1798415498.2057655,
   "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSTRJc3VwMjE2Zk1zRGliS0wtS2tOWUhDSWpjdFJ2TThzS0lpb3BkM041V3p0YUtEc3p2RUpMTDNXeXZ6dUZoRjBtaTZtU1RQd01SSTFmMk9YVnd3bF9LSFJ5SGdPYU9mWEJQb0dZUnFFRU1YS3NvUTFWQlpoS2V2RFgtNS1JdGJLTVp5dFVTXzk1MVkwVEtiOHN3elYxcVc1eGE5c2VPY1RwZFBhWDE3ZllDSGNYRXpOeTd1TVAwLUJTNEM2REFV?oc=5": 1798415498.2057655,
@@ -1868,29 +1867,6 @@
    "hits": 1
   },
   {
-   "title": "अपाङ्गता भएका व्यक्तिलाई सार्वजनिक यातायातमा सहुलियत दिन माग",
-   "summary": "जनकपुरधाम, पुस १४ गते । अपाङ्गता भएका व्यक्तिलाई सार्वजनिक यातायातमा सहज, सुरक्षित र सहुलियतपूर्ण यात्रा गर्ने व्यवस्था मिलाउन माग गरिएको छ । मधेश प्रदेशको राजधानी जनकपुरधाममा मंगल...",
-   "link": "https://gorkhapatraonline.com/news/234423",
-   "source": "Gorkhapatra",
-   "ts": 1798562687,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398822/conversions/apangata-bhayeka-ko-sahuliyat-ko-mag-original.jpg",
-   "lang": "ne",
-   "hl": "अपाङ्गता भएका व्यक्तिलाई सार्वजनिक यातायातमा सहुलियत दिन माग",
-   "en": "अपाङ्गता भएका व्यक्तिलाई सार्वजनिक यातायातमा सहुलियत दिन माग",
-   "ne": "अपाङ्गता भएका व्यक्तिलाई सार्वजनिक यातायातमा सहुलियत दिन माग",
-   "imp": 3,
-   "tags": [
-    "Disability",
-    "PublicTransport",
-    "अपाङ्गता"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Indian Ambassador to Nepal Meets National Assembly Chair Dahal",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTFTcHVyWTg0WUV5SUg3LUNVVjRwNlJobTZjcG1FOWMtY3lwTTlSVWFBakhVR0JncHhDZnB4cDVwclhnQXNaRUFsUG5MTHdZOXB1MzF4VDl2ZDhKWmdtVy1jU2tGazFCUU5oN2FtVW05YTZFY0QwcTNFM1V3RkQ5YWhrUl8zeDliWllzRlAwWmNFYms3cU43ajlaUFJpNlBfSWJ2YTdSdloxNTF5S0RVZ2VuS29uQlJ3ZnUtZg?oc=5",
@@ -2212,17 +2188,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797980492.2847376,
-   "en": "Rebuild Nepal Education Foundation wraps flood recovery trip after August disaster",
-   "ne": "Rebuild Nepal Education Foundation wraps flood recovery trip after August disaster",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc2s0SW5jNHhhY2N0WXdEZXZJVEVuLWRSVFFFOTM0QlZyVndSYmU2RnA4cVpoT0QtcVBCYlJzQVRaTEhwcEVrME9CQXRJcDRkSTJQalNueHFKRllhRW52NjlqV1J1ZUc1M2hpMW5YeE1hV3ViOGlUNF8wZ0FmVHZkOU5TYzJkRWtxUm01T1h1LUVWQndqdVFZUzVWOFcyZV9rMlBydElzVUpldFNOX1ZlOXlsY3BVdw?oc=5",
-   "source": "WGEM",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1797981056.7167337,
    "en": "India and Nepal hold 17th security meeting in Kathmandu to review defence ties",
@@ -10769,10 +10734,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798585856.8670328,
+   "en": "जनकपुरधाममा सार्वजनिक यातायातमा अपाङ्गता भएकालाई सहुलियत दिन माग",
+   "ne": "जनकपुरधाममा सार्वजनिक यातायातमा अपाङ्गता भएकालाई सहुलियत दिन माग",
+   "link": "https://gorkhapatraonline.com/news/234423",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798585339,
- "pending_since": null,
+ "updated": 1798585858,
+ "pending_since": 1798585851.6925123,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
