@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234126": 1798338059.638509,
-  "https://english.khabarhub.com/2026/27/581089/": 1798338059.638509,
-  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZmZwb2JkM3RwcXlmajhtTUdOOXZOWnJhR2x6V1lKQlJuOWxzZE9kaVFUSGRjY191YVZ6d3dJSURER0xsYm5MUVFPcTZiSDZta3RrdDdaRTE0dW1JTmUwWjRWeGNlLVdWNjFoaGFnTDRadWJwWjdNZGFtdEpTSnpWWFFLY1J1T0EwQjZhX3NaTmZfeHViOW9lNW1jNVd4Y05nZkhJdGtudDNzZ3FtY0hidnFDOVgyUC1WOVQ0OF9VMHFwM1ZpS2s2TEJfWGVFY2xDdnFENw?oc=5": 1798338059.638509,
-  "http://english.ratopati.com/story/92237/main-highways-affected-by-road-repairs-and-upgrades-when-will-which-roads-reopen": 1798338059.638509,
-  "https://www.ujyaaloonline.com/detail/134854": 1798338671.0459478,
   "https://english.khabarhub.com/2026/27/581138/": 1798339850.7941513,
   "http://english.ratopati.com/story/92239/harihar-sharma-elected-as-congress-baglung-president": 1798339850.7941513,
   "https://baahrakhari.com/detail/511404": 1798339850.7941513,
@@ -1675,7 +1670,8 @@
   "https://kathmandupost.com/columns/2026/12/28/why-nepal-must-plan-to-win": 1798509686.0934837,
   "https://www.ujyaaloonline.com/detail/134916": 1798510256.222586,
   "https://baahrakhari.com/detail/511626": 1798510256.222586,
-  "https://english.khabarhub.com/2026/29/581314/": 1798510852.4760594
+  "https://english.khabarhub.com/2026/29/581314/": 1798510852.4760594,
+  "http://english.ratopati.com/story/92348/jsp-nepal-moves-ahead-with-candidate-selection-process": 1798511473.2756042
  },
  "queue": [
   {
@@ -1790,29 +1786,6 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "प्रतिनिधिसभाको बैठक बस्दै, यस्तो छ कार्यसूची",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511620",
-   "source": "Baahrakhari",
-   "ts": 1798503105,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "प्रतिनिधिसभाको बैठक बस्दै, यस्तो छ कार्यसूची",
-   "en": "प्रतिनिधिसभाको बैठक बस्दै, यस्तो छ कार्यसूची",
-   "ne": "प्रतिनिधिसभाको बैठक बस्दै, यस्तो छ कार्यसूची",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "HouseOfRepresentatives",
-    "प्रतिनिधिसभा"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -2430,29 +2403,6 @@
    "hits": 1
   },
   {
-   "title": "Army, APF dominate opening day at Jay Trophy",
-   "summary": "By A Staff ReporterKathmandu, Dec. 29: Departmental sides Tribhuvan Army Club and Nepal Armed Police Force (APF) Club se...",
-   "link": "https://risingnepaldaily.com/news/90367",
-   "source": "Rising Nepal",
-   "ts": 1798508221,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Army, APF dominate opening day at Jay Trophy",
-   "en": "Army, APF dominate opening day at Jay Trophy",
-   "ne": "Army, APF dominate opening day at Jay Trophy",
-   "imp": 3,
-   "tags": [
-    "Cricket",
-    "JayTrophy",
-    "NepalArmy"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Absence of admin chiefs disrupts services in four local units of Bajhang",
    "summary": "Medicine procurement, social security allowances, and development projects have stalled as newly assigned officials fail to report for duty.",
    "link": "https://kathmandupost.com/national/2026/12/29/absence-of-admin-chiefs-disrupts-services-in-four-local-units-of-bajhang",
@@ -2631,17 +2581,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797906074.0322082,
-   "en": "Three family members die crossing Kalanga river on a log in Bajhang",
-   "ne": "Three family members die crossing Kalanga river on a log in Bajhang",
-   "link": "https://kathmandupost.com/national/2026/12/22/three-family-members-die-crossing-a-river-on-a-log",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797906698.2978408,
    "en": "Israeli President Isaac Herzog regrets death of four Nepali peacekeepers in southern Syria strike",
@@ -11188,9 +11127,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798511483.1968036,
+   "en": "प्रतिनिधिसभाको बैठक आज बिहान ११ बजे बस्दै, जलवायु परिवर्तन विशेष समितिको कार्यावधि थपिने",
+   "ne": "प्रतिनिधिसभाको बैठक आज बिहान ११ बजे बस्दै, जलवायु परिवर्तन विशेष समितिको कार्यावधि थपिने",
+   "link": "https://baahrakhari.com/detail/511620",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798510857,
+ "updated": 1798511484,
  "pending_since": 1798509686.0934837,
  "fb_blocks": [
   1790350880.4125228,
