@@ -1701,7 +1701,15 @@
   "https://www.setopati.com/politics/405955": 1798546853.3655903,
   "https://baahrakhari.com/detail/511716": 1798546853.3655903,
   "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94YUJKUWxEOGpHQXlnMmNfS3I1VnpoSkZDR0xic0tUZHBZdEx2WUNGMzFMOGR5QnlnbGF1cUtmVkx0V1l6YVlJUUlheWU3X1FuMHc?oc=5": 1798546853.3655903,
-  "https://baahrakhari.com/detail/511715": 1798546853.3655903
+  "https://baahrakhari.com/detail/511715": 1798546853.3655903,
+  "https://www.gorkhapatraonline.com/news/234406": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234402": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234405": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234403": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234401": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234400": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234399": 1798546947.1514885,
+  "https://www.gorkhapatraonline.com/news/234398": 1798546947.1514885
  },
  "queue": [
   {
@@ -1842,29 +1850,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Malaysian Diplomat Detained in BMS Fee Corruption Probe",
-   "summary": "Kuala Lumpur. The detention period of the Malaysian diplomatic official arrested for investigation into the corruption case of collecting Biomedical...",
-   "link": "http://english.ratopati.com/story/92359/nepali-workers-bms-fee-case-arrested-malaysian-officials-detention-ends-today",
-   "source": "Ratopati EN",
-   "ts": 1798518103,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/alaysia_oyHGvmHgEg.webp",
-   "lang": "en",
-   "hl": "Malaysian Diplomat Detained in BMS Fee Corruption Probe",
-   "en": "Malaysian Diplomat Detained in BMS Fee Corruption Probe",
-   "ne": "Malaysian Diplomat Detained in BMS Fee Corruption Probe",
-   "imp": 1,
-   "tags": [
-    "Malaysia",
-    "Diplomat",
-    "Corruption"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "जग्गा पाउने आशामा भूमिहीन",
@@ -3233,29 +3218,6 @@
    "hits": 1
   },
   {
-   "title": "KMC upgrading public toilets in the capital",
-   "summary": "Kathmandu Metropolitan City (KMC) is planning to improve public toilets across the city after a recent study found problems with accessibility, cleanliness and management.The study of 169 public toilets found that 127...",
-   "link": "https://theannapurnaexpress.com/story/70035",
-   "source": "Annapurna Express",
-   "ts": 1798518066.58621,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "KMC upgrading public toilets in the capital",
-   "en": "KMC upgrading public toilets in the capital",
-   "ne": "KMC upgrading public toilets in the capital",
-   "imp": 2,
-   "tags": [
-    "KMC",
-    "PublicToilets",
-    "Kathmandu"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "पोखरा विश्वविद्यालयका नौ कार्यक्रम संयोजकको सामूहिक राजीनामा",
    "summary": "पोखरा विश्वविद्यालयका नौ जना कार्यक्रम संयोजकले प्राध्यापकको हाजिरी सम्बन्धी नयाँ व्यवस्थाप्रति असन्तुष्टि जनाउँदै सामूहिक राजीनामा दिएका छन्।",
    "link": "https://www.setopati.com/politics/405918",
@@ -3985,7 +3947,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नारायणटार-गोकर्ण क्षेत्रका अनधिकृत घरटहरा १५ दिनभित्र हटाउन निर्देशन",
@@ -4100,7 +4062,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "रास्वपालाई लक्ष्य गर्दै आरेन राईको प्रश्न- प्रतिपक्षमा हुँदा अध्यादेश गलत, सत्तामा पुगेपछि कसरी सही?",
@@ -4260,7 +4222,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Kagbeni-Muktinath road reopens after snowfall",
@@ -4499,7 +4461,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विपक्षीले अध्ययन नगरी 'च्याट जिपिटी' बाट प्रश्न सोधेर विरोध गरे: उद्योगमन्त्री साह",
@@ -4755,7 +4717,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सरकारले एक रूपैयाँ पनि लगानी नगरी विराटनगर जुटमिल सञ्चालनमा ल्याउँछ: उद्योगमन्त्री",
@@ -4937,7 +4899,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Call for Applications: Study of the US Institutes for Scholars and Secondary Educators in Nepal",
@@ -5112,7 +5074,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "शेख हसिनालाई भारतले साथ दिनुका चार रणनीति",
@@ -5266,30 +5228,6 @@
     "JSP"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "रेड नोटिसमा रहेका चार फरार प्रतिवादी यूएईबाट पक्राउ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511720",
-   "source": "Baahrakhari",
-   "ts": 1798546320,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "रेड नोटिसमा रहेका चार फरार प्रतिवादी यूएईबाट पक्राउ",
-   "en": "रेड नोटिसमा रहेका चार फरार प्रतिवादी यूएईबाट पक्राउ",
-   "ne": "रेड नोटिसमा रहेका चार फरार प्रतिवादी यूएईबाट पक्राउ",
-   "imp": 4,
-   "tags": [
-    "RedNotice",
-    "UAE",
-    "Crime",
-    "प्रहरी"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -5506,17 +5444,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797942058.1117103,
-   "en": "Foreign Minister Khanal meets Israeli counterpart Yair Lapid in Jerusalem",
-   "ne": "Foreign Minister Khanal meets Israeli counterpart Yair Lapid in Jerusalem",
-   "link": "https://theannapurnaexpress.com/story/69841",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797942682.1035721,
    "en": "एमालेद्वारा टोपबहादुर रायमाझी केन्द्रीय सदस्य तथा स्थायी कमिटी सदस्यमा मनोनीत",
@@ -14063,10 +13990,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798546953.3269353,
+   "en": "रेड नोटिसमा रहेका चार फरार प्रतिवादी युएईबाट पक्राउ गरी नेपाल ल्याइयो",
+   "ne": "रेड नोटिसमा रहेका चार फरार प्रतिवादी युएईबाट पक्राउ गरी नेपाल ल्याइयो",
+   "link": "https://baahrakhari.com/detail/511720",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798546861,
- "pending_since": null,
+ "updated": 1798546954,
+ "pending_since": 1798546947.1514885,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
