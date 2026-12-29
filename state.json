@@ -1,10 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234131": 1798341071.8844612,
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE8xLXBabU5pYlhmTHd0RW50YmxTT3Bza1dmLUl3RVpTRWo2ekhmR0lmQ0hRbHhGRFZsakdrdmtwbXJDaTE5Nlk4TGhoeFNOcUUzRDJIS3NLV2ZvUGRlak40cEpXTEZKdHVkMVNtYm9MUnhianNYR29Ua3hRZ3lMeE0?oc=5": 1798341071.8844612,
-  "https://www.ujyaaloonline.com/detail/134856": 1798341648.5500884,
-  "https://theannapurnaexpress.com/story/69961": 1798341648.5500884,
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQlo1VDBVWkpST0VuaU5mS2lvSEZwdXl2NEI0amRQQ3pUbEpjbGhZSTQ0NGJjU3lDRTBXN1F3N2llNFBOdDBhTUQ3R0JzSkc2aUtSSlJ4NmhBbTlpcVZrMDhrczNzZDAzblBfWjlVcVdSM25jcDEtbGJSYmhCMGIzSTA4VDZPeExOQnUxZE13Q2VtOWxVNGRJajFjcjhlN19NR1p3?oc=5": 1798341648.5500884,
   "https://www.ujyaaloonline.com/detail/134857": 1798342266.5196464,
   "https://english.khabarhub.com/2026/27/581143/": 1798342266.5196464,
   "https://baahrakhari.com/detail/511406": 1798342266.5196464,
@@ -1687,7 +1682,8 @@
   "https://theannapurnaexpress.com/story/70019": 1798513855.3974404,
   "https://gorkhapatraonline.com/news/234350": 1798513855.3974404,
   "https://theannapurnaexpress.com/story/70018": 1798513855.3974404,
-  "https://gorkhapatraonline.com/news/234349": 1798513855.3974404
+  "https://gorkhapatraonline.com/news/234349": 1798513855.3974404,
+  "https://gorkhapatraonline.com/news/234356": 1798514453.7715669
  },
  "queue": [
   {
@@ -2683,28 +2679,6 @@
    "hits": 1
   },
   {
-   "title": "नेपाल प्रहरीमा संस्थागत सुधारका लागि नयाँ एकाइ स्थापना, आइजिपीको प्रत्यक्ष मातहत रहने",
-   "summary": "नेपाल प्रहरीले संस्थागत सुधार र नवप्रवर्तनलाई प्रवर्द्धन गर्न संस्थागत मापदण्ड तथा नवप्रवर्तन एकाइ (आइएसआइयू) स्थापना गरेको छ।",
-   "link": "https://www.setopati.com/social/405900",
-   "source": "Setopati",
-   "ts": 1798511040,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेपाल प्रहरीमा संस्थागत सुधारका लागि नयाँ एकाइ स्थापना, आइजिपीको प्रत्यक्ष मातहत रहने",
-   "en": "नेपाल प्रहरीमा संस्थागत सुधारका लागि नयाँ एकाइ स्थापना, आइजिपीको प्रत्यक्ष मातहत रहने",
-   "ne": "नेपाल प्रहरीमा संस्थागत सुधारका लागि नयाँ एकाइ स्थापना, आइजिपीको प्रत्यक्ष मातहत रहने",
-   "imp": 3,
-   "tags": [
-    "PoliceReform",
-    "IGP"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "नारायणी नदीमाथि आधुनिक प्रविधिको पुल निर्माणको काम तीव्र",
    "summary": "सिग्नेचर पुलको कूल लम्बाइ ४२० मिटर र चौडाइ १२ मिटर हुनेछ ।",
    "link": "https://www.ujyaaloonline.com/detail/134917",
@@ -3156,17 +3130,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797909071.167899,
-   "en": "Supreme Court defers Bhatta, Agrawal hearings over time constraints",
-   "ne": "Supreme Court defers Bhatta, Agrawal hearings over time constraints",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2o1M1Vka2pCcE0zN0dYUHdCNk9sX1ZUTWw2UElSYjVVREtoenZJMjhjUHkyWFg0Uld3aTlWd1MyVjVqamx1QnZHRUNCUHpNYW9ERGNsUzRMQWx1WG9xWkMwLWpsZ1VBRmNyZGh2WlV5SmpMNzRBaHc1cnV6dGhsT0k2elBvWjBmemIxWDJ4N0E2bE03V1dIUWdWWEMwbkZMalN3UXZPN0RqNGV4a1dGbzlUalNOOTQxU202Q1RR?oc=5",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797909679.3104467,
    "en": "Former Minister Madhav Chaulagain Joins Rastriya Swatantra Party",
@@ -11713,10 +11676,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798514458.498773,
+   "en": "नेपाल प्रहरीमा संस्थागत सुधार गर्न आइजिपीको मातहतमा नयाँ एकाइ स्थापना",
+   "ne": "नेपाल प्रहरीमा संस्थागत सुधार गर्न आइजिपीको मातहतमा नयाँ एकाइ स्थापना",
+   "link": "https://www.setopati.com/social/405900",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798513867,
- "pending_since": null,
+ "updated": 1798514460,
+ "pending_since": 1798514453.7715669,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
