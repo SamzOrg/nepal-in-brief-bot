@@ -1998,29 +1998,6 @@
    "hits": 1
   },
   {
-   "title": "Govt approves 50 percent subsidy on organic and biological fertilisers",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQy1wcWdZUFQ5NDY0cll2T2dJWl9nUHlyQkZ3cEhXUVM3VUJZekhRX18zUGNIZmF5cE1lU3lqTkZyUTNfSndydV82SkRYZVVSUkdqTzBSal9vWUJ2RGxkOTVia3hDYXFJVVV0QWZUdVhUNlp0NmFlVnB1MU03SWRwY1R3QnNiWXFXVTVnRkRKenFpT241dEZDLTgyQTM1cEVFZ3A0bDZzdUpZSllKVDBCc0FCa1J1Unl0Z1VmQkF4UXJBOFE?oc=5",
-   "source": "myRepublica",
-   "ts": 1798554840,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt approves 50 percent subsidy on organic and biological fertilisers",
-   "en": "Govt approves 50 percent subsidy on organic and biological fertilisers",
-   "ne": "Govt approves 50 percent subsidy on organic and biological fertilisers",
-   "imp": 3,
-   "tags": [
-    "GovtSubsidy",
-    "Fertiliser",
-    "Agriculture"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "असल अभ्यास कार्यान्वयन गर्दै चन्द्रागिरी नगरपालिका",
    "summary": "काठमाडौँ, पुस १४ गते । चन्द्रागिरी नगरपालिकाले असल अभ्यास पहिचान गरी सोको व्यावहारिक कार्यान्वयन गर्दै गएको छ । सेवा प्रवाह र सुशासनलाई सेवाग्राहीले अपनत्व महसुस गर्ने गरी नगरपालिक...",
    "link": "https://www.gorkhapatraonline.com/news/234424",
@@ -2039,29 +2016,6 @@
    ],
    "cat": "society",
    "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Man shocked by ₹1.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay ₹25,000",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSDdteHZYanlpbGlNX0t3cHhOcGxOVG5FZWpTVmNjS21zMHhsdURzM1dCbG9Bb0Q4enNwaWN0NkdmU2R5LXlnVVUxa0JBWWNOd1QyTU80RlJ0aURORWpfTkR0MXBHTU9SZVV0d3pvemNGZTlGcmRQT3FDcW1qSXBlRXhqbVFaeFhrVmlyb1djb2QzM052TlU2aXp2WVNDY0JiRnVseV9qYmZjc1BQNlVvaDNudVYwOXJ4UFMwdVlpZlFaczZZX3gyYmRqY1RRMXJRUEpzSVNYdlBBekVSc1VmaFpudw?oc=5",
-   "source": "Livemint",
-   "ts": 1798564921,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Man shocked by ₹1.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay ₹25,000",
-   "en": "Man shocked by ₹1.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay ₹25,000",
-   "ne": "Man shocked by ₹1.75 lakh mobile bill after 6-day Nepal trip; NCDRC orders telecom firm to pay ₹25,000",
-   "imp": 3,
-   "tags": [
-    "Telecom",
-    "NCDRC",
-    "MobileBill"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 2
   },
@@ -10865,9 +10819,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798584056.6916237,
+   "en": "NCDRC orders telecom firm to pay ₹25,000 over ₹1.75L Nepal trip mobile bill",
+   "ne": "NCDRC orders telecom firm to pay ₹25,000 over ₹1.75L Nepal trip mobile bill",
+   "link": "https://www.livemint.com/money/man-shocked-by-1-75-lakh-mobile-bill-after-6-day-nepal-trip-ncdrc-orders-telecom-firm-to-pay-25000-11798563876058.html",
+   "source": "Livemint",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798583487,
+ "updated": 1798584057,
  "pending_since": 1798582851.881378,
  "fb_blocks": [
   1790350880.4125228,
