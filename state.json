@@ -1708,29 +1708,6 @@
  },
  "queue": [
   {
-   "title": "लघुवित्तको कर्जा दुरुपयोग रोक्न तोकियाे मापदण्ड, यस्ता छन् ऋण पाउने सर्त",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511737",
-   "source": "Baahrakhari",
-   "ts": 1798558140,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "लघुवित्तको कर्जा दुरुपयोग रोक्न तोकियाे मापदण्ड, यस्ता छन् ऋण पाउने सर्त",
-   "en": "लघुवित्तको कर्जा दुरुपयोग रोक्न तोकियाे मापदण्ड, यस्ता छन् ऋण पाउने सर्त",
-   "ne": "लघुवित्तको कर्जा दुरुपयोग रोक्न तोकियाे मापदण्ड, यस्ता छन् ऋण पाउने सर्त",
-   "imp": 3,
-   "tags": [
-    "Laghubitta",
-    "Microfinance",
-    "लघुवित्त"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "रूपन्देहीमा भन्सार छलीका सामान बरामद",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511740",
@@ -1958,28 +1935,6 @@
    "hits": 1
   },
   {
-   "title": "मासिक आम्दानी ५ हजार बताउने इनमको खातामा कसरी आयो ६ करोड ८१ लाख?",
-   "summary": "सापकोटा लगायत विरूद्ध दायर सम्पत्ति शुद्धीकरणसम्बन्धी अभियोगपत्र अनुसार सन् २०२४ जुन १६ देखि २०२६ सेप्टेम्बर ३० सम्म नेपाल इन्भेस्टमेन्ट मेगा बैंकमा रहेको उनको खातामा उक्त रकम जम्मा भएको हो।",
-   "link": "https://www.setopati.com/politics/405924",
-   "source": "Setopati",
-   "ts": 1798567260,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "मासिक आम्दानी ५ हजार बताउने इनमको खातामा कसरी आयो ६ करोड ८१ लाख?",
-   "en": "मासिक आम्दानी ५ हजार बताउने इनमको खातामा कसरी आयो ६ करोड ८१ लाख?",
-   "ne": "मासिक आम्दानी ५ हजार बताउने इनमको खातामा कसरी आयो ६ करोड ८१ लाख?",
-   "imp": 3,
-   "tags": [
-    "MonthlyIncome",
-    "INM"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Beyond the Headlines: Dr. Sambridhi brings Nepal earthquake documentary to Oakleigh",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODh0ZFZHVWZFY0stdXFMZVNRcXRvMjNETlpvU3FlbC14QnI1VjVzZkFnVURtTUVJTXROekFVMmYtcWxWMGJDQWFMcVFVN0g2alZCOFlMb1o2aVMyUE02V25uMEY3UGRILVFtcTFDYUpEelY0VWdCb0gzbDZPbkUtOXEtYU1mOG5hcV9mQnlwYXBXNVd0RVpxQnIxZDNBRkc2aVRYRC1yVXp3NUQ4bERqUlR4OWNiTGwwbnEzX0dTbmh3UmhZT250Uw?oc=5",
@@ -2143,17 +2098,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797981656.5833046,
-   "en": "Nepal's foreign minister praises 'world-class' Israeli care for wounded UN peacekeepers",
-   "ne": "Nepal's foreign minister praises 'world-class' Israeli care for wounded UN peacekeepers",
-   "link": "https://www.ynetnews.com/article/hkil7m00bxx",
-   "source": "Ynetnews",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1797982274.2541344,
    "en": "Nepal improves in ICC ODI rankings",
@@ -10700,9 +10644,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798587073.4014885,
+   "en": "इनम सापकोटाको बैंक खातामा दुई वर्षमा ६ करोड ८१ लाख जम्मा, आम्दानी ५ हजार मात्रै",
+   "ne": "इनम सापकोटाको बैंक खातामा दुई वर्षमा ६ करोड ८१ लाख जम्मा, आम्दानी ५ हजार मात्रै",
+   "link": "https://www.setopati.com/politics/405924",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798586453,
+ "updated": 1798587075,
  "pending_since": 1798585851.6925123,
  "fb_blocks": [
   1790350880.4125228,
