@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV2xKNmF6MXJuQmtKN3piNFFGWjJRN29LRUVjYVNwT3IxM0tWYTBvMExxdE1fRFVkT0Q5WkhYQ2FBcmxrNjh2dGN1NmtsYV8tZEdOQ002bFpIUWRDMzNzdjFLekVSNzY4R2dJRXFORzdYOGRMd1hVRkxCaElGTlFVTjF4NWVRZmZaZ0gwb1B2QmljUmhGMEhVcld5eXZWN0Fp?oc=5": 1798374669.8652902,
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOF9KMkZmUlhDbHZlNkNtYWNpMm9hWHAyRkItOS1rSjh1REh1RXFWUUxKeTdCRnhEajhfRS1pMDNHQ200RnJ1UXhldDBybGNtamFsVTNXV0I1WnR2X0k1M0pIRFVqSlBfejkxSHdPWmNYdm8wZ05tUktVVkdtbExPdFdGbTR4a0VIaTdQSndjWGVTdkxYZWVZOXNEbkVXbVM1WnBNTlVkWVhCMVQxMW9J?oc=5": 1798374669.8652902,
   "https://www.gorkhapatraonline.com/news/234197": 1798375250.7912889,
   "https://www.gorkhapatraonline.com/news/234196": 1798375250.7912889,
   "https://www.gorkhapatraonline.com/news/234194": 1798375250.7912889,
@@ -1709,7 +1707,9 @@
   "https://www.gorkhapatraonline.com/news/234401": 1798546947.1514885,
   "https://www.gorkhapatraonline.com/news/234400": 1798546947.1514885,
   "https://www.gorkhapatraonline.com/news/234399": 1798546947.1514885,
-  "https://www.gorkhapatraonline.com/news/234398": 1798546947.1514885
+  "https://www.gorkhapatraonline.com/news/234398": 1798546947.1514885,
+  "https://www.setopati.com/global/other-global/405956": 1798547475.4339788,
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbnNzXzFiSlowLW9rUEVndVBmWGVZVHE2Ynp2eTRMSWlfeWtPeUx1RlR5U3NHZjBLaC15SDlDUzd4OW4xaUowR0RPRzlrTGtJWUhPUTlneWpSVW1BTEx1TUx3bFFQUFowcHg1MzhxaDFFUVpwcEYwMzRPcmRZbTRRRjJONEZpWkhDZEM5cmhPX3F5NDBsYTZ4b3A4N0wwdGVWY3hzUGZhc2lQTElxMFNXQjIxcFl0NTIzSDhFcGhFX095VWl4UUlWcDN3?oc=5": 1798547475.4339788
  },
  "queue": [
   {
@@ -1895,52 +1895,6 @@
    "val": 1,
    "teaser": true,
    "hits": 2
-  },
-  {
-   "title": "दरबन्दी छ, छैनन् पर्याप्त दक्ष जनशक्ति",
-   "summary": "तिलाचन पाण्डेगुल्मी, पुस १४ गते । चिटिक्क परेको सुविधासम्पन्न गुल्मी अस्पताल हेर्दा धेरैलाई लाग्न सक्छ भवन अनुसार चिकित्सकको पनि सहज व्यवस्था होला र अस्पतालले प्रदान गर्न स्वास्थ्य...",
-   "link": "https://gorkhapatraonline.com/news/234367",
-   "source": "Gorkhapatra",
-   "ts": 1798518578,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398727/conversions/hospital-original.jpg",
-   "lang": "ne",
-   "hl": "दरबन्दी छ, छैनन् पर्याप्त दक्ष जनशक्ति",
-   "en": "दरबन्दी छ, छैनन् पर्याप्त दक्ष जनशक्ति",
-   "ne": "दरबन्दी छ, छैनन् पर्याप्त दक्ष जनशक्ति",
-   "imp": 2,
-   "tags": [
-    "Manpower",
-    "Government",
-    "Darbandi"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "गण्डकी विश्वविद्यालयका विद्यार्थी दीक्षित",
-   "summary": "कास्की समाचारदाताकास्की, पुस १४ गते । गण्डकी विश्वविद्यालयबाट विभिन्न पाँच शैक्षिक कार्यक्रम अन्तर्गत स्नातक र स्नातकोत्तर उपाधि हासिल गरेका १४४ जना विद्यार्थी सोमबार दीक्षित भएका...",
-   "link": "https://gorkhapatraonline.com/news/234366",
-   "source": "Gorkhapatra",
-   "ts": 1798518359,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398726/conversions/234-original.jpg",
-   "lang": "ne",
-   "hl": "गण्डकी विश्वविद्यालयका विद्यार्थी दीक्षित",
-   "en": "गण्डकी विश्वविद्यालयका विद्यार्थी दीक्षित",
-   "ne": "गण्डकी विश्वविद्यालयका विद्यार्थी दीक्षित",
-   "imp": 2,
-   "tags": [
-    "GandakiUniversity",
-    "Convocation",
-    "Students"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "भकारी भर्छ मार्सीले, देउडाले मन",
@@ -4669,7 +4623,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Sushil Bhat Arrested in Attempt to Free Brother Deepak Bhat",
@@ -5322,31 +5276,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Police Investigate Gang Holding Indians Hostage in Kathmandu",
-   "summary": "Kathmandu. Police are investigating a group that lured Indian youths to Kathmandu from India with the promise of sending them...",
-   "link": "http://english.ratopati.com/story/92405/7-indian-nationals-held-hostage-in-kathmandu-after-being-lured-from-india-to-canada-investigation-underway",
-   "source": "Ratopati EN",
-   "ts": 1798545001,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/pakrau_8qxrtRTuSD.webp",
-   "lang": "en",
-   "hl": "Police Investigate Gang Holding Indians Hostage in Kathmandu",
-   "en": "Police Investigate Gang Holding Indians Hostage in Kathmandu",
-   "ne": "Police Investigate Gang Holding Indians Hostage in Kathmandu",
-   "imp": 4,
-   "tags": [
-    "Kathmandu",
-    "Hostage",
-    "Police",
-    "अपराध"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सल्लाहकार, निजी सचिव र स्वकीय खारेजी विवादमा सर्वोच्चले माग्यो सरकारसँग जवाफ",
@@ -14001,9 +13931,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798547484.5812354,
+   "en": "Police arrest 7 gang members for holding Indian youths hostage in Kathmandu, extorting 58 lakh rupees",
+   "ne": "Police arrest 7 gang members for holding Indian youths hostage in Kathmandu, extorting 58 lakh rupees",
+   "link": "http://english.ratopati.com/story/92405/7-indian-nationals-held-hostage-in-kathmandu-after-being-lured-from-india-to-canada-investigation-underway",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798546954,
+ "updated": 1798547485,
  "pending_since": 1798546947.1514885,
  "fb_blocks": [
   1790350880.4125228,
