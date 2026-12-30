@@ -2485,29 +2485,6 @@
    "hits": 1
   },
   {
-   "title": "Ruling side rides roughshod over parliamentary process",
-   "summary": "Ending the session called through a petition before opposition motions of public importance and a resolution could be debated has raised questions over parliamentary privilege and procedure.",
-   "link": "https://kathmandupost.com/politics/2026/12/30/ruling-side-rides-roughshod-over-parliamentary-process",
-   "source": "Kathmandu Post",
-   "ts": 1798579870.4178,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Ruling side rides roughshod over parliamentary process",
-   "en": "Ruling side rides roughshod over parliamentary process",
-   "ne": "Ruling side rides roughshod over parliamentary process",
-   "imp": 4,
-   "tags": [
-    "Parliament",
-    "Government",
-    "संसद"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "वडा कार्यालय जनप्रतिनिधिविहीन बनेपछि नगरप्रमुखको सिफारिसमा सेवा दिन गृहको निर्देशन",
    "summary": "खोटाङ, पुस १५ गते । जनप्रतिनिधिविहीन बनेको दिक्तेल रूपाकोट मझुवागढी नगरपालिका-१० पाथेकाको काम नगरप्रमुखको सिफारिसमा गर्न गृह मन्त्रालयले निर्देशन दिएको छ । निर्वाचन आयोगमा परेको उज...",
    "link": "https://gorkhapatraonline.com/news/234439",
@@ -2578,17 +2555,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797989475.1135342,
-   "en": "Flood survivors wait for relief as billions sit in funds 4 months after Bhotekoshi disaster",
-   "ne": "Flood survivors wait for relief as billions sit in funds 4 months after Bhotekoshi disaster",
-   "link": "https://kathmandupost.com/national/2026/12/23/billions-sit-in-relief-funds-as-flood-survivors-endure-winter-in-tents",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1797990061.0816724,
    "en": "Nepal Faces WTO Reform Pressures Ahead of 2029 LDC Deadline",
@@ -11168,10 +11134,21 @@
    "n_ig": 0,
    "brk": true,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798594490.5849411,
+   "en": "Government prorogues House session before petition agenda concludes on Tuesday",
+   "ne": "Government prorogues House session before petition agenda concludes on Tuesday",
+   "link": "https://kathmandupost.com/politics/2026/12/30/ruling-side-rides-roughshod-over-parliamentary-process",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798594279,
- "pending_since": null,
+ "updated": 1798594491,
+ "pending_since": 1798594486.7728448,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
