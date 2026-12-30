@@ -1697,7 +1697,9 @@
   "https://gorkhapatraonline.com/news/234466": 1798603854.4438126,
   "https://baahrakhari.com/detail/511761": 1798603854.4438126,
   "https://gorkhapatraonline.com/news/234465": 1798603854.4438126,
-  "https://gorkhapatraonline.com/news/234464": 1798603854.4438126
+  "https://gorkhapatraonline.com/news/234464": 1798603854.4438126,
+  "https://www.ujyaaloonline.com/detail/134952": 1798604451.417901,
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uU1lFSkstdjF3ZVNYOGRDUUtHNzRfZ0hfX29XRmluSG1fZXBMR3Jqd1VoOC0yVDlfZFYxVWZXb3pPQXR0SmF2TmxpMkF0OWlsOEVtTUdxWEtGdV9jV05ZeFNxaEg?oc=5": 1798604451.417901
  },
  "queue": [
   {
@@ -1905,7 +1907,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "विदेशबाट फर्केर खोले ८० करोडको होटल, के छन् सुविधा?",
@@ -3639,29 +3641,6 @@
    "hits": 1
   },
   {
-   "title": "तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब रुपैयाँ बराबर",
-   "summary": "तीन तहका सरकारले गएकाे आर्थिक वर्ष २०८२/८३ मा १८ खर्ब ५३ अर्ब ५८ करोड रुपैयाँ बराबर बजेट खर्च गरेका छन् ।",
-   "link": "https://www.ujyaaloonline.com/detail/134951",
-   "source": "Ujyaalo",
-   "ts": 1798602420,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/mahalekha-1787029828.JPG",
-   "lang": "ne",
-   "hl": "तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब रुपैयाँ बराबर",
-   "en": "तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब रुपैयाँ बराबर",
-   "ne": "तीन तहका सरकारको अघिल्लो वर्षको खर्च साढे १८ खर्ब रुपैयाँ बराबर",
-   "imp": 4,
-   "tags": [
-    "GovernmentSpending",
-    "FiscalYear",
-    "Budget"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Snow halts China-Nepal imports at Korala as 250 electric vehicles await clearance",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeG9FYkdFY01YamxfcWZwVGhTQXVZVW9iMV8wVnNGOGZnb25rSFFSQzk3R1hYNXRYY1lKd21JSDd2QWlqSF9FRXNzN1EzTXVfNDZKQ0wzbGpEOGZ0ZW9sVk03UW1QRzVSTHZMLXJSU1VTd1JsNmt3bl9wbzR4WkFJVFNGa2d0RTB4UDFSZmItWmw3WF82NkliYTYtSUw3R3MtZEhxRmU4YlMyUHhFM2xNSF9BemY?oc=5",
@@ -3867,17 +3846,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797999055.035722,
-   "en": "सेयर बजार सुस्त हुँदा नेपाल इन्भेस्टमेन्ट मेगा बैंकको कारोबारमा उछाल",
-   "ne": "सेयर बजार सुस्त हुँदा नेपाल इन्भेस्टमेन्ट मेगा बैंकको कारोबारमा उछाल",
-   "link": "https://www.setopati.com/kinmel/banking/405447",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797999656.7858303,
    "en": "Police detain 17 people, including 14 foreigners, in Kavre resort raid over electronic devices",
@@ -12457,10 +12425,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798604470.4955523,
+   "en": "तीन तहका सरकारले गएको आर्थिक वर्षमा १८ खर्ब ५३ अर्ब बढी खर्च गरे",
+   "ne": "तीन तहका सरकारले गएको आर्थिक वर्षमा १८ खर्ब ५३ अर्ब बढी खर्च गरे",
+   "link": "https://www.ujyaaloonline.com/detail/134951",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798603886,
- "pending_since": null,
+ "updated": 1798604471,
+ "pending_since": 1798604451.417901,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
