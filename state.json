@@ -3969,29 +3969,6 @@
    "hits": 2
   },
   {
-   "title": "Congress Chief Whip Basana Thapa on Special Session and Government Ordinances",
-   "summary": "Kathmandu. The special session of the House of Representatives, convened at the request of the opposition parties, ended inconclusively after...",
-   "link": "http://english.ratopati.com/story/92453/we-did-not-call-a-special-session-of-parliament-for-political-gain",
-   "source": "Ratopati EN",
-   "ts": 1798640100,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/setting/banner-image_sPOGzj8QHe.jpg",
-   "lang": "en",
-   "hl": "Congress Chief Whip Basana Thapa on Special Session and Government Ordinances",
-   "en": "Congress Chief Whip Basana Thapa on Special Session and Government Ordinances",
-   "ne": "Congress Chief Whip Basana Thapa on Special Session and Government Ordinances",
-   "imp": 3,
-   "tags": [
-    "BasanaThapa",
-    "SpecialSession",
-    "GovernmentOrdinances"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "प्रहरी नियन्त्रणमा रहेकै बेला चोलेन्द्रले गरेका थिए इनमलाई ह्वाट्सएपमा फोन!",
    "summary": "पूर्वप्रधानन्यायाधीश चोलेन्द्रशमशेर राणाले आफू प्रहरी नियन्त्रणमा रहेकै बेला 'फिक्सर' को आरोप लागेका इनम सापकोटासँग ह्वाट्सएपमार्फत पटकपटक कुराकानी गरेको अभियोगपत्रमा संलग्न कल विवरणबाट देखिएको छ।",
    "link": "https://www.setopati.com/social/405961",
@@ -4438,17 +4415,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798041696.8401244,
-   "en": "Nepal Integrates Pest Prioritization Into Its National Plant Health System",
-   "ne": "Nepal Integrates Pest Prioritization Into Its National Plant Health System",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVkxtR1o2UmoxZVpGLWhxdFNWdzZkY1UwbWFuNTZZRlZaUXRjY1FLRWpPVGh4cW9FZ0xuNUVERzBDQTBfMC1YVFpXZDAwX1NWdW5wQ21nNENsOGh0OFk2VERCdzczM2JfTE01QnFyalVLdHlXQTVFUU42Y19YMWt4M0lVa1NKZXo1TnBGaDNpUkFDalBtdjc2V2p4NWdzRE05OFBsdXFJTV96ZHlfeVd0YnVWaW9ta0JDQXRvOE1PSQ?oc=5",
-   "source": "Global Agriculture",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "agriculture"
-  },
   {
    "ts": 1798042262.463253,
    "en": "रसुवा भोटेकोसी बाढीमा बेपत्ता थप ५४१ जनाको मृत्यु घोषणा",
@@ -13028,9 +12994,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798647056.341234,
+   "en": "House Special Session Ends Inconclusively After Three Days in Kathmandu",
+   "ne": "House Special Session Ends Inconclusively After Three Days in Kathmandu",
+   "link": "http://english.ratopati.com/story/92453/we-did-not-call-a-special-session-of-parliament-for-political-gain",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798646483,
+ "updated": 1798647056,
  "pending_since": 1798645871.42174,
  "fb_blocks": [
   1790350880.4125228,
