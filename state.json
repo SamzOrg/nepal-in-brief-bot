@@ -1605,49 +1605,6 @@
  },
  "queue": [
   {
-   "title": "जुम्लामा अमेरिकी जातको स्याउबारे अनुसन्धान",
-   "summary": "नौरते नेपाली जुम्ला, पुस १५ गते । जुम्लामा स्याउ बगैँचा काँटछाँट तथा व्यवस्थापन अभियान सुरु भएको छ । हिमाली जिल्ला जुम्लामा हिमपात भएसँगै कृषि विकास कार्यालयको अगुवाइमा स्याउ बगैँच...",
-   "link": "https://gorkhapatraonline.com/news/234495",
-   "source": "Gorkhapatra",
-   "ts": 1798625309,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398920/conversions/Apple-Garden-management---jumla---naurate-original.jpg",
-   "lang": "ne",
-   "hl": "जुम्लामा अमेरिकी जातको स्याउबारे अनुसन्धान",
-   "en": "जुम्लामा अमेरिकी जातको स्याउबारे अनुसन्धान",
-   "ne": "जुम्लामा अमेरिकी जातको स्याउबारे अनुसन्धान",
-   "imp": 2,
-   "tags": [
-    "Jhumla",
-    "AppleResearch"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "दिदी र भाइ!",
-   "summary": "तैँले मेरो गालामा एक थप्पड हानिस् र भनिस् अब म तँसँग बोल्दिनँ तैँले देको माम खान्न तँसँग चोक जान्न अबदेखि टिफिन बोकेर तँ मेरो स्कुल नआउनु म आउने बाटो हेरेर बार्दलीमा नबस्नु",
-   "link": "https://www.setopati.com/literature/406020",
-   "source": "Setopati",
-   "ts": 1798625100,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "दिदी र भाइ!",
-   "en": "दिदी र भाइ!",
-   "ne": "दिदी र भाइ!",
-   "imp": 1,
-   "tags": [
-    "Sibling"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Arrest warrant issued against Rudra Pandey in 'fake PhD' case",
    "summary": "KATHMANDU: The Kathmandu District Court has issued an arrest warrant against Rudra Pandey in connection with the 'fake PhD' case. The warrant was issued on Tuesday following a request from the Cyber Bureau. According to...",
    "link": "https://english.khabarhub.com/2026/30/581578/",
@@ -2404,28 +2361,6 @@
    ],
    "cat": "culture",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Govt will pay a heavy price if it tries to control press: UML General Secy Bhattarai",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVVZDQWVMQ1JQNVZCQlhmdEFPOHI4d2ctOUFadmNIMkw1ckNOSkVrenRMNTNzUkotMFVxdG9ieklRc1lxNDBNdmIzTVQ4ZS0wMEVKWUp6T0U1bGZzQXgzMXR4bmZQdU94czQ1R3M2S0xkUUxwU3hSYzFCTkVDYmRDZFdIY2hBRkZTaHRxV3Vaa2I0dmFReDlfaEdzMjkxcHZxVzhPeG5WNGhFUVNNeGQyY2lRRGkxeDVWamtfTFhxa3ZJakV2X0lpN2JR?oc=5",
-   "source": "myRepublica",
-   "ts": 1798625160,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Govt will pay a heavy price if it tries to control press: UML General Secy Bhattarai",
-   "en": "Govt will pay a heavy price if it tries to control press: UML General Secy Bhattarai",
-   "ne": "Govt will pay a heavy price if it tries to control press: UML General Secy Bhattarai",
-   "imp": 3,
-   "tags": [
-    "PressFreedom",
-    "UML"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -12112,8 +12047,8 @@
    "cat": "sports"
   }
  ],
- "updated": 1798653700,
- "pending_since": null,
+ "updated": 1798654253,
+ "pending_since": 1798654251.477043,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
