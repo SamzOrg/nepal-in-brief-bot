@@ -2398,29 +2398,6 @@
    "hits": 1
   },
   {
-   "title": "Kalapani, Lipu Lek, Limpiyadhura are Nepal's integral territory: Minster Dr Wagle",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrSzhPMmlMTXdvRDczWHpBRmFaaGk5ZjVrenl0Ql9GWDVUSFRpYjlub1RCQVA0ZHUtbjJRV3RwTUdkc0JxWEZHOE8wRDg2a3JGM1hQZw?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798568957,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Kalapani, Lipu Lek, Limpiyadhura are Nepal's integral territory: Minster Dr Wagle",
-   "en": "Kalapani, Lipu Lek, Limpiyadhura are Nepal's integral territory: Minster Dr Wagle",
-   "ne": "Kalapani, Lipu Lek, Limpiyadhura are Nepal's integral territory: Minster Dr Wagle",
-   "imp": 4,
-   "tags": [
-    "Kalapani",
-    "LipuLekh",
-    "Limpiyadhura"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "वडा कार्यालय जनप्रतिनिधिविहीन बनेपछि नगरप्रमुखको सिफारिसमा सेवा दिन गृहको निर्देशन",
    "summary": "खोटाङ, पुस १५ गते । जनप्रतिनिधिविहीन बनेको दिक्तेल रूपाकोट मझुवागढी नगरपालिका-१० पाथेकाको काम नगरप्रमुखको सिफारिसमा गर्न गृह मन्त्रालयले निर्देशन दिएको छ । निर्वाचन आयोगमा परेको उज...",
    "link": "https://gorkhapatraonline.com/news/234439",
@@ -2491,17 +2468,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797990061.0816724,
-   "en": "Nepal Faces WTO Reform Pressures Ahead of 2029 LDC Deadline",
-   "ne": "Nepal Faces WTO Reform Pressures Ahead of 2029 LDC Deadline",
-   "link": "https://risingnepaldaily.com/news/90092",
-   "source": "Rising Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1797990667.9445662,
    "en": "कर्णाली सरकारद्वारा १०औँ राष्ट्रिय खेलकुदका स्वर्ण विजेताको पुरस्कार रकम घटाइयो",
@@ -11092,9 +11058,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798595452.2866898,
+   "en": "Finance Minister Dr Swarnim Wagle says Kalapani, Lipu lek and Limpiyadhura are integral territory of Nepal",
+   "ne": "Finance Minister Dr Swarnim Wagle says Kalapani, Lipu lek and Limpiyadhura are integral territory of Nepal",
+   "link": "https://risingnepaldaily.com/news/90382-13",
+   "source": "The Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798594860,
+ "updated": 1798595455,
  "pending_since": 1798594486.7728448,
  "fb_blocks": [
   1790350880.4125228,
