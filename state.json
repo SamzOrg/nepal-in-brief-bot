@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/28/581212/": 1798417251.8855264,
-  "http://english.ratopati.com/story/92287/parents-were-swept-away-in-the-flood-their-house-was-destroyed-where-will-the-police-get-full-citizenship": 1798417251.8855264,
   "https://english.khabarhub.com/2026/28/581223/": 1798417868.9067228,
   "https://english.khabarhub.com/2026/28/581226/": 1798417868.9067228,
   "https://risingnepaldaily.com/news/90314": 1798417868.9067228,
@@ -1700,7 +1698,13 @@
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLTIxUEs0NHF6SWJVTi0tb3VxTmpXYktBcGhUbGlMcFJuNlZqZXZBM3pnbEs2dHZNZUR2d2ZEY2Q4RjI2TjJjSlR4ZXBQUVhtdWdIMEllY05jZnJZRkZxa3JuNG5iT3ZHNWhKY1FPdGE3UzlZa2JsNExNNkJTeEtVa2RvbVVNQ0Y1bFNkTHg4YUtsWGpmVmg2X0ZiZHNWbTR5RVNyOUpZSnU0SHplY2FONzJOTV9MR2JiNDhrZGljMHpNQmZRa0JHMU52NnhDYnFZRmJSUWR4WlJKQdIB3wFBVV95cUxOWURTMjJBMXVQQjNTaENjZ2pYUWR2VzhidWk2R1dyZzQ2dFRlMXBkU1NyT0h6MUtWdjBjdUlIVE5kQmlJX2ZoYzRNaUJ0MUM5VENsbXlVcmlkbms3UHl4NTF3N2lFWGtLZzlQYU9fQ19TZjM2bkllQ3dVQ2R5WXJaWEwwbk5mV2VIUTNLallfeXRoaUxmNlJIVGFDLWhmRk4wTll3eUc5SHRMVW9pU28yQVVMT3dMc1JfM2JGX1hTcnJGekllV05hVHFRcTVRLUN1SDkxTTlwcTFqWS1Odkdz?oc=5": 1798585287.8466203,
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUm12ZHY3aWFoUEVvM3RzZ1I1XzRLZklRQkg0akw4LXNxZkFnRFZHOVNrc2pCTnJJMEVycjVaZXZGaHl6MTYzQldwLWY1bG9hUXdhNlZaREduOVJNSGJVNTVCMTB4WDJNR2lQVWJxSzhGTlJpS21ndWVrLWswcUdOR3YwR0RQdEh2b1dhRXp3bV9qX1lrZmpIR1I5TjhDbTDSAZ8BQVVfeXFMUFJtdmR2N2lhaFBFbzN0c2dSNV80S2ZJUUJINGpMOC1zcWZBZ0RWRzlTa3NqQk5ySTBFcnI1WmV2Rmh5ejE2M0JXcC1mNWxvYVF3YTZWWkRHbjlSTUhiVTU1QjEweFgyTUdpUFVicUs4Rk5SaUttZ3Vlay1rMHFHTkd2MEdEUHRIdm9XYUV6d21fal9Za2ZqSEdSOU44Q20w?oc=5": 1798586449.754336,
   "https://risingnepaldaily.com/news/90405": 1798587659.4130685,
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDFXZktpbGhtVWE2cXVnRFJIWlF4V2FIbkx1aTc0OGlibXlXR1BoN0k4R0g2Ui0wbk1YTDVQaVpSVUNHY1c1c3QxUm04RW5tTlZWNTVDVjFuWEs5dlBWcTRGOFN6YWFlVVNwM1pQUkNTSzh1UTBUdGE5b0xHUGJzR1BRZlpqSk9jN1otZ0JqSXlMcG1DWGRCUGdn0gGeAUFVX3lxTE5xQlhpM3RlVFA2ZW1PbG9rUlJjREpFY2h5UENhUDNLWVJ0NGloVEhYcTVPYWIzU01EYmZpTk1ldzhSLVFxUTI4a0U2VHQ4Yy1vWDJfUGtveUFVSldyT1ZpU0NMUTNXbzcySlRHQ3d0WmlNdGF3VEJVUzJtYUt3dWhGYng0VkdDVXR0cktEMVVrOVJlS0pWcGdQRHl5SHpR?oc=5": 1798587659.4130685
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMDFXZktpbGhtVWE2cXVnRFJIWlF4V2FIbkx1aTc0OGlibXlXR1BoN0k4R0g2Ui0wbk1YTDVQaVpSVUNHY1c1c3QxUm04RW5tTlZWNTVDVjFuWEs5dlBWcTRGOFN6YWFlVVNwM1pQUkNTSzh1UTBUdGE5b0xHUGJzR1BRZlpqSk9jN1otZ0JqSXlMcG1DWGRCUGdn0gGeAUFVX3lxTE5xQlhpM3RlVFA2ZW1PbG9rUlJjREpFY2h5UENhUDNLWVJ0NGloVEhYcTVPYWIzU01EYmZpTk1ldzhSLVFxUTI4a0U2VHQ4Yy1vWDJfUGtveUFVSldyT1ZpU0NMUTNXbzcySlRHQ3d0WmlNdGF3VEJVUzJtYUt3dWhGYng0VkdDVXR0cktEMVVrOVJlS0pWcGdQRHl5SHpR?oc=5": 1798587659.4130685,
+  "https://gorkhapatraonline.com/news/234429": 1798590077.2781148,
+  "https://baahrakhari.com/detail/511744": 1798590077.2781148,
+  "https://risingnepaldaily.com/news/90407": 1798590077.2781148,
+  "https://gorkhapatraonline.com/news/234428": 1798590077.2781148,
+  "https://baahrakhari.com/detail/511743": 1798590077.2781148,
+  "https://risingnepaldaily.com/news/90406": 1798590077.2781148
  },
  "queue": [
   {
@@ -1727,29 +1731,6 @@
    "hits": 1
   },
   {
-   "title": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511739",
-   "source": "Baahrakhari",
-   "ts": 1798560835,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
-   "en": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
-   "ne": "बीपी कोइरालाका सम्पूर्ण कथा एकै कृतिमा",
-   "imp": 2,
-   "tags": [
-    "BPKoirala",
-    "Literature",
-    "साहित्य"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "यात्रा संस्मरण 'रानीचुरी, रघुनाथ र भिमान' लोकार्पित",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511742",
@@ -1768,29 +1749,6 @@
     "रानीचुरी"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Indian Ambassador to Nepal Meets National Assembly Chair Dahal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTFTcHVyWTg0WUV5SUg3LUNVVjRwNlJobTZjcG1FOWMtY3lwTTlSVWFBakhVR0JncHhDZnB4cDVwclhnQXNaRUFsUG5MTHdZOXB1MzF4VDl2ZDhKWmdtVy1jU2tGazFCUU5oN2FtVW05YTZFY0QwcTNFM1V3RkQ5YWhrUl8zeDliWllzRlAwWmNFYms3cU43ajlaUFJpNlBfSWJ2YTdSdloxNTF5S0RVZ2VuS29uQlJ3ZnUtZg?oc=5",
-   "source": "Ekantipur",
-   "ts": 1798560696,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Indian Ambassador to Nepal Meets National Assembly Chair Dahal",
-   "en": "Indian Ambassador to Nepal Meets National Assembly Chair Dahal",
-   "ne": "Indian Ambassador to Nepal Meets National Assembly Chair Dahal",
-   "imp": 3,
-   "tags": [
-    "IndianAmbassador",
-    "NarayanDahal",
-    "NepalIndia"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -1951,6 +1909,120 @@
    ],
    "cat": "world",
    "val": 1,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "काठमाडौँ उपत्यकाको भूमिगत पानी",
+   "summary": "काठमाडौँ, पुस १५ गते । कुनै समय काठमाडौँमा घर बनाउनुअघि आँगनमा सानो खाल्टो खनेर वा हाते ट्युबेल गाडेर पानीको जोहो गर्न सकिन्थ्यो । अहिले घर निर्माण सुरु गर्नुअघि नै लाखौँ रुपैयाँ ख...",
+   "link": "https://gorkhapatraonline.com/news/234429",
+   "source": "Gorkhapatra",
+   "ts": 1798590009,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/398829/conversions/well_digging_labour-2-original.jpg",
+   "lang": "ne",
+   "hl": "काठमाडौँ उपत्यकाको भूमिगत पानी",
+   "en": "काठमाडौँ उपत्यकाको भूमिगत पानी",
+   "ne": "काठमाडौँ उपत्यकाको भूमिगत पानी",
+   "imp": 2,
+   "tags": [
+    "Kathmandu",
+    "Groundwater",
+    "भूमिगतपानी"
+   ],
+   "cat": "society",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "Sugarcane farmers withdraw protest after price adjustment",
+   "summary": "By A Staff Reporter, Kathmandu, Dec. 30: Sugarcane farmers have agreed to withdraw their ongoing protest following an ag...",
+   "link": "https://risingnepaldaily.com/news/90407",
+   "source": "Rising Nepal",
+   "ts": 1798588564,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Sugarcane farmers withdraw protest after price adjustment",
+   "en": "Sugarcane farmers withdraw protest after price adjustment",
+   "ne": "Sugarcane farmers withdraw protest after price adjustment",
+   "imp": 3,
+   "tags": [
+    "Sugarcane",
+    "Farmers",
+    "Protest"
+   ],
+   "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "क्यान्सरपछिको स्वावलम्बी जीवन",
+   "summary": "काठमाडौँ, पुस १५ गते । बाँच्ने सम्भावना अत्यन्त कम (१० प्रतिशत) रहेको चिकित्सकको भनाइ सुनेपछि सुशीला अर्याल भुसालले जीवनको आशा मार्नुभयो । चौथो चरणको 'डिफ्युज लार्ज बि सेल लिम्फोमा...",
+   "link": "https://gorkhapatraonline.com/news/234428",
+   "source": "Gorkhapatra",
+   "ts": 1798588716,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/398828/conversions/blood-cancer-story-photo-(4)-original.jpg",
+   "lang": "ne",
+   "hl": "क्यान्सरपछिको स्वावलम्बी जीवन",
+   "en": "क्यान्सरपछिको स्वावलम्बी जीवन",
+   "ne": "क्यान्सरपछिको स्वावलम्बी जीवन",
+   "imp": 2,
+   "tags": [
+    "Cancer",
+    "Health",
+    "क्यान्सर"
+   ],
+   "cat": "health",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "यूके पाउन्ड स्ट्रलिङको मूल्य कति छ ?",
+   "summary": "जापानी येन १० को खरिददर नौ रुपैयाँ १८ पैसा र बिक्रीदर नौ रुपैयाँ २२ पैसा, चिनियाँ युआन एकको खरिददर २२ रुपैयाँ ३९ पैसा र बिक्रीदर २२ रुपैयाँ ४८ पैसा निर्धारण गरिएको छ ।",
+   "link": "https://baahrakhari.com/detail/511743",
+   "source": "Baahrakhari",
+   "ts": 1798588875,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "यूके पाउन्ड स्ट्रलिङको मूल्य कति छ ?",
+   "en": "यूके पाउन्ड स्ट्रलिङको मूल्य कति छ ?",
+   "ne": "यूके पाउन्ड स्ट्रलिङको मूल्य कति छ ?",
+   "imp": 2,
+   "tags": [
+    "ExchangeRate",
+    "GBP",
+    "विदेशीमुद्रा"
+   ],
+   "cat": "economy",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Only 67% of Kathmandu's public toilets in use",
+   "summary": "By A Staff Reporter,Kathmandu, Dec. 30: Caught short while walking through the streets of Kathmandu? Finding a clean, sa...",
+   "link": "https://risingnepaldaily.com/news/90406",
+   "source": "Rising Nepal",
+   "ts": 1798587747,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Only 67% of Kathmandu's public toilets in use",
+   "en": "Only 67% of Kathmandu's public toilets in use",
+   "ne": "Only 67% of Kathmandu's public toilets in use",
+   "imp": 2,
+   "tags": [
+    "Kathmandu",
+    "PublicToilets"
+   ],
+   "cat": "society",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -10535,10 +10607,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798590082.6619189,
+   "en": "देशका केही स्थानमा आज वर्षा र हिमपातको सम्भावना",
+   "ne": "देशका केही स्थानमा आज वर्षा र हिमपातको सम्भावना",
+   "link": "https://baahrakhari.com/detail/511744",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798589473,
- "pending_since": 1798588249.859197,
+ "updated": 1798590083,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
