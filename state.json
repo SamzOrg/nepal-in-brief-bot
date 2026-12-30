@@ -2153,29 +2153,6 @@
    "hits": 1
   },
   {
-   "title": "Ahmed Musa ya yi bankwana da Kano Pillars don komawa Nepal da taka leda",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0RkektzenhmdWhXMjJMMC1ULWNXMURISWJPdGQ5UkkxRHFFaTRiM0d3R1BxUTVvRF9oTmM1d2tFa25SUGtkOHNIRDUyR3BQRmVqVEpyVHdLbW1uQlRaYWZVWWZvblBzR1N0YVo3dUJYdEQyeEN0T0V5MnYxNlFNNG5LdGZycXR3QkMzM3V5V290b1YwYWtkMWljcEZHSWpsbklZNDVlV0kwQTlfWlNV?oc=5",
-   "source": "RFI",
-   "ts": 1798648289,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Ahmed Musa ya yi bankwana da Kano Pillars don komawa Nepal da taka leda",
-   "en": "Ahmed Musa ya yi bankwana da Kano Pillars don komawa Nepal da taka leda",
-   "ne": "Ahmed Musa ya yi bankwana da Kano Pillars don komawa Nepal da taka leda",
-   "imp": 3,
-   "tags": [
-    "AhmedMusa",
-    "KanoPillars",
-    "Football"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal tour of UAE, 2019 Videos",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Cc0dVS1FFS0NSVjBsR3hUTURSVE1uV29RTXBwd1VqckZxSFUtNlZPN0JBVkE0V2F0Ti1CQk5sM09hYXVPeTh1bi1pM0JYb0gxbG1yMnV2THRPRTJFdWU4SU8xU3UzZGNuRkdPNkFGTTk0Zm9Md0wwSVpUdFZnUG8?oc=5",
@@ -2222,17 +2199,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798065655.9027643,
-   "en": "शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले एनएफएललाई नेपाली फुटबलको नयाँ युगको सुरुआत घोषणा",
-   "ne": "शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले एनएफएललाई नेपाली फुटबलको नयाँ युगको सुरुआत घोषणा",
-   "link": "https://gorkhapatraonline.com/news/233765",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1798066256.2657394,
    "en": "Temporary bailey bridges being installed at three sites on Sun Koshi River",
@@ -10812,10 +10778,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798670687.0988379,
+   "en": "Ahmed Musa ya yi bankwana da Kano Pillars don komawa Nepal da taka leda",
+   "ne": "Ahmed Musa ya yi bankwana da Kano Pillars don komawa Nepal da taka leda",
+   "link": "https://www.rfi.fr/ha/wasanni/20261230-ahmed-musa-ya-yi-bankwana-da-kano-pillars-don-komawa-nepal-da-taka-leda",
+   "source": "RFI",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798670459,
- "pending_since": null,
+ "updated": 1798670687,
+ "pending_since": 1798670683.9239092,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
