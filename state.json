@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWjAyOEF6MlJjdjNVenFQYVhuLU5GdHFIaHVqOVRoaU5lZmVBWkQxX1FWak92Wkh4REt0MUVLNlV2M1lNMTJZTlVJQ0Y3RjJiSHVmcnhuMzN3T0gyQm1haWtrVjVYWTFLa2dLajB5c2xKdG9ZYWNPVTQ4TnVuQl9YSmJPaw?oc=5": 1798477855.634854,
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNktBUng0aGJseklFUkRnYkUtTlU0eHl4WldKdnRadXNEYmFvMXhaNkc5X0Q5WW1qN1pJbE5sSjV6VV9KcmYzUlAxZ054anZGYjh4ZFhodEFTSVd3N21hQXRRdEFJQ29kallGX0RVQjdNRzEzdERsdnYtTVJVV1R5Yms4NFhMWkQzN0Z2VkZvcVBnOTRtTmpXLThKaER6OHo3bHlRNjZoekFjbEZjT0NvaE5nN1hyYllmRzRVNnpRd2dsVDNmYUZB?oc=5": 1798477855.634854,
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaTFtZlFIMFRhVXpqSkdBWjJDWER6X1NtYlI5WEc4YmM2U1lWTmw4OFN2NTZlbkw0VGlpZ1pqY2FVcGVRZHhWTjNuRDlZdlFLMjR5bWk1UkxiTmdJWHNDTUc4OHozUHNUWHdXUDFFckVRS21MU1dfeFN3UG1OTF9KWXVSa3phSEFDT2dEU09wbHdPdVBidFRxTnB5YTA2WkJSVWZ1R3BtdmtURkhYU0tYT1hDRFZScVJGRUJiYWJ4QVFZNmFXYW9UZkZlSm8tQkdlVDNfWXNfSXd3NGM?oc=5": 1798478455.270938,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXYzNEt3dzBxU3dlTHZwNHFXM1h3THlYaFZsSzNFbzlVU21rNlR1cnBhSmZaT2I5RHhxal8zeXpIbE0xcDFuQW51VlBnMG04RmpOZERZblRlRlVjLTJQTmhlbWVqOXNLUUlUdXVLWndxdFRXbVFBUWFCa3IyX3lBWC0weFVsTTM3aVJId1p1QUtmcEZsajVYaVZHX0dCWEFBV3dlTnRzeEZtdGc2UmlmclRNenlZQmFaZnpuVjhn?oc=5": 1798479074.6329277,
   "https://gorkhapatraonline.com/news/234325": 1798479074.6329277,
   "https://baahrakhari.com/detail/511619": 1798479074.6329277,
@@ -1606,7 +1603,12 @@
   "https://www.gorkhapatraonline.com/news/234517": 1798650655.2681706,
   "https://www.gorkhapatraonline.com/news/234516": 1798650655.2681706,
   "https://www.gorkhapatraonline.com/news/234515": 1798650655.2681706,
-  "https://www.gorkhapatraonline.com/news/234511": 1798650655.2681706
+  "https://www.gorkhapatraonline.com/news/234511": 1798650655.2681706,
+  "https://gorkhapatraonline.com/news/234519": 1798651255.7674744,
+  "https://gorkhapatraonline.com/news/234518": 1798651255.7674744,
+  "https://gorkhapatraonline.com/news/234517": 1798651255.7674744,
+  "https://gorkhapatraonline.com/news/234516": 1798651255.7674744,
+  "https://gorkhapatraonline.com/news/234515": 1798651255.7674744
  },
  "queue": [
   {
@@ -1748,29 +1750,6 @@
    "hits": 2
   },
   {
-   "title": "Ambassador Dr. Sharma holds talks on regional economy with Secretary General of Boao Forum Zhang",
-   "summary": "By TRN Online, Kathmandu, Dec 30: Ambassador of Nepal to China, Dr. Kalyan Raj Sharma, held a courtesy meeting with Zhan...",
-   "link": "https://risingnepaldaily.com/news/90436",
-   "source": "Rising Nepal",
-   "ts": 1798621959,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Ambassador Dr. Sharma holds talks on regional economy with Secretary General of Boao Forum Zhang",
-   "en": "Ambassador Dr. Sharma holds talks on regional economy with Secretary General of Boao Forum Zhang",
-   "ne": "Ambassador Dr. Sharma holds talks on regional economy with Secretary General of Boao Forum Zhang",
-   "imp": 2,
-   "tags": [
-    "AmbassadorSharma",
-    "BoaoForum",
-    "RegionalEconomy"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "सभामुखको भूमिकाप्रति कांग्रेसले उठायो प्रश्न, जनजीविकाका सवालमा रास्वपाको मौनतामा आपत्ति",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511795",
@@ -1862,52 +1841,6 @@
    "hits": 1
   },
   {
-   "title": "क्युबामाथि अमेरिकी आक्रमणप्रति उत्तर कोरियाको आपत्ति",
-   "summary": "सोल, पुस १५ गते । उत्तर कोरियाली नेता किम जोङ उनले क्युबामाथि अमेरिकी आक्रमणको निन्दा गर्दै त्यसलाई सार्वभौमिकतामाथिको गम्भीर उल्लङ्घन बताउनुभएको छ । तर, अमेरिकी राष्ट्रपति डोनाल्ड...",
-   "link": "https://gorkhapatraonline.com/news/234492",
-   "source": "Gorkhapatra",
-   "ts": 1798622341,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398914/conversions/NK-original.jpg",
-   "lang": "ne",
-   "hl": "क्युबामाथि अमेरिकी आक्रमणप्रति उत्तर कोरियाको आपत्ति",
-   "en": "क्युबामाथि अमेरिकी आक्रमणप्रति उत्तर कोरियाको आपत्ति",
-   "ne": "क्युबामाथि अमेरिकी आक्रमणप्रति उत्तर कोरियाको आपत्ति",
-   "imp": 2,
-   "tags": [
-    "NorthKorea",
-    "USAttack",
-    "Cuba"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "हिउँ हटाएपछि खुल्यो नाग्मा-गमगढी सडक",
-   "summary": "मुगुको छायानाथ रारा नगरपालिका-७ स्थित भुलभुलेदेखि सातमोडसम्मको सडकमा हिउँ जमेको थियो । हिउँ हटाइएपछि सवारी आवागमन सुचारु भएको छ ।",
-   "link": "https://baahrakhari.com/detail/511792",
-   "source": "Baahrakhari",
-   "ts": 1798622023,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "हिउँ हटाएपछि खुल्यो नाग्मा-गमगढी सडक",
-   "en": "हिउँ हटाएपछि खुल्यो नाग्मा-गमगढी सडक",
-   "ne": "हिउँ हटाएपछि खुल्यो नाग्मा-गमगढी सडक",
-   "imp": 2,
-   "tags": [
-    "NagmaGamagadhi",
-    "RoadOpening",
-    "Snow"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Former Bangladesh Cricket Captain Mashrafe Mortaza Sent to Six-Day Remand",
    "summary": "Dhaka. Former Bangladesh cricket captain and former Member of Parliament Mashrafe Mortaza has been sent to six days in custody...",
    "link": "http://english.ratopati.com/story/92446/former-bangladesh-captain-mortaza-remanded-in-custody-for-six-days-in-anti-terrorism-case",
@@ -1928,29 +1861,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "न्युजिल्यान्डले अस्ट्रेलियासँगको ऐतिहासिक टेस्ट शृङ्खला जित्ने अवसर गुमायो",
-   "summary": "वर्षाका कारण अस्ट्रेलिया र न्युजिल्यान्डबीचकाे तेस्राे खेल बराबरीमा सकिएसँगै विश्व टेस्ट च्याम्पियनशिपको फाइनलमा पुग्ने भारतको आशा कायमै रहेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134965",
-   "source": "Ujyaalo",
-   "ts": 1798622111,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/1-1798629399.jpg",
-   "lang": "ne",
-   "hl": "न्युजिल्यान्डले अस्ट्रेलियासँगको ऐतिहासिक टेस्ट शृङ्खला जित्ने अवसर गुमायो",
-   "en": "न्युजिल्यान्डले अस्ट्रेलियासँगको ऐतिहासिक टेस्ट शृङ्खला जित्ने अवसर गुमायो",
-   "ne": "न्युजिल्यान्डले अस्ट्रेलियासँगको ऐतिहासिक टेस्ट शृङ्खला जित्ने अवसर गुमायो",
-   "imp": 1,
-   "tags": [
-    "Cricket",
-    "NewZealand",
-    "Australia"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "जुम्लामा अमेरिकी जातको स्याउबारे अनुसन्धान",
@@ -3900,7 +3810,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पत्रकार अधिकारीलाई शालिग्राम-मञ्जु दाहाल पत्रकारिता पुरस्कार",
@@ -3923,7 +3833,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Cricket match squads | CHR vs BIK, 2nd Match, Nepal Premier League 2026",
@@ -3969,7 +3879,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "गोरखापत्रकर्मी पौडेल पुरस्कृत",
@@ -3992,7 +3902,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "'तमु संस्कृति पर्यटनसँग जोड्नुपर्छ'",
@@ -4015,21 +3925,10 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1798045859.951176,
-   "en": "MACC detains Malaysian diplomat in Nepal over alleged BMS charges corruption",
-   "ne": "MACC detains Malaysian diplomat in Nepal over alleged BMS charges corruption",
-   "link": "https://theedgemalaysia.com/node/830902",
-   "source": "The Edge Malaysia",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798053057.2691512,
    "en": "UN University scientists detect Himalayan slope movement months before Nepal's deadliest flood on Aug 26, 2026",
@@ -12622,7 +12521,7 @@
    "cat": "sports"
   }
  ],
- "updated": 1798650663,
+ "updated": 1798651257,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
