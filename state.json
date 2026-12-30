@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90355": 1798474258.4689093,
-  "https://risingnepaldaily.com/news/90354": 1798474258.4689093,
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RdEpXQ2t5VVJfS2VVVzFnekEtYmRPY3RaOUlwNlBKRjFndnpGVzFxbkF1b2p3elFUVFR3eTUyN1ZsOFNrSzUtSDlIQXR0YmhVbzRsN2c4UDdUMlZ4RFUyNHE2VQ?oc=5": 1798474258.4689093,
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ1paOElaUVltS3FCTTM2YVpqMWhuem9xSEZwMnNoc0pSSVRKb3N3b3hULURMNlQwYzIzdmVhQTZMOTdzcTZJVFNtb3h2YTZWLWpQeTRPT3h1ODNXbEpFVGNPVEtVM3VFOGVqejRabFg0VV9nSXR2Nl80T2dZb3I5ZG1hUVAxRmRRMG5ub1hYMndYQW9QbjktM210aE1qYm9BbVllVVRUTzJIZ2d6?oc=5": 1798474258.4689093,
   "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWWM4SFRzWm1hUjlnNEwtcHN1Y09zcllJcFk1MmlIQklzSXptZkRFbjg4Mkd4Yy1pSWUtOXU1NWp1Umwxc2xZVzFKZHBURm5XUTNIRmRDcDJDMUUzdFdDUFoySGJDV0pKRFlpOUtLRzFaMkttbnJDSkJZNFV5NHNIaXVCbVZHb3YtLWQ0V1N4ZkExZlhvSS0xaFZCaThRY21qTkplRWMzY19PNG0ybmQyOFoySWhUMG9WNG1YdGp3?oc=5": 1798474861.7518725,
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1acFNScm40b1l3b0sxRTRIc0dYNVUxdVd3VXZlckJmVU9vR3ZHOHAybnVUeDNONnpWMnd1c2p0enVaZGR4QmV0MVRQRGxWN1UxUXVOMG53MDFsdTJxaEY0ZXVhMVNQMXFFeUpZTEtua0l5ZWZMRHR3?oc=5": 1798474861.7518725,
   "https://www.gorkhapatraonline.com/news/234318": 1798475480.250673,
@@ -1599,7 +1595,9 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT0ZZYUFyU3RFY1ZZX0lES2RVMU5WTmtJdi1adk9TbFNFSWtWZ3dzeFNRc0szbkJUTWlHaWpxX2t5UDZUQ21NV2FfR05xN0lWWldXOHR2bTgyYlVLaGZFeUNhdjBueXFsdXBSN1RjMDBBWHdjN3B2bmc0cFpxeUVuajAyQ0J4VUZrTHMxVEZGR25iUFc0OE9UQ1hPbTBxVjdURnJtd0l1MUQ3MzBOdjFBZEg1bmV1dmRCOTNCME1ia0NzaXdZQk5sWTZn?oc=5": 1798645257.769003,
   "https://risingnepaldaily.com/news/90439": 1798645257.769003,
   "https://risingnepaldaily.com/news/90435": 1798645257.769003,
-  "https://theannapurnaexpress.com/story/70074": 1798645871.42174
+  "https://theannapurnaexpress.com/story/70074": 1798645871.42174,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51ZTcxeDlvVHlMeEt2d2ZZZDVfV2xLUkJaZ2pPOXdMUktLcEJDbW9sN0tmQVJaYWtXSG9wS1BjZldSM1U5QWV4Q09pUFhTYUgx?oc=5": 1798647655.0714011,
+  "https://gorkhapatraonline.com/news/234514": 1798647655.0714011
  },
  "queue": [
   {
@@ -1647,29 +1645,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Nine Parties Form Progressive Front, Announce Protests",
-   "summary": "Kathmandu. Nine parties including Janata Samajwadi Party (JSP) Nepal have formed a progressive front. The front is currently in protest....",
-   "link": "http://english.ratopati.com/story/92441/question-to-upendra-yadav-is-it-your-role-to-break-the-oli-prachanda-alliance",
-   "source": "Ratopati EN",
-   "ts": 1798618782,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/up_kFWKRn7pHu.webp",
-   "lang": "en",
-   "hl": "Nine Parties Form Progressive Front, Announce Protests",
-   "en": "Nine Parties Form Progressive Front, Announce Protests",
-   "ne": "Nine Parties Form Progressive Front, Announce Protests",
-   "imp": 3,
-   "tags": [
-    "ProgressiveFront",
-    "Protest",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "विपद् व्यवस्थापनमा तीन तहका सरकारबीच समन्वय अभाव छ- कमला पन्त",
@@ -2381,28 +2356,6 @@
    "hits": 2
   },
   {
-   "title": "स्थानीय तह निर्वाचनको मिति कुर्दै आयोग, केही स्थानीय तहमा विद्युतीय भोटिङ मेसिन प्रयोगको तयारी",
-   "summary": "आगामी स्थानीय तहको निर्वाचनमा केही तहहरुमा मात्र भएपनि विद्युतीय मेसिनबाट मतदान गराउने गरि निर्वाचन आयोगले तयारी अघि बढाएको छ।",
-   "link": "https://www.setopati.com/politics/406014",
-   "source": "Setopati",
-   "ts": 1798625214,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "स्थानीय तह निर्वाचनको मिति कुर्दै आयोग, केही स्थानीय तहमा विद्युतीय भोटिङ मेसिन प्रयोगको तयारी",
-   "en": "स्थानीय तह निर्वाचनको मिति कुर्दै आयोग, केही स्थानीय तहमा विद्युतीय भोटिङ मेसिन प्रयोगको तयारी",
-   "ne": "स्थानीय तह निर्वाचनको मिति कुर्दै आयोग, केही स्थानीय तहमा विद्युतीय भोटिङ मेसिन प्रयोगको तयारी",
-   "imp": 3,
-   "tags": [
-    "LocalElections",
-    "EVM"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "New Benchmark Index 'NEPSE Plus' Faces Delays, Raises Representation Concerns",
    "summary": "Kathmandu. The new benchmark index 'NEPSE Plus', which was supposed to be operational by Mangsir as per the 21-point capital...",
    "link": "http://english.ratopati.com/story/92449/why-was-nepse-plus-which-was-supposed-to-be-released-within-mangsir-stopped",
@@ -2421,50 +2374,6 @@
    ],
    "cat": "economy",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal vs Bangladesh in England, 2027 schedule, live scores and results",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWm9TWE9UOUNiLTVlVlhvUmNzeGx3djFrZ2NuMlBCWUZINzBiYjBRYmN6YmxIb3BxQmk3c211X1RrcHd1VFhHQkZ4TDVXMmEwQkJrZXpkMWFCNTVVaGdYRm9wYnJrVDlTR1l0eHN4OFJwTml6R1B4SzdKZEZQT0ZhbGhIUXczWTY0WVJHZlVjZFZFa28?oc=5",
-   "source": "Cricbuzz",
-   "ts": 1798618606,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal vs Bangladesh in England, 2027 schedule, live scores and results",
-   "en": "Nepal vs Bangladesh in England, 2027 schedule, live scores and results",
-   "ne": "Nepal vs Bangladesh in England, 2027 schedule, live scores and results",
-   "imp": 2,
-   "tags": [
-    "NepalCricket",
-    "Bangladesh"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Eastern border exports cardamom, tea and broom grass worth Rs 7.45 billion",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRkJSa1J5T1BaVjRKSUlzWkhLVm9YSHBpUVowX3pkLVk0ZFlyTFVJd2JGX3htV2Zyb0RKV1FjR2JKcjFDYUU4VlhGRFItNVhIUmd2RVBSMFNua1FKNFMyUUo5UHhVN1c1RS0xdVFoUjg4VmZYVGFiUHlRVEx3dVZIVGxRZ3JzMDVWd1JJZHB1YWI2LW9ES1p1RVVJWEFCblk5Si1VaG5uY1gyUlNmRTlJZ3dkNS1WdTBLOFpDTElHY0R2UEtqUXc?oc=5",
-   "source": "myRepublica",
-   "ts": 1798618500,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Eastern border exports cardamom, tea and broom grass worth Rs 7.45 billion",
-   "en": "Eastern border exports cardamom, tea and broom grass worth Rs 7.45 billion",
-   "ne": "Eastern border exports cardamom, tea and broom grass worth Rs 7.45 billion",
-   "imp": 3,
-   "tags": [
-    "Cardamom",
-    "EasternBorder"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -4345,7 +4254,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Airlines cancels 10 flights to Saudi Arabia, offers free date changes and full refunds",
@@ -4412,20 +4321,32 @@
    "val": 1,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "दुई थान भरुवा बन्दुकसहित विस्फोटक पदार्थ फेला",
+   "summary": "इमान सिं रानारामपुर (पाल्पा), पुस १५ गते । पाल्पाको तिनाउ गाउँपालिका-३ मा प्रहरीले दुई थान भरुवा बन्दुकसहित विस्फोटक पदार्थ फेला पारेको छ । प्रहरीले गोलबन्दीस्थित झुम्सा खोला किनार...",
+   "link": "https://gorkhapatraonline.com/news/234514",
+   "source": "Gorkhapatra",
+   "ts": 1798647508,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/398945/conversions/received_1799917984400169-original.jpg",
+   "lang": "ne",
+   "hl": "दुई थान भरुवा बन्दुकसहित विस्फोटक पदार्थ फेला",
+   "en": "दुई थान भरुवा बन्दुकसहित विस्फोटक पदार्थ फेला",
+   "ne": "दुई थान भरुवा बन्दुकसहित विस्फोटक पदार्थ फेला",
+   "imp": 3,
+   "tags": [
+    "Crime",
+    "Explosives",
+    "प्रहरी"
+   ],
+   "cat": "crime",
+   "val": 2,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798042262.463253,
-   "en": "रसुवा भोटेकोसी बाढीमा बेपत्ता थप ५४१ जनाको मृत्यु घोषणा",
-   "ne": "रसुवा भोटेकोसी बाढीमा बेपत्ता थप ५४१ जनाको मृत्यु घोषणा",
-   "link": "https://baahrakhari.com/detail/511072",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1798042861.6436417,
    "en": "पोखरा विमानस्थलबाट तीन महिनामा २० हजारभन्दा बढी यात्रुको आवागमन",
@@ -13005,9 +12926,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798647673.307815,
+   "en": "निर्वाचन आयोगद्वारा आगामी स्थानीय तहको निर्वाचनमा विद्युतीय भोटिङ मेसिन प्रयोगको तयारी",
+   "ne": "निर्वाचन आयोगद्वारा आगामी स्थानीय तहको निर्वाचनमा विद्युतीय भोटिङ मेसिन प्रयोगको तयारी",
+   "link": "https://www.setopati.com/politics/406014",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798647056,
+ "updated": 1798647674,
  "pending_since": 1798645871.42174,
  "fb_blocks": [
   1790350880.4125228,
