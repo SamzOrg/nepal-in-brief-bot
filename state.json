@@ -1603,28 +1603,6 @@
  },
  "queue": [
   {
-   "title": "'बाढीले जग्गा कटान गरेका नागरिकलाई पनि विपद् पीडितसरह क्षतिपूर्ति दिनुपर्छ'",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511782",
-   "source": "Baahrakhari",
-   "ts": 1798617445,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "'बाढीले जग्गा कटान गरेका नागरिकलाई पनि विपद् पीडितसरह क्षतिपूर्ति दिनुपर्छ'",
-   "en": "'बाढीले जग्गा कटान गरेका नागरिकलाई पनि विपद् पीडितसरह क्षतिपूर्ति दिनुपर्छ'",
-   "ne": "'बाढीले जग्गा कटान गरेका नागरिकलाई पनि विपद् पीडितसरह क्षतिपूर्ति दिनुपर्छ'",
-   "imp": 3,
-   "tags": [
-    "Flood",
-    "विपद्"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Festivals inspire to build civilized, progressive society: Speaker Aryal",
    "summary": "Kathmandu, Dec 30: Speaker Dol Prasad Aryal has extended best wishes to all on the occasion of Tamu Lhosar, the festival...",
    "link": "https://risingnepaldaily.com/news/90434",
@@ -3269,29 +3247,6 @@
    ],
    "cat": "sports",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal PM Balendra Shah pays tribute to Mahatma Gandhi at Raj Ghat, receives ceremonial welcome at Rashtrapati Bhavan",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZmZwb2JkM3RwcXlmajhtTUdOOXZOWnJhR2x6V1lKQlJuOWxzZE9kaVFUSGRjY191YVZ6d3dJSURER0xsYm5MUVFPcTZiSDZta3RrdDdaRTE0dW1JTmUwWjRWeGNlLVdWNjFoaGFnTDRadWJwWjdNZGFtdEpTSnpWWFFLY1J1T0EwQjZhX3NaTmZfeHViOW9lNW1jNVd4Y05nZkhJdGtudDNzZ3FtY0hidnFDOVgyUC1WOVQ0OF9VMHFwM1ZpS2s2TEJfWGVFY2xDdnFENw?oc=5",
-   "source": "DD News",
-   "ts": 1798618760,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal PM Balendra Shah pays tribute to Mahatma Gandhi at Raj Ghat, receives ceremonial welcome at Rashtrapati Bhavan",
-   "en": "Nepal PM Balendra Shah pays tribute to Mahatma Gandhi at Raj Ghat, receives ceremonial welcome at Rashtrapati Bhavan",
-   "ne": "Nepal PM Balendra Shah pays tribute to Mahatma Gandhi at Raj Ghat, receives ceremonial welcome at Rashtrapati Bhavan",
-   "imp": 3,
-   "tags": [
-    "BalendraShah",
-    "GandhiTribute",
-    "RashtrapatiBhavan"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -13062,9 +13017,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798646482.6644654,
+   "en": "Nepal PM Balendra Shah pays tribute to Mahatma Gandhi at Raj Ghat, receives ceremonial welcome at Rashtrapati Bhavan",
+   "ne": "Nepal PM Balendra Shah pays tribute to Mahatma Gandhi at Raj Ghat, receives ceremonial welcome at Rashtrapati Bhavan",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZmZwb2JkM3RwcXlmajhtTUdOOXZOWnJhR2x6V1lKQlJuOWxzZE9kaVFUSGRjY191YVZ6d3dJSURER0xsYm5MUVFPcTZiSDZta3RrdDdaRTE0dW1JTmUwWjRWeGNlLVdWNjFoaGFnTDRadWJwWjdNZGFtdEpTSnpWWFFLY1J1T0EwQjZhX3NaTmZfeHViOW9lNW1jNVd4Y05nZkhJdGtudDNzZ3FtY0hidnFDOVgyUC1WOVQ0OF9VMHFwM1ZpS2s2TEJfWGVFY2xDdnFENw?oc=5",
+   "source": "DD News",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798645877,
+ "updated": 1798646483,
  "pending_since": 1798645871.42174,
  "fb_blocks": [
   1790350880.4125228,
