@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUl2dERPQzhSYnlCaWpMX1F0dzZsR2JDUEpxWlpkeHd6MFVVRHFPcVZxYkY0RUhpdlF3YjFUaDViSjIwSW1SNjZLN1N2WDZDX09VMWxNTDg0Y2oxNzRBWS15a054NDZZRm13bjlxel9JNWdnMkpMby1PSDVLc243MkhFTndsWWZxaGVycGVhY2h6MFFXR3QzTlMwSjd5VE83Z2xkTGd2Z1JTWk5mN3k2cw?oc=5": 1798431654.5471911,
   "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORVM1TkhwUEdOV2Z3dnhHaS1vSUwwcy1qeVF6UXpXV1J3NVRWRkp1bUt5ZmZoMVhqb2ZXS05jakZlaWxVTnF3TFpoN2hjS08wbW9OeHdXUi1SaktxemdYdHRHa2JNODJFZVY4YWJnYnI1cTZsM2d6TXlicWpNcGE5SUlpcGJfLVVkdGl0SmJHYlZ3U2xmME84cEQ3djE1OUhkbjZqSmE2ZTlmczQzM3R6VlpzUFZtNWFuRUZfMjBjMXE3eFU?oc=5": 1798432851.3098483,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFVRYlRfMnpiTW95a0VQSzVRUzdsdGItNVdUUDVvQ1A5Wmttd2stdXRFc1pvaThGLS1fRDFjZkFNV3REdG9jQTlaSUNQbzMyNFc0R3l0bTJjbl9fcEJqSEh2NTVsa1R3c1E3NzQ3MjNkMVBoWENsdzBjakIxVTFTN1VvV2pKX3JrN0V4QlBmVS13ZHV1REIyVDdtamt4bmowU3ZIWkwyVW9HU2RKN3NzRnlWMDgwOTVpeU5LbHJrekdPUUxVT1FsR3Rn?oc=5": 1798432851.3098483,
   "https://thehimalayantimes.com/nepal/pokhara-street-festival-kicks-off-with-five-days-of-food-music-and-culture": 1798433451.4436884,
@@ -1699,7 +1698,15 @@
   "https://gorkhapatraonline.com/news/234465": 1798603854.4438126,
   "https://gorkhapatraonline.com/news/234464": 1798603854.4438126,
   "https://www.ujyaaloonline.com/detail/134952": 1798604451.417901,
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uU1lFSkstdjF3ZVNYOGRDUUtHNzRfZ0hfX29XRmluSG1fZXBMR3Jqd1VoOC0yVDlfZFYxVWZXb3pPQXR0SmF2TmxpMkF0OWlsOEVtTUdxWEtGdV9jV05ZeFNxaEg?oc=5": 1798604451.417901
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uU1lFSkstdjF3ZVNYOGRDUUtHNzRfZ0hfX29XRmluSG1fZXBMR3Jqd1VoOC0yVDlfZFYxVWZXb3pPQXR0SmF2TmxpMkF0OWlsOEVtTUdxWEtGdV9jV05ZeFNxaEg?oc=5": 1798604451.417901,
+  "https://www.gorkhapatraonline.com/news/234467": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234466": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234461": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234465": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234464": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234463": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234462": 1798605073.4833777,
+  "https://www.gorkhapatraonline.com/news/234460": 1798605073.4833777
  },
  "queue": [
   {
@@ -3205,7 +3212,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Mozambique Church Attack Leaves 34 Dead, Many Missing",
@@ -3387,7 +3394,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Chelsea's Alonso backs Rogers amid criticism, Fofana apologises to fans",
@@ -3456,7 +3463,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 4
   },
   {
    "title": "Liverpool's Iraola uncertain over squad availability for Villa trip",
@@ -3638,7 +3645,7 @@
    "cat": "education",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Snow halts China-Nepal imports at Korala as 250 electric vehicles await clearance",
@@ -3732,29 +3739,6 @@
    "hits": 1
   },
   {
-   "title": "सुर्खेतमा घरायसी विवादका क्रममा भाइको चक्कु प्रहारबाट दाइको मृत्यु",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511762",
-   "source": "Baahrakhari",
-   "ts": 1798603297,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सुर्खेतमा घरायसी विवादका क्रममा भाइको चक्कु प्रहारबाट दाइको मृत्यु",
-   "en": "सुर्खेतमा घरायसी विवादका क्रममा भाइको चक्कु प्रहारबाट दाइको मृत्यु",
-   "ne": "सुर्खेतमा घरायसी विवादका क्रममा भाइको चक्कु प्रहारबाट दाइको मृत्यु",
-   "imp": 4,
-   "tags": [
-    "Surkhet",
-    "DomesticViolence",
-    "Stabbing"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "हिउँको घुम्टोमा मुक्तिनाथ",
    "summary": "मुस्ताङ समाचारदातामुस्ताङ, पुस १५ गते । सोमबारदेखि परेको निरन्तर हिमपातले वारागुङ मुक्तिक्षेत्र गाउँपालिका-१ स्थित मुक्तिनाथ मन्दिरसहित आसपासका अग्ला डाँडाकाडा हिउँले छोपिएका छन् ।...",
    "link": "https://gorkhapatraonline.com/news/234466",
@@ -3774,7 +3758,7 @@
    "cat": "culture",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अमेरिकाको टक्सन विमानस्थलमा दुई एफ-१६ लडाकु विमान ठोक्किए, दुवै पाइलट सुरक्षित",
@@ -3819,7 +3803,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "मदन भण्डारी राजमार्ग: नियमित भयो निर्माण",
@@ -3842,21 +3826,10 @@
    "cat": "infrastructure",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1797999656.7858303,
-   "en": "Police detain 17 people, including 14 foreigners, in Kavre resort raid over electronic devices",
-   "ne": "Police detain 17 people, including 14 foreigners, in Kavre resort raid over electronic devices",
-   "link": "https://kathmandupost.com/province-no-3/2026/12/23/police-detain-17-including-14-foreigners-in-raid-on-kavre-resort",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1798000296.6810358,
    "en": "NEA plans 5.3-km bypass line to restore Trishuli power after floods",
@@ -12436,9 +12409,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798605086.8572955,
+   "en": "सुर्खेतमा घरायसी विवादमा भाइको चक्कु प्रहारबाट दाइको मृत्यु",
+   "ne": "सुर्खेतमा घरायसी विवादमा भाइको चक्कु प्रहारबाट दाइको मृत्यु",
+   "link": "https://baahrakhari.com/detail/511762",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798604471,
+ "updated": 1798605088,
  "pending_since": 1798604451.417901,
  "fb_blocks": [
   1790350880.4125228,
