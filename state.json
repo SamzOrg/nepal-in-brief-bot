@@ -1680,7 +1680,8 @@
   "https://gorkhapatraonline.com/news/234431": 1798592484.5394416,
   "https://english.khabarhub.com/2026/30/581493/": 1798592484.5394416,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YYjcwbWdwdm1JMkJkWk0xUlhTbUdLSFVJSHBuMC1td2Y2eHJ0TkNlTU1zWXlCY3BndXg0T1ZrZmg2Q3J2U1Nqb25OcG9aOHdsb2RpVkVoWjM?oc=5": 1798593074.6816099,
-  "https://theannapurnaexpress.com/story/70049": 1798593074.6816099
+  "https://theannapurnaexpress.com/story/70049": 1798593074.6816099,
+  "https://risingnepaldaily.com/news/90413": 1798593646.851945
  },
  "queue": [
   {
@@ -1978,29 +1979,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा जोशीको राजीनामा",
-   "summary": "काठमाडौँ, पुस १५ गते । शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा. सुनीलकुमार जोशीले पदबाट राजीनामा दिने घोषणा गर्नुभएको छ ।उहाँले सामाजिक सञ्जालमार्फत राजीनाम...",
-   "link": "https://gorkhapatraonline.com/news/234433",
-   "source": "Gorkhapatra",
-   "ts": 1798591395,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398836/conversions/joshi-original.jpg",
-   "lang": "ne",
-   "hl": "शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा जोशीको राजीनामा",
-   "en": "शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा जोशीको राजीनामा",
-   "ne": "शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा जोशीको राजीनामा",
-   "imp": 3,
-   "tags": [
-    "HealthUniversity",
-    "ViceChancellor",
-    "Resignation"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "विदेशबाट फर्केर खोले ८० करोडको होटल, के छन् सुविधा?",
@@ -10767,9 +10745,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798593650.8173063,
+   "en": "शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा जोशीद्वारा राजीनामा",
+   "ne": "शहीद दशरथचन्द स्वास्थ्य विज्ञान विश्वविद्यालयका उपकुलपति प्राडा जोशीद्वारा राजीनामा",
+   "link": "https://gorkhapatraonline.com/news/234433",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1798593081,
+ "updated": 1798593652,
  "pending_since": 1798593074.6816099,
  "fb_blocks": [
   1790350880.4125228,
