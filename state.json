@@ -1707,7 +1707,8 @@
   "https://baahrakhari.com/detail/511763": 1798606254.7612045,
   "https://gorkhapatraonline.com/news/234473": 1798606893.7969742,
   "https://www.setopati.com/social/405988": 1798606893.7969742,
-  "https://kathmandupost.com/gandaki-province/2026/12/30/eleven-years-after-quake-dalit-families-in-barpak-still-live-in-makeshift-shelters": 1798606893.7969742
+  "https://kathmandupost.com/gandaki-province/2026/12/30/eleven-years-after-quake-dalit-families-in-barpak-still-live-in-makeshift-shelters": 1798606893.7969742,
+  "https://thehimalayantimes.com/nepal/tamu-lhosar-celebrated-across-nepal-as-gurung-community-welcomes-new-year": 1798607452.7994573
  },
  "queue": [
   {
@@ -3623,29 +3624,6 @@
    "val": 2,
    "teaser": true,
    "hits": 2
-  },
-  {
-   "title": "Snow halts China-Nepal imports at Korala as 250 electric vehicles await clearance",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeG9FYkdFY01YamxfcWZwVGhTQXVZVW9iMV8wVnNGOGZnb25rSFFSQzk3R1hYNXRYY1lKd21JSDd2QWlqSF9FRXNzN1EzTXVfNDZKQ0wzbGpEOGZ0ZW9sVk03UW1QRzVSTHZMLXJSU1VTd1JsNmt3bl9wbzR4WkFJVFNGa2d0RTB4UDFSZmItWmw3WF82NkliYTYtSUw3R3MtZEhxRmU4YlMyUHhFM2xNSF9BemY?oc=5",
-   "source": "Maritime Gateway",
-   "ts": 1798601931,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Snow halts China-Nepal imports at Korala as 250 electric vehicles await clearance",
-   "en": "Snow halts China-Nepal imports at Korala as 250 electric vehicles await clearance",
-   "ne": "Snow halts China-Nepal imports at Korala as 250 electric vehicles await clearance",
-   "imp": 3,
-   "tags": [
-    "KoralaPass",
-    "EVImports",
-    "ChinaNepalTrade"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Nepali Researcher Aawart KC Ranks World No. 2 on HackerOne 2026 Leaderboard",
@@ -12754,9 +12732,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798607456.934003,
+   "en": "Snow halts China-Nepal imports at Korala, stranding 250 EVs",
+   "ne": "Snow halts China-Nepal imports at Korala, stranding 250 EVs",
+   "link": "https://www.maritimegateway.com/snow-halts-china-nepal-imports-at-korala-as-250-electric-vehicles-await-clearance/",
+   "source": "Maritime Gateway",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798606901,
+ "updated": 1798607457,
  "pending_since": 1798606893.7969742,
  "fb_blocks": [
   1790350880.4125228,
