@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/world/2026/12/28/ousted-former-bangladesh-pm-hasina-nears-border-for-risky-return": 1798428049.3259225,
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJ4NkxTeGhUa2laYVM2LTNzNWZhSk9zMWVRNVFVMmRmS2JHOEpIV0FjOFNfQkJnTTh6NTJFNzc4WjZaMWZQcUE2NXF6bXlsV1hvSFVFcnJwaURKeS1HQU1ZY2ZGWXkwc21weVFBbC1WNXd4U2FjMjJHTnkwVW5LQVkzVllrQlVqREx6aHY2LXZLNlhVWFdZNE9tb3ZYdjM1Q2VsZmdRaFBHa2haYVg1QUMxd0VUSUxvZ0xPLXRyWE5fUnRVblhSeA?oc=5": 1798428667.8834996,
   "https://www.setopati.com/kinmel/tourism/405804": 1798429250.2471125,
   "https://www.setopati.com/politics/405803": 1798429250.2471125,
@@ -1697,7 +1696,9 @@
   "https://gorkhapatraonline.com/news/234451": 1798599683.7530394,
   "https://www.setopati.com/politics/405982": 1798600254.818357,
   "https://baahrakhari.com/detail/511756": 1798600254.818357,
-  "http://english.ratopati.com/story/92417/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba": 1798600254.818357
+  "http://english.ratopati.com/story/92417/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba": 1798600254.818357,
+  "http://english.ratopati.com/story/92418/ministry-of-energy-launches-study-to-establish-electricity-exchange-market": 1798600857.863693,
+  "https://baahrakhari.com/detail/511758": 1798600857.863693
  },
  "queue": [
   {
@@ -2202,29 +2203,6 @@
    ],
    "cat": "society",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal: Towards Land-linked Economy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE53cVhDdmRsMTc0UFFGVWZsMEQzX0s4UTRxQ2IxeEZmVGdyXzZVdWFlMHlFaExzT0tVa01GS1VJcUJWb3NMMlgtdklOLXRPcDJP?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798593502,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal: Towards Land-linked Economy",
-   "en": "Nepal: Towards Land-linked Economy",
-   "ne": "Nepal: Towards Land-linked Economy",
-   "imp": 3,
-   "tags": [
-    "LandlinkedEconomy",
-    "NepalEconomy",
-    "अर्थतन्त्र"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -3065,29 +3043,6 @@
    ],
    "cat": "society",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Army close in on victory as APF take 227-run lead",
-   "summary": "By A Staff Reporter, Kathmandu, Dec. 30: Tribhuvan Army Club and Nepal Armed Police Force (APF) Club tightened their gri...",
-   "link": "https://risingnepaldaily.com/news/90417",
-   "source": "Rising Nepal",
-   "ts": 1798596229,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Army close in on victory as APF take 227-run lead",
-   "en": "Army close in on victory as APF take 227-run lead",
-   "ne": "Army close in on victory as APF take 227-run lead",
-   "imp": 3,
-   "tags": [
-    "Army",
-    "APF",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11878,9 +11833,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798600867.0363731,
+   "en": "Nepal plans transport networks with India and China to shift from landlocked to land-linked",
+   "ne": "Nepal plans transport networks with India and China to shift from landlocked to land-linked",
+   "link": "https://risingnepaldaily.com/news/90413",
+   "source": "The Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798600262,
+ "updated": 1798600870,
  "pending_since": 1798600254.818357,
  "fb_blocks": [
   1790350880.4125228,
