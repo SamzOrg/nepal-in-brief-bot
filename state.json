@@ -1599,7 +1599,9 @@
   "https://gorkhapatraonline.com/news/234518": 1798651255.7674744,
   "https://gorkhapatraonline.com/news/234517": 1798651255.7674744,
   "https://gorkhapatraonline.com/news/234516": 1798651255.7674744,
-  "https://gorkhapatraonline.com/news/234515": 1798651255.7674744
+  "https://gorkhapatraonline.com/news/234515": 1798651255.7674744,
+  "https://baahrakhari.com/detail/511831": 1798653696.2141442,
+  "https://gorkhapatraonline.com/news/234520": 1798653696.2141442
  },
  "queue": [
   {
@@ -1622,28 +1624,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "चौबीस घण्टापछि खुल्यो कोरला सडक",
-   "summary": "मुस्ताङ, पुस १५ गते । भारी हिमपातका कारण अवरुद्ध कोरला नाका सडक २४ घण्टापछि सञ्चालनमा आएको छ । सोमबार राति परेको भारी हिमपातले जोमसोम-कोरला सडकमार्गअन्तर्गत मुस्ताङको वारागुङ मुक्त...",
-   "link": "https://gorkhapatraonline.com/news/234494",
-   "source": "Gorkhapatra",
-   "ts": 1798624735,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398919/conversions/snow--fall-at-mustang-original.jpg",
-   "lang": "ne",
-   "hl": "चौबीस घण्टापछि खुल्यो कोरला सडक",
-   "en": "चौबीस घण्टापछि खुल्यो कोरला सडक",
-   "ne": "चौबीस घण्टापछि खुल्यो कोरला सडक",
-   "imp": 3,
-   "tags": [
-    "KoralaRoad",
-    "SnowBlockage"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
    "hits": 2
   },
   {
@@ -3490,6 +3470,53 @@
    "val": 2,
    "teaser": false,
    "hits": 2
+  },
+  {
+   "title": "युरोपेली फुटबलमा खेलाडी किनबेचको सरगर्मी, चर्चामा १० नाम",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511831",
+   "source": "Baahrakhari",
+   "ts": 1798651980,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "युरोपेली फुटबलमा खेलाडी किनबेचको सरगर्मी, चर्चामा १० नाम",
+   "en": "युरोपेली फुटबलमा खेलाडी किनबेचको सरगर्मी, चर्चामा १० नाम",
+   "ne": "युरोपेली फुटबलमा खेलाडी किनबेचको सरगर्मी, चर्चामा १० नाम",
+   "imp": 1,
+   "tags": [
+    "EuropeanFootball",
+    "TransferMarket",
+    "फुटबल"
+   ],
+   "cat": "sports",
+   "val": 1,
+   "teaser": true,
+   "hits": 1
+  },
+  {
+   "title": "हिउँ पन्छाएपछि लोकमार्ग सञ्चालनमा आयो",
+   "summary": "नवराज नेपाली बागलुङ, पुस १५ गते । निरन्तरको हिमपातका कारण मंगलबार अपराह्नदेखि अवरुद्ध भएको मध्यपहाडी लोकमार्गको बागलुङ र रुकुम पूर्वको सिमाना पातीहाल्ने खण्ड संचालनमा आएको छ । सडकक...",
+   "link": "https://gorkhapatraonline.com/news/234520",
+   "source": "Gorkhapatra",
+   "ts": 1798651636,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/398954/conversions/unnamed-original.jpg",
+   "lang": "ne",
+   "hl": "हिउँ पन्छाएपछि लोकमार्ग सञ्चालनमा आयो",
+   "en": "हिउँ पन्छाएपछि लोकमार्ग सञ्चालनमा आयो",
+   "ne": "हिउँ पन्छाएपछि लोकमार्ग सञ्चालनमा आयो",
+   "imp": 3,
+   "tags": [
+    "Highway",
+    "Snowfall",
+    "लोकमार्ग",
+    "पहिरो"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
@@ -12085,8 +12112,8 @@
    "cat": "sports"
   }
  ],
- "updated": 1798653053,
- "pending_since": 1798651871.7792623,
+ "updated": 1798653700,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
