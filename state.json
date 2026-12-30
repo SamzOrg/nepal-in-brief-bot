@@ -1687,7 +1687,8 @@
   "http://english.ratopati.com/story/92423/swami-vivekananda-cultural-center-to-hold-three-month-program-to-promote-nepal-india-cultural-relations": 1798608671.4254987,
   "https://english.khabarhub.com/2026/30/581545/": 1798609251.3771365,
   "https://english.onlinekhabar.com/geta-vc-kumar-joshi-resign.html": 1798609251.3771365,
-  "http://english.ratopati.com/story/92428/the-painful-reward-given-by-inam-these-5-things-must-be-done-now": 1798609251.3771365
+  "http://english.ratopati.com/story/92428/the-painful-reward-given-by-inam-these-5-things-must-be-done-now": 1798609251.3771365,
+  "https://english.onlinekhabar.com/gold-price-drops-by-rs-3800-per-tola.html": 1798610481.6638408
  },
  "queue": [
   {
@@ -4130,29 +4131,6 @@
    "hits": 1
   },
   {
-   "title": "Rana named mastermind, but investigation leaves key questions unanswered",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNVdzQXZDQnFRcVB0T29fSURIWmx1VmJyZ25nSjU1eGk3bTd4X1pyb0RmY3FVejNsdjQ3SzJmNVRZMVgyNFQ4bEJrMGh6OVJhUlNBTnNyVk5COFdDcXBLMGVLWlZ4T1BxNllVVGRlTnlJQzRIOW1xVi03Y0RzMXJEb05pb2J6V3FvVU15Y05DY2ZlNER3ekxLV0o2Sm5rNTlCWlI3TjZya3V1RUpJYktsUXJ5eHI4RXhaNGJjQ2lvZVNhTGFkcEdOVnlB?oc=5",
-   "source": "myRepublica",
-   "ts": 1798598428,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Rana named mastermind, but investigation leaves key questions unanswered",
-   "en": "Rana named mastermind, but investigation leaves key questions unanswered",
-   "ne": "Rana named mastermind, but investigation leaves key questions unanswered",
-   "imp": 3,
-   "tags": [
-    "Rana",
-    "Investigation",
-    "अपराध"
-   ],
-   "cat": "crime",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Trump pressured to justify Cuba attack as US vows to drive out communism",
    "summary": "Trump says Washington wants to end communist rule in Cuba, but Democrats and US allies question the justification for the strikes and warn against further military escalation.",
    "link": "https://kathmandupost.com/world/2026/12/30/trump-pressured-to-justify-cuba-attack-as-us-vows-to-drive-out-communism",
@@ -4429,17 +4407,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798005069.4323342,
-   "en": "सीमा विवादबारे जानकारी माग गर्दै एमालेसहितका दलले दर्ता गरे प्रस्ताव",
-   "ne": "सीमा विवादबारे जानकारी माग गर्दै एमालेसहितका दलले दर्ता गरे प्रस्ताव",
-   "link": "https://www.setopati.com/politics/405480",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798005689.2053118,
    "en": "Parliament Secretariat receives resolution proposal on flood disaster management",
@@ -13019,9 +12986,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798610485.3247426,
+   "en": "Former CJ Cholendra Shumsher Rana charged with organized crime and money laundering in Kathmandu",
+   "ne": "Former CJ Cholendra Shumsher Rana charged with organized crime and money laundering in Kathmandu",
+   "link": "https://www.myrepublica.nagariknetwork.com/news/rana-named-mastermind-but-investigation-leaves-key-questions-unanswered-98-85.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798609857,
+ "updated": 1798610485,
  "pending_since": 1798609251.3771365,
  "fb_blocks": [
   1790350880.4125228,
