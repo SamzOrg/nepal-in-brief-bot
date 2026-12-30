@@ -4107,28 +4107,6 @@
    "hits": 1
   },
   {
-   "title": "FinMin Wagle urges Nepalgunj Customs to aim for Rs 80 billion in revenue",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeW9NM3AtT1gyZ1R6a0lqYVl1c1lZZ0VsTktQeFRtSWZ3LWY1ZUJlQTRJaEpsdXVJb1QycVpyRVJCa0xlZkJpY1piTm9RcFNpalVOWXFyQmwyVTZKQ3VZZzBNZkxobjVNWlUyNnFyazJGSXhkdEs1bS1fRkNKb1RmQnF1N2VNY3BDZ2tJc0NvVm5FNFg2QUwzaTlqLXJzWHZCTFFjc2I2djNVZVdKN0pfY0Z1VExuUzRhaENsdUQzNmxkUUhfUVE?oc=5",
-   "source": "myRepublica",
-   "ts": 1798634820,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "FinMin Wagle urges Nepalgunj Customs to aim for Rs 80 billion in revenue",
-   "en": "FinMin Wagle urges Nepalgunj Customs to aim for Rs 80 billion in revenue",
-   "ne": "FinMin Wagle urges Nepalgunj Customs to aim for Rs 80 billion in revenue",
-   "imp": 3,
-   "tags": [
-    "NepalgunjCustoms",
-    "RevenueTarget"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pokhara's listing as one of Best Places to Visit in 2027 encourages tourism entrepreneurs",
    "summary": "Gandaki, Dec 30: Tourism entrepreneurs in Pokhara are excited with the city being listed as one of the best 25 touristic...",
    "link": "https://risingnepaldaily.com/news/90440",
@@ -4423,17 +4401,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798043509.8645673,
-   "en": "Nepal Sugarcane Farmers Protest in Mahottari Demanding Rs1,025 per Quintal",
-   "ne": "Nepal Sugarcane Farmers Protest in Mahottari Demanding Rs1,025 per Quintal",
-   "link": "https://theannapurnaexpress.com/story/69882",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798044062.3732634,
    "en": "Nepal Farmers' Federation Rejects Sugarcane Prices, Seeks Higher Rates",
@@ -13013,10 +12980,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798648858.1257558,
+   "en": "Finance Minister Wagle urges Nepalgunj Customs to target Rs 80 billion in revenue",
+   "ne": "Finance Minister Wagle urges Nepalgunj Customs to target Rs 80 billion in revenue",
+   "link": "https://myrepublica.nagariknetwork.com/news/finmin-wagle-urges-nepalgunj-customs-to-aim-for-rs-80-billion-in-revenue-76-13.html",
+   "source": "myRepublica",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798648295,
- "pending_since": null,
+ "updated": 1798648859,
+ "pending_since": 1798648852.76669,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
