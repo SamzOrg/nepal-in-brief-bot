@@ -1706,7 +1706,8 @@
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE45Q1pRYUpJNmszVDlZSHhBeUFncUlvajZhZjQ0QldsYnp1U09wOUlzSnNidHROeHRHUkM4UG5ZLXdzRV9rM1JhOXdoOGJZYWxPSEdsX2ZzZks0Z2pfRU1sZ0MzWVZXeHpXSWlHeU4ySzZJUktkLWpYSlJwb1lmbzA?oc=5": 1798597872.9371367,
   "https://risingnepaldaily.com/news/90417": 1798597872.9371367,
   "https://gorkhapatraonline.com/news/234447": 1798597872.9371367,
-  "https://www.setopati.com/kinmel/banking/405978": 1798597872.9371367
+  "https://www.setopati.com/kinmel/banking/405978": 1798597872.9371367,
+  "http://english.ratopati.com/story/92415/what-was-the-role-of-marco-rubio-and-pete-hegseth-in-the-us-invasion-of-cuba": 1798598449.2526689
  },
  "queue": [
   {
@@ -2419,29 +2420,6 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "नेप्से सुधार्न अर्थ समितिको 'अल्टिमेटम'",
-   "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १५ गते । नेपाल स्टक एक्सचेन्ज (नेप्से) ले सुधारमा सुस्त कार्यशैलीलाई निरन्तरता दिएको भन्दै प्रतिनिधि सभा अन्तर्गतको अर्थ समितिले तत्काल सुधारका ला...",
-   "link": "https://gorkhapatraonline.com/news/234435",
-   "source": "Gorkhapatra",
-   "ts": 1798592771,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398837/conversions/2322-original.jpg",
-   "lang": "ne",
-   "hl": "नेप्से सुधार्न अर्थ समितिको 'अल्टिमेटम'",
-   "en": "नेप्से सुधार्न अर्थ समितिको 'अल्टिमेटम'",
-   "ne": "नेप्से सुधार्न अर्थ समितिको 'अल्टिमेटम'",
-   "imp": 4,
-   "tags": [
-    "NEPSE",
-    "FinanceCommittee",
-    "नेप्से"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -3217,17 +3195,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797993074.4318237,
-   "en": "पूर्वप्रधानन्यायाधीश जबरालाई बयानका लागि परिसरमा उपस्थित हुन प्रहरीको पत्र",
-   "ne": "पूर्वप्रधानन्यायाधीश जबरालाई बयानका लागि परिसरमा उपस्थित हुन प्रहरीको पत्र",
-   "link": "https://www.setopati.com/social/405461",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797993655.729329,
    "en": "SEBON bars 4 Prabhu Group officials from public posts for 10 years",
@@ -11807,9 +11774,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798598457.8196173,
+   "en": "अर्थ समितिद्वारा नेप्सेलाई सात दिनभित्र सुधारको विस्तृत कार्ययोजना पेस गर्न निर्देशन",
+   "ne": "अर्थ समितिद्वारा नेप्सेलाई सात दिनभित्र सुधारको विस्तृत कार्ययोजना पेस गर्न निर्देशन",
+   "link": "https://gorkhapatraonline.com/news/234435",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798597882,
+ "updated": 1798598460,
  "pending_since": 1798597872.9371367,
  "fb_blocks": [
   1790350880.4125228,
