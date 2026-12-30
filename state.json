@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/28/581247/": 1798430481.960356,
-  "https://gorkhapatraonline.com/news/234256": 1798430481.960356,
   "https://english.onlinekhabar.com/minister-controversy-vc-appointment.html": 1798431053.1728024,
   "https://baahrakhari.com/detail/511498": 1798431053.1728024,
   "https://www.setopati.com/politics/405805": 1798431053.1728024,
@@ -3096,29 +3094,6 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "हिमपातका कारण मध्यपहाडी लोकमार्ग अवरुद्ध",
-   "summary": "नवराज नेपाली बागलुङ, पुस १५ गते । हिमपातका कारण मध्यपहाडी लोकमार्ग अवरुद्ध भएको छ । बागलुङ र पूर्वी रूकुमको सिमाना पातीहाल्ने क्षेत्रमा मंगलबार दिउँसोदेखि परेको हिमपातले लोकमार्ग अ...",
-   "link": "https://gorkhapatraonline.com/news/234453",
-   "source": "Gorkhapatra",
-   "ts": 1798598374,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398860/conversions/himpat-(1)-original.jpg",
-   "lang": "ne",
-   "hl": "हिमपातका कारण मध्यपहाडी लोकमार्ग अवरुद्ध",
-   "en": "हिमपातका कारण मध्यपहाडी लोकमार्ग अवरुद्ध",
-   "ne": "हिमपातका कारण मध्यपहाडी लोकमार्ग अवरुद्ध",
-   "imp": 4,
-   "tags": [
-    "Snowfall",
-    "MidHillsHighway",
-    "हिमपात"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -12158,9 +12133,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798603312.7360828,
+   "en": "हिमपातले मध्यपहाडी लोकमार्ग अवरुद्ध, सवारीसाधान बाटामै रोकिए",
+   "ne": "हिमपातले मध्यपहाडी लोकमार्ग अवरुद्ध, सवारीसाधान बाटामै रोकिए",
+   "link": "https://gorkhapatraonline.com/news/234453",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798602657,
+ "updated": 1798603314,
  "pending_since": 1798602052.228539,
  "fb_blocks": [
   1790350880.4125228,
