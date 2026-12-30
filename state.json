@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDNqWkJjWWVFeFYwem56YXhyZ0RJREJJUV9Hdnd4a0JFMkNDc0VUd0F3UEE3dC1nUHN2LUhMUk5ORVA4MU80M2dhenhadFk0R1FEU1ltcmVpbnU4bWJMVk40NG1zbThsVlljR1BQTTF6QURfdi00TGYyYWp3aEhlZ1FCU3lod2ZlU0lmaWVNSnp2clJZbVIwblpBS1hiTl93LUFRY3lsSEVpQQ?oc=5": 1798427448.8816595,
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE83enl0T3BVcmtDaFdXRDgzZTRab0hoTkR1NjdzSUdmRkR4SE5udWtDckpTcW9JZld5Y2dWVjBPTHVjSWtGQ0I1SVFwUzFyLWw3N2ZpMHZvTVFQMmdoNHlVdVBkZXFfa08tOGlnTkRneFpxV1hnSHJzekN3WHV1TU0?oc=5": 1798427448.8816595,
   "https://kathmandupost.com/world/2026/12/28/ousted-former-bangladesh-pm-hasina-nears-border-for-risky-return": 1798428049.3259225,
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlJ4NkxTeGhUa2laYVM2LTNzNWZhSk9zMWVRNVFVMmRmS2JHOEpIV0FjOFNfQkJnTTh6NTJFNzc4WjZaMWZQcUE2NXF6bXlsV1hvSFVFcnJwaURKeS1HQU1ZY2ZGWXkwc21weVFBbC1WNXd4U2FjMjJHTnkwVW5LQVkzVllrQlVqREx6aHY2LXZLNlhVWFdZNE9tb3ZYdjM1Q2VsZmdRaFBHa2haYVg1QUMxd0VUSUxvZ0xPLXRyWE5fUnRVblhSeA?oc=5": 1798428667.8834996,
   "https://www.setopati.com/kinmel/tourism/405804": 1798429250.2471125,
@@ -1696,7 +1694,10 @@
   "https://gorkhapatraonline.com/news/234455": 1798599683.7530394,
   "https://gorkhapatraonline.com/news/234453": 1798599683.7530394,
   "https://gorkhapatraonline.com/news/234452": 1798599683.7530394,
-  "https://gorkhapatraonline.com/news/234451": 1798599683.7530394
+  "https://gorkhapatraonline.com/news/234451": 1798599683.7530394,
+  "https://www.setopati.com/politics/405982": 1798600254.818357,
+  "https://baahrakhari.com/detail/511756": 1798600254.818357,
+  "http://english.ratopati.com/story/92417/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba": 1798600254.818357
  },
  "queue": [
   {
@@ -2639,29 +2640,6 @@
    "hits": 1
   },
   {
-   "title": "Fewer jobs and low pay at home are pushing more youths abroad",
-   "summary": "367,185 Nepalis obtained new or renewed labour permits in the first five months of the current fiscal year, while subsidised loans for returnee migrant workers have sharply declined.",
-   "link": "https://kathmandupost.com/money/2026/12/30/fewer-jobs-and-low-pay-at-home-are-pushing-more-youths-abroad",
-   "source": "Kathmandu Post",
-   "ts": 1798581684.2535243,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Fewer jobs and low pay at home are pushing more youths abroad",
-   "en": "Fewer jobs and low pay at home are pushing more youths abroad",
-   "ne": "Fewer jobs and low pay at home are pushing more youths abroad",
-   "imp": 3,
-   "tags": [
-    "ForeignEmployment",
-    "Migration",
-    "Youth"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pokhara tourism operators look to add Rukum East to travel packages",
    "summary": "Businesses in Pokhara are exploring ways to bring the natural landscapes, distinctive cultures and historical sites of Rukum East into their tourism itineraries, opening up prospects for a new tourism corridor.",
    "link": "https://kathmandupost.com/province-no-5/2026/12/30/pokhara-tourism-operators-look-to-add-rukum-east-to-travel-packages",
@@ -2886,7 +2864,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 3
   },
   {
    "title": "तपाईंका खुट्टा कमजोर त छैनन्? ५ पटक कुर्सीबाट उठ्दा थाहा हुन्छ",
@@ -3295,31 +3273,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Northern India Hit by Heavy Snowfall, Avalanches, and Landslides",
+   "summary": "Life has been disrupted in the Himalayan states of North India due to heavy snowfall, rain, and avalanches. In Himachal...",
+   "link": "http://english.ratopati.com/story/92417/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba",
+   "source": "Ratopati EN",
+   "ts": 1798600171,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/himpat_rg36mOnOvl.webp",
+   "lang": "en",
+   "hl": "Northern India Hit by Heavy Snowfall, Avalanches, and Landslides",
+   "en": "Northern India Hit by Heavy Snowfall, Avalanches, and Landslides",
+   "ne": "Northern India Hit by Heavy Snowfall, Avalanches, and Landslides",
+   "imp": 2,
+   "tags": [
+    "Snowfall",
+    "Avalanches",
+    "NorthernIndia"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1797994895.6851184,
-   "en": "Nepal eyes single foreign operator for Tribhuvan, Pokhara and Gautam Buddha airports, talks with Changi and Qatar",
-   "ne": "Nepal eyes single foreign operator for Tribhuvan, Pokhara and Gautam Buddha airports, talks with Changi and Qatar",
-   "link": "https://aviationnepal.com/nepal-airports-single-operator/",
-   "source": "Aviation Nepal",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
-  {
-   "ts": 1797995452.8150313,
-   "en": "डिजिटल बैंकिङमा कृत्रिम बुद्धिमत्ताको विकासले साइबर सुरक्षा र इन्क्रिप्सनमा बझायो जोखिम",
-   "ne": "डिजिटल बैंकिङमा कृत्रिम बुद्धिमत्ताको विकासले साइबर सुरक्षा र इन्क्रिप्सनमा बझायो जोखिम",
-   "link": "https://baahrakhari.com/detail/510968",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "tech"
-  },
   {
    "ts": 1797996078.9371736,
    "en": "Banke implements cold wave plan as 35,000 families expected to be hit",
@@ -11888,10 +11867,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798600260.6070988,
+   "en": "Nepal's foreign employment rises as 189,471 get new labour approvals in five months",
+   "ne": "Nepal's foreign employment rises as 189,471 get new labour approvals in five months",
+   "link": "https://kathmandupost.com/money/2026/12/30/fewer-jobs-and-low-pay-at-home-are-pushing-more-youths-abroad",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798599692,
- "pending_since": null,
+ "updated": 1798600262,
+ "pending_since": 1798600254.818357,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
