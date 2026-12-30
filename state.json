@@ -1678,7 +1678,11 @@
   "https://baahrakhari.com/detail/511771": 1798611652.3872824,
   "http://english.ratopati.com/story/92429/federation-of-rural-municipalities-demands-that-local-governments-be-given-leadership-in-the-reconstruction-of-the-bhotekoshi-and-kaligandaki-corridors": 1798611652.3872824,
   "https://gorkhapatraonline.com/news/234477": 1798611652.3872824,
-  "https://gorkhapatraonline.com/news/234476": 1798611652.3872824
+  "https://gorkhapatraonline.com/news/234476": 1798611652.3872824,
+  "https://english.onlinekhabar.com/church-in-mozambique-found-dead.html": 1798612272.0034714,
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xMV83dEdVaWgxclg4Q2FuNGEzXy1DeTFXYU9FVENKZ1ZVX24xRW5IS2dOS0lpU295NVZuWThnVlNGYlc1UjkxWGRkLXhJbzJBNk5aREVaS2ZuT2Q4c2NnQldXR2FzbGNtV2NMcF96eG84NFZUVTFGQW1n?oc=5": 1798612272.0034714,
+  "https://english.onlinekhabar.com/missing-man-from-palpa-found-dead-on-banks-of-kaligandaki-river.html": 1798612272.0034714,
+  "https://english.onlinekhabar.com/stabbed-by-younger-brother.html": 1798612272.0034714
  },
  "queue": [
   {
@@ -3024,7 +3028,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "IGP KC urges police to uphold integrity, accountability",
@@ -3433,7 +3437,7 @@
    "cat": "education",
    "val": 3,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Nepali Researcher Aawart KC Ranks World No. 2 on HackerOne 2026 Leaderboard",
@@ -4030,29 +4034,6 @@
    "hits": 1
   },
   {
-   "title": "सुनको मूल्य एकैदिन तोलामा ३८ सयले घट्यो",
-   "summary": "महासंघका अनुसार, यस दिन सुन प्रतितोला दुई लाख ४४ हजार ९०० रुपैयाँमा कारोबार भइरहेको छ । मंगलबार सुन प्रतितोला दुई लाख ४८ हजार ७०० रुपैयाँमा कारोबार भएको थियो ।",
-   "link": "https://baahrakhari.com/detail/511768",
-   "source": "Baahrakhari",
-   "ts": 1798607853,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सुनको मूल्य एकैदिन तोलामा ३८ सयले घट्यो",
-   "en": "सुनको मूल्य एकैदिन तोलामा ३८ सयले घट्यो",
-   "ne": "सुनको मूल्य एकैदिन तोलामा ३८ सयले घट्यो",
-   "imp": 3,
-   "tags": [
-    "GoldPrice",
-    "सुन",
-    "Market"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Itahari Metropolis to Blacklist 13 Construction Companies for Unfinished Projects",
    "summary": "Itahari. Itahari Metropolis has initiated the process of blacklisting 13 construction entrepreneurs by terminating the contract agreements for development construction...",
    "link": "http://english.ratopati.com/story/92426/final-request-to-construction-companies-that-stalled-13-itahari-projects-contract-termination-process-begins",
@@ -4634,20 +4615,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Missing man from Palpa found dead on banks of Kaligandaki River",
+   "summary": "Palpa, December 30 A man who had been missing for a week in Rampur, Palpa, has been found dead. Devi Lal Damai, 65, originally from Bardakot in Rampur Municipality-1 and currently residing in Sadabarta, Rampur-4, was...",
+   "link": "https://english.onlinekhabar.com/missing-man-from-palpa-found-dead-on-banks-of-kaligandaki-river.html",
+   "source": "Onlinekhabar EN",
+   "ts": 1798612246,
+   "weight": 3,
+   "img": "http://english.onlinekhabar.com/wp-content/uploads/2022/06/dead-body.jpg",
+   "lang": "en",
+   "hl": "Missing man from Palpa found dead on banks of Kaligandaki River",
+   "en": "Missing man from Palpa found dead on banks of Kaligandaki River",
+   "ne": "Missing man from Palpa found dead on banks of Kaligandaki River",
+   "imp": 3,
+   "tags": [
+    "Palpa",
+    "KaligandakiRiver",
+    "MissingPerson"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798006854.5955133,
-   "en": "Kathmandu Metropolitan City collects Rs 5.09 billion in revenue by Dec 18",
-   "ne": "Kathmandu Metropolitan City collects Rs 5.09 billion in revenue by Dec 18",
-   "link": "https://english.khabarhub.com/2026/23/580597/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798007486.086778,
    "en": "Doctors across Nepal stage sit-in and wear black armbands to pressure govt over Dr Govinda KC's 26th fast-unto-death",
@@ -13227,10 +13220,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798612280.9780827,
+   "en": "नेपाली बजारमा सुनको मूल्य एकैदिन तोलामा ३ हजार ८०० रुपैयाँले घट्यो",
+   "ne": "नेपाली बजारमा सुनको मूल्य एकैदिन तोलामा ३ हजार ८०० रुपैयाँले घट्यो",
+   "link": "https://baahrakhari.com/detail/511768",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798611669,
- "pending_since": null,
+ "updated": 1798612282,
+ "pending_since": 1798612272.0034714,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
