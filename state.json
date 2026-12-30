@@ -1685,7 +1685,11 @@
   "https://baahrakhari.com/detail/511743": 1798590077.2781148,
   "https://risingnepaldaily.com/news/90406": 1798590077.2781148,
   "https://risingnepaldaily.com/news/90409": 1798590676.1898465,
-  "https://baahrakhari.com/detail/511745": 1798590676.1898465
+  "https://baahrakhari.com/detail/511745": 1798590676.1898465,
+  "https://www.gorkhapatraonline.com/news/234429": 1798591250.5501084,
+  "https://www.gorkhapatraonline.com/news/234428": 1798591250.5501084,
+  "https://www.gorkhapatraonline.com/news/234427": 1798591250.5501084,
+  "https://www.gorkhapatraonline.com/news/234426": 1798591250.5501084
  },
  "queue": [
   {
@@ -1801,29 +1805,6 @@
    "hits": 1
   },
   {
-   "title": "वृहत् यौनिकता शिक्षाको कार्यान्वयनका लागि साझा कार्यढाँचा आवश्यक",
-   "summary": "काठमाडौँ, पुस १४ गते । वृहत् यौनिकता शिक्षालाई विद्यालय तहमा प्रभावकारी रुपमा कार्यान्वयन गर्न शिक्षकको क्षमता अभिवृद्धि गर्नुपर्नेमा सरोकारवालाले जोड दिएका छन्।वृहत् यौनिकता शिक्ष...",
-   "link": "https://gorkhapatraonline.com/news/234426",
-   "source": "Gorkhapatra",
-   "ts": 1798574103,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398825/conversions/brihat-original.jpg",
-   "lang": "ne",
-   "hl": "वृहत् यौनिकता शिक्षाको कार्यान्वयनका लागि साझा कार्यढाँचा आवश्यक",
-   "en": "वृहत् यौनिकता शिक्षाको कार्यान्वयनका लागि साझा कार्यढाँचा आवश्यक",
-   "ne": "वृहत् यौनिकता शिक्षाको कार्यान्वयनका लागि साझा कार्यढाँचा आवश्यक",
-   "imp": 3,
-   "tags": [
-    "SexEducation",
-    "Nepal",
-    "शिक्षा"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "प्रहरीको पहिलो स्टाफ कोर्सका १७ अधिकृत दीक्षित",
    "summary": "काठमाडौँ, पुस १४ गते । नेपाल प्रहरीमा नेतृत्व विकास र व्यावसायिक क्षमता अभिवृद्धि गर्ने उद्देश्यले सञ्चालन गरिएको पहिलो प्रहरी नेतृत्व तथा स्टाफ कोर्स (पिएलएससी) पूरा गरी १७ जना प्...",
    "link": "https://gorkhapatraonline.com/news/234427",
@@ -1845,7 +1826,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Israel Syria",
@@ -1891,7 +1872,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "क्यान्सरपछिको स्वावलम्बी जीवन",
@@ -1914,7 +1895,7 @@
    "cat": "health",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "यूके पाउन्ड स्ट्रलिङको मूल्य कति छ ?",
@@ -1963,17 +1944,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1797985897.0921466,
-   "en": "House of Representatives Special Session Convenes Wednesday with Over a Dozen Ordinances",
-   "ne": "House of Representatives Special Session Convenes Wednesday with Over a Dozen Ordinances",
-   "link": "http://english.ratopati.com/story/91851/house-of-representatives-meeting-underway-more-than-a-dozen-ordinances-likely-to-be-tabled-on-agenda",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1797986452.4209254,
    "en": "Ruling RSP holding Parliamentary Party meeting at Singha Durbar today",
@@ -10564,9 +10534,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798591255.2263165,
+   "en": "वृहत् यौनिकता शिक्षा प्रभावकारी बनाउन शिक्षकको क्षमता अभिवृद्धिमा जोड",
+   "ne": "वृहत् यौनिकता शिक्षा प्रभावकारी बनाउन शिक्षकको क्षमता अभिवृद्धिमा जोड",
+   "link": "https://gorkhapatraonline.com/news/234426",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798590684,
+ "updated": 1798591257,
  "pending_since": 1798590676.1898465,
  "fb_blocks": [
   1790350880.4125228,
