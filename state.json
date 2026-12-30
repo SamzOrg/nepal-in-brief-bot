@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90344": 1798458664.7308745,
   "https://www.gorkhapatraonline.com/news/234305": 1798459293.3018575,
   "https://www.gorkhapatraonline.com/news/234304": 1798459293.3018575,
   "https://www.gorkhapatraonline.com/news/234303": 1798459293.3018575,
@@ -1636,7 +1635,10 @@
   "https://www.setopati.com/keta-keti-kura/406022": 1798630850.1451244,
   "https://baahrakhari.com/detail/511811": 1798630850.1451244,
   "https://baahrakhari.com/detail/511810": 1798630850.1451244,
-  "https://gorkhapatraonline.com/news/234502": 1798631451.4877806
+  "https://gorkhapatraonline.com/news/234502": 1798631451.4877806,
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1ZTN0M2b2l1MWU3SHJwXzk0LWZJOEV2S01wLTFsNDM4QWZacmVtN2hEcjVQRjl5alpVVmpWcG5wUmVFdnc1STQ0QWtNSXowSGNfQzdvVWoxRDhkWXNKcWtzYWV5SzAxSDY0UXFGS0IyZm52LVhPZl9EVEo1U2RlLVpvY3RaSzh3SnhGNg?oc=5": 1798632086.6138887,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YaEpWdVVTLTcxODVuNWM1X1hKOHdHb0g3amItUHlQbVVhQWxGNk1iZDU2NVNDR2Fva2g5YTJVamRQekdGejBpRUNxVEFscy13?oc=5": 1798632086.6138887,
+  "https://www.setopati.com/sports/football/406031": 1798632086.6138887
  },
  "queue": [
   {
@@ -1683,51 +1685,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "अर्जेन्टिनाको नागरिकता लिन कम्तीमा पाँच लाख डलर लगानी गर्नुपर्ने",
-   "summary": "यसअघि अक्टोबरमा घोषणा गर्दा यस्तो लगानी रकम तीन लाख ५० हजार डलर तोकिएको थियो।",
-   "link": "https://www.setopati.com/social/405984",
-   "source": "Setopati",
-   "ts": 1798602727,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "अर्जेन्टिनाको नागरिकता लिन कम्तीमा पाँच लाख डलर लगानी गर्नुपर्ने",
-   "en": "अर्जेन्टिनाको नागरिकता लिन कम्तीमा पाँच लाख डलर लगानी गर्नुपर्ने",
-   "ne": "अर्जेन्टिनाको नागरिकता लिन कम्तीमा पाँच लाख डलर लगानी गर्नुपर्ने",
-   "imp": 2,
-   "tags": [
-    "Argentina",
-    "Citizenship",
-    "Investment"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Nepal Medical Council asks doctors to verify their records online",
-   "summary": "Kathmandu, December 30 The Nepal Medical Council (NMC) says it has completed the first phase of updating the academic qualification details of registered doctors on its website. Council Registrar Dr Suprabhat Shrestha...",
-   "link": "https://english.onlinekhabar.com/doctors-to-verify-records-online.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798602701,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/01/Nepal-Medical-Council-NMC-768x542-1.jpg",
-   "lang": "en",
-   "hl": "Nepal Medical Council asks doctors to verify their records online",
-   "en": "Nepal Medical Council asks doctors to verify their records online",
-   "ne": "Nepal Medical Council asks doctors to verify their records online",
-   "imp": 2,
-   "tags": [
-    "NepalMedicalCouncil",
-    "Doctors"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 5
   },
   {
    "title": "Fog, strong winds expected in Tarai as western winds influence Nepal",
@@ -1865,29 +1822,6 @@
    ],
    "cat": "tech",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Community groups take the lead in solving local problems in Nepal's Karnali Province",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0ZRaGNXYWRpRUEtdGdGVjNqMnZZcFNEanFvNUVJNmJkSW9zWXQ0d3AzWGdNemxqWElPRm9sTXc1clA2ajhVdzlZTmRwZXhZbGU0WmY2eVFzSE4ya1lvM294MDNaSzVPY0tQXzVUeE5EQ2pEZlgyRW43RFRGM1k2bjlpbl96SUQ4LWdLRkhCSmhnTjRuRnhBLXJzSnU0aEREVFpURDJaRzZTSmtFcWNwMkJ0YWptVVVZYVlxLTZtR0RWbHY4OEE?oc=5",
-   "source": "The Indian Sun",
-   "ts": 1798603233,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Community groups take the lead in solving local problems in Nepal's Karnali Province",
-   "en": "Community groups take the lead in solving local problems in Nepal's Karnali Province",
-   "ne": "Community groups take the lead in solving local problems in Nepal's Karnali Province",
-   "imp": 2,
-   "tags": [
-    "Karnali",
-    "Community",
-    "LocalDevelopment"
-   ],
-   "cat": "society",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -4989,29 +4923,6 @@
    "hits": 1
   },
   {
-   "title": "Home Minister Gurung warns corrupt individuals, says those who betrayed country are on the run",
-   "summary": "Kathmandu, December 30 Home Minister Sudhan Gurung has claimed that the current government will neither be shaken nor destabilised, regardless of attempts to undermine it. He also urged voters to maintain faith in the...",
-   "link": "https://english.onlinekhabar.com/home-minister-gurung-warns-corrupt-individuals-says-those-who-betrayed-country-are-on-the-run.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798630035,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/sudhan-gurung-11-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "Home Minister Gurung warns corrupt individuals, says those who betrayed country are on the run",
-   "en": "Home Minister Gurung warns corrupt individuals, says those who betrayed country are on the run",
-   "ne": "Home Minister Gurung warns corrupt individuals, says those who betrayed country are on the run",
-   "imp": 3,
-   "tags": [
-    "HomeMinistry",
-    "Corruption",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "स्वास्थ्य संस्थामा गर्भपतन गराउनेको सङ्ख्या बढ्दो",
    "summary": "बोमलाल गिरी नवलपुर, पुस १५ गते । नवलपुरका स्वास्थ्य संस्थामा बच्चा जन्माउनेभन्दा गर्भपतन गराउनेको सङ्ख्या धेरै देखिएको छ । चालु आर्थिक वर्षको ६ महिनामा ६ सय ३८ जनाले जिल्लाका स्वास...",
    "link": "https://gorkhapatraonline.com/news/234500",
@@ -5306,20 +5217,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "डुंगा दुर्घटनापछि सान्तोसका गोलरक्षक बेपत्ता, आमा र छोराको मृत्यु",
+   "summary": "ब्राजिलको रियो दी जेनेरियो पूर्वमा पर्ने तटीय सहर बुजियोसमा भएको डुंगा दुर्घटनापछि सान्तोस क्लबका गोलरक्षक डियोजेनेस भिनिसियस दा सिल्भा बेपत्ता भएका छन्।",
+   "link": "https://www.setopati.com/sports/football/406031",
+   "source": "Setopati",
+   "ts": 1798631340,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "डुंगा दुर्घटनापछि सान्तोसका गोलरक्षक बेपत्ता, आमा र छोराको मृत्यु",
+   "en": "डुंगा दुर्घटनापछि सान्तोसका गोलरक्षक बेपत्ता, आमा र छोराको मृत्यु",
+   "ne": "डुंगा दुर्घटनापछि सान्तोसका गोलरक्षक बेपत्ता, आमा र छोराको मृत्यु",
+   "imp": 3,
+   "tags": [
+    "RoadAccident",
+    "Santosh",
+    "Golarakshak"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798026655.9602127,
-   "en": "प्रतिनिधिसभाको पहिलो बैठकमा सरकारद्वारा १५ वटा अध्यादेश प्रस्तुत",
-   "ne": "प्रतिनिधिसभाको पहिलो बैठकमा सरकारद्वारा १५ वटा अध्यादेश प्रस्तुत",
-   "link": "https://baahrakhari.com/detail/511032",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798027318.3466182,
    "en": "विपक्षी दलद्वारा प्रतिनिधिसभामा एक संकल्पसहित ६ वटा प्रस्ताव दर्ता",
@@ -13899,9 +13822,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798632092.196855,
+   "en": "Home Minister Gurung warns corrupt individuals and says those who betrayed country are on the run",
+   "ne": "Home Minister Gurung warns corrupt individuals and says those who betrayed country are on the run",
+   "link": "https://english.onlinekhabar.com/home-minister-gurung-warns-corrupt-individuals-says-those-who-betrayed-country-are-on-the-run.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798631456,
+ "updated": 1798632092,
  "pending_since": 1798631451.4877806,
  "fb_blocks": [
   1790350880.4125228,
