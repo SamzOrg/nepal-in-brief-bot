@@ -1726,28 +1726,6 @@
    "hits": 2
   },
   {
-   "title": "सिटी सफारी व्यवस्थापनमा प्रदेश सरकार असफल, अधिकार फेरि स्थानीय तहलाई नै फर्काउने तयारी",
-   "summary": "मुख्य सहरी क्षेत्रमा तीनपाङ्ग्रे विद्युतीय सिटी सफारीको अनियन्त्रित चाप थेग्न नसकेपछि कोशी प्रदेश सरकार डेढ वर्षअघि आफैले गरेको कानुनी निर्णयबाट पछि हट्ने निष्कर्षमा पुगेको छ।",
-   "link": "https://www.setopati.com/politics/405971",
-   "source": "Setopati",
-   "ts": 1798609537,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सिटी सफारी व्यवस्थापनमा प्रदेश सरकार असफल, अधिकार फेरि स्थानीय तहलाई नै फर्काउने तयारी",
-   "en": "सिटी सफारी व्यवस्थापनमा प्रदेश सरकार असफल, अधिकार फेरि स्थानीय तहलाई नै फर्काउने तयारी",
-   "ne": "सिटी सफारी व्यवस्थापनमा प्रदेश सरकार असफल, अधिकार फेरि स्थानीय तहलाई नै फर्काउने तयारी",
-   "imp": 2,
-   "tags": [
-    "CitySafari",
-    "LocalGovernment"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Government Fails to Open Power Purchase Agreements for Hydropower Projects Amidst Uncertainty",
    "summary": "The government's announcement to open Power Purchase Agreements (PPAs) for hydropower projects up to 10 megawatts has not been implemented....",
    "link": "http://english.ratopati.com/story/92430/energy-prosperity-will-not-come-by-stopping-ppas-licenses-and-connection-agreements-for-large-hydropower-projects",
@@ -5286,29 +5264,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Beijing seeks high-level Nepali presence at Boao Forum",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS2Fud05JRlMyZzJlUkJXNnExeHgtVDhDU1h4TkkybTFsbmFMeE9OdXJGNEJvSXhRZkNwZjhtc09CcjlaVkxTYkE0cDlvZVYwMkdySXNDVFVQSTZMYkw3QWpRY0ZlSzY0R1p3eWRrZzhfUV95Wk9DUUtNeHlVaU9HVGxYTllDNmVfZmFkdDByOXZ5Q1JxSGM2QkFUV1J5blVyYkE?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798633359,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Beijing seeks high-level Nepali presence at Boao Forum",
-   "en": "Beijing seeks high-level Nepali presence at Boao Forum",
-   "ne": "Beijing seeks high-level Nepali presence at Boao Forum",
-   "imp": 3,
-   "tags": [
-    "BoaoForum",
-    "Nepal",
-    "Beijing"
-   ],
-   "cat": "politics",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -13939,10 +13894,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798638673.5208254,
+   "en": "China invites Nepal for high-level participation in Boao Forum 2027",
+   "ne": "China invites Nepal for high-level participation in Boao Forum 2027",
+   "link": "https://kathmandupost.com/national/2026/12/30/beijing-seeks-high-level-nepali-presence-at-boao-forum",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798638069,
- "pending_since": null,
+ "updated": 1798638675,
+ "pending_since": 1798638650.3935733,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
