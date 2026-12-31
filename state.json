@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeXZ2OGYwV3F3dWtuZWxCMEs3OG5oa09ScTdNX3Q3dVlwTk8tcndEVmJ5RE9qSzVWMDhvSkIwMHUyODY4enBvekRGQzFWeDg4WE5ZdFZUalB4LTRxQjhLcVkyZ3Buamp1Z1BLbWszZnEwOTlYcHBrUXktT1pxc19OeDJYOHNjc0hIUS01Qkp1cXIxQmZEclRMdng4TFZPX3BkVGhNUGEyaWV5bF9oWk1SaHVuSlMtM3BYZEE?oc=5": 1798554681.5970745,
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUW1PMnFZd25ocVBFb2YyQTAzVUJTQk1XMmNqVy1kY0FUZEpheklSTEh2VzF5ZVFjZmZDb1V2SG5hejFtZWlOTUh4VGxJN3dDd0RYNllvblV4UWNEM0JiM1ZzMFVWUFRqVEhoYmowdjdKSmFqZXR5ZXlKSFdTTzZVdHVuOHpEdTE2NTY4SXhuSEpEa3N3VzdCVENtZ3hLbkRGM0lRR0Ziclhsa3FCZVRUOXpJemFRWWVaVnZpNE9KSERIYVoyTnBGaXZId2o0VFFla1F4V2tR?oc=5": 1798554681.5970745,
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdW9PYnBJN3BkMlRLbWFmZzRfMi1IYmdwVFFweEFEanRFSXl6X2JPWkU5OWloZkFtRFU4bFp0UlZvWkdodkRwR2dSVWlBOUhaS1ZGWkk0WmxIZkRvSkk2TThvVUZBQm96WVQ1ZW1iZ2lQVU5zbEF0LWprZDI2MVFUS29uNmRJRGs?oc=5": 1798554681.5970745,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWxzX2E0QVo3OThuVS1BMlNKQ1ZXWlAtbUpGMkk4QmRncFRoWVhTZnF5blpBUkNQMWJrN0tIMXoyNnB0XzRXSTdiTDRPcjZtaWJsdTZvMEVseUViQThyTGQzMjNsdzF6WVhBMWctNVRXYTJ5RUdjRzcyRlVDLUk5akdydzN4ZThFUEFVNnh2VmlxcFBaYXJQTWhLblhQOV9uTmdLSEJLVQ?oc=5": 1798555256.5253465,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZdDhxOWxwaVJYT2pOamlXdVRlRGpMSnJpNlFEUXUyZUFXTHVXcmdUb1o3VWw2aVVKQkg0UjlsZ2Z4b1lHWmtlbGlEei1mMXZJblc1Q25MRDI?oc=5": 1798555850.828117,
   "https://english.khabarhub.com/2026/29/581472/": 1798555850.828117,
@@ -1454,7 +1451,8 @@
   "https://gorkhapatraonline.com/news/234601": 1798726851.9204545,
   "https://baahrakhari.com/detail/511921": 1798726851.9204545,
   "https://gorkhapatraonline.com/news/234600": 1798726851.9204545,
-  "https://gorkhapatraonline.com/news/234599": 1798726851.9204545
+  "https://gorkhapatraonline.com/news/234599": 1798726851.9204545,
+  "https://baahrakhari.com/detail/511926": 1798728054.8191266
  },
  "queue": [
   {
@@ -1545,75 +1543,6 @@
     "Diogenes"
    ],
    "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Actress Barsha Sapkota Reflects on 2026, Promises Surprise",
-   "summary": "Kathmandu. Actress Barsha Sapkota has stated that the year 2026 is not just a year for her but a significant...",
-   "link": "http://english.ratopati.com/story/92490/review-of-varsha-2026-broken-from-the-inside-and-learned-to-get-back-up-again",
-   "source": "Ratopati EN",
-   "ts": 1798699192,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/capture-2_Yyq3z1mzET.webp",
-   "lang": "en",
-   "hl": "Actress Barsha Sapkota Reflects on 2026, Promises Surprise",
-   "en": "Actress Barsha Sapkota Reflects on 2026, Promises Surprise",
-   "ne": "Actress Barsha Sapkota Reflects on 2026, Promises Surprise",
-   "imp": 1,
-   "tags": [
-    "BarshaSapkota",
-    "Actress",
-    "Cinema"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Sharda Distillery given 3 months to install wastewater treatment plant",
-   "summary": "Siraha, December 31 Sharda Distillery, operating along the border of Mirchaiya and Golbazar municipalities in Siraha, has been directed to install a wastewater treatment plant within three months. The directive was...",
-   "link": "https://english.onlinekhabar.com/sharda-distillery-given-3-months-to-install-wastewater-treatment-plant.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798699033,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Monitoring-at-Sharda-Distillery-Siraha-1024x577-1.jpg",
-   "lang": "en",
-   "hl": "Sharda Distillery given 3 months to install wastewater treatment plant",
-   "en": "Sharda Distillery given 3 months to install wastewater treatment plant",
-   "ne": "Sharda Distillery given 3 months to install wastewater treatment plant",
-   "imp": 3,
-   "tags": [
-    "ShardaDistillery",
-    "Wastewater",
-    "Environment"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कक्षा ४-८ मा मातृभाषा र डिजिटल सीप अनिवार्य",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511860",
-   "source": "Baahrakhari",
-   "ts": 1798699200,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कक्षा ४-८ मा मातृभाषा र डिजिटल सीप अनिवार्य",
-   "en": "कक्षा ४-८ मा मातृभाषा र डिजिटल सीप अनिवार्य",
-   "ne": "कक्षा ४-८ मा मातृभाषा र डिजिटल सीप अनिवार्य",
-   "imp": 3,
-   "tags": [
-    "SchoolCurriculum",
-    "MotherTongue",
-    "DigitalSkills"
-   ],
-   "cat": "education",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3387,30 +3316,6 @@
    "hits": 1
   },
   {
-   "title": "Patan Museum ranks 83rd in 'The World's 100 Best Art Museums, 2026' List",
-   "summary": "Museum's Chief Officer Suresh Lakhe said that it is a matter of pride for Nepal that the museum has been recognised internationally.",
-   "link": "https://kathmandupost.com/art-culture/2026/12/31/patan-museum-ranks-83rd-in-the-world-s-100-best-art-museums-2026-list",
-   "source": "Kathmandu Post",
-   "ts": 1798699255.8865051,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Patan Museum ranks 83rd in 'The World's 100 Best Art Museums, 2026' List",
-   "en": "Patan Museum ranks 83rd in 'The World's 100 Best Art Museums, 2026' List",
-   "ne": "Patan Museum ranks 83rd in 'The World's 100 Best Art Museums, 2026' List",
-   "imp": 3,
-   "tags": [
-    "PatanMuseum",
-    "ArtMuseum",
-    "Nepal",
-    "WorldRanking"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "भेडेटारमा खाना महोत्सव सुरु",
    "summary": "धनकुटा, पुस १६ गते । पूर्वको पर्यटकीय स्थल धनकुटाको भेडेटारमा अङ्ग्रेजी नयाँ वर्षको अवसरमा चौधौँ भेडेटार खाना महोत्सव ९फुड फेस्टिभल० तथा कृषि मेला प्रदर्शनी सुरु भएको छ । पर्यटन प्...",
    "link": "https://gorkhapatraonline.com/news/234584",
@@ -4733,17 +4638,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798122706.6397758,
-   "en": "मधेसकाे मुख्यमन्त्रीमा सरोजकुमार यादव नियुक्त, एमाले सत्ता समीकरणबाट बाहिर",
-   "ne": "मधेसकाे मुख्यमन्त्रीमा सरोजकुमार यादव नियुक्त, एमाले सत्ता समीकरणबाट बाहिर",
-   "link": "https://www.setopati.com/politics/405612",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798123265.7906635,
    "en": "Rahul Bishwakarma wins Surya Nepal Central Open title",
@@ -13323,9 +13217,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798728058.9302418,
+   "en": "Patan Museum in Lalitpur Ranks 83rd on 2026 World's Best Art Museums List",
+   "ne": "Patan Museum in Lalitpur Ranks 83rd on 2026 World's Best Art Museums List",
+   "link": "https://kathmandupost.com/art-culture/2026/12/31/patan-museum-ranks-83rd-in-the-world-s-100-best-art-museums-2026-list",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798727472,
+ "updated": 1798728061,
  "pending_since": 1798727466.9577696,
  "fb_blocks": [
   1790350880.4125228,
