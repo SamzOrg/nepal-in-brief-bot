@@ -2535,29 +2535,6 @@
    "hits": 1
   },
   {
-   "title": "Parliament Must Run By Calendar",
-   "summary": "Special sessions rarely emerge from a settled democratic system. They usually arrive after months of delay, quiet frustr...",
-   "link": "https://risingnepaldaily.com/news/90452",
-   "source": "Rising Nepal",
-   "ts": 1798681438,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Parliament Must Run By Calendar",
-   "en": "Parliament Must Run By Calendar",
-   "ne": "Parliament Must Run By Calendar",
-   "imp": 3,
-   "tags": [
-    "Parliament",
-    "Governance",
-    "Nepal"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pokhara Municipality Proposal to Separate Lekhnath Faces Legal Hurdles",
    "summary": "Pokhara. Discussions are ongoing for and against the proposal to separate Lekhnath from Pokhara Metropolitan City, which has been presented...",
    "link": "http://english.ratopati.com/story/92473/is-it-possible-to-separate-lekhnath-from-pokhara",
@@ -12047,9 +12024,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798688491.3125443,
+   "en": "Parliament Must Run By Calendar",
+   "ne": "Parliament Must Run By Calendar",
+   "link": "https://risingnepaldaily.com/news/90452",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798688400,
+ "updated": 1798688507,
  "pending_since": 1798688370.768216,
  "fb_blocks": [
   1790350880.4125228,
