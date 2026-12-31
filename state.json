@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511639": 1798518676.3658793,
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWR4NHVEOFB6Y1NiX1NVVEJOTXc2Rnd1YTBFb2pBSkhaS25MU084XzVGam5uQ1lmMzVyZUt4MVB5ZW01Y25yNHdJVVM5RmVYMWVrWGxkdzlMYTAxZGMxdmtWMm1BNFpnZHdCRXFRWXNIempyR3JIVm03LUVQTDJsSl9uSW5MSkVrR1BMd1hiNWo5YWtNREpqVTFiVTRycUoyUXdJTA?oc=5": 1798518676.3658793,
-  "http://english.ratopati.com/story/92358/nepal-telecom-is-moving-non-working-equipment-in-koshi-and-madhes-to-the-mountains": 1798518676.3658793,
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeFZtSW43WEZzdktOT2wzZnpIS0wyQWpwc0pOR1V1TTZnbWFURVozM3pQSnEwS1NISm9qQ2hGTzViSmt3OTVMNmo3NGhjTDZDM21JZ0FvRzY2Ti1ua1o2cHNrYkhXN2xYUGNtcVIzZmtiWkRSeW9leU1CeHVJN1dEWG5fZTBmXzJGRkJ3ZXZxZUpGRlBBQ2hCRGFPdWppZnRhTXJpeEs1Y3hFRFRtOFNlY01FVWdDMXY3ay1EbDJPaW8tYzFPSVhscm9idHFPU2c?oc=5": 1798518676.3658793,
   "https://baahrakhari.com/detail/511638": 1798519250.7563136,
   "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53aTBJRm5KbzRLV1FUS0p1Z2hxZ3VXZG5KbjZHQkhiZWtMVG54UE5tYTRHWi1rZVNxRXFzWXlqdDU3aGM4YWd1N2o3dlNtNDMwckVDS1BsUUp4dDNxaEhhazhLYW8?oc=5": 1798519250.7563136,
   "https://www.setopati.com/social/405906": 1798519250.7563136,
@@ -3229,29 +3225,6 @@
    "hits": 1
   },
   {
-   "title": "आफ्नो बैंक खातामार्फत अरुको रकम ओसारपसार नगर्न राष्ट्र बैंकको आग्रह",
-   "summary": "आफ्नो बैंक खाता तथा वित्तीय विवरण अरूलाई प्रयोग गर्न नदिन बैंकले आग्रह गरेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134977",
-   "source": "Ujyaalo",
-   "ts": 1798686240,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Nepal-Rastra-Bank_vev3nQXMVd-1791264946.jpg",
-   "lang": "ne",
-   "hl": "आफ्नो बैंक खातामार्फत अरुको रकम ओसारपसार नगर्न राष्ट्र बैंकको आग्रह",
-   "en": "आफ्नो बैंक खातामार्फत अरुको रकम ओसारपसार नगर्न राष्ट्र बैंकको आग्रह",
-   "ne": "आफ्नो बैंक खातामार्फत अरुको रकम ओसारपसार नगर्न राष्ट्र बैंकको आग्रह",
-   "imp": 3,
-   "tags": [
-    "NepalRastraBank",
-    "BankAccount",
-    "राष्ट्रबैङ्क"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "कांग्रेस सुनसरी सभापतिमा हेमकर्ण पौडेल सर्वसम्मत",
    "summary": "नेपाली कांग्रेस सुनसरीको जिल्ला सभापतिमा हेमकर्ण पौडेल सर्वसम्मत भएका छन।",
    "link": "https://www.setopati.com/politics/406057",
@@ -3780,17 +3753,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798086692.1149771,
-   "en": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-   "ne": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-   "link": "https://www.reuters.com/business/environment/nepal-flood-death-toll-reaches-4568-hundreds-missing-declared-dead-2026-12-24/",
-   "source": "Reuters",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": true,
-   "cat": "disaster"
-  },
   {
    "ts": 1798087265.2187493,
    "en": "Simkot and Namkha fail to collect tourism fees from Kailash Mansarovar pilgrims",
@@ -12381,9 +12343,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798692054.0857787,
+   "en": "अरुको रकम आफ्नो खाताबाट ओसारपसार नगर्न राष्ट्र बैंकको आग्रह",
+   "ne": "अरुको रकम आफ्नो खाताबाट ओसारपसार नगर्न राष्ट्र बैंकको आग्रह",
+   "link": "https://www.ujyaaloonline.com/detail/134977",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798691481,
+ "updated": 1798692054,
  "pending_since": 1798690856.6305382,
  "fb_blocks": [
   1790350880.4125228,
