@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234425": 1798569666.753539,
-  "http://english.ratopati.com/story/92410/sandeeps-clarification-after-rumors-of-a-relationship-with-sanisha-spread-what-did-he-say": 1798569666.753539,
-  "https://www.setopati.com/politics/405924": 1798569666.753539,
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qUjJjS3NPYXJEcVhkRThyRFktQkoxQzVFd0UzbzI5X2RzXzQ3dmpvczJsMXcwOW9JRXFraGJ6QlpOQ2ZZdFVMU2J1Z2pUS1NGSkt2MHljdw?oc=5": 1798570253.0990229,
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdnNMSV82SkE5SDJEVWNyaHRtY2oyYkhXR1d2OE1WRjMwN3J2dUxISkthQ1FNU0g4S3BSNGR5cmNPWjZRTFhqemVSTDRiLW5UZm5nd1o0c1VuY24yMTZvT2U1ZmRVdkV2Um9wUGhWeFk2eXhtTXpUaFZTcUhYc2JEcFVLQ2ZQMFJuQk5LX3prY0VtSldPeVpXcFEwZ2ZYQ2twbkl3NGFESEpRSHYycTJRamFyVVdrSEZRSkN2VWpIZ0lrQVNMd0JUSFVR?oc=5": 1798570253.0990229,
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODh0ZFZHVWZFY0stdXFMZVNRcXRvMjNETlpvU3FlbC14QnI1VjVzZkFnVURtTUVJTXROekFVMmYtcWxWMGJDQWFMcVFVN0g2alZCOFlMb1o2aVMyUE02V25uMEY3UGRILVFtcTFDYUpEelY0VWdCb0gzbDZPbkUtOXEtYU1mOG5hcV9mQnlwYXBXNVd0RVpxQnIxZDNBRkc2aVRYRC1yVXp3NUQ4bERqUlR4OWNiTGwwbnEzX0dTbmh3UmhZT250Uw?oc=5": 1798573268.9448946,
@@ -1427,7 +1424,8 @@
   "https://gorkhapatraonline.com/news/234611": 1798739448.397788,
   "https://gorkhapatraonline.com/news/234614": 1798742449.1486921,
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFa1ZkWk0wSzVxX0ZnZzZNUm5QZkpPM1hDMnBMODNSVlRRLUVIVVUzR0dPSTZKLVF5OENqY3hTZl9DSWlSbnMzSGJrR3BIRXM?oc=5": 1798742449.1486921,
-  "https://gorkhapatraonline.com/news/234613": 1798742449.1486921
+  "https://gorkhapatraonline.com/news/234613": 1798742449.1486921,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rSl9CU1lZQ3RFWFNLQ3FvS1pzcnphODNWcFZucXl1QjhQV2NqSEtUSzhRZ0k3TnNjVXpzejhVLWQ4TWNfZVZjWTVpS0FIcDBMNVh1YkM4SQ?oc=5": 1798743047.4083934
  },
  "queue": [
   {
@@ -1494,28 +1492,6 @@
    ],
    "cat": "health",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Mustang vaccinates 378 horses, mules and donkeys as their numbers decline",
-   "summary": "Key takeaways: A total of 378 horses, mules and donkeys vaccinated against rabies and tetanus Mustang's horse and mule population has declined by nearly 18 per cent in two...",
-   "link": "https://thehimalayantimes.com/nepal/mustang-vaccinates-378-horses-mules-and-donkeys-as-their-numbers-decline",
-   "source": "Himalayan Times",
-   "ts": 1798714081,
-   "weight": 3,
-   "img": "https://thehimalayantimes.com/thehimalayantimes/uploads/images/2026/12/31/52582.jpg",
-   "lang": "en",
-   "hl": "Mustang vaccinates 378 horses, mules and donkeys as their numbers decline",
-   "en": "Mustang vaccinates 378 horses, mules and donkeys as their numbers decline",
-   "ne": "Mustang vaccinates 378 horses, mules and donkeys as their numbers decline",
-   "imp": 2,
-   "tags": [
-    "Mustang",
-    "AnimalVaccination"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -11585,8 +11561,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798742452,
- "pending_since": null,
+ "updated": 1798743049,
+ "pending_since": 1798743047.4083934,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
