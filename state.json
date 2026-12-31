@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90384": 1798540858.143001,
-  "https://theannapurnaexpress.com/story/70039": 1798540858.143001,
   "https://risingnepaldaily.com/news/90385": 1798541487.3843122,
   "https://baahrakhari.com/detail/511699": 1798541487.3843122,
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcGg1U0NQVE9saGwzV1lqVTlROXUzSFpFcTUta3lsRllOM0FJU2Q1T0NUd1d3WDBDTzh4VU5sU3JzXzV5S3dvNFJUQTVKdUFsaXBPS3pTNkZvcHhxbk9RWUQtaU1kRUF5cGk3WHE1Vk8tZmFFY3ZIczNxRGZCdVN3cUtNbXVYaTlqNUt0dHlZZXFmQkJhUjFKZXVQTnlMZ2fSAawBQVVfeXFMUGwwdWpsZTJ2NERlbnMyMkhtcG5LQmR5dDBKcHY5OGxVUnZVSmJ2QXpTYnU4cHdxN3A5dlhEc19ETFNmY0F5TWFha1l4TVlfRk9WSGR2cGVvai14SU5vZzJPLWkycVdfV0hySndvZzBqQlVUczBEOU9rZVA2cnRVd2tJWGk5NGZneFE4eDk3S3BzenNLYjRDdngyei1XSHByNHlSTjJFMFRfdjZnYQ?oc=5": 1798541487.3843122,
@@ -1515,7 +1513,9 @@
   "https://baahrakhari.com/detail/511895": 1798713654.8651993,
   "https://www.setopati.com/global/southasia/406097": 1798713654.8651993,
   "https://baahrakhari.com/detail/511893": 1798713654.8651993,
-  "https://www.setopati.com/kinmel/medical/406094": 1798713654.8651993
+  "https://www.setopati.com/kinmel/medical/406094": 1798713654.8651993,
+  "https://thehimalayantimes.com/nepal/eu-aviation-ban-enters-14th-year-as-nepali-airlines-remain-barred-from-european-skies": 1798714248.6793091,
+  "http://english.ratopati.com/story/92503/lack-of-budget-is-not-the-main-problem-in-fast-track-weakness-of-political-leadership-minister-lamsal": 1798714248.6793091
  },
  "queue": [
   {
@@ -1558,72 +1558,6 @@
     "Pokhara"
    ],
    "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "India Successfully Tests Hydrogen-Powered Train 'Namo Green Rail'",
-   "summary": "Kathmandu. India has successfully tested a hydrogen-powered train. Indian Railways' first hydrogen train 'Namo Green Rail' completed a 30,000-kilometer commercial...",
-   "link": "http://english.ratopati.com/story/92477/india-successfully-tests-hydrogen-train-namo-green-train-to-run-on-delhi-jind-route-soon",
-   "source": "Ratopati EN",
-   "ts": 1798685214,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hydrogen-train_K2h2sacwEC.webp",
-   "lang": "en",
-   "hl": "India Successfully Tests Hydrogen-Powered Train 'Namo Green Rail'",
-   "en": "India Successfully Tests Hydrogen-Powered Train 'Namo Green Rail'",
-   "ne": "India Successfully Tests Hydrogen-Powered Train 'Namo Green Rail'",
-   "imp": 2,
-   "tags": [
-    "HydrogenTrain",
-    "India"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "पुँजी बजारमा संरचनागत सुधार",
-   "summary": "कुनै पनि देशको पुँजी बजार त्यहाँको अर्थतन्त्रको ऐना मानिन्छ । बजारको अवस्था केवल सूचकाङ्कको बढाइ वा गिरावटबाट मात्र मापन हुँदैन । कारोबारको गुणस्तर, तरलता, संस्थागत सहभागिता, मूल्य...",
-   "link": "https://gorkhapatraonline.com/news/234541",
-   "source": "Gorkhapatra",
-   "ts": 1798684971,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398978/conversions/544-original.jpg",
-   "lang": "ne",
-   "hl": "पुँजी बजारमा संरचनागत सुधार",
-   "en": "पुँजी बजारमा संरचनागत सुधार",
-   "ne": "पुँजी बजारमा संरचनागत सुधार",
-   "imp": 3,
-   "tags": [
-    "CapitalMarket",
-    "Reform"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "ट्रम्पले अमेरिकाका लागि खतरा भनेको क्युबासँग के-के छन् हतियार?",
-   "summary": "अमेरिकी प्रशासनले सार्वजनिक गरेका तस्बिर र सैन्य विश्लेषणले ट्रम्पले दाबी गरेजस्तो अत्याधुनिक हतियारको ठूलो भण्डार रहेको देखाउँदैनन्।",
-   "link": "https://www.setopati.com/politics/406056",
-   "source": "Setopati",
-   "ts": 1798684920,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "ट्रम्पले अमेरिकाका लागि खतरा भनेको क्युबासँग के-के छन् हतियार?",
-   "en": "ट्रम्पले अमेरिकाका लागि खतरा भनेको क्युबासँग के-के छन् हतियार?",
-   "ne": "ट्रम्पले अमेरिकाका लागि खतरा भनेको क्युबासँग के-के छन् हतियार?",
-   "imp": 1,
-   "tags": [
-    "Trump",
-    "Cuba"
-   ],
-   "cat": "politics",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -4897,29 +4831,6 @@
    "hits": 1
   },
   {
-   "title": "नेप्से घट्ने क्रम जारी, दुई दिनमा ३७ अंकको गिरावट",
-   "summary": "मंगलबार १९.९८ अंक र बिहीबार १७.७६ अंक गरी दुई दिनमा नेप्से ३७.७४ अंकले घटेको छ।",
-   "link": "https://www.setopati.com/kinmel/banking/406089",
-   "source": "Setopati",
-   "ts": 1798709580,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नेप्से घट्ने क्रम जारी, दुई दिनमा ३७ अंकको गिरावट",
-   "en": "नेप्से घट्ने क्रम जारी, दुई दिनमा ३७ अंकको गिरावट",
-   "ne": "नेप्से घट्ने क्रम जारी, दुई दिनमा ३७ अंकको गिरावट",
-   "imp": 3,
-   "tags": [
-    "NEPSE",
-    "StockMarket",
-    "नेप्से"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "सन् २०२६ मा इजरायली आक्रमणबाट दैनिक औसत ४ जना प्यालेस्टिनीको ज्यान गयाे : प्रतिवेदन",
    "summary": "ज्यान गुमाएकामध्ये २५९ जना बालबालिका तथा किशोरकिशोरी रहेका प्रतिवेदनले जनाएकाे छ ।",
    "link": "https://www.ujyaaloonline.com/detail/134990",
@@ -5382,7 +5293,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "महाराष्ट्रमा 'अपरेसन अन्नदाता' सुरु गर्ने कक्रोच जनता पार्टीको घोषणा",
@@ -5599,17 +5510,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798108864.7589228,
-   "en": "कांग्रेस फुटे राम्रो हुँदैन, मिलेर जाऔँ: शशांक कोइराला",
-   "ne": "कांग्रेस फुटे राम्रो हुँदैन, मिलेर जाऔँ: शशांक कोइराला",
-   "link": "https://baahrakhari.com/detail/511142",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798109475.64357,
    "en": "प्रधानमन्त्री बालेन शाह र भारतीय प्रधानमन्त्री नरेन्द्र मोदीबीच सहमतिको कार्यान्वयनबारे समीक्षा",
@@ -14189,10 +14089,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798714254.892162,
+   "en": "दुई दिनमा नेप्से ३७.७४ अंकले घट्यो, बिहीबार २५३८.५५ विन्दुमा बन्द",
+   "ne": "दुई दिनमा नेप्से ३७.७४ अंकले घट्यो, बिहीबार २५३८.५५ विन्दुमा बन्द",
+   "link": "https://www.setopati.com/kinmel/banking/406089",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798713667,
- "pending_since": null,
+ "updated": 1798714256,
+ "pending_since": 1798714248.6793091,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
