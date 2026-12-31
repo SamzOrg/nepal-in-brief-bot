@@ -1584,29 +1584,6 @@
    "hits": 1
   },
   {
-   "title": "Pakhribas Municipality Mayor's Letter to Prime Minister's Office Regarding EV Charging Station Goes Viral",
-   "summary": "Biratnagar. Mayor Gyan Bahadur Gurung of Pakhribas Municipality has claimed that the electric vehicle (EV) charging station constructed in Pakhribas-4,...",
-   "link": "http://english.ratopati.com/story/92517/a-letter-is-hung-at-a-charging-station-that-was-already-understood-6-months-ago-claiming-it-is-not-working",
-   "source": "Ratopati EN",
-   "ts": 1798734480,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/pakhribas_XRVgNdse10.webp",
-   "lang": "en",
-   "hl": "Pakhribas Municipality Mayor's Letter to Prime Minister's Office Regarding EV Charging Station Goes Viral",
-   "en": "Pakhribas Municipality Mayor's Letter to Prime Minister's Office Regarding EV Charging Station Goes Viral",
-   "ne": "Pakhribas Municipality Mayor's Letter to Prime Minister's Office Regarding EV Charging Station Goes Viral",
-   "imp": 3,
-   "tags": [
-    "Pakhribas",
-    "EVCharging",
-    "Mayor"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "निर्वाचन घोषणापत्रअनुसार काम गर्न रविलाई महतोको आग्रह",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511934",
@@ -1810,17 +1787,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798155078.0160766,
-   "en": "Nepal PM Balen Shah and PM Modi discuss pacts and cricket in phone call",
-   "ne": "Nepal PM Balen Shah and PM Modi discuss pacts and cricket in phone call",
-   "link": "https://www.dailyexcelsior.com/nepal-pm-balen-shah-discusses-implementation-of-agreements-cricket-with-pm-modi/",
-   "source": "Daily Excelsior",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798155653.2765024,
    "en": "शिक्षाको गुणस्तर सुधार गर्न सबै पक्ष जिम्मेवार हुनुपर्छ : मुख्यमन्त्री भट्ट",
@@ -10389,9 +10355,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798760454.9629614,
+   "en": "Pakhribas Mayor's Viral Letter Alleges EV Charging Station Left Incomplete",
+   "ne": "Pakhribas Mayor's Viral Letter Alleges EV Charging Station Left Incomplete",
+   "link": "http://english.ratopati.com/story/92517/a-letter-is-hung-at-a-charging-station-that-was-already-understood-6-months-ago-claiming-it-is-not-working",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798759876,
+ "updated": 1798760455,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
