@@ -1494,7 +1494,11 @@
   "https://www.setopati.com/art/art-activity/406103": 1798718480.9059565,
   "https://www.setopati.com/kinmel/tourism/406102": 1798718480.9059565,
   "https://gorkhapatraonline.com/news/234592": 1798719082.4597332,
-  "https://gorkhapatraonline.com/news/234591": 1798719082.4597332
+  "https://gorkhapatraonline.com/news/234591": 1798719082.4597332,
+  "https://risingnepaldaily.com/news/90471": 1798719653.0285494,
+  "https://risingnepaldaily.com/news/90469": 1798719653.0285494,
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xM1V3M3NZUmdadm5sdE5vSFJaSDFTNzJpQldRa2VGRlBfekhnQXkwRy1MU2F0dmRTTkYtYVBEYklhdnBlYzhFbFMyQTVzUm5RcElyaGJIMmIxSFpoS3MyQVQ3VjhSUEZFb1luaEZPQTI4dllDSHlFU0x3dkRkZ2M?oc=5": 1798719653.0285494,
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHV0Y2WnBJaXgtZ0U0MDdDM0RUcm9KMDdyQkVZVkVJSDNRYllUNlY2c3kySFNpOVU4V0pBSUczc1lHZ1ZEeUpOQVFkRVpYYk1hQXc5cWdSZ1lpLVlLY3F2TkNKblZIVEFPOWNYSHV6T3RCYTJhd1dza3dyVQ?oc=5": 1798719653.0285494
  },
  "queue": [
   {
@@ -4385,7 +4389,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अभौतिक मुद्राको कारोबार गरेको आरोपमा दुई चिनियाँ नागरिक पक्राउ",
@@ -4551,28 +4555,6 @@
    ],
    "cat": "politics",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Finance Ministry directed to promote domestic industries",
-   "summary": "KATHMANDU: The Finance Committee of the House of Representatives (HoR) has directed the government, particularly the Ministry of Finance, to introduce and implement necessary policies and tax provisions to promote...",
-   "link": "https://english.khabarhub.com/2026/31/581686/",
-   "source": "Khabarhub EN",
-   "ts": 1798716036,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2026/12/Finance-Committee-Dec-2026-400x220.jpg",
-   "lang": "en",
-   "hl": "Finance Ministry directed to promote domestic industries",
-   "en": "Finance Ministry directed to promote domestic industries",
-   "ne": "Finance Ministry directed to promote domestic industries",
-   "imp": 3,
-   "tags": [
-    "FinanceMinistry",
-    "DomesticIndustries"
-   ],
-   "cat": "economy",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -5118,6 +5100,29 @@
    ],
    "cat": "world",
    "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal-China: Flash floods 2026",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHV0Y2WnBJaXgtZ0U0MDdDM0RUcm9KMDdyQkVZVkVJSDNRYllUNlY2c3kySFNpOVU4V0pBSUczc1lHZ1ZEeUpOQVFkRVpYYk1hQXc5cWdSZ1lpLVlLY3F2TkNKblZIVEFPOWNYSHV6T3RCYTJhd1dza3dyVQ?oc=5",
+   "source": "PreventionWeb.net",
+   "ts": 1798716300,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal-China: Flash floods 2026",
+   "en": "Nepal-China: Flash floods 2026",
+   "ne": "Nepal-China: Flash floods 2026",
+   "imp": 4,
+   "tags": [
+    "NepalChina",
+    "FlashFloods",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 1,
    "teaser": false,
    "hits": 1
   }
@@ -13702,9 +13707,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798719658.3408368,
+   "en": "HoR Finance Committee Directs Ministry to Protect Domestic Industries",
+   "ne": "HoR Finance Committee Directs Ministry to Protect Domestic Industries",
+   "link": "https://english.khabarhub.com/2026/31/581686/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798719089,
+ "updated": 1798719658,
  "pending_since": 1798719082.4597332,
  "fb_blocks": [
   1790350880.4125228,
