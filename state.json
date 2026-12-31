@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVTlkSFFkT1FKV0RVZlJYM3I0bUp1RkJlYnRjQkc0azd2LW4tYU5MT0RVRl9yM0JKSFlac1dSclRWLXhEbW1vOXBreWZGeU9SS2tla3RMQ3doaWtLTlRzNW83R2I0c1JzeUd1YkZCbHVjbkF2cFp3T0o4ajFJS01pQ3hvU1JKeTZONXowenVRSWZfelcweUFPV19OTkhGbGZucnBIMUc3TGNKTnpsQkNlckktUlhCVW5kTVBr?oc=5": 1798518060.3426673,
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUHpFc0hUUGRvZWxjTlNwa3VxcUszRlZUSWtzeU1GT192S0g1YThTVUpYUU1tdHZLZS1WMklTREZoQzFOMVVUTmtkdm9ycWNSSkZSOEYyMUhxX2piQXgzOUt0THI4ZzQ5cXY2dEJQdFJ0ZHRDU0pTRTRnNmVhTnpGSld3aVh1SFR3MG4tYjZValdyMkEzWG01cGFFOTlRTlFxTXJsQ1BtVkpFb0FZb2pTSkNWTE81c2dJMU5Ha0g2N2VGV0praUthSlA1d2RhcVU?oc=5": 1798518060.3426673,
-  "https://kathmandupost.com/national/2026/12/29/nepal-expresses-concern-over-us-military-strikes-on-cuba": 1798518060.3426673,
-  "https://news.google.com/rss/articles/CBMiekFVX3lxTE1zT3BpOXhBZUc3eUxwVzRNUEN0T3lkUDNLTlgwcTRtNVpzVjNSb2Y4VmxFekdKRVAyR0labi1aZkgyM1h3eDdqQ1hVYkJpYWd1OU1ZakU4Y3pzUnV4aWtjbmRXc1dKdlp3S2pYdTVWQU5JZEdtdGV2SGh3?oc=5": 1798518060.3426673,
   "https://baahrakhari.com/detail/511639": 1798518676.3658793,
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUWR4NHVEOFB6Y1NiX1NVVEJOTXc2Rnd1YTBFb2pBSkhaS25MU084XzVGam5uQ1lmMzVyZUt4MVB5ZW01Y25yNHdJVVM5RmVYMWVrWGxkdzlMYTAxZGMxdmtWMm1BNFpnZHdCRXFRWXNIempyR3JIVm03LUVQTDJsSl9uSW5MSkVrR1BMd1hiNWo5YWtNREpqVTFiVTRycUoyUXdJTA?oc=5": 1798518676.3658793,
   "http://english.ratopati.com/story/92358/nepal-telecom-is-moving-non-working-equipment-in-koshi-and-madhes-to-the-mountains": 1798518676.3658793,
@@ -1593,7 +1589,9 @@
   "https://baahrakhari.com/detail/511845": 1798690254.2319293,
   "https://theannapurnaexpress.com/story/70079": 1798690254.2319293,
   "https://gorkhapatraonline.com/news/234546": 1798690254.2319293,
-  "https://baahrakhari.com/detail/511844": 1798690254.2319293
+  "https://baahrakhari.com/detail/511844": 1798690254.2319293,
+  "https://kathmandupost.com/sports/2026/12/30/kantipur-max-to-broadcast-aaha-rara-pokhara-gold-cup": 1798691475.1214602,
+  "https://gorkhapatraonline.com/news/234553": 1798691475.1214602
  },
  "queue": [
   {
@@ -3300,28 +3298,6 @@
    "hits": 1
   },
   {
-   "title": "A year of political transformation and climate tragedy",
-   "summary": "A new political order emerged from the March elections, but climate catastrophe, economic uncertainty, and the challenge of delivering on public expectations defined the year.",
-   "link": "https://kathmandupost.com/national/2026/12/31/a-year-of-political-transformation-and-climate-tragedy",
-   "source": "Kathmandu Post",
-   "ts": 1798673469.7243018,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "A year of political transformation and climate tragedy",
-   "en": "A year of political transformation and climate tragedy",
-   "ne": "A year of political transformation and climate tragedy",
-   "imp": 3,
-   "tags": [
-    "PoliticalTransformation",
-    "ClimateTragedy"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
    "summary": "A ceasefire between Moscow and Kyiv has taken effect and is due to last until the evening of 1 January, BBC reported. The truce - which took effect at 23:00 on Wednesday (21:00 GMT) - followed a series of deadly strikes...",
    "link": "https://theannapurnaexpress.com/story/70075",
@@ -3778,20 +3754,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "दुर्घटनामा एक युवकको मृत्यु",
+   "summary": "कैलाली समाचारदाताकैलाली, पुस १६ गते । कैलालीमा सडक दुर्घटनामा परी घाइते एक व्यक्तिको उपचारको क्रममा ज्यान गएको छ । धनगढी उपमहानगरपालिका-११ बेला चोकमा मोटरसाइकल र विद्युतीय रिक्सा (...",
+   "link": "https://gorkhapatraonline.com/news/234553",
+   "source": "Gorkhapatra",
+   "ts": 1798691191,
+   "weight": 3,
+   "img": "https://gorkhapatraonline.com/storage/media/398993/conversions/accident-original.jpg",
+   "lang": "ne",
+   "hl": "दुर्घटनामा एक युवकको मृत्यु",
+   "en": "दुर्घटनामा एक युवकको मृत्यु",
+   "ne": "दुर्घटनामा एक युवकको मृत्यु",
+   "imp": 3,
+   "tags": [
+    "Accident",
+    "Nepal",
+    "सवारीदुर्घटना"
+   ],
+   "cat": "disaster",
+   "val": 1,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798086062.7986732,
-   "en": "हेटौँडामा अवैध तास प्रशोधन कारखाना फेला, एक चिनियाँसहित पाँच पक्राउ",
-   "ne": "हेटौँडामा अवैध तास प्रशोधन कारखाना फेला, एक चिनियाँसहित पाँच पक्राउ",
-   "link": "https://baahrakhari.com/detail/511090",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1798086692.1149771,
    "en": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
@@ -12382,9 +12370,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798691479.4820514,
+   "en": "Nepal holds peaceful elections in 2026, bringing Balendra Shah to power",
+   "ne": "Nepal holds peaceful elections in 2026, bringing Balendra Shah to power",
+   "link": "https://kathmandupost.com/national/2026/12/31/a-year-of-political-transformation-and-climate-tragedy",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798690861,
+ "updated": 1798691481,
  "pending_since": 1798690856.6305382,
  "fb_blocks": [
   1790350880.4125228,
