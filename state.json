@@ -1419,7 +1419,9 @@
   "https://www.gorkhapatraonline.com/news/234606": 1798748447.88973,
   "https://www.gorkhapatraonline.com/news/234605": 1798748447.88973,
   "https://www.gorkhapatraonline.com/news/234604": 1798748447.88973,
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmw2bFZ5UVVGUUdBSENyLUhBaWgxQWwzR3VaVmVIbEtzYTh6b3I1bUlWbFowMEI3ODFIRHdPSW1YTnFEVlZhUUpUc1c5ajlLZnJMOXFKN2NjeFhfWFVPV1pJeEoxMktMdW16QnVzcmxZUmNIUS01bG00cV9MMFB0OE93NzZfYm9xWGtRdlhwN2RxMGdzNnl2bTIzRmpEaUVkVl82c3o3Tl9DSWFuYWp5OUd1UGxndFRibnhzNlAzdl9wWElySDhNNWtn?oc=5": 1798751455.7208803
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmw2bFZ5UVVGUUdBSENyLUhBaWgxQWwzR3VaVmVIbEtzYTh6b3I1bUlWbFowMEI3ODFIRHdPSW1YTnFEVlZhUUpUc1c5ajlLZnJMOXFKN2NjeFhfWFVPV1pJeEoxMktMdW16QnVzcmxZUmNIUS01bG00cV9MMFB0OE93NzZfYm9xWGtRdlhwN2RxMGdzNnl2bTIzRmpEaUVkVl82c3o3Tl9DSWFuYWp5OUd1UGxndFRibnhzNlAzdl9wWElySDhNNWtn?oc=5": 1798751455.7208803,
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1hDWWlqOFM5VkFIQXYyaUFhcFVjcDBZeUk0bGN0elhWUEtBdVNHaWJZdlhORnNWcG1MckVBenBxUzctMDN1eEMzdThabWc0b3pqb2lCbmg2azUxSjQ3Z3p5bm1oQzZ4d1ljUi0wVzdtYzhWOEhEU0ppb0Y2ZFhmLXNxT3dYcmw2TXNWNlB4bkxvSE9Fb3dGcENGdDhpQUFjQlHSAaYBQVVfeXFMT2RQRjVNUDdVZXUzSXo5M09neWRBUFhpVFdoQWM4QXlpc1Z1SmVVNEtFY19iaG55ZnZSalRydkU2TS0zNThsc2QwN29xb1lWbUM4ODhtWHJOYzhJcE8yNXJCZHRKUGRqYThjRng2SVJiUlAxcTVSRjNPamVjM3JuR3d3UU9XUEtjRVNQdnlLdUdwMFk1T002ZjFkc0F0NFFZVVF4eEROQQ?oc=5": 1798756852.4669485,
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTFBqTFd3MzN4WTM4bGlRdWFKSEhiMl9WZ0tKV2VtVGpWZC01U2EtclpGV0JvUmtaR3V6YWxxbEJEQllkeTdmeVViOExiSFhxenAzRHBNSVVuYUR0T296Y20wQlBDWGdpb2lCWVRiMmdfR3JiaU5GTGhibmpMQzZoQQ?oc=5": 1798756852.4669485
  },
  "queue": [
   {
@@ -1934,6 +1936,30 @@
    ],
    "cat": "culture",
    "val": 2,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Nepal to prepare resettlement plan for Bhotekoshi flood-hit families",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY1hDWWlqOFM5VkFIQXYyaUFhcFVjcDBZeUk0bGN0elhWUEtBdVNHaWJZdlhORnNWcG1MckVBenBxUzctMDN1eEMzdThabWc0b3pqb2lCbmg2azUxSjQ3Z3p5bm1oQzZ4d1ljUi0wVzdtYzhWOEhEU0ppb0Y2ZFhmLXNxT3dYcmw2TXNWNlB4bkxvSE9Fb3dGcENGdDhpQUFjQlHSAaYBQVVfeXFMT2RQRjVNUDdVZXUzSXo5M09neWRBUFhpVFdoQWM4QXlpc1Z1SmVVNEtFY19iaG55ZnZSalRydkU2TS0zNThsc2QwN29xb1lWbUM4ODhtWHJOYzhJcE8yNXJCZHRKUGRqYThjRng2SVJiUlAxcTVSRjNPamVjM3JuR3d3UU9XUEtjRVNQdnlLdUdwMFk1T002ZjFkc0F0NFFZVVF4eEROQQ?oc=5",
+   "source": "Daily Excelsior",
+   "ts": 1798756233,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal to prepare resettlement plan for Bhotekoshi flood-hit families",
+   "en": "Nepal to prepare resettlement plan for Bhotekoshi flood-hit families",
+   "ne": "Nepal to prepare resettlement plan for Bhotekoshi flood-hit families",
+   "imp": 3,
+   "tags": [
+    "Bhotekoshi",
+    "Flood",
+    "Resettlement",
+    "बाढी"
+   ],
+   "cat": "disaster",
+   "val": 3,
    "teaser": false,
    "hits": 1
   }
@@ -10507,10 +10533,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798756858.1286101,
+   "en": "Nepal thrash sorry West Indies to secure T20 series win",
+   "ne": "Nepal thrash sorry West Indies to secure T20 series win",
+   "link": "https://www.newagebd.net/post/cricket/277597/articlelist/152/todays-paper",
+   "source": "New Age BD",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798756296,
- "pending_since": null,
+ "updated": 1798756858,
+ "pending_since": 1798756852.4669485,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
