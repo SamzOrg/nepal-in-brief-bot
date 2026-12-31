@@ -1,8 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92407/good-announcement-in-100-days-weak-implementation": 1798552887.385965,
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY2tGdENFRV9icm1LYjJGVmtjZGExa0R0MHJrTUxpTkQ4cGZGbzFaVl9CdDMxNUUxYkhxOUFOVXFpUXVmdFhKSTg2NDNfN09sREVVdUdmd3RzUHN5b0NnQ0w0eWRBZkZqWVFoOW1uVUxaNF9mWmdmZlIwOE1zSGZuTG1jZWlmX2hHZGM2UzZ3VUFTcS1pWF9VNmFlSEFqaGs1MFBmZkJNdVZQVzN0ZEQ4OUkwSlhpeVNrMzhhdW9WQ05OdFU?oc=5": 1798552887.385965,
-  "https://kathmandupost.com/world/2026/12/29/deaths-from-bangladesh-unrest-over-hasina-rise-to-17-ex-cricketer-held": 1798552887.385965,
   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMEswZUI3QXdvOHB0V2FsTVVPaUZIRXlBSXBqMG1hZFpaYlE5SnhjRVBWWExQNUw2eExGaWlmelVaemdvNF9hMmFRS2l6RGYxRF94WEVsbUJqQ3pyT0UyNmxnTGpBemxpcGFPZHNVWURLc2phMW81U0o2dWVaV3pKTi1UTVV0ZzExVHFzTGVWMGlPS210NGUyUFd2eXNGNHJ1MDh4X3hNZ0wtUW5YRS1DM3RYbHd4YVdSVmY4N2VjeFpwVjgzbVJpZzYwU0I4Q0g5aUh6ZUNwQzA?oc=5": 1798553450.9000545,
   "https://kathmandupost.com/visual-stories/2026/12/29/protests-in-kathmandu-against-us-strikes-on-cuba": 1798553450.9000545,
   "http://english.ratopati.com/story/92406/nepali-cricket-in-2026-a-year-of-above-average-team-performance-shining-in-individual-performances": 1798554058.8037333,
@@ -1460,7 +1457,8 @@
   "https://baahrakhari.com/detail/511917": 1798724450.303552,
   "https://gorkhapatraonline.com/news/234598": 1798725051.8630254,
   "https://gorkhapatraonline.com/news/234596": 1798725051.8630254,
-  "https://gorkhapatraonline.com/news/234595": 1798725051.8630254
+  "https://gorkhapatraonline.com/news/234595": 1798725051.8630254,
+  "https://baahrakhari.com/detail/511924": 1798726246.0037353
  },
  "queue": [
   {
@@ -1574,29 +1572,6 @@
    ],
    "cat": "politics",
    "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "आज यी नौ कम्पनी किन्नेले पाउनेछन् लाभांश",
-   "summary": "आज हाथवे इन्भेष्टमेन्ट, रिडी पावर कम्पनी, साहस ऊर्जा, साना किसान विकास लघुवित्त, एक्सेल डेभलपमेन्ट बैंक, लुम्बिनी विकास बैंक, सानिमा रिलायन्स लाइफ इन्स्योरेन्स, आइएमई लाइफ इन्स्योरेन्स र चिलिमे हाइड्रोपावरको लाभांश...",
-   "link": "https://www.setopati.com/kinmel/banking/406069",
-   "source": "Setopati",
-   "ts": 1798696962,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "आज यी नौ कम्पनी किन्नेले पाउनेछन् लाभांश",
-   "en": "आज यी नौ कम्पनी किन्नेले पाउनेछन् लाभांश",
-   "ne": "आज यी नौ कम्पनी किन्नेले पाउनेछन् लाभांश",
-   "imp": 2,
-   "tags": [
-    "Dividend",
-    "ShareMarket",
-    "लाभांश"
-   ],
-   "cat": "economy",
-   "val": 1,
    "teaser": true,
    "hits": 1
   },
@@ -1803,52 +1778,6 @@
     "DigitalSkills"
    ],
    "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Minister calls for end to politically driven airport construction",
-   "summary": "Kathmandu, December 30 Minister for Culture, Tourism and Civil Aviation Khadak Raj Paudel has called for an end to building airports on the strength of political access and misusing state resources. He said the...",
-   "link": "https://english.onlinekhabar.com/politically-driven-airport.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798697140,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/Khadak-raj-paudel-ganesh-Photo-NAN.jpg",
-   "lang": "en",
-   "hl": "Minister calls for end to politically driven airport construction",
-   "en": "Minister calls for end to politically driven airport construction",
-   "ne": "Minister calls for end to politically driven airport construction",
-   "imp": 3,
-   "tags": [
-    "Airport",
-    "Minister",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Sapkota's statement puts Rana, Basnet under scrutiny over TERAMOCS verdict",
-   "summary": "Kathmandu, December 31 A corruption verdict that cleared a former communications minister but convicted three officials who implemented his decision is facing renewed scrutiny after a statement by a man now under...",
-   "link": "https://english.onlinekhabar.com/sapkota-rana-basnet-teramocs-verdict.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798697112,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/12/cholendra-mohan-basnet-1024x500.jpg",
-   "lang": "en",
-   "hl": "Sapkota's statement puts Rana, Basnet under scrutiny over TERAMOCS verdict",
-   "en": "Sapkota's statement puts Rana, Basnet under scrutiny over TERAMOCS verdict",
-   "ne": "Sapkota's statement puts Rana, Basnet under scrutiny over TERAMOCS verdict",
-   "imp": 3,
-   "tags": [
-    "TERAMOCS",
-    "SupremeCourt",
-    "Sapkota"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4584,29 +4513,6 @@
    "hits": 1
   },
   {
-   "title": "Nepali Congress Factions in Talks for Possible Unification",
-   "summary": "BHAKTAPUR, Dec 31 - The two factions of the Nepali Congress are engaged in ongoing discussions regarding a possible unification, according to Shashank Koirala, who was elected president through the 15th General...",
-   "link": "https://theannapurnaexpress.com/story/70103",
-   "source": "Annapurna Express",
-   "ts": 1798710051.9878845,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepali Congress Factions in Talks for Possible Unification",
-   "en": "Nepali Congress Factions in Talks for Possible Unification",
-   "ne": "Nepali Congress Factions in Talks for Possible Unification",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Politics",
-    "Unification"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "At Kimchee, there's more to Korean food than spice",
    "summary": "The Boudha restaurant has its share of misses, but its japchae, kimchi, and chicken cutlet gimbap make a convincing case for Korean cuisine beyond the heat.",
    "link": "https://kathmandupost.com/food/2026/12/31/at-kimchee-there-s-more-to-korean-food-than-spice",
@@ -4792,17 +4698,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798120893.3247235,
-   "en": "Proposal for foreign e-commerce companies without physical presence in Nepal to appoint a customs liaison representative",
-   "ne": "Proposal for foreign e-commerce companies without physical presence in Nepal to appoint a customs liaison representative",
-   "link": "https://techpana.com/en/foreign-ecommerce-customs-rep-nepal/",
-   "source": "TechPana",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798121459.317701,
    "en": "Nepal Tourism Board plans survey to assess actual foreign tourist spending",
@@ -13382,9 +13277,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798726249.9480612,
+   "en": "Nepali Congress Factions Hold Talks for Possible Unification in Bhaktapur",
+   "ne": "Nepali Congress Factions Hold Talks for Possible Unification in Bhaktapur",
+   "link": "https://theannapurnaexpress.com/story/70103",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798725708,
+ "updated": 1798726252,
  "pending_since": 1798725051.8630254,
  "fb_blocks": [
   1790350880.4125228,
