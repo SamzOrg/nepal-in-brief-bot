@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSjdwTnNIU3pRTWpvcnAtWWg4WU5NeWkyM0N2Ykw5TjFOSEF4MU5BR1g0NmFrOGN1a3kwVlp3cjdBeTc2ZW5yRUVZaFB6T1ZoZDJ6R1Vha0lHSGZyV2x0Y2dqSTE0S19TLVUyUHktWUUxcGFKTHhtYVJDdjVIN1B4bTRjQzg4czRqVDBkYQ?oc=5": 1798580473.9771466,
-  "https://gorkhapatraonline.com/news/234427": 1798580473.9771466,
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lSmN3RlQ3Y09ObUJRQ0dsSWlOUlVwT3NoaHlfQV9SanY3SVpBd0hKcHZzSTRBMlV3RUE1S1U3TWpXUWdUV0hZZHlfcXRoQmF4NEJCQU1SYzAzY0JPeU41YnVsRnB2WmpTaUgtXw?oc=5": 1798581066.9093344,
   "https://news.google.com/rss/articles/CBMibkFVX3lxTFAyRlJ2YzdENUZITElRUElfY3BEeU4wWkRNWU8zTU1LLXZfaWR2NmpDLTVaX2pPVW11SndtS0xzXzlLSUpvMldYZVN2SThqMnVHUGJPbGZySGQ1S0ZKdTRZRFlJVFhxclJaWVkxakZB?oc=5": 1798581066.9093344,
   "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56WkwyRWtaNmgtMk1hWjNEdWxManQzNjlyWjFJWnZHN0FyR1RxbVZxeFU0QkpPYzBEVUI3TXY5SjBhRXc2QzJyd0E2S3MtUUhmU3NrVkdocUZ5Zl9rMDQw0gFcQVVfeXFMUFFPNmRqNDBBUVRmWGhvVGx1bnpUUlJxSzJsUTBrQmt5RjJDeGVzRHhWVnFGbFk4anR0aFBScU5wRE84dXlZdXhNZzlDOWNuREJJWFZTS3ROQmFzTjg?oc=5": 1798582851.881378,
@@ -1557,51 +1555,6 @@
     "हिमपात"
    ],
    "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "टीसीएलको 'एनपीएल प्रेडिक्ट एण्ड विन' अभियानकी विजेता खनाललाई वाटर डिस्पेन्सर हस्तान्तरण",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511921",
-   "source": "Baahrakhari",
-   "ts": 1798724459,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "टीसीएलको 'एनपीएल प्रेडिक्ट एण्ड विन' अभियानकी विजेता खनाललाई वाटर डिस्पेन्सर हस्तान्तरण",
-   "en": "टीसीएलको 'एनपीएल प्रेडिक्ट एण्ड विन' अभियानकी विजेता खनाललाई वाटर डिस्पेन्सर हस्तान्तरण",
-   "ne": "टीसीएलको 'एनपीएल प्रेडिक्ट एण्ड विन' अभियानकी विजेता खनाललाई वाटर डिस्पेन्सर हस्तान्तरण",
-   "imp": 1,
-   "tags": [
-    "TCL",
-    "NPL",
-    "Contest"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मर्स्याङ्दी र बुद्ध युथ क्लब सेमिफाइनलमा",
-   "summary": "नवीनराज कुइँकेललमजुङ, पुस १६ गते । ३४ औँ त्रिवेणी कप फुटबल प्रतियोगिताअन्तर्गत क्वाटरफाइनलका खेलबाट घरेलु दुई टिम लमजुङ मर्स्याङ्दी क्लब (बेंसीसहर) र बुद्ध युथ क्लब (भोटेओडार) ले स...",
-   "link": "https://gorkhapatraonline.com/news/234600",
-   "source": "Gorkhapatra",
-   "ts": 1798724903,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399076/conversions/Treveni-cup-khel-lamjung-original.jpg",
-   "lang": "ne",
-   "hl": "मर्स्याङ्दी र बुद्ध युथ क्लब सेमिफाइनलमा",
-   "en": "मर्स्याङ्दी र बुद्ध युथ क्लब सेमिफाइनलमा",
-   "ne": "मर्स्याङ्दी र बुद्ध युथ क्लब सेमिफाइनलमा",
-   "imp": 2,
-   "tags": [
-    "Football",
-    "Tournament"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10830,7 +10783,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798753255,
+ "updated": 1798753848,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
