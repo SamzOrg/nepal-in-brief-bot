@@ -1423,7 +1423,8 @@
   "https://gorkhapatraonline.com/news/234614": 1798742449.1486921,
   "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFa1ZkWk0wSzVxX0ZnZzZNUm5QZkpPM1hDMnBMODNSVlRRLUVIVVUzR0dPSTZKLVF5OENqY3hTZl9DSWlSbnMzSGJrR3BIRXM?oc=5": 1798742449.1486921,
   "https://gorkhapatraonline.com/news/234613": 1798742449.1486921,
-  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rSl9CU1lZQ3RFWFNLQ3FvS1pzcnphODNWcFZucXl1QjhQV2NqSEtUSzhRZ0k3TnNjVXpzejhVLWQ4TWNfZVZjWTVpS0FIcDBMNVh1YkM4SQ?oc=5": 1798743047.4083934
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rSl9CU1lZQ3RFWFNLQ3FvS1pzcnphODNWcFZucXl1QjhQV2NqSEtUSzhRZ0k3TnNjVXpzejhVLWQ4TWNfZVZjWTVpS0FIcDBMNVh1YkM4SQ?oc=5": 1798743047.4083934,
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNOTVwcDEwZkprbDdKRk02bjdRTk4tc25mMDNKb05NUDJ1Sm0zWl9URXhPSzhNc19SbjRGakZiQ0w0bUp5Yk1CbnE0cEdPTDhTZWMwMUlHVGMyVjh0bUJCVXFkNG1nZDVDbDZYWEpuaFBmbkcyWTc0bjA1b2l4bWZXc09Gd1ZhcjQ4Yy1vaDlDb25TdDMzQk4yczdwNUtrMWNITjdiZUJha0pOQnppSkxxd0pydGhrcWxMamRvMldERW44WnZsTVV6TElNYw?oc=5": 1798744244.5495145
  },
  "queue": [
   {
@@ -1449,28 +1450,6 @@
    "hits": 2
   },
   {
-   "title": "Defendants' Statements Concluded in Inam Chapagain Case",
-   "summary": "Kathmandu. Statements of the defendants in the middleman Inam Chapagain case have been concluded. Three defendants, including the arrested Chapagain,...",
-   "link": "http://english.ratopati.com/story/92507/statements-in-the-inam-case-have-ended-arguments-from-the-government-attorney-have-begun",
-   "source": "Ratopati EN",
-   "ts": 1798715017,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/inam-sapkota_ONdLzVYl9j.webp",
-   "lang": "en",
-   "hl": "Defendants' Statements Concluded in Inam Chapagain Case",
-   "en": "Defendants' Statements Concluded in Inam Chapagain Case",
-   "ne": "Defendants' Statements Concluded in Inam Chapagain Case",
-   "imp": 2,
-   "tags": [
-    "Court",
-    "InamChapagain"
-   ],
-   "cat": "crime",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "शिक्षा नियमावलीको ११औँ संशोधन राजपत्रमा प्रकाशित",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511902",
@@ -1492,28 +1471,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "जता हेर्‍यो त्यतै बेथिति छ, अब त्यसरी हुँदैन : मन्त्री पौडेल",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511900",
-   "source": "Baahrakhari",
-   "ts": 1798714961,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जता हेर्‍यो त्यतै बेथिति छ, अब त्यसरी हुँदैन : मन्त्री पौडेल",
-   "en": "जता हेर्‍यो त्यतै बेथिति छ, अब त्यसरी हुँदैन : मन्त्री पौडेल",
-   "ne": "जता हेर्‍यो त्यतै बेथिति छ, अब त्यसरी हुँदैन : मन्त्री पौडेल",
-   "imp": 2,
-   "tags": [
-    "MinisterPaudel",
-    "Governance"
-   ],
-   "cat": "politics",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
   },
   {
    "title": "Speaker Aryal Expresses Dissatisfaction Over Nepali Congress Allegations Regarding Public Importance Proposal",
@@ -2803,7 +2760,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "अङ्ग्रेजी नयाँ वर्ष : ठमेलमा पर्यटकको चहलपहल",
@@ -11468,8 +11425,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798743680,
- "pending_since": null,
+ "updated": 1798744246,
+ "pending_since": 1798744244.5495145,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
