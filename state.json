@@ -3665,29 +3665,6 @@
    "hits": 1
   },
   {
-   "title": "सरकारले एकैपटक गर्‍यो २७ विदेशी नागरिकलाई देशनिकाला",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511846",
-   "source": "Baahrakhari",
-   "ts": 1798689120,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "सरकारले एकैपटक गर्‍यो २७ विदेशी नागरिकलाई देशनिकाला",
-   "en": "सरकारले एकैपटक गर्‍यो २७ विदेशी नागरिकलाई देशनिकाला",
-   "ne": "सरकारले एकैपटक गर्‍यो २७ विदेशी नागरिकलाई देशनिकाला",
-   "imp": 3,
-   "tags": [
-    "Government",
-    "Deportation",
-    "ForeignNationals"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Rampant Liverpool roar back to thrash 10-man Villa 5-2",
    "summary": "Liverpool substitute Federico Chiesa netted his first Premier League goal for more than a year as his side romped to a 5-2 comeback win at 10-man Aston Villa on Wednesday, Reuters reported. Liverpool close out the year...",
    "link": "https://theannapurnaexpress.com/story/70081",
@@ -3804,17 +3781,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798085463.2431545,
-   "en": "तनहुँमा मोटरसाइकल र स्कुटर ठोक्किँदा नगर प्रहरीको मृत्यु",
-   "ne": "तनहुँमा मोटरसाइकल र स्कुटर ठोक्किँदा नगर प्रहरीको मृत्यु",
-   "link": "https://www.setopati.com/social/405556",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "crime"
-  },
   {
    "ts": 1798086062.7986732,
    "en": "हेटौँडामा अवैध तास प्रशोधन कारखाना फेला, एक चिनियाँसहित पाँच पक्राउ",
@@ -12405,10 +12371,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1798690860.1952598,
+   "en": "भिसाको उद्देश्यविपरीत काम गर्ने २७ चिनियाँ नागरिक देशनिकाला",
+   "ne": "भिसाको उद्देश्यविपरीत काम गर्ने २७ चिनियाँ नागरिक देशनिकाला",
+   "link": "https://baahrakhari.com/detail/511846",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798690265,
- "pending_since": null,
+ "updated": 1798690861,
+ "pending_since": 1798690856.6305382,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
