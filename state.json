@@ -1562,7 +1562,8 @@
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tR0hvczlqakd1UDdDUWVIZU9RYV92LVhrM29EbUtsa2g3eFp2RlNxNHJoQVFpOThZM294TnlDVFoyUzNKLUdlS1R0OFdlbHl5QXBLSTNHaWpYb0NLZGVSY25pWDdOUGhmaGhkdW5Ua2tCa19mUGpn?oc=5": 1798693874.385778,
   "https://kathmandupost.com/national/2026/12/31/nepal-deports-27-chinese-nationals-for-violating-visa-rules": 1798693874.385778,
   "https://gorkhapatraonline.com/news/234558": 1798694454.220304,
-  "https://gorkhapatraonline.com/news/234559": 1798694454.220304
+  "https://gorkhapatraonline.com/news/234559": 1798694454.220304,
+  "https://www.ujyaaloonline.com/detail/134982": 1798695071.5375257
  },
  "queue": [
   {
@@ -3796,29 +3797,6 @@
    "hits": 1
   },
   {
-   "title": "कांग्रेस अधिवेशन- प्यानल बनाउनदेखि भोजभतेर र उपहार बाँड्नसम्म रोक",
-   "summary": "सभापतिसहित कुनै पनि पदका उम्मेदवारले समूह बनाएर पत्रकार सम्मेलन गर्न, संयुक्त घोषणा सभा आयोजना गर्न, सामूहिक प्रचार सामग्री तयार पार्न तथा उम्मेदवारहरूको संयुक्त सूची बनाएर वितरण गर्न नपाउने व्यवस्था गरेको हो।",
-   "link": "https://www.setopati.com/politics/406062",
-   "source": "Setopati",
-   "ts": 1798692600,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "कांग्रेस अधिवेशन- प्यानल बनाउनदेखि भोजभतेर र उपहार बाँड्नसम्म रोक",
-   "en": "कांग्रेस अधिवेशन- प्यानल बनाउनदेखि भोजभतेर र उपहार बाँड्नसम्म रोक",
-   "ne": "कांग्रेस अधिवेशन- प्यानल बनाउनदेखि भोजभतेर र उपहार बाँड्नसम्म रोक",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Convention",
-    "कांग्रेस"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Greece's under-15 social media ban begins",
    "summary": "Athens, Dec. 31: Children under 15 in Greece will no longer be able to hold social media accounts as of Jan. 1, with the...",
    "link": "https://risingnepaldaily.com/news/90457",
@@ -4049,17 +4027,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798089659.975878,
-   "en": "भोटेकोशी बाढी प्रभावित क्षेत्रको पुनर्निर्माणका लागि २ खर्ब ४० अर्बका ६५८ परियोजना प्रस्ताव",
-   "ne": "भोटेकोशी बाढी प्रभावित क्षेत्रको पुनर्निर्माणका लागि २ खर्ब ४० अर्बका ६५८ परियोजना प्रस्ताव",
-   "link": "https://www.ujyaaloonline.com/detail/134766",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798090279.9568138,
    "en": "Bagmati Province internal revenue rises 40.63% in four months",
@@ -12650,9 +12617,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798695076.1442807,
+   "en": "नेपाली कांग्रेसको १५औँ महाधिवेशन: उम्मेदवारलाई प्यानल बनाउन र भोजभतेर गर्न रोक",
+   "ne": "नेपाली कांग्रेसको १५औँ महाधिवेशन: उम्मेदवारलाई प्यानल बनाउन र भोजभतेर गर्न रोक",
+   "link": "https://www.setopati.com/politics/406062",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798694456,
+ "updated": 1798695078,
  "pending_since": 1798693874.385778,
  "fb_blocks": [
   1790350880.4125228,
