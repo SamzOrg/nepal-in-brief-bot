@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://thehimalayantimes.com/nepal/snowfall-blocks-muktinath-korala-roads-in-mustang": 1798521052.4410095,
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWgtYmlZVGI2MTE2a0JQYkZFQUdyMUtib0RCZGt5WEFlYlJTbWRwNWNSaXpxYkNILVJ4eWVoV3JoU1RBX0I4WUl2YkMtalQ3Rzk0YldobVZPUV9UN0pVeE56R05BamxCa3FuaktMcTVvajhsWWtNbVhTQ1JNcnZKWnV6TGoxOFhva2tQVlpsa0ZrOUNXbTJqZG5PMkZqN2RtdmkzT0F1XzBwYjg?oc=5": 1798521052.4410095,
   "https://english.onlinekhabar.com/opposition-rejection-ordinances.html": 1798521649.8999588,
   "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGR5TUtJTThmeV9FMUhPVG8tdnBnRy1OQnJrWkszWkJpNHN3TklJNWdTZ05zY3BFNDhueHRGbkFTRXZGSVhpbzBod1hTcW1FSFNmOV95Uk4yUUVVc3haaVRsN205SDA5T1ZkYTVoblRVY3JPak9FUF9aSTJ1enVlZGJJRjhjeDUxQk1ZVmNvRk1DdWc4TzNuSU1rR3E0Rzdj?oc=5": 1798521649.8999588,
   "https://www.setopati.com/kinmel/banking/405909": 1798521649.8999588,
@@ -1582,7 +1580,9 @@
   "https://www.setopati.com/politics/406060": 1798693288.033116,
   "https://gorkhapatraonline.com/news/234554": 1798693288.033116,
   "https://gorkhapatraonline.com/news/234552": 1798693288.033116,
-  "https://gorkhapatraonline.com/news/234551": 1798693288.033116
+  "https://gorkhapatraonline.com/news/234551": 1798693288.033116,
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tR0hvczlqakd1UDdDUWVIZU9RYV92LVhrM29EbUtsa2g3eFp2RlNxNHJoQVFpOThZM294TnlDVFoyUzNKLUdlS1R0OFdlbHl5QXBLSTNHaWpYb0NLZGVSY25pWDdOUGhmaGhkdW5Ua2tCa19mUGpn?oc=5": 1798693874.385778,
+  "https://kathmandupost.com/national/2026/12/31/nepal-deports-27-chinese-nationals-for-violating-visa-rules": 1798693874.385778
  },
  "queue": [
   {
@@ -3743,29 +3743,6 @@
    ],
    "cat": "disaster",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Airfares for Nepali migrant workers more than double as employers explore routes via India",
-   "summary": "Kathmandu, December 31 Airfares for Nepali migrant workers heading to the Gulf countries and Malaysia have more than doubled during the peak travel season, prompting employers to explore cheaper alternatives through...",
-   "link": "https://english.onlinekhabar.com/airfare-migrant-workers-double.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798693274,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2022/11/migrant-workers-tia-kathmandu-airport-foreign-employment.jpg",
-   "lang": "en",
-   "hl": "Airfares for Nepali migrant workers more than double as employers explore routes via India",
-   "en": "Airfares for Nepali migrant workers more than double as employers explore routes via India",
-   "ne": "Airfares for Nepali migrant workers more than double as employers explore routes via India",
-   "imp": 3,
-   "tags": [
-    "Airfares",
-    "MigrantWorkers",
-    "Nepal"
-   ],
-   "cat": "economy",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -12705,10 +12682,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798693878.8339472,
+   "en": "Nepal Migrant Worker Airfares Double, Prompting Routes via India",
+   "ne": "Nepal Migrant Worker Airfares Double, Prompting Routes via India",
+   "link": "https://english.onlinekhabar.com/airfare-migrant-workers-double.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798693296,
- "pending_since": null,
+ "updated": 1798693879,
+ "pending_since": 1798693874.385778,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
