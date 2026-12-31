@@ -1515,7 +1515,9 @@
   "https://english.onlinekhabar.com/government-unveils-17-point-plan.html": 1798710650.7502205,
   "https://baahrakhari.com/detail/511891": 1798711284.774795,
   "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVE9FaUlPQzBNbnFMdVNLNF93RHY3emVOVGJKYnhfVHUxLW5WQUQxdlBRNFlJckxwTGd0VkdBNDA1VURQa3lDakR2d3JfQ19zenlrdWNKR0lpYkY0a1l6bE5HNzRvWVBqcmtEUW5RUk14NEdtMHN6a0lGZ1hQbDdoczlRdjdjZWdaQTFj0gGQAUFVX3lxTFA4SDJXaEt2andTYlhZbTdCTlFuZEEtV1NkZ3VfQmRqRzNHWGRWR3dLdy1mU3dWUk56TndjcGxYT3FwVlI1RmJHOFJDYTlXb3ozOWJobk82bXJvVVZRYVctNHlvaVVZM2pac3RnRFJWdDI0R0RTazBseWZKZHBCc2ZxdUZLSnJlOEdOSTZWS3YzcQ?oc=5": 1798711284.774795,
-  "https://kathmandupost.com/visual-stories/2026/12/31/26-photos-of-birds-in-kathmandu-from-2026": 1798711284.774795
+  "https://kathmandupost.com/visual-stories/2026/12/31/26-photos-of-birds-in-kathmandu-from-2026": 1798711284.774795,
+  "https://baahrakhari.com/detail/511892": 1798711853.4176192,
+  "https://baahrakhari.com/detail/511894": 1798711853.4176192
  },
  "queue": [
   {
@@ -4395,7 +4397,7 @@
    "cat": "world",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "एकै परिवारका तीन जनाको कुशको शव बनाएर दाहसंस्कार",
@@ -5118,29 +5120,6 @@
    "hits": 1
   },
   {
-   "title": "NEPSE falls 17.76 points, turnover also declines",
-   "summary": "Kathmandu, December 31 The Nepal Stock Exchange (NEPSE) index fell by 17.76 points on Thursday to close at 2,538 points. This is the lowest closing level since September 10. Turnover also declined to Rs 4.14 billion...",
-   "link": "https://english.onlinekhabar.com/nepse-falls-17-76-points.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798710095,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2019/09/Stock-Market-Fall-nepse-.jpg",
-   "lang": "en",
-   "hl": "NEPSE falls 17.76 points, turnover also declines",
-   "en": "NEPSE falls 17.76 points, turnover also declines",
-   "ne": "NEPSE falls 17.76 points, turnover also declines",
-   "imp": 3,
-   "tags": [
-    "NEPSE",
-    "StockMarket",
-    "नेप्से"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "India imposes new duties on Nepali jute amid Nepal's plan to revive its oldest mill",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMnoyRGJ6M0xFT3hmaDFYQ0NvMWZqRk1BNzZBSnZFN1Vfd1JiRUFBTXBtVFVSUmZQR2tqSWpCWS14NWZTdE5Rd3RCeVFWU1RUb3F1UjA5bDBEOERXZXpJZGhwRkNaOWNwVFBRNVk4a1d3eURqVExvQjNxWi1KV0NkTGhzQVRSY3NTX3c2cGdlam94cy0yTndfbWV2STRja3BhWEtaN19YVi1Bam9PYVNVdnRGOGE?oc=5",
@@ -5392,20 +5371,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "भारतमा भारी हिमपात र हिमपहिरोमा परी २८ जनाको मृत्यु",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511894",
+   "source": "Baahrakhari",
+   "ts": 1798711822,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "भारतमा भारी हिमपात र हिमपहिरोमा परी २८ जनाको मृत्यु",
+   "en": "भारतमा भारी हिमपात र हिमपहिरोमा परी २८ जनाको मृत्यु",
+   "ne": "भारतमा भारी हिमपात र हिमपहिरोमा परी २८ जनाको मृत्यु",
+   "imp": 1,
+   "tags": [
+    "India",
+    "Avalanche",
+    "हिमपहिरो"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798106491.3815916,
-   "en": "Nepali Congress faction led by Sher Bahadur Deuba will abide by Supreme Court verdict",
-   "ne": "Nepali Congress faction led by Sher Bahadur Deuba will abide by Supreme Court verdict",
-   "link": "https://english.khabarhub.com/2026/24/580841/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798107067.6867447,
    "en": "शशांक कोइराला समूहद्वारा स्थानीय तह निर्वाचनकेन्द्रित अभियान सञ्चालन गर्ने निर्णय",
@@ -13985,9 +13976,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798711857.6588557,
+   "en": "NEPSE drops 17.76 points to close at 2,538 on Thursday",
+   "ne": "NEPSE drops 17.76 points to close at 2,538 on Thursday",
+   "link": "https://english.onlinekhabar.com/nepse-falls-17-76-points.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798711288,
+ "updated": 1798711858,
  "pending_since": 1798711284.774795,
  "fb_blocks": [
   1790350880.4125228,
