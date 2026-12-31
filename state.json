@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/national/2026/12/29/ciaa-files-corruption-case-over-rs19-37m-loss-at-udayapur-cement": 1798516890.0234342,
   "https://baahrakhari.com/detail/511636": 1798517450.3533273,
   "https://www.setopati.com/politics/405905": 1798517450.3533273,
   "https://english.onlinekhabar.com/opposition-probe-kumar-ben.html": 1798517450.3533273,
@@ -1587,7 +1586,8 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmJ0cVpKQTVVcExGcFJZSUVlbHFWZFFDRmxDb01wOHBmelQ0OGNPaWZfZDcyTFRsN0lKQjc3bHQ1MG1STEFMRGRIMTdGYzUwbVJqMlc4Z0RDaFJhN3BOY0lKNF9CeHg5ZzRSV3ctbmpId1lqeWljQmczLWdtQ3YyckVEVjdDTGx6bEJfdDZKQ0xrZXZkUEtpTHlfOA?oc=5": 1798688370.768216,
   "https://kathmandupost.com/art-culture/2026/12/31/7-nepali-books-worth-reading-2026": 1798688370.768216,
   "http://english.ratopati.com/story/92480/legal-questions-raised-over-telecom-tender-selective-provision-focused-on-western-countries": 1798689051.776528,
-  "https://theannapurnaexpress.com/story/70080": 1798689051.776528
+  "https://theannapurnaexpress.com/story/70080": 1798689051.776528,
+  "https://kathmandupost.com/art-culture/2026/12/31/10-best-nepali-films-of-2026": 1798689706.8336432
  },
  "queue": [
   {
@@ -2862,29 +2862,6 @@
    "hits": 1
   },
   {
-   "title": "डेढ वर्षमै ४ हजार गाडी बेच्न सफल डोङफेङ, के हो लोकप्रियताको आधार?",
-   "summary": "नेपाल प्रवेश गरेको करिब डेढ वर्षमै चार हजारभन्दा बढी गाडी बिक्री गर्न सफल चिनियाँ अटोमोबाइल ब्रान्ड डोङफेङले आफ्नो उपस्थिति बलियो बनाउँदै लगेको छ। एमएडब्लु वृद्धि मोटर्स प्रालिले बिक्री तथा वितरण गर्दै आएको यस ब्रान्डका...",
-   "link": "https://www.setopati.com/kinmel/automobiles/406027",
-   "source": "Setopati",
-   "ts": 1798683806,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "डेढ वर्षमै ४ हजार गाडी बेच्न सफल डोङफेङ, के हो लोकप्रियताको आधार?",
-   "en": "डेढ वर्षमै ४ हजार गाडी बेच्न सफल डोङफेङ, के हो लोकप्रियताको आधार?",
-   "ne": "डेढ वर्षमै ४ हजार गाडी बेच्न सफल डोङफेङ, के हो लोकप्रियताको आधार?",
-   "imp": 3,
-   "tags": [
-    "DongFeng",
-    "CarSales",
-    "Pokhara"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "खुमा अर्याल टी-२० क्रिकेट प्रतियोगिता पुस १८ देखि",
    "summary": "अर्जुन काफ्ले स्याङ्जा, पुस १६ गते । खुमा अर्याल फाउन्डेसन स्याङ्जाले अन्तरपालिका खुमा अर्याल टि-२० रनिङ कप क्रिकेट (सिजन टु) यही पुस १८ गतेबाट माघ १ गतेसम्म गर्ने भएको छ । वालिङ न...",
    "link": "https://gorkhapatraonline.com/news/234539",
@@ -3409,28 +3386,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798084273.742572,
-   "en": "कर्णालीमा एमालेबाट निर्वाचित ९ जनप्रतिनिधिको पद रिक्त",
-   "ne": "कर्णालीमा एमालेबाट निर्वाचित ९ जनप्रतिनिधिको पद रिक्त",
-   "link": "https://baahrakhari.com/detail/511094",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1798084906.4542024,
-   "en": "Vice President Yadav: Udhauli, Yomari Punhi and Jyapu Diwas promote social responsibility",
-   "ne": "Vice President Yadav: Udhauli, Yomari Punhi and Jyapu Diwas promote social responsibility",
-   "link": "https://english.khabarhub.com/2026/24/580775/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1798085463.2431545,
    "en": "तनहुँमा मोटरसाइकल र स्कुटर ठोक्किँदा नगर प्रहरीको मृत्यु",
@@ -12010,9 +11965,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798689734.9483643,
+   "en": "नेपालमा डेढ वर्षमै चार हजारभन्दा बढी डोङफेङ ब्रान्डका गाडी बिक्री",
+   "ne": "नेपालमा डेढ वर्षमै चार हजारभन्दा बढी डोङफेङ ब्रान्डका गाडी बिक्री",
+   "link": "https://www.setopati.com/kinmel/automobiles/406027",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798689054,
+ "updated": 1798689735,
  "pending_since": 1798688370.768216,
  "fb_blocks": [
   1790350880.4125228,
