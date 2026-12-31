@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://english.onlinekhabar.com/rsp-discusses-kumar-ben-question.html": 1798522272.9591148,
   "https://english.khabarhub.com/2026/29/581391/": 1798522860.2286658,
   "https://www.gorkhapatraonline.com/news/234377": 1798522860.2286658,
   "https://www.gorkhapatraonline.com/news/234374": 1798522860.2286658,
@@ -3385,29 +3384,6 @@
    "hits": 1
   },
   {
-   "title": "Sarlahi Police Seize 100kg Ganja Hidden in Straw Pile",
-   "summary": "Sarlahi. Approximately 100 kg of narcotic drug ganja, hidden inside a straw pile at Madhavpur Tole, Godaita Municipality-11, has been...",
-   "link": "http://english.ratopati.com/story/92482/100-kilos-of-marijuana-hidden-in-a-pile-of-straw-seized",
-   "source": "Ratopati EN",
-   "ts": 1798689343,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/gaja_87qApKlTGi.webp",
-   "lang": "en",
-   "hl": "Sarlahi Police Seize 100kg Ganja Hidden in Straw Pile",
-   "en": "Sarlahi Police Seize 100kg Ganja Hidden in Straw Pile",
-   "ne": "Sarlahi Police Seize 100kg Ganja Hidden in Straw Pile",
-   "imp": 3,
-   "tags": [
-    "Sarlahi",
-    "DrugBust",
-    "Ganja"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "10 best Nepali films of 2026",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTlpVRU9Gd0xyZmhRU0RQY2Vlb05BVDNfa3ZrazFUdHRIaFlON3E2U1F3UVRXam1Uamp0blRab29PZDlubG5MRGh0QTBadk9XdHFscFBySnlTSFR0b0MtWDRoaFMxdlJBcXVTWEJ2ZV9CWFdMSGhzcm9TSC1kQ3FYQkx6NA?oc=5",
@@ -4027,17 +4003,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798090279.9568138,
-   "en": "Bagmati Province internal revenue rises 40.63% in four months",
-   "ne": "Bagmati Province internal revenue rises 40.63% in four months",
-   "link": "http://english.ratopati.com/story/91982/bagmatis-internal-revenue-collection-increases-by-40-percent",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798090858.4194264,
    "en": "Election Commission Declares 14 Local Representatives' Seats Vacant in Nepal",
@@ -12628,9 +12593,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798695659.6154747,
+   "en": "Sarlahi Police Seize 100kg Ganja in Godaita Municipality",
+   "ne": "Sarlahi Police Seize 100kg Ganja in Godaita Municipality",
+   "link": "http://english.ratopati.com/story/92482/100-kilos-of-marijuana-hidden-in-a-pile-of-straw-seized",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798695078,
+ "updated": 1798695660,
  "pending_since": 1798693874.385778,
  "fb_blocks": [
   1790350880.4125228,
