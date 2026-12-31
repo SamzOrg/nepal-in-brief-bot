@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSDRac1RVd3VQTDNyUFl3bmJsbkJIaVBfVVFycjB1NkE1YTFNZWtnSW05XzF1TVF6emI3SElSbWkzNmpFWkFhYmVsU3JrN1F5d3I5RksxOXp4MEdrNjZZbWRaZ3pTWGpTTk9pTjZ3czY1ZXpKcG9taUlKMEhEbWRjM0JvZk5ocGIxV080ZWl3c1NtdTFDYXd0TEE2dmpMaUlDQ1p0LVlmdGVUaW9UUGpxd2dZMmFsS0JnX3dteGhEX2lVMVZsdlJxZWl6UDVOejJqY3Vn?oc=5": 1798507872.2941978,
-  "https://risingnepaldaily.com/news/90363": 1798507872.2941978,
-  "http://english.ratopati.com/story/92345/at-least-21-killed-in-gun-attack-in-nigeria": 1798507872.2941978,
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaW5wLUtnR21DSUMzU3QyTnFQelVMRHEzNFhWNmVlX0JPYWdzajlVZFhBelBRNFRGRW5Ra2xYVmktVnNVVVdTU29iWC1IaktLWTFyUXFQQnBBVW9DVGlHTzdzbXBZaHFPNjRjVUlfZEZTT3BlVG5QcnVZVWx4aF90aw?oc=5": 1798507872.2941978,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sbEJkYkpFcnJJS3VCUUtUdXZEMUNlZWxlbng0aTlGTEpKMmhRZFVlelY1ZXcxdmVsVHlZNjZlWE4wS1AwbHBCRFoyaDJSQ25xVFpNSVkwY2R6cExCZlU3RFdKLU5kRTFUeWFZNVJDTXJEZUtOSkZ2aG1KOA?oc=5": 1798509686.0934837,
   "https://kathmandupost.com/editorial/2026/12/28/why-nepal-must-map-and-mark-cables-in-flight-paths": 1798509686.0934837,
   "https://kathmandupost.com/columns/2026/12/28/can-independent-journalism-survive-nepal-s-2026-regulatory-squeeze": 1798509686.0934837,
@@ -1603,7 +1599,8 @@
   "https://www.gorkhapatraonline.com/news/234525": 1798680068.736353,
   "https://www.gorkhapatraonline.com/news/234524": 1798680068.736353,
   "https://www.gorkhapatraonline.com/news/234523": 1798680068.736353,
-  "http://english.ratopati.com/story/92470/manchester-united-beat-sunderland-for-second-consecutive-win": 1798680068.736353
+  "http://english.ratopati.com/story/92470/manchester-united-beat-sunderland-for-second-consecutive-win": 1798680068.736353,
+  "https://english.khabarhub.com/2026/31/581641/": 1798680685.9484012
  },
  "queue": [
   {
@@ -1628,30 +1625,6 @@
    "val": 1,
    "teaser": true,
    "hits": 1
-  },
-  {
-   "title": "Nepal showcases its cinema, culture to Egyptian audiences - City Lights - Life & Style",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2Q2ZHUwVUhpbzkxYlN0VF9tRG9xU0lOQUI0cC04YURDOERCLXRPemUzWWpjcEkxTjJfblJzbGxTSE01eUpWbzZmR05YZUdjcmdTeTBzNlJ6b19GNTR2bUYtNjhDaUJuVXhhRGp6bTB0b2lEdmhCUk45dGxsUXNPU3VtdVRTNVFWZDVtbzFXMWhwRTdONGoxSXFlc21UTUQzWnRfdzkxZkh3elBsbVZxZjRsbmR6RzNoWlJ0ejNHekJ0Rmp2ejRDUXpUcDlvaVE?oc=5",
-   "source": "Ahram Online",
-   "ts": 1798651799,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal showcases its cinema, culture to Egyptian audiences - City Lights - Life & Style",
-   "en": "Nepal showcases its cinema, culture to Egyptian audiences - City Lights - Life & Style",
-   "ne": "Nepal showcases its cinema, culture to Egyptian audiences - City Lights - Life & Style",
-   "imp": 2,
-   "tags": [
-    "Cinema",
-    "Culture",
-    "Egypt",
-    "Nepal"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "BHS graduate traveling to Nepal this spring to study spine care",
@@ -1924,29 +1897,6 @@
    ],
    "cat": "other",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Policymakers eye integrated settlements",
-   "summary": "By Anil Parajuli, Makawanpur, Dec. 31: Stakeholders have called for the development of technology-friendly, integrated a...",
-   "link": "https://risingnepaldaily.com/news/90444",
-   "source": "Rising Nepal",
-   "ts": 1798674275,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Policymakers eye integrated settlements",
-   "en": "Policymakers eye integrated settlements",
-   "ne": "Policymakers eye integrated settlements",
-   "imp": 3,
-   "tags": [
-    "IntegratedSettlements",
-    "Policymakers",
-    "UrbanDevelopment"
-   ],
-   "cat": "society",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -2269,17 +2219,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798075277.7512317,
-   "en": "66.3 MW Mid-Kaligandaki Hydropower Project Resumes Operation in Myagdi",
-   "ne": "66.3 MW Mid-Kaligandaki Hydropower Project Resumes Operation in Myagdi",
-   "link": "http://english.ratopati.com/story/91966/madhya-kali-gandaki-hydropower-project-to-be-operational-after-three-months",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798075890.192793,
    "en": "Special session of Nepal's Parliament begins following opposition request",
@@ -10859,9 +10798,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798680708.2794724,
+   "en": "Stakeholders urge integrated and disability-friendly settlements in Hetauda",
+   "ne": "Stakeholders urge integrated and disability-friendly settlements in Hetauda",
+   "link": "https://risingnepaldaily.com/news/90444",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798680121,
+ "updated": 1798680724,
  "pending_since": 1798679452.6921911,
  "fb_blocks": [
   1790350880.4125228,
