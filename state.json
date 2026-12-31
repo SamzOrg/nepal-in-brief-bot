@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234326": 1798504853.0672746,
   "http://english.ratopati.com/story/92341/this-is-the-foreign-currency-exchange-rate-for-today": 1798506132.9599907,
   "https://english.khabarhub.com/2026/29/581348/": 1798506132.9599907,
   "https://gorkhapatraonline.com/news/234336": 1798506665.2114422,
@@ -1603,7 +1602,8 @@
   "https://english.khabarhub.com/2026/31/581634/": 1798677649.5429318,
   "https://english.khabarhub.com/2026/31/581628/": 1798677649.5429318,
   "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOY3hxVlhSeUJOMkxqV1NTUDBxallZS1NIRURxc29NX19hdkJLVkllOFRXc1VaLXktY25UQlpZT25ESzRSTC13dnc3SkUtUWt2TGdDcEd1aEdWbzdBZU9ESXRPZUxzOXhVWGtoWjVxUU1CTEdwbXNFZi1uWl9lck5LMzRDR3hrZk1LYnBQZDFLVHZEOUJHaUwwYWt6a1FqZ2FXbTdnRW1zVEtFenUzb3VRQXVDWUY2cjF2YnYxOGZuc0VVOWlMQ19XT2FHSThlOUYta3lFMFVQSy1mdXN3UFh3TXBGNk9JV0VhandZNlBSMHZxQXJq?oc=5": 1798677649.5429318,
-  "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT2hSTFJITTZxYmdNTjE0TjItdGo2QWRvdVFEeFF3YktzTF9QWmZHcWtpbGxkaFRFZ25yV1FodEpEV2VpanZiR1pNaUtXb3c3UVNlT09Ld1p2bHVGTkR2OG9TTlR5eWNBbkJzeENMQUU5VVhQOGxiYWFsUkpYaVBtXzVzeHh6MUl2cm1mWkxickZLUWR4ZV84cTFUcDRRbk5EWnIwYTdPOHROYm9aTmZfR2JmamtuN1NiVlh0dmxvNmsyeHU1NlN0OFcwTDFHaDlwZmRsbGk2MjRpampjNkFlUGluXzJDSGVzZFliamRaUGQ5eFo5QUZIUGx4UGJfclAwYUtjTWZJQWFRN0NkaVNDLXR0NGVvd1hXNXUwR25kYlZJQlljdTJjWA?oc=5": 1798677649.5429318
+  "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNT2hSTFJITTZxYmdNTjE0TjItdGo2QWRvdVFEeFF3YktzTF9QWmZHcWtpbGxkaFRFZ25yV1FodEpEV2VpanZiR1pNaUtXb3c3UVNlT09Ld1p2bHVGTkR2OG9TTlR5eWNBbkJzeENMQUU5VVhQOGxiYWFsUkpYaVBtXzVzeHh6MUl2cm1mWkxickZLUWR4ZV84cTFUcDRRbk5EWnIwYTdPOHROYm9aTmZfR2JmamtuN1NiVlh0dmxvNmsyeHU1NlN0OFcwTDFHaDlwZmRsbGk2MjRpampjNkFlUGluXzJDSGVzZFliamRaUGQ5eFo5QUZIUGx4UGJfclAwYUtjTWZJQWFRN0NkaVNDLXR0NGVvd1hXNXUwR25kYlZJQlljdTJjWA?oc=5": 1798677649.5429318,
+  "http://english.ratopati.com/story/92467/liverpools-stunning-comeback-over-aston-villa-5-2-win": 1798678263.64763
  },
  "queue": [
   {
@@ -1929,29 +1929,6 @@
    "hits": 1
   },
   {
-   "title": "Power exchange market in offing",
-   "summary": "Kathmandu, Dec. 31: The government has initiated a study to establish a power exchange market in Nepal, a move aimed at...",
-   "link": "https://risingnepaldaily.com/news/90446",
-   "source": "Rising Nepal",
-   "ts": 1798674626,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Power exchange market in offing",
-   "en": "Power exchange market in offing",
-   "ne": "Power exchange market in offing",
-   "imp": 3,
-   "tags": [
-    "PowerExchange",
-    "Electricity",
-    "Energy"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'Run for Attire' on Topi Day: A cultural run from Basantapur to Patan",
    "summary": "KATHMANDU: On the occasion of the 14th National Attire and International Topi Day (2083 BS), the National Heritage Conservation Foundation Nepal is organizing a five-kilometre cultural run titled 'Run for Attire - From...",
    "link": "https://english.khabarhub.com/2026/31/581619/",
@@ -2087,31 +2064,31 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Liverpool Mount Comeback Win Against Aston Villa",
+   "summary": "Villa Park. Liverpool registered a spectacular comeback win against Aston Villa in the English Premier League football, winning 5-2. Liverpool...",
+   "link": "http://english.ratopati.com/story/92467/liverpools-stunning-comeback-over-aston-villa-5-2-win",
+   "source": "Ratopati EN",
+   "ts": 1798677827,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/image_RfnY1TzduV.webp",
+   "lang": "en",
+   "hl": "Liverpool Mount Comeback Win Against Aston Villa",
+   "en": "Liverpool Mount Comeback Win Against Aston Villa",
+   "ne": "Liverpool Mount Comeback Win Against Aston Villa",
+   "imp": 1,
+   "tags": [
+    "Liverpool",
+    "AstonVilla"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798072860.591947,
-   "en": "प्रतिनिधिसभामा विपक्षी दलहरूद्वारा सरकारविरुद्ध एक संकल्प र पाँच जरुरी प्रस्ताव दर्ता",
-   "ne": "प्रतिनिधिसभामा विपक्षी दलहरूद्वारा सरकारविरुद्ध एक संकल्प र पाँच जरुरी प्रस्ताव दर्ता",
-   "link": "https://www.ujyaaloonline.com/detail/134754",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1798073453.1665683,
-   "en": "President Paudel says Udhauli festival strengthens social harmony and national unity",
-   "ne": "President Paudel says Udhauli festival strengthens social harmony and national unity",
-   "link": "https://english.khabarhub.com/2026/24/580771/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1798074115.3328974,
    "en": "Salma Khola Bridge in Jajarkot Abandoned Three Years After Deadline",
@@ -10680,9 +10657,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798678271.4895113,
+   "en": "Nepal Starts Study To Establish Power Exchange Market",
+   "ne": "Nepal Starts Study To Establish Power Exchange Market",
+   "link": "https://risingnepaldaily.com/news/90446",
+   "source": "Rising Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798677653,
+ "updated": 1798678274,
  "pending_since": 1798677068.4167814,
  "fb_blocks": [
   1790350880.4125228,
