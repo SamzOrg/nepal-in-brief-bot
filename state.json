@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511638": 1798519250.7563136,
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE53aTBJRm5KbzRLV1FUS0p1Z2hxZ3VXZG5KbjZHQkhiZWtMVG54UE5tYTRHWi1rZVNxRXFzWXlqdDU3aGM4YWd1N2o3dlNtNDMwckVDS1BsUUp4dDNxaEhhazhLYW8?oc=5": 1798519250.7563136,
-  "https://www.setopati.com/social/405906": 1798519250.7563136,
   "https://thehimalayantimes.com/nepal/ciaa-files-corruption-case-against-six-individuals-company-over-udayapur-cement-procurement": 1798519861.37701,
   "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fU0Y1Y1ZYZ3NyTXI0WlRwaDlESEpNLS15RnZoWnI4aUhxWm41c25rRHNHbTFMMkFCZWJ3?oc=5": 1798519861.37701,
   "https://news.google.com/rss/articles/CBMizAJBVV95cUxPYXAzcWNVUkh4cnJFVURkRHFqTGg3VHMwT1RFVEY5MEZoNWZQcmExYmdpX18xZ09sSzhVRU5jVzlGeU9HYXdMSTRRV2NBLTV0dHpMSGxQaWZqM2FDZ0tVMlBIdEpUbVZ4dFRKZVRua1hZU2psM011d0YwTEkyOVhFMlJvQlRpeVh2YnVCd1J6UjhHZmlhVkNfSHVoRWJnaGxZcXpvXzBKcnNmT0dlcVcwcFc0Mm1kUzZDUEp4Z0hsUlFjdEZYbFBzLXY3cHpSUERaTmJrUUl4ZXFlcnkwQTBkaGc0ZHlUSjNPdDNHRW4xS2ViVVBHLUpEZjVoOHVoNHlmaFQ2VVVLZThoRlZNUXNJdmktXzY3OE9pU1djUkw4LUh6Qm1Bc3hJamQteF9hVXhtay1UVHRKdzNKOTBUazQwRFdmempUYnNNUGNjdw?oc=5": 1798519861.37701,
@@ -1587,7 +1584,9 @@
   "https://gorkhapatraonline.com/news/234546": 1798690254.2319293,
   "https://baahrakhari.com/detail/511844": 1798690254.2319293,
   "https://kathmandupost.com/sports/2026/12/30/kantipur-max-to-broadcast-aaha-rara-pokhara-gold-cup": 1798691475.1214602,
-  "https://gorkhapatraonline.com/news/234553": 1798691475.1214602
+  "https://gorkhapatraonline.com/news/234553": 1798691475.1214602,
+  "http://english.ratopati.com/story/92484/searching-for-happiness-in-remote-villages-of-nepal-austrian-doctor-lights-a-lamp-of-hope-in-deprived-settlements": 1798692650.5200794,
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWFTNmQ2Q1ZQZEQ2eVlob3VYdlZHelQ0RGY0cWNWSDhwYUtuM0Etd0JUN0VYbzg3Ml9MVmVieEFxN3U3SzQtLWJSWlh4UjJIb2E0V1MwNFVUdHFHX2VGa01pLVBwZTREbjJhMm96eUpVUHd6Z2VDX0NRYXVYZFU1U28xaEt3bUVZVWw2YVBWWVRhVjJPM1Q2WGttYVJiakw4a3c2eVh2NkxaRVpJekd1aGZ30gFcQVVfeXFMT1JnY09aMUpfNUxicjRmYkVRLWVJLWNIdTRYb0RRbVNtdWNDNDgxTHlQRldua1RYcHF1Nlk5eUhleDNlYTlPMHNKd1RxTnpaVXFvcUNDdEdzRW1pLXQ?oc=5": 1798692650.5200794
  },
  "queue": [
   {
@@ -3753,17 +3752,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798087265.2187493,
-   "en": "Simkot and Namkha fail to collect tourism fees from Kailash Mansarovar pilgrims",
-   "ne": "Simkot and Namkha fail to collect tourism fees from Kailash Mansarovar pilgrims",
-   "link": "https://english.onlinekhabar.com/no-fees-kailash-mansarovar-pilgrims.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798087866.762938,
    "en": "Police question former CJ Cholendra Shumsher Rana for the first time in history",
@@ -12354,9 +12342,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798692655.0107312,
+   "en": "Nepal wins 16 gold medals to clinch international karate title in New Delhi",
+   "ne": "Nepal wins 16 gold medals to clinch international karate title in New Delhi",
+   "link": "https://thehimalayantimes.com/sports/nepal-wins-16-gold-medals-to-clinch-international-karate-title-in-new-delhi",
+   "source": "The Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798692054,
+ "updated": 1798692656,
  "pending_since": 1798690856.6305382,
  "fb_blocks": [
   1790350880.4125228,
