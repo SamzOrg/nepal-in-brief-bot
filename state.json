@@ -1576,7 +1576,10 @@
   "https://baahrakhari.com/detail/511851": 1798696253.2130914,
   "https://gorkhapatraonline.com/news/234562": 1798696253.2130914,
   "https://gorkhapatraonline.com/news/234561": 1798696253.2130914,
-  "https://gorkhapatraonline.com/news/234560": 1798696253.2130914
+  "https://gorkhapatraonline.com/news/234560": 1798696253.2130914,
+  "https://english.onlinekhabar.com/gold-price-up-by-rs-2000.html": 1798696885.301193,
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LaHFyV2h2SFlTZzRyQzJsOU1OVS1XeWdKWHNHWGFWdU1GXzNDTnN4Z0RjQTRxclZxQkN6bW5NOGZ2Q0ZTbEd0TFJ2bjdkSkM4bV9ZT0ozQWI0dw?oc=5": 1798696885.301193,
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mSXpWaTVKNl9ORXZRd3NWX3ZlQXZRMmtRcmJiZzhLQkE0dHlfRnB3RkZxUHR4R0dRTU12OVplSHpISFJpYlBqYlVtRl83eVFTWnRhT0FtbDZfbTcxM05xRkFjVmU0V01oWVlYVzV3?oc=5": 1798696885.301193
  },
  "queue": [
   {
@@ -4105,52 +4108,6 @@
    "cat": "education",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Gold Price Rises by Rs 2,000 per Tola in Nepali Market",
-   "summary": "Kathmandu. The price of gold has increased in the Nepali market. According to the Federation of Nepal Gold and Silver...",
-   "link": "http://english.ratopati.com/story/92486/the-price-of-gold-has-increased-how-much-is-it-trading-at-today",
-   "source": "Ratopati EN",
-   "ts": 1798693742,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/10-ghanteras-gold-shop--3115_oLRO0biJvL.webp",
-   "lang": "en",
-   "hl": "Gold Price Rises by Rs 2,000 per Tola in Nepali Market",
-   "en": "Gold Price Rises by Rs 2,000 per Tola in Nepali Market",
-   "ne": "Gold Price Rises by Rs 2,000 per Tola in Nepali Market",
-   "imp": 3,
-   "tags": [
-    "Gold",
-    "Price",
-    "Market"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
-   "title": "22-Year-Old Arjun Vajpai Scales Mount Makalu in Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWI5RzFOUWpicFMwanB0d3gzMVFieEU3TkNUc2t2cnBlOVliaVVDSi1Dc3VaaWEtSVdleGF0ZlB0NjUzeGliMmdESFplYnJudzJvV0F2SkdPMTJnMW5rRTh6eUlxMUdYZ3BFUERsRFJSRWVZX1MwWWstRVYxRHVFSlgtbV9FempqTFQ1Q3BvbmR0TDhsOGlRNmp2ZEN3ZlBEZzNmaGdIWUFjdzF4b1g3bTEzMVZjemwzdWlNSTFJVdIBvwFBVV95cUxQMWI5RzFOUWpicFMwanB0d3gzMVFieEU3TkNUc2t2cnBlOVliaVVDSi1Dc3VaaWEtSVdleGF0ZlB0NjUzeGliMmdESFplYnJudzJvV0F2SkdPMTJnMW5rRTh6eUlxMUdYZ3BFUERsRFJSRWVZX1MwWWstRVYxRHVFSlgtbV9FempqTFQ1Q3BvbmR0TDhsOGlRNmp2ZEN3ZlBEZzNmaGdIWUFjdzF4b1g3bTEzMVZjemwzdWlNSTFJVQ?oc=5",
-   "source": "News18",
-   "ts": 1798667992,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "22-Year-Old Arjun Vajpai Scales Mount Makalu in Nepal",
-   "en": "22-Year-Old Arjun Vajpai Scales Mount Makalu in Nepal",
-   "ne": "22-Year-Old Arjun Vajpai Scales Mount Makalu in Nepal",
-   "imp": 2,
-   "tags": [
-    "ArjunVajpai",
-    "MountMakalu",
-    "Mountaineering"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -12952,10 +12909,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798696888.6729293,
+   "en": "Gold Price Rises by Rs 2,000 per Tola in Nepali Market",
+   "ne": "Gold Price Rises by Rs 2,000 per Tola in Nepali Market",
+   "link": "http://english.ratopati.com/story/92486/the-price-of-gold-has-increased-how-much-is-it-trading-at-today",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798696265,
- "pending_since": null,
+ "updated": 1798696889,
+ "pending_since": 1798696885.301193,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
