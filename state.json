@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234356": 1798514453.7715669,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FTGVRU3ZaUGc3VmZZdC1Cdjk5UVhQejVmZjZVRDdxeGpiZHJXOWUwaHVWeHpfTjlieWpucU1XZkYzY3Z0VW5Ja19hajk3MGQtRVdzN00wQzFUdzR4RmYyeU1fX01ON3lYZGlvZW9hQ05PUE9VQ0xPVmpkTWxFT3c?oc=5": 1798515074.4851563,
   "http://english.ratopati.com/story/92352/nepal-rastra-banks-assets-exceed-400-trillion-an-increase-of-200-trillion-in-five-months": 1798515074.4851563,
   "https://english.khabarhub.com/2026/29/581362/": 1798515521.5917678,
@@ -1593,7 +1592,8 @@
   "https://baahrakhari.com/detail/511839": 1798686079.8786085,
   "https://gorkhapatraonline.com/news/234539": 1798686079.8786085,
   "https://baahrakhari.com/detail/511838": 1798686079.8786085,
-  "https://baahrakhari.com/detail/511837": 1798686079.8786085
+  "https://baahrakhari.com/detail/511837": 1798686079.8786085,
+  "https://theannapurnaexpress.com/story/70077": 1798687268.446151
  },
  "queue": [
   {
@@ -2763,29 +2763,6 @@
    "hits": 1
   },
   {
-   "title": "सुपर न्यादी जलविद्युत् आयोजनाले माघ १४ देखि परीक्षण उत्पादन गर्ने",
-   "summary": "अहिले विभिन्न संरचना तथा उपकरणको प्राविधिक परीक्षण भइरहेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/134976",
-   "source": "Ujyaalo",
-   "ts": 1798685289,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/Hydroelect-1798685232.JPG",
-   "lang": "ne",
-   "hl": "सुपर न्यादी जलविद्युत् आयोजनाले माघ १४ देखि परीक्षण उत्पादन गर्ने",
-   "en": "सुपर न्यादी जलविद्युत् आयोजनाले माघ १४ देखि परीक्षण उत्पादन गर्ने",
-   "ne": "सुपर न्यादी जलविद्युत् आयोजनाले माघ १४ देखि परीक्षण उत्पादन गर्ने",
-   "imp": 3,
-   "tags": [
-    "HydroPower",
-    "Mags14",
-    "Pokhara"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "India Successfully Tests Hydrogen-Powered Train 'Namo Green Rail'",
    "summary": "Kathmandu. India has successfully tested a hydrogen-powered train. Indian Railways' first hydrogen train 'Namo Green Rail' completed a 30,000-kilometer commercial...",
    "link": "http://english.ratopati.com/story/92477/india-successfully-tests-hydrogen-train-namo-green-train-to-run-on-delhi-jind-route-soon",
@@ -3071,20 +3048,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+   "summary": "Al Jazeera cameraman Eltayib Hassan has been killed in a drone attack on a hotel in the eastern Sudanese city of Gadarif, near the border with Ethiopia, Aljazeera reported. Gadarif, the capital of the state of the same...",
+   "link": "https://theannapurnaexpress.com/story/70077",
+   "source": "Annapurna Express",
+   "ts": 1798672869.6070971,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+   "en": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+   "ne": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+   "imp": 1,
+   "tags": [
+    "AlJazeera",
+    "Sudan",
+    "DroneAttack"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798082453.062855,
-   "en": "Commercial Banks Increase Lending by NPR 153 Billion in Four Months",
-   "ne": "Commercial Banks Increase Lending by NPR 153 Billion in Four Months",
-   "link": "http://english.ratopati.com/story/91976/in-which-areas-is-bank-lending-expanding-as-interest-rates-fall",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798083075.7687216,
    "en": "पश्चिम सेती र महाकाली सिँचाइ आयोजना सरकारको प्राथमिकतामा",
@@ -11653,9 +11642,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798687276.442389,
+   "en": "सुपर न्यादी जलविद्युत् आयोजनाले माघ १४ देखि परीक्षण उत्पादन गर्ने",
+   "ne": "सुपर न्यादी जलविद्युत् आयोजनाले माघ १४ देखि परीक्षण उत्पादन गर्ने",
+   "link": "https://www.ujyaaloonline.com/detail/134976",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798686686,
+ "updated": 1798687277,
  "pending_since": 1798686674.3211021,
  "fb_blocks": [
   1790350880.4125228,
