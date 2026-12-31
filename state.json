@@ -2127,29 +2127,6 @@
    "hits": 2
   },
   {
-   "title": "घोडाखच्चड जोगाउन मुस्ताङमा खोप अभियान",
-   "summary": "मुस्ताङ, पुस १६ गते । हिमाली जिल्ला मुस्ताङमा लोपोन्मुख अवस्थामा रहेका घोडा, खच्चड तथा गधाको संरक्षणका लागि खोप अभियान सञ्चालन गरिएको छ । सडक यातायातको सहज पहुँच तथा अन्य कारणले जि...",
-   "link": "https://gorkhapatraonline.com/news/234525",
-   "source": "Gorkhapatra",
-   "ts": 1798677232,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/398960/conversions/20261229_130525-original.jpg",
-   "lang": "ne",
-   "hl": "घोडाखच्चड जोगाउन मुस्ताङमा खोप अभियान",
-   "en": "घोडाखच्चड जोगाउन मुस्ताङमा खोप अभियान",
-   "ne": "घोडाखच्चड जोगाउन मुस्ताङमा खोप अभियान",
-   "imp": 3,
-   "tags": [
-    "HorseRescue",
-    "Vaccination",
-    "Mustang"
-   ],
-   "cat": "health",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "शासकीय सुधारको दोस्रो चरण : कार्यसूची सार्वजनिक गरिँदै",
    "summary": "काठमाडौँ, पुस १६ गते । सरकारले सेवा प्रवाह र सुशासनलाई थप प्रभावकारी बनाउन शासकीय सुधारको दोस्रो चरणको कार्यसूची सार्वजनिक गर्ने भएको छ । वर्तमान सरकार गठन भएपछि २०८२ चैत १३ गते बस...",
    "link": "https://gorkhapatraonline.com/news/234524",
@@ -2592,17 +2569,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798076457.090705,
-   "en": "China committed to Kerung-Kathmandu railway despite Bhotekoshi floods",
-   "ne": "China committed to Kerung-Kathmandu railway despite Bhotekoshi floods",
-   "link": "https://kathmandupost.com/national/2026/12/24/china-committed-to-kerung-kathmandu-railway-despite-bhotekoshi-floods",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798077134.0556686,
    "en": "Nepal sees data centre boom amid regulatory gaps and AI policy vacuum",
@@ -11182,10 +11148,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798681865.26885,
+   "en": "मुस्ताङमा घोडा, खच्चड र गधाको संरक्षणका लागि ३७८ वटालाई लगाइयो रेबिज र टिटानसविरुद्धको खोप",
+   "ne": "मुस्ताङमा घोडा, खच्चड र गधाको संरक्षणका लागि ३७८ वटालाई लगाइयो रेबिज र टिटानसविरुद्धको खोप",
+   "link": "https://gorkhapatraonline.com/news/234525",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "health"
   }
  ],
- "updated": 1798681280,
- "pending_since": null,
+ "updated": 1798681868,
+ "pending_since": 1798681859.4733841,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
