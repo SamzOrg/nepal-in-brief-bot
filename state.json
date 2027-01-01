@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQS0c2Ni1NTmVSdmxaSGg3elEySzgxSlpmSnJmVFhCc3JZSXJOMmZLekdWVTk4cUY3dEFJdnVqaTZfUkhSS0ZFWGlPUTVUUEdEdHFEa0hWN1BkTGVDUS1yZWJ3SzdWRG11Q3NxM0xIdW5fYUVWQVJDbjg4NlIwRTNkMnUzN1luenlnZVRtVG9FNlpEYUR0aTNPSWxoVWk3VzVIQWk2TGtTQy1VbDYx?oc=5": 1798623075.351623,
-  "https://baahrakhari.com/detail/511794": 1798623075.351623,
   "https://english.onlinekhabar.com/protest-held-in-kathmandu-against-us-military-action-in-cuba.html": 1798623654.2259789,
   "https://www.ujyaaloonline.com/detail/134964": 1798623654.2259789,
   "https://baahrakhari.com/detail/511793": 1798623654.2259789,
@@ -1407,32 +1405,11 @@
   "https://baahrakhari.com/detail/511987": 1798795247.1175134,
   "https://theannapurnaexpress.com/story/70129": 1798795247.1175134,
   "https://www.setopati.com/social/406161": 1798795247.1175134,
-  "https://baahrakhari.com/detail/511986": 1798795247.1175134
+  "https://baahrakhari.com/detail/511986": 1798795247.1175134,
+  "http://english.ratopati.com/story/92554/sundhara-hotel-case-this-is-the-conclusion-of-the-police-investigation": 1798796376.089664,
+  "https://baahrakhari.com/detail/511990": 1798796376.089664
  },
  "queue": [
-  {
-   "title": "नयाँ वर्षमा सौराहाका होटेल भरिभराउ",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511942",
-   "source": "Baahrakhari",
-   "ts": 1798767416,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "नयाँ वर्षमा सौराहाका होटेल भरिभराउ",
-   "en": "नयाँ वर्षमा सौराहाका होटेल भरिभराउ",
-   "ne": "नयाँ वर्षमा सौराहाका होटेल भरिभराउ",
-   "imp": 2,
-   "tags": [
-    "Sauraha",
-    "Tourism",
-    "सौराहा"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "मोटरसाइकलको ठक्करबाट एक महिलाको मृत्यु",
    "summary": "नवलपुर समाचारदातानवलपुर, पुस १७ गते । पूर्व-पश्चिम राजमार्गअन्तर्गत नवलपुरको गैँडाकोटमा मोटरसाइकलको ठक्करबाट एक महिलाको मृत्यु भएको छ । मृत्यु हुनेमा गैँडाकोट नगरपालिका-१० निवासी ६...",
@@ -4829,20 +4806,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "सुन्धारास्थित होटेलमा युवतीको मृत्यु प्रकरण : बलात्कारपछि घाँटी थिचेर हत्या भएको प्रहरीको निष्कर्ष",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511990",
+   "source": "Baahrakhari",
+   "ts": 1798795920,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "सुन्धारास्थित होटेलमा युवतीको मृत्यु प्रकरण : बलात्कारपछि घाँटी थिचेर हत्या भएको प्रहरीको निष्कर्ष",
+   "en": "सुन्धारास्थित होटेलमा युवतीको मृत्यु प्रकरण : बलात्कारपछि घाँटी थिचेर हत्या भएको प्रहरीको निष्कर्ष",
+   "ne": "सुन्धारास्थित होटेलमा युवतीको मृत्यु प्रकरण : बलात्कारपछि घाँटी थिचेर हत्या भएको प्रहरीको निष्कर्ष",
+   "imp": 3,
+   "tags": [
+    "Kathmandu",
+    "Hotel",
+    "Balatkar"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798191083.242501,
-   "en": "Arjundhara Municipality covers medical costs for poor children",
-   "ne": "Arjundhara Municipality covers medical costs for poor children",
-   "link": "https://english.khabarhub.com/2026/25/580963/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1798191655.954037,
    "en": "433 foreign nationals arrested in Nepal between July 2025-July 2026, drug offenses top category",
@@ -13411,9 +13400,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798796383.7077954,
+   "en": "Woman raped and manually strangled dead in Nine Hills Hotel, Kathmandu; three arrested",
+   "ne": "Woman raped and manually strangled dead in Nine Hills Hotel, Kathmandu; three arrested",
+   "link": "http://english.ratopati.com/story/92554/sundhara-hotel-case-this-is-the-conclusion-of-the-police-investigation",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798795874,
+ "updated": 1798796384,
  "pending_since": 1798795869.2551386,
  "fb_blocks": [
   1790350880.4125228,
