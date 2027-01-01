@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02WXNTeFF5LXBCQkxLa3JJMkRoT2Q3MlVTbTZkNXFhc3RxNUZ1R283QXlhRzlqV3VTNW1FYTIzaTUtOFF3TWZmSl9BSXFwRlB0OGJPYUV6SUg?oc=5": 1798668084.9918308,
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1JTbS1XbmdicVhOS2t1UXQtbnN2MjJ5STRESzNQbjJMU1p4VlYwSW9feFJjWXpBNjIzM0NKY0dyT09CcG5zdUhuaTJGNlV1RExvTk1NY2RnYV9IWUwtRWo1WW1yWWp1c2Ffd0xUSmg5OHdNODFRUDJQU3ZfZlNlTVhMZGU1aEtwbUpOVDdza2lHNnhVUExQeWR6V2VlQUk2Nm41WVZSQXhnZG5MNW1GNmg0OA?oc=5": 1798672876.4414124,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE16ZmEyeU1RdkhYa1BuVXktX3UtcjZRQktRWmM3QTFBcU5STTh5dkxLT0w4WUJIM3JJM3VCcDFJOUkyS3ZXSzBTWjdJNWdLR1RfV2tsb3JTWE81Y1RBZkppQWVxXzRSOERyVEhtbm00aTJpMDdIdzFCZTduTDVNWmtObHRlTjdlS2xaSVYyMloyOW5tNngyS3NKeGhTREpONlhaZk1adnFRZw?oc=5": 1798672876.4414124,
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlNkeHpPR01ybG9SRUVBSHVfOFJLMHNOTlRrV3owbFVRRkJaMWVpNGkxenBKR1h2YVIyY2lCTUwyZzNrWlBmdmNTell0M1hNeEtrTVd1OEpTSEphYzdxU2VveUZWMklmWTV1bWd5eFdPcDNDYy0zeFh4ZU9lNnpSS2d0c25fdFJVbVl4RlVSRWY4ZHdoZVlSME1YZ09VbXh1a2c3LQ?oc=5": 1798672876.4414124,
@@ -1353,7 +1352,8 @@
   "https://gorkhapatraonline.com/news/234696": 1798827652.0588264,
   "https://www.gorkhapatraonline.com/news/234696": 1798829448.4710653,
   "https://www.setopati.com/politics/406199": 1798830648.234186,
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXJPVS0zRnBicS00Ym0tR3g0V2lVSWRRQUFWb2p3RkhDUzYtNFRad0Q2ZkdiX2hiLTRKWDlzX0lPSlFodXhpcW1fY1E1SDZ3ZlZSMWlWQzNicjljb2V1T000cmNJeE9hXzFpa3JNOHBCTWRNcVBLOFpHbFN3YVNWNGdaT1M5Zw?oc=5": 1798836652.8544867
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXJPVS0zRnBicS00Ym0tR3g0V2lVSWRRQUFWb2p3RkhDUzYtNFRad0Q2ZkdiX2hiLTRKWDlzX0lPSlFodXhpcW1fY1E1SDZ3ZlZSMWlWQzNicjljb2V1T000cmNJeE9hXzFpa3JNOHBCTWRNcVBLOFpHbFN3YVNWNGdaT1M5Zw?oc=5": 1798836652.8544867,
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTWxwcndTNWNlYUNPLXpDS2dpS2tza2p3R0dwTDJVc2JBYzVMbE9fMnJGNHdZSzNtdUZJSERtWjgtaDI0VWNNS3plNHY3ei0zR3pvOGVBWHR1NVJ1UlpRdDNsSTlGTVlpUkZCVVdzV203dksxVzMyQlJCcERmTUF5YUQzNjFLc1pOc2I1T01WeVVvcm1WMHo3LUtRcXo4MHdEZVVqVXVxVFg1ZzhJMkg4MDF6Qnc0MHRDWFE?oc=5": 1798841445.9527407
  },
  "queue": [
   {
@@ -1396,28 +1396,6 @@
     "Logo"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Energy Ministry oversees AEPC's procurement process",
-   "summary": "Kathmandu, Jan 1: The Ministry of Energy, Water Resources, and Irrigation has seriously taken the questions, complaints,...",
-   "link": "https://risingnepaldaily.com/news/90509",
-   "source": "Rising Nepal",
-   "ts": 1798812549,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Energy Ministry oversees AEPC's procurement process",
-   "en": "Energy Ministry oversees AEPC's procurement process",
-   "ne": "Energy Ministry oversees AEPC's procurement process",
-   "imp": 2,
-   "tags": [
-    "EnergyMinistry",
-    "AEPC"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -10389,8 +10367,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1798840883,
- "pending_since": null,
+ "updated": 1798841448,
+ "pending_since": 1798841445.9527407,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
