@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234473": 1798606893.7969742,
-  "https://www.setopati.com/social/405988": 1798606893.7969742,
-  "https://kathmandupost.com/gandaki-province/2026/12/30/eleven-years-after-quake-dalit-families-in-barpak-still-live-in-makeshift-shelters": 1798606893.7969742,
   "https://thehimalayantimes.com/nepal/tamu-lhosar-celebrated-across-nepal-as-gurung-community-welcomes-new-year": 1798607452.7994573,
   "https://www.setopati.com/kinmel/jewellery/405990": 1798608059.7782493,
   "https://www.ujyaaloonline.com/detail/134953": 1798608059.7782493,
@@ -1437,7 +1434,10 @@
   "https://gorkhapatraonline.com/news/234656": 1798779680.0776858,
   "https://gorkhapatraonline.com/news/234655": 1798779680.0776858,
   "https://www.setopati.com/social/406132": 1798779680.0776858,
-  "http://english.ratopati.com/story/92527/earthquake-took-her-legs-flood-took-her-livelihood-12-year-old-sanjumaya-searching-for-a-kingdom": 1798779680.0776858
+  "http://english.ratopati.com/story/92527/earthquake-took-her-legs-flood-took-her-livelihood-12-year-old-sanjumaya-searching-for-a-kingdom": 1798779680.0776858,
+  "https://www.setopati.com/social/406134": 1798780246.1313584,
+  "https://gorkhapatraonline.com/news/234661": 1798780246.1313584,
+  "https://english.khabarhub.com/2027/01/581761/": 1798780246.1313584
  },
  "queue": [
   {
@@ -2638,7 +2638,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "हिमपातले सेताम्मे राराक्षेत्र",
@@ -3412,7 +3412,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "रुघाखोकी र ज्वरो निको भएपछि फेरि बल्झने समस्या, बेवास्ता नगर्न डाक्टरको सल्लाह",
@@ -3622,17 +3622,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798174906.0922778,
-   "en": "नाइजेरियाका पूर्वकप्तान अहमद मुसा वीरगञ्ज अल स्टार्समा आबद्ध",
-   "ne": "नाइजेरियाका पूर्वकप्तान अहमद मुसा वीरगञ्ज अल स्टार्समा आबद्ध",
-   "link": "https://baahrakhari.com/detail/511198",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1798175455.761581,
    "en": "कंगोको किन्शासामा बाढी र पहिरोमा परी ११५ जनाको ज्यान गयो, १२ बेपत्ता",
@@ -12212,9 +12201,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798780250.0706997,
+   "en": "Chinese tourist dies and another rescued after drowning in Fewa Lake, Pokhara",
+   "ne": "Chinese tourist dies and another rescued after drowning in Fewa Lake, Pokhara",
+   "link": "https://english.khabarhub.com/2027/01/581761/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798779686,
+ "updated": 1798780251,
  "pending_since": 1798779680.0776858,
  "fb_blocks": [
   1790350880.4125228,
