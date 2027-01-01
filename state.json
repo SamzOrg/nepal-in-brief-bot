@@ -1374,7 +1374,9 @@
   "https://www.gorkhapatraonline.com/news/234681": 1798810264.1385112,
   "https://www.gorkhapatraonline.com/news/234680": 1798810264.1385112,
   "https://www.gorkhapatraonline.com/news/234688": 1798810264.1385112,
-  "https://kathmandupost.com/national/2027/01/01/bangladesh-pm-tarique-rahman-calls-for-closer-ties-with-nepal": 1798810870.6573703
+  "https://kathmandupost.com/national/2027/01/01/bangladesh-pm-tarique-rahman-calls-for-closer-ties-with-nepal": 1798810870.6573703,
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVDBocXN6QU5JWmUtcnB2dnBDUVB0S0tSV3dJMnBwdTlqVzhpS0xxZkhaeDhESjZDWnd4bzZiY25qZ3NFMGt1ZlB4bDNFMExEcHh2QmZJemk0WG44NnJPR3FfREpKeDBDR0Q0SVlaZC1EQjBJNTVCazBYZEpZWHZQUEg4RjZsaTczelk2NWg3aHY1RnhLeFNSN2RzbFk1enBfTE9xeGlvQzhfb1dheTl3LWtsWkJzbVBGUUM4eFB0RUU1ZUQyanF0em9TQTZjcFFoejVz?oc=5": 1798811448.8047588,
+  "http://english.ratopati.com/story/92562/what-is-happening-in-the-two-corruption-cases-involving-former-prime-minister-madhav-kumar-nepal": 1798811448.8047588
  },
  "queue": [
   {
@@ -1531,29 +1533,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "आईसीयू सेवा बन्द हुँदा बिरामीको उपचारमा समस्या",
-   "summary": "बिन्द्र राईउदयपुर, पुस १७ गते । जिल्ला अस्पताल उदयपुर, गाईघाटको आईसीयू कक्ष जनशक्ति अभावमा बन्द हुँदा बिरामीको उपचारमा समस्या हुँदै आएको छ । अस्पतालको चार शय्याको आईसीयू सेवा आवश्य...",
-   "link": "https://gorkhapatraonline.com/news/234664",
-   "source": "Gorkhapatra",
-   "ts": 1798782422,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399154/conversions/ICU-News-original.jpg",
-   "lang": "ne",
-   "hl": "आईसीयू सेवा बन्द हुँदा बिरामीको उपचारमा समस्या",
-   "en": "आईसीयू सेवा बन्द हुँदा बिरामीको उपचारमा समस्या",
-   "ne": "आईसीयू सेवा बन्द हुँदा बिरामीको उपचारमा समस्या",
-   "imp": 3,
-   "tags": [
-    "ICU",
-    "Hospital",
-    "Health"
-   ],
-   "cat": "health",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "लाइफ इन्स्योरेन्स कर्पोरेसन र सूर्यज्योति लाइफको लाभांश घोषणा, कुनको कति?",
@@ -3863,29 +3842,6 @@
    ],
    "cat": "society",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Rastriya Swatantra Party Intensifies Campaign for Upcoming Local Elections",
-   "summary": "Kathmandu. The ruling party Rastriya Swatantra Party (RSP) has intensified its campaign focused on the upcoming local level elections. The...",
-   "link": "http://english.ratopati.com/story/92555/rsvp-candidate-club-will-the-leader-dominate-the-selection-of-candidates-or-will-it-be-a-method",
-   "source": "Ratopati EN",
-   "ts": 1798805700,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/rsp-candidate-club_LHIgWjPHvl.jpg",
-   "lang": "en",
-   "hl": "Rastriya Swatantra Party Intensifies Campaign for Upcoming Local Elections",
-   "en": "Rastriya Swatantra Party Intensifies Campaign for Upcoming Local Elections",
-   "ne": "Rastriya Swatantra Party Intensifies Campaign for Upcoming Local Elections",
-   "imp": 3,
-   "tags": [
-    "RastriyaSwatantraParty",
-    "LocalElections",
-    "RSP"
-   ],
-   "cat": "politics",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -12820,9 +12776,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798811453.2857428,
+   "en": "RSP Intensifies Local Election Campaign Across 753 Municipalities",
+   "ne": "RSP Intensifies Local Election Campaign Across 753 Municipalities",
+   "link": "http://english.ratopati.com/story/92555/rsvp-candidate-club-will-the-leader-dominate-the-selection-of-candidates-or-will-it-be-a-method",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798810877,
+ "updated": 1798811454,
  "pending_since": 1798810264.1385112,
  "fb_blocks": [
   1790350880.4125228,
