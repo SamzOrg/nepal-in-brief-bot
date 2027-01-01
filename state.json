@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Cc0dVS1FFS0NSVjBsR3hUTURSVE1uV29RTXBwd1VqckZxSFUtNlZPN0JBVkE0V2F0Ti1CQk5sM09hYXVPeTh1bi1pM0JYb0gxbG1yMnV2THRPRTJFdWU4SU8xU3UzZGNuRkdPNkFGTTk0Zm9Md0wwSVpUdFZnUG8?oc=5": 1798666267.6261435,
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEF0elhxcS1Vd1otOTdpQ0t3a1lmdFJESWM2RmVaN3BMRTh4ZGJUaEhtcFZTNTBiTmVDU08ySkdUVjdQZHdHNlVMVHhDcnR2MHRmRkNmTkNSN3ZwNE9lS0ZZMU9mdHhDRmxydmc0dnhjdUZjWW9QVTVRZV9sZXZ6SFFzSUo?oc=5": 1798666267.6261435,
   "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02WXNTeFF5LXBCQkxLa3JJMkRoT2Q3MlVTbTZkNXFhc3RxNUZ1R283QXlhRzlqV3VTNW1FYTIzaTUtOFF3TWZmSl9BSXFwRlB0OGJPYUV6SUg?oc=5": 1798668084.9918308,
   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1JTbS1XbmdicVhOS2t1UXQtbnN2MjJ5STRESzNQbjJMU1p4VlYwSW9feFJjWXpBNjIzM0NKY0dyT09CcG5zdUhuaTJGNlV1RExvTk1NY2RnYV9IWUwtRWo1WW1yWWp1c2Ffd0xUSmg5OHdNODFRUDJQU3ZfZlNlTVhMZGU1aEtwbUpOVDdza2lHNnhVUExQeWR6V2VlQUk2Nm41WVZSQXhnZG5MNW1GNmg0OA?oc=5": 1798672876.4414124,
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOE16ZmEyeU1RdkhYa1BuVXktX3UtcjZRQktRWmM3QTFBcU5STTh5dkxLT0w4WUJIM3JJM3VCcDFJOUkyS3ZXSzBTWjdJNWdLR1RfV2tsb3JTWE81Y1RBZkppQWVxXzRSOERyVEhtbm00aTJpMDdIdzFCZTduTDVNWmtObHRlTjdlS2xaSVYyMloyOW5tNngyS3NKeGhTREpONlhaZk1adnFRZw?oc=5": 1798672876.4414124,
@@ -1421,51 +1419,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "जाडो मौसमलाई लक्षित गर्दै सीजी इलेक्ट्रोनिक्सले ल्यायो एलजी वासिङ मेसिनमा अफर",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512030",
-   "source": "Baahrakhari",
-   "ts": 1798810271,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "जाडो मौसमलाई लक्षित गर्दै सीजी इलेक्ट्रोनिक्सले ल्यायो एलजी वासिङ मेसिनमा अफर",
-   "en": "जाडो मौसमलाई लक्षित गर्दै सीजी इलेक्ट्रोनिक्सले ल्यायो एलजी वासिङ मेसिनमा अफर",
-   "ne": "जाडो मौसमलाई लक्षित गर्दै सीजी इलेक्ट्रोनिक्सले ल्यायो एलजी वासिङ मेसिनमा अफर",
-   "imp": 1,
-   "tags": [
-    "CGElectronics",
-    "WinterOffer"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कर्णाली र सुदूरपश्चिममा टेलिकमको गुणस्तर सुधार अभियान",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512028",
-   "source": "Baahrakhari",
-   "ts": 1798809821,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कर्णाली र सुदूरपश्चिममा टेलिकमको गुणस्तर सुधार अभियान",
-   "en": "कर्णाली र सुदूरपश्चिममा टेलिकमको गुणस्तर सुधार अभियान",
-   "ne": "कर्णाली र सुदूरपश्चिममा टेलिकमको गुणस्तर सुधार अभियान",
-   "imp": 2,
-   "tags": [
-    "Karnali",
-    "Sudurpaschim",
-    "Telecom"
-   ],
-   "cat": "tech",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -10502,8 +10455,8 @@
    "cat": "economy"
   }
  ],
- "updated": 1798838449,
- "pending_since": 1798838447.4460785,
+ "updated": 1798839085,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
