@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234429": 1798590077.2781148,
-  "https://baahrakhari.com/detail/511744": 1798590077.2781148,
-  "https://risingnepaldaily.com/news/90407": 1798590077.2781148,
-  "https://gorkhapatraonline.com/news/234428": 1798590077.2781148,
-  "https://baahrakhari.com/detail/511743": 1798590077.2781148,
-  "https://risingnepaldaily.com/news/90406": 1798590077.2781148,
   "https://risingnepaldaily.com/news/90409": 1798590676.1898465,
   "https://baahrakhari.com/detail/511745": 1798590676.1898465,
   "https://www.gorkhapatraonline.com/news/234429": 1798591250.5501084,
@@ -1433,33 +1427,12 @@
   "https://gorkhapatraonline.com/news/234615": 1798762852.2398543,
   "https://english.khabarhub.com/2027/01/581720/": 1798762852.2398543,
   "https://baahrakhari.com/detail/511937": 1798762852.2398543,
-  "https://risingnepaldaily.com/news/90472": 1798762852.2398543
+  "https://risingnepaldaily.com/news/90472": 1798762852.2398543,
+  "https://risingnepaldaily.com/news/90474": 1798763468.0394795,
+  "https://www.ujyaaloonline.com/detail/135002": 1798763468.0394795,
+  "https://gorkhapatraonline.com/news/234616": 1798763468.0394795
  },
  "queue": [
-  {
-   "title": "कंगोमा १४ हजारमा इबोला संक्रमण, मृतकको संख्या सात हजार नाघ्यो",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511932",
-   "source": "Baahrakhari",
-   "ts": 1798734540,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कंगोमा १४ हजारमा इबोला संक्रमण, मृतकको संख्या सात हजार नाघ्यो",
-   "en": "कंगोमा १४ हजारमा इबोला संक्रमण, मृतकको संख्या सात हजार नाघ्यो",
-   "ne": "कंगोमा १४ हजारमा इबोला संक्रमण, मृतकको संख्या सात हजार नाघ्यो",
-   "imp": 1,
-   "tags": [
-    "Congo",
-    "Ebola",
-    "Health",
-    "इबोला"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "बेनीमा माघदेखि छाप लगाएको मासु बिक्री गरिने",
    "summary": "",
@@ -1479,28 +1452,6 @@
    ],
    "cat": "economy",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "लस एन्जलस ओलम्पिकमा क्रिकेट : पाँच टोली पक्का, एक स्थानका लागि आठ टोली भिड्ने",
-   "summary": "सन् २०२८ मा अमेरिकाको लस एन्जलसमा आयोजना हुने ओलम्पिक खेलकुदमा क्रिकेटतर्फ प्रतिस्पर्धा गर्ने पाँच पुरुष टोलीको टुंगो लागेको छ।",
-   "link": "https://www.setopati.com/sports/cricket/406117",
-   "source": "Setopati",
-   "ts": 1798734660,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "लस एन्जलस ओलम्पिकमा क्रिकेट : पाँच टोली पक्का, एक स्थानका लागि आठ टोली भिड्ने",
-   "en": "लस एन्जलस ओलम्पिकमा क्रिकेट : पाँच टोली पक्का, एक स्थानका लागि आठ टोली भिड्ने",
-   "ne": "लस एन्जलस ओलम्पिकमा क्रिकेट : पाँच टोली पक्का, एक स्थानका लागि आठ टोली भिड्ने",
-   "imp": 1,
-   "tags": [
-    "LosAngelesOlympics",
-    "Cricket"
-   ],
-   "cat": "sports",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -1590,7 +1541,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "Next Nepal Pvt. Ltd. - Software for Local Businesses",
@@ -10336,8 +10287,8 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798762858,
- "pending_since": null,
+ "updated": 1798763470,
+ "pending_since": 1798763468.0394795,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
