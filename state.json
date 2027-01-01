@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/234429": 1798591250.5501084,
-  "https://www.gorkhapatraonline.com/news/234428": 1798591250.5501084,
-  "https://www.gorkhapatraonline.com/news/234427": 1798591250.5501084,
-  "https://www.gorkhapatraonline.com/news/234426": 1798591250.5501084,
   "https://www.setopati.com/social/405973": 1798592484.5394416,
   "https://gorkhapatraonline.com/news/234430": 1798592484.5394416,
   "https://www.ujyaaloonline.com/detail/134944": 1798592484.5394416,
@@ -1433,7 +1429,14 @@
   "https://gorkhapatraonline.com/news/234619": 1798764047.2813907,
   "https://gorkhapatraonline.com/news/234618": 1798764047.2813907,
   "http://english.ratopati.com/story/92519/what-is-the-foreign-currency-exchange-rate-for-today-for-which-country": 1798764047.2813907,
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43MjNydm5xTnZIbkZ4eDgyT0hfUXpqOUQ3ZnFMM1YtbmlrOFVOZ0FWRERwdE9PX3pWcWVONGFQQjdHMlVmcjN2Y083WDlfU3Fl?oc=5": 1798764047.2813907
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43MjNydm5xTnZIbkZ4eDgyT0hfUXpqOUQ3ZnFMM1YtbmlrOFVOZ0FWRERwdE9PX3pWcWVONGFQQjdHMlVmcjN2Y083WDlfU3Fl?oc=5": 1798764047.2813907,
+  "https://www.ujyaaloonline.com/detail/135004": 1798764648.6448503,
+  "https://www.gorkhapatraonline.com/news/234622": 1798764648.6448503,
+  "https://www.gorkhapatraonline.com/news/234619": 1798764648.6448503,
+  "https://www.gorkhapatraonline.com/news/234618": 1798764648.6448503,
+  "https://www.gorkhapatraonline.com/news/234616": 1798764648.6448503,
+  "https://www.gorkhapatraonline.com/news/234615": 1798764648.6448503,
+  "https://risingnepaldaily.com/news/90478": 1798764648.6448503
  },
  "queue": [
   {
@@ -1454,28 +1457,6 @@
     "MeatSale"
    ],
    "cat": "economy",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "निर्वाचन घोषणापत्रअनुसार काम गर्न रविलाई महतोको आग्रह",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511934",
-   "source": "Baahrakhari",
-   "ts": 1798735565,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "निर्वाचन घोषणापत्रअनुसार काम गर्न रविलाई महतोको आग्रह",
-   "en": "निर्वाचन घोषणापत्रअनुसार काम गर्न रविलाई महतोको आग्रह",
-   "ne": "निर्वाचन घोषणापत्रअनुसार काम गर्न रविलाई महतोको आग्रह",
-   "imp": 2,
-   "tags": [
-    "ElectionManifesto",
-    "RaviMahato"
-   ],
-   "cat": "politics",
    "val": 1,
    "teaser": false,
    "hits": 1
@@ -1544,30 +1525,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 4
-  },
-  {
-   "title": "Next Nepal Pvt. Ltd. - Software for Local Businesses",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBFa1ZkWk0wSzVxX0ZnZzZNUm5QZkpPM1hDMnBMODNSVlRRLUVIVVUzR0dPSTZKLVF5OENqY3hTZl9DSWlSbnMzSGJrR3BIRXM?oc=5",
-   "source": "yespress.io",
-   "ts": 1798735395,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Next Nepal Pvt. Ltd. - Software for Local Businesses",
-   "en": "Next Nepal Pvt. Ltd. - Software for Local Businesses",
-   "ne": "Next Nepal Pvt. Ltd. - Software for Local Businesses",
-   "imp": 1,
-   "tags": [
-    "Software",
-    "LocalBusiness",
-    "NextNepal"
-   ],
-   "cat": "tech",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 5
   },
   {
    "title": "क्वारेन्टाइन स्थापनाका लागि प्रधानमन्त्रीलाई ज्ञापनपत्र",
@@ -1705,6 +1663,28 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
+   "hits": 2
+  },
+  {
+   "title": "ManU, Arsenal, Liverpool win in EPL",
+   "summary": "Manchester, jan,1: Manchester United made it back-to-back wins in the Premier League by beating Sunderland 2-0 on Wednes...",
+   "link": "https://risingnepaldaily.com/news/90478",
+   "source": "Rising Nepal",
+   "ts": 1798764459,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "ManU, Arsenal, Liverpool win in EPL",
+   "en": "ManU, Arsenal, Liverpool win in EPL",
+   "ne": "ManU, Arsenal, Liverpool win in EPL",
+   "imp": 1,
+   "tags": [
+    "PremierLeague",
+    "ManU"
+   ],
+   "cat": "sports",
+   "val": 3,
+   "teaser": false,
    "hits": 1
   }
  ],
@@ -10290,7 +10270,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798764049,
+ "updated": 1798764654,
  "pending_since": 1798763468.0394795,
  "fb_blocks": [
   1790350880.4125228,
