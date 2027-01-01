@@ -1528,29 +1528,6 @@
    "hits": 1
   },
   {
-   "title": "सडक खन्ने क्रममा ढुङ्गाले च्यापेर कामदारको मृत्यु",
-   "summary": "अस्मिता सिंखडागोरखा, पुस १७ गते । उत्तरी गोरखाको चुमनुब्री गाउँपालिका -३, पाङसिङमा सडक निर्माणको काम गर्दागर्दै ढुङ्गाको ढिस्कोले च्यापिँदा एक कामदारको ज्यान गएको छ । प्रहरीका अनुस...",
-   "link": "https://gorkhapatraonline.com/news/234694",
-   "source": "Gorkhapatra",
-   "ts": 1798823970,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399200/conversions/Dead425-original.jpg",
-   "lang": "ne",
-   "hl": "सडक खन्ने क्रममा ढुङ्गाले च्यापेर कामदारको मृत्यु",
-   "en": "सडक खन्ने क्रममा ढुङ्गाले च्यापेर कामदारको मृत्यु",
-   "ne": "सडक खन्ने क्रममा ढुङ्गाले च्यापेर कामदारको मृत्यु",
-   "imp": 3,
-   "tags": [
-    "RoadConstruction",
-    "Accident",
-    "पहिरो"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Nepal to deport 27 Chinese nationals for violating tourist visa rules, bars re-entry for six years",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc05xRnNEampndlgwNGFvY0J4clloR0t5a2FLSi13RHJBVW81ckk5RjlYb0RYQUZMMk14aE54S0lwQkN4a3FDcFUxNHNoLVBUM0hjMG8wZTVjSkVWN2VRYnVPYi1oLWhPT2JXc2ppaHlQSDZjT0RTajZsXzI0dV9pam82TlRDdkZvdlZ1dmZwRDFCYTIzT3Y1aGtrQXo5dnM3cWtHTFJhdnlzb2hWbE9uWjdTaVFxQ09IMXEyY0JPeFJrbjBMVnBqWlN0NjJEcERoWm03QXBKWHZHLU1M0gHiAUFVX3lxTE9FTV8temJyVjZPNjdUc1Vna0xqV2kyalk1WGM3YWtoZWlWM0NyN0VldndNU3BRaVZUaEsxaHlkMGcweEV6T09tdmpQUG8waHU0bEZvZ0VSMlVoa3FlekpFeHBnb3JtT3VTaXF3U2VOaTM0T25fdVZ6SllnWTJGd1k3VDRvVmtKYWhERnFCUzQzMmZ3alFZbHpyTkpBc3EtdW5OR2NqZ1dPOVJSNTRBTDJsbmpsYUcxZFVPcC1tdkE0aWhOREdoM1RBYkNtbkp2clZQY1ZkXzR3ZzAzMm1VQ3NEdkE?oc=5",
@@ -1642,17 +1619,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798239051.5262806,
-   "en": "सङ्खुवासभामा किराँत समुदायले मनाए उद्यौली पर्व",
-   "ne": "सङ्खुवासभामा किराँत समुदायले मनाए उद्यौली पर्व",
-   "link": "https://gorkhapatraonline.com/news/233987",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1798239702.0439143,
    "en": "Australian charities raise $20 million for Nepal flood recovery",
@@ -10221,10 +10187,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798844510.825109,
+   "en": "गोरखाको चुमनुब्रीमा सडक खन्ने क्रममा ढुङ्गाले च्यापेर एक कामदारको मृत्यु",
+   "ne": "गोरखाको चुमनुब्रीमा सडक खन्ने क्रममा ढुङ्गाले च्यापेर एक कामदारको मृत्यु",
+   "link": "https://gorkhapatraonline.com/news/234694",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798843873,
- "pending_since": 1798843846.4504373,
+ "updated": 1798844512,
+ "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
