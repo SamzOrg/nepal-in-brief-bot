@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/politics/405982": 1798600254.818357,
-  "https://baahrakhari.com/detail/511756": 1798600254.818357,
-  "http://english.ratopati.com/story/92417/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba": 1798600254.818357,
   "http://english.ratopati.com/story/92418/ministry-of-energy-launches-study-to-establish-electricity-exchange-market": 1798600857.863693,
   "https://baahrakhari.com/detail/511758": 1798600857.863693,
   "https://kathmandupost.com/money/2026/12/30/nepal-puts-nepse-ownership-changes-on-hold-prioritises-internal-reforms": 1798601471.2026696,
@@ -1441,7 +1438,8 @@
   "https://www.gorkhapatraonline.com/news/234646": 1798772479.9724185,
   "https://www.gorkhapatraonline.com/news/234644": 1798772479.9724185,
   "https://www.gorkhapatraonline.com/news/234643": 1798772479.9724185,
-  "https://theannapurnaexpress.com/story/70107": 1798773044.286035
+  "https://theannapurnaexpress.com/story/70107": 1798773044.286035,
+  "http://english.ratopati.com/story/92523/surkhet-karnali-fc-fewer-players-in-the-auction-more-focus-on-the-draft": 1798773650.0953271
  },
  "queue": [
   {
@@ -2463,29 +2461,6 @@
    "hits": 2
   },
   {
-   "title": "पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
-   "summary": "काठमाडौँ, पुस १७ गते । नेपाल आयल निगमले पेट्रोलियम पदार्थ तथा खाना पकाउने एलपी ग्यासको खुद्रा बिक्री मूल्य यथावत राख्ने निर्णय गरेको छ ।इण्डियन आयल कर्पोरेसन (आइओसी)बाट बिहीबार नया...",
-   "link": "https://gorkhapatraonline.com/news/234635",
-   "source": "Gorkhapatra",
-   "ts": 1798767536,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399120/conversions/NOC-768x421-original.jpg",
-   "lang": "ne",
-   "hl": "पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
-   "en": "पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
-   "ne": "पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
-   "imp": 3,
-   "tags": [
-    "FuelPrice",
-    "LPG",
-    "NepalOilCorporation"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 3
-  },
-  {
    "title": "Massive avalanche buries Kashmir village in India, leaving 65 dead",
    "summary": "NEW DELHI: A massive avalanche has killed at least 60 people in a remote village in Indian-administered Kashmir, according to reports. India's Federal Minister Jitendra Singh put the death toll at 65, saying that...",
    "link": "https://english.khabarhub.com/2027/01/581751/",
@@ -2783,17 +2758,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798168254.0844665,
-   "en": "रास्वपा महामन्त्री आचार्यद्वारा डा. केसीका माग गम्भीरतापूर्वक लिन र वार्ता गर्न सरकारलाई आग्रह",
-   "ne": "रास्वपा महामन्त्री आचार्यद्वारा डा. केसीका माग गम्भीरतापूर्वक लिन र वार्ता गर्न सरकारलाई आग्रह",
-   "link": "https://www.setopati.com/politics/405628",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798168859.0136,
    "en": "बालेन्द्र शाह सरकारको कार्यसम्पादनमा ३९.४ प्रतिशत मात्र सफलता, ६०.६ प्रतिशत लक्ष्य अधुरै",
@@ -11373,9 +11337,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798773654.5983622,
+   "en": "नेपाल आयल निगमद्वारा पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
+   "ne": "नेपाल आयल निगमद्वारा पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
+   "link": "https://gorkhapatraonline.com/news/234635",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798773049,
+ "updated": 1798773656,
  "pending_since": 1798772479.9724185,
  "fb_blocks": [
   1790350880.4125228,
