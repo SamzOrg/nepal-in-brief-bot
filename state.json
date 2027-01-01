@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNUw5X25Bd1RPNGNsallsWDhjREdPLUtWem5KSkJ4UkNLQVRuc2tIVl9PWlV4ZmNSWFVob1lWVjRxNzcyTmEyRGlpVy1IaFJNT2JMcUJZMDlBUjhWcDNpWEljSDZmV18tRklsYWlIQXNEUEVHaTZTTmxTVWtvSjRXbjF4TWxwWlZUME5XQUtTbUg0M2tvMk4tYVRCZUJRdGFZb1ZpZ9IBqgFBVV95cUxQeGw2VDlJWm9aeUJvdXZELWdZX01fdW54ZU1hRW9jdmFqY2FuTUVqRmxaTEhyTW5WTHpUb1dJSjB4eUJlMy12OV92TGRNZDNFQktYSUhCS2duRXJfdXVXeTd2SGpQaE1PeHVQampFajlDc1VVQkpfelJyRWVOQkhLaFAtQ1ZFTDNjU0o5U2NjYU9WZ2duOWcxbGdDX2tHRERxMXoxRHdpV1lUdw?oc=5": 1798602052.228539,
   "https://gorkhapatraonline.com/news/234461": 1798602652.4736176,
   "https://theannapurnaexpress.com/story/70061": 1798603854.4438126,
   "https://english.khabarhub.com/2026/30/581534/": 1798603854.4438126,
@@ -1441,7 +1440,8 @@
   "https://baahrakhari.com/detail/511946": 1798774265.295041,
   "https://www.setopati.com/kinmel/business/406125": 1798774265.295041,
   "http://english.ratopati.com/story/92524/2027-welcomed-around-the-world-with-grand-fireworks-and-hopes-for-peace-photos": 1798774846.4026437,
-  "https://theannapurnaexpress.com/story/70112": 1798774846.4026437
+  "https://theannapurnaexpress.com/story/70112": 1798774846.4026437,
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2VSaVFDU2ZySGNCS1JMZUVBZjNQOXFvTHVTLUs5ZERJQnhibUdaQ0dOWXRCclM2dFhvQXgzNlpuWGhLUEwwbnNKYmM4T0RCcHhrN1lQWFdjMDBzRllZTkxweHByVWV3Q3JCSVFWaDVHTGpId3F5U00xa1VoVkt3WVc1bGtWb1ViQkpGODhsTHlBLVJOd0RzNHFmV0xNczZyQzZ0MWowQWx2Rm8?oc=5": 1798775448.061714
  },
  "queue": [
   {
@@ -2575,7 +2575,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Daily Life",
@@ -2985,29 +2985,6 @@
    "hits": 1
   },
   {
-   "title": "नागढुंगा-पिप्लामोड सडक चार दिन दैनिक ५ घण्टा बन्द हुने",
-   "summary": "काठमाडौं-नौबिसे सडकअन्तर्गत नागढुंगा-पिप्लामोड खण्डमा कालोपत्रे गर्ने कामका लागि चार दिन सवारी आवागमन बन्द हुने भएको छ।",
-   "link": "https://www.setopati.com/social/406127",
-   "source": "Setopati",
-   "ts": 1798773420,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "नागढुंगा-पिप्लामोड सडक चार दिन दैनिक ५ घण्टा बन्द हुने",
-   "en": "नागढुंगा-पिप्लामोड सडक चार दिन दैनिक ५ घण्टा बन्द हुने",
-   "ne": "नागढुंगा-पिप्लामोड सडक चार दिन दैनिक ५ घण्टा बन्द हुने",
-   "imp": 3,
-   "tags": [
-    "Nagdhunga",
-    "Traffic",
-    "NaagdhungaPiplamod"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
    "summary": "President Donald Trump has raised US tariffs on Canadian vehicles by another 10%, marking an escalation in a trade war between the two countries, BBC reported. Trump signed a proclamation on Thursday hiking auto tariffs...",
    "link": "https://theannapurnaexpress.com/story/70108",
@@ -3100,17 +3077,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798170078.3759227,
-   "en": "117 Companies Wait for SEBON IPO Approvals to Raise Over Rs71 Billion",
-   "ne": "117 Companies Wait for SEBON IPO Approvals to Raise Over Rs71 Billion",
-   "link": "https://kathmandupost.com/editorial/2026/12/24/why-sebon-needs-to-speed-up-ipo-approvals",
-   "source": "Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798170663.623509,
    "en": "भारतबाट एक्जिम बैंकमार्फत प्राप्त हुने १ खर्ब ८४ अर्ब ऋण परिचालनमा कडा सर्त र चुनौती",
@@ -11690,9 +11656,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798775451.4403808,
+   "en": "नागढुंगा-पिप्लामोड सडक पुस १७ देखि २० गतेसम्म दैनिक ५ घण्टा बन्द हुने",
+   "ne": "नागढुंगा-पिप्लामोड सडक पुस १७ देखि २० गतेसम्म दैनिक ५ घण्टा बन्द हुने",
+   "link": "https://www.setopati.com/social/406127",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798774851,
+ "updated": 1798775452,
  "pending_since": 1798774846.4026437,
  "fb_blocks": [
   1790350880.4125228,
