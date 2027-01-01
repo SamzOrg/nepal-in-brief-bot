@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YYjcwbWdwdm1JMkJkWk0xUlhTbUdLSFVJSHBuMC1td2Y2eHJ0TkNlTU1zWXlCY3BndXg0T1ZrZmg2Q3J2U1Nqb25OcG9aOHdsb2RpVkVoWjM?oc=5": 1798593074.6816099,
-  "https://theannapurnaexpress.com/story/70049": 1798593074.6816099,
   "https://risingnepaldaily.com/news/90413": 1798593646.851945,
   "https://www.ujyaaloonline.com/detail/134945": 1798594269.6640253,
   "https://baahrakhari.com/detail/511748": 1798594269.6640253,
@@ -1780,28 +1778,6 @@
    "hits": 1
   },
   {
-   "title": "निजी रुग्ण उद्योग पुनरुत्थानको तयारी",
-   "summary": "गोरखापत्र समाचारदाता काठमाडौँ, पुस १७ गते । सरकारले निजी क्षेत्रका रुग्ण उद्योगको पहिचान र पुनरुत्थानका लागि तीन सदस्यीय समिति गठन गरेको छ । उद्योग, वाणिज्य तथा आपूर्तिमन्त्री दीपक...",
-   "link": "https://gorkhapatraonline.com/news/234623",
-   "source": "Gorkhapatra",
-   "ts": 1798764454,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399107/conversions/WhatsApp-Image-2026-12-31-at-7.44-original.jpg",
-   "lang": "ne",
-   "hl": "निजी रुग्ण उद्योग पुनरुत्थानको तयारी",
-   "en": "निजी रुग्ण उद्योग पुनरुत्थानको तयारी",
-   "ne": "निजी रुग्ण उद्योग पुनरुत्थानको तयारी",
-   "imp": 3,
-   "tags": [
-    "Industry",
-    "उद्यम"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
    "summary": "काठमाडौँ, पुस १७ गते । जिल्ला न्यायाधीशलाई मेलमिलापकर्ताका रूपमा काम नदिने पक्षमा प्रतिनिधि सभाको कानुन, न्याय तथा मानव अधिकार समिति एकमत देखिएको छ । मेलमिलापसम्बन्धी (दोस्रो संशोध...",
    "link": "https://gorkhapatraonline.com/news/234621",
@@ -1871,17 +1847,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798161060.695464,
-   "en": "सुकुम्बासी र बाढीपीडितलाई माया देखाउनुस्, मलाई होइन: गगन थापा",
-   "ne": "सुकुम्बासी र बाढीपीडितलाई माया देखाउनुस्, मलाई होइन: गगन थापा",
-   "link": "https://www.setopati.com/politics/405622",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798161655.4412642,
    "en": "Stalled Lete-Dhampu Bridge Construction Resumes in Mustang After Seven Years",
@@ -10461,9 +10426,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798766451.2488327,
+   "en": "रुग्ण उद्योग पुनरुत्थान गर्न पूर्वसचिव सुवेदीको संयोजकत्वमा समिति गठन",
+   "ne": "रुग्ण उद्योग पुनरुत्थान गर्न पूर्वसचिव सुवेदीको संयोजकत्वमा समिति गठन",
+   "link": "https://gorkhapatraonline.com/news/234623",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798765861,
+ "updated": 1798766454,
  "pending_since": 1798765847.0069,
  "fb_blocks": [
   1790350880.4125228,
