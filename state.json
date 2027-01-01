@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/kinmel/jewellery/405990": 1798608059.7782493,
-  "https://www.ujyaaloonline.com/detail/134953": 1798608059.7782493,
-  "https://baahrakhari.com/detail/511767": 1798608059.7782493,
-  "https://news.google.com/rss/articles/CBMizwJBVV95cUxNOXRUNVJ5N0toUTNyeVlfOVloUGtQMng5ME42QmttcFFNSnpWR0xyY2M2SmNjbGlMM3hUZFREOEFlbjZyaGluUUJBNUtGTi1USjdqT0ZMRUpoZjZEU2o3d3lqcXNhWkhPOWhGNDJMZnRyXzhoWWk4ZU5fMzdtMlFNbUJ6U2Mxd2NJdWxEYkJRVDFOaGJzV0lQTWxTQ3lPTmpSa2l6eWVLdXdzbmRJM0dyRXRyeFZtS29UbVFYNldKdDJobklPcEZWTmozZTdEajJMNXdWMTVicUhPcGNKRnBhVjREY2VSM0JMTTI1S1NWdmdpTG5Pei10UTAzaWktY29NWGRuRTF3NXdwT2IzZGZYcVpVRXNkdDNWMGRIWHFKX0g1TVk1OWRaYkViZzlnbmYzM0RnT2t5MmRwQ0ZZVkFFekZGTDhpRFdNUFNkNjZMdw?oc=5": 1798608059.7782493,
   "https://baahrakhari.com/detail/511769": 1798608671.4254987,
   "https://baahrakhari.com/detail/511770": 1798608671.4254987,
   "https://english.onlinekhabar.com/dhulikhel-khawa-road-reopens.html": 1798608671.4254987,
@@ -1438,7 +1434,8 @@
   "https://gorkhapatraonline.com/news/234661": 1798780246.1313584,
   "https://english.khabarhub.com/2027/01/581761/": 1798780246.1313584,
   "https://theannapurnaexpress.com/story/70118": 1798780846.1515694,
-  "https://english.khabarhub.com/2027/01/581766/": 1798780846.1515694
+  "https://english.khabarhub.com/2027/01/581766/": 1798780846.1515694,
+  "https://www.setopati.com/social/406124": 1798781467.4876053
  },
  "queue": [
   {
@@ -3602,17 +3599,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798176060.8477354,
-   "en": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
-   "ne": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
-   "link": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
-   "source": "The New York Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798176676.8258276,
    "en": "Smoking fuels heart attacks among young Nepalis, doctors warn",
@@ -12192,9 +12178,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798781471.9637132,
+   "en": "जम्मु-कश्मीरको गुरेज उपत्यकामा हिमपहिरो जाँदा ३१ जनाको मृत्यु, ३१ बेपत्ता",
+   "ne": "जम्मु-कश्मीरको गुरेज उपत्यकामा हिमपहिरो जाँदा ३१ जनाको मृत्यु, ३१ बेपत्ता",
+   "link": "https://www.setopati.com/social/406124",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798780850,
+ "updated": 1798781473,
  "pending_since": 1798779680.0776858,
  "fb_blocks": [
   1790350880.4125228,
