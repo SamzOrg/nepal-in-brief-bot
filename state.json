@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90431": 1798618252.8215284,
-  "https://gorkhapatraonline.com/news/234488": 1798618252.8215284,
   "https://www.ujyaaloonline.com/detail/134960": 1798618856.7200153,
   "https://risingnepaldaily.com/news/90432": 1798618856.7200153,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa21NTXE4eTFZcTk1TVhsQnVCX002dzNmMmRDUGZfZXVCVmpuYUY5NWNZT0FNOGNHeVJ5RVRTc3N1WVBBa1YyRXh6OVJsaFFiemJaWHIzSnVKNHFCT1ZlbW9rYnFxcnJBYVRmbmFIc0wyT1FuQ1N3TGJyYkxuTTM4TDZGM29wUUZLMFY3TjhXeGhRWDZTWGdfbXU2M1ZDRzcwdGN3bnVIT2hCNS1QeWJ6TVE4cllkWF9PYnRz?oc=5": 1798618856.7200153,
@@ -1433,32 +1431,10 @@
   "https://english.onlinekhabar.com/police-arrest-prisoner-who-escaped-during-gen-z-protests.html": 1798791046.192627,
   "https://baahrakhari.com/detail/511981": 1798791046.192627,
   "https://risingnepaldaily.com/news/90500": 1798791046.192627,
-  "https://baahrakhari.com/detail/511979": 1798791046.192627
+  "https://baahrakhari.com/detail/511979": 1798791046.192627,
+  "https://risingnepaldaily.com/news/90504": 1798791641.909036
  },
  "queue": [
-  {
-   "title": "मलेसियन रिंगेटको मूल्य कति छ ?",
-   "summary": "जापानी येन १० को खरिददर नौ रुपैयाँ १८ पैसा र बिक्रीदर नौ रुपैयाँ २२ पैसा, चिनियाँ युआन एकको खरिददर २२ रुपैयाँ ३९ पैसा र बिक्रीदर २२ रुपैयाँ ४८ पैसा तोकिएको छ ।",
-   "link": "https://baahrakhari.com/detail/511938",
-   "source": "Baahrakhari",
-   "ts": 1798762543,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "मलेसियन रिंगेटको मूल्य कति छ ?",
-   "en": "मलेसियन रिंगेटको मूल्य कति छ ?",
-   "ne": "मलेसियन रिंगेटको मूल्य कति छ ?",
-   "imp": 2,
-   "tags": [
-    "MalaysianRinggit",
-    "ExchangeRate",
-    "विदेशीमुद्रा"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
   {
    "title": "ManU, Arsenal, Liverpool win in EPL",
    "summary": "Manchester, jan,1: Manchester United made it back-to-back wins in the Premier League by beating Sunderland 2-0 on Wednes...",
@@ -2812,30 +2788,6 @@
     "MiddleEast"
    ],
    "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit",
-   "summary": "Real Madrid have signed 16-year-old winger JJ Gabriel, the Spanish club said on Thursday, a month after he announced his departure from Manchester United, Reuters reported. British media reported that Gabriel had signed...",
-   "link": "https://theannapurnaexpress.com/story/70115",
-   "source": "Annapurna Express",
-   "ts": 1798762272.4002342,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit",
-   "en": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit",
-   "ne": "Teenager JJ Gabriel joins Real Madrid after Manchester United exit",
-   "imp": 1,
-   "tags": [
-    "JJGabriel",
-    "RealMadrid",
-    "ManchesterUnited",
-    "Football"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4702,28 +4654,6 @@
    "hits": 1
   },
   {
-   "title": "US diplomat urges urgency in search for Americans missing in August floods",
-   "summary": "Kathmandu, January 1 The US Embassy in Nepal has said that recovering and identifying Americans missing in the devastating August floods remains a top priority. In a social media post on Wednesday, the embassy said the...",
-   "link": "https://english.onlinekhabar.com/us-diplomat-urges-urgency.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798789058,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2027/01/958152752_29512205595115737_568663573273444355_n-1024x683.jpg",
-   "lang": "en",
-   "hl": "US diplomat urges urgency in search for Americans missing in August floods",
-   "en": "US diplomat urges urgency in search for Americans missing in August floods",
-   "ne": "US diplomat urges urgency in search for Americans missing in August floods",
-   "imp": 3,
-   "tags": [
-    "AugustFloods",
-    "USDiplomat"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pistol and Bullets Recovered in Tokha, Heroin Seized in Boudha",
    "summary": "Police have recovered a pistol and some rounds of bullets from Tokha in Kathmandu. A team from the District Police...",
    "link": "http://english.ratopati.com/story/92548/a-pistol-and-19-rounds-of-bullets-were-recovered-from-tokha-kathmandu",
@@ -5103,17 +5033,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798186270.3839827,
-   "en": "RSP keeps municipal and ward committees in Madhesh Province",
-   "ne": "RSP keeps municipal and ward committees in Madhesh Province",
-   "link": "https://english.onlinekhabar.com/rsp-decides-not-to-dissolve-party-committees-at-local-and-ward-levels-in-madhesh.html",
-   "source": "Onlinekhabar EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798186856.67569,
    "en": "पाकिस्तानमा अन्त्येष्टिमा आत्मघाती विस्फोट, २७ जनाको मृत्यु",
@@ -13693,9 +13612,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798791647.2778885,
+   "en": "US Diplomat Urges Urgency in Search for Americans Missing in August Floods",
+   "ne": "US Diplomat Urges Urgency in Search for Americans Missing in August Floods",
+   "link": "https://english.onlinekhabar.com/us-diplomat-urges-urgency.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798791050,
+ "updated": 1798791647,
  "pending_since": 1798791046.192627,
  "fb_blocks": [
   1790350880.4125228,
