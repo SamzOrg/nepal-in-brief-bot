@@ -1432,7 +1432,12 @@
   "https://theannapurnaexpress.com/story/70116": 1798779056.6511056,
   "https://baahrakhari.com/detail/511956": 1798779056.6511056,
   "https://www.gorkhapatraonline.com/news/234655": 1798779056.6511056,
-  "https://thehimalayantimes.com/nepal/around-200-students-in-bara-receive-winter-sweaters-through-charity-initiative": 1798779056.6511056
+  "https://thehimalayantimes.com/nepal/around-200-students-in-bara-receive-winter-sweaters-through-charity-initiative": 1798779056.6511056,
+  "https://gorkhapatraonline.com/news/234657": 1798779680.0776858,
+  "https://gorkhapatraonline.com/news/234656": 1798779680.0776858,
+  "https://gorkhapatraonline.com/news/234655": 1798779680.0776858,
+  "https://www.setopati.com/social/406132": 1798779680.0776858,
+  "http://english.ratopati.com/story/92527/earthquake-took-her-legs-flood-took-her-livelihood-12-year-old-sanjumaya-searching-for-a-kingdom": 1798779680.0776858
  },
  "queue": [
   {
@@ -3180,29 +3185,6 @@
    "hits": 1
   },
   {
-   "title": "एनआरएनलाई सेयर बजारमा भित्र्याउने तयारी, के के छन् प्रस्ताव?",
-   "summary": "बोर्डले लगानीकर्ता पहिचान, खाता सञ्चालन, सेयर किनबेच र लगानीको रकम तथा प्रतिफल विदेश लैजानेसम्मका व्यवस्था प्रस्ताव गरेको छ। के छ त मस्यौदामा, कसले र कसरी गर्न पाउँछन् लगानी?",
-   "link": "https://www.setopati.com/kinmel/banking/406113",
-   "source": "Setopati",
-   "ts": 1798775330,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "एनआरएनलाई सेयर बजारमा भित्र्याउने तयारी, के के छन् प्रस्ताव?",
-   "en": "एनआरएनलाई सेयर बजारमा भित्र्याउने तयारी, के के छन् प्रस्ताव?",
-   "ne": "एनआरएनलाई सेयर बजारमा भित्र्याउने तयारी, के के छन् प्रस्ताव?",
-   "imp": 3,
-   "tags": [
-    "NRN",
-    "StockMarket",
-    "शेयरबजार"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "एक्कासि बढ्यो राजीनामा दिने कर्मचारीको संख्या, नौ महिनामा ११ सयले दिए",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511950",
@@ -3269,7 +3251,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Cuba Faces Economic Crisis Amidst US Sanctions, President Calls for Unity",
@@ -3430,7 +3412,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "रुघाखोकी र ज्वरो निको भएपछि फेरि बल्झने समस्या, बेवास्ता नगर्न डाक्टरको सल्लाह",
@@ -3567,7 +3549,7 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Around 200 students in Bara receive winter sweaters through charity initiative",
@@ -3591,20 +3573,55 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "कश्मीरको हिमपहिरोमा ६५ जनाभन्दा बढीको मृत्यु भएको आशंका",
+   "summary": "भारतको जम्मु-कश्मीरस्थित दुर्गम गाउँमा हिमपहिरोले घरहरू पुरिँदा ६५ जनाभन्दा बढीको मृत्यु भएको आशंका गरिएको छ।",
+   "link": "https://www.setopati.com/social/406132",
+   "source": "Setopati",
+   "ts": 1798779420,
+   "weight": 3,
+   "img": null,
+   "lang": "ne",
+   "hl": "कश्मीरको हिमपहिरोमा ६५ जनाभन्दा बढीको मृत्यु भएको आशंका",
+   "en": "कश्मीरको हिमपहिरोमा ६५ जनाभन्दा बढीको मृत्यु भएको आशंका",
+   "ne": "कश्मीरको हिमपहिरोमा ६५ जनाभन्दा बढीको मृत्यु भएको आशंका",
+   "imp": 1,
+   "tags": [
+    "Kashmir",
+    "Avalanche",
+    "हिमपहिरो"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
+  },
+  {
+   "title": "Girl, 12, Faces Ongoing Medical Challenges After Losing Leg in 2015 Earthquake and Family in Recent Flood",
+   "summary": "Rasuwa. Mailung's 12-year-old Sanjumaya Tamang is currently studying in class 6. It is not easy for her to go to...",
+   "link": "http://english.ratopati.com/story/92527/earthquake-took-her-legs-flood-took-her-livelihood-12-year-old-sanjumaya-searching-for-a-kingdom",
+   "source": "Ratopati EN",
+   "ts": 1798779303,
+   "weight": 2,
+   "img": "https://npcdn.ratopati.com/media/news/rashuwa-badhi_lxiwTR6UK6.webp",
+   "lang": "en",
+   "hl": "Girl, 12, Faces Ongoing Medical Challenges After Losing Leg in 2015 Earthquake and Family in Recent Flood",
+   "en": "Girl, 12, Faces Ongoing Medical Challenges After Losing Leg in 2015 Earthquake and Family in Recent Flood",
+   "ne": "Girl, 12, Faces Ongoing Medical Challenges After Losing Leg in 2015 Earthquake and Family in Recent Flood",
+   "imp": 2,
+   "tags": [
+    "Earthquake",
+    "Flood",
+    "Medical"
+   ],
+   "cat": "society",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798174259.1989636,
-   "en": "रोहित पौडेल १९ वर्ष मुनिको महिला विश्वकपको एम्बेसडर नियुक्त",
-   "ne": "रोहित पौडेल १९ वर्ष मुनिको महिला विश्वकपको एम्बेसडर नियुक्त",
-   "link": "https://www.ujyaaloonline.com/detail/134793",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1798174906.0922778,
    "en": "नाइजेरियाका पूर्वकप्तान अहमद मुसा वीरगञ्ज अल स्टार्समा आबद्ध",
@@ -12184,10 +12201,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798779684.9240487,
+   "en": "गैरआवासीय नेपालीलाई सेयर बजारमा भित्र्याउन सेबोनद्वारा मस्यौदा तयार",
+   "ne": "गैरआवासीय नेपालीलाई सेयर बजारमा भित्र्याउन सेबोनद्वारा मस्यौदा तयार",
+   "link": "https://www.setopati.com/kinmel/banking/406113",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798779063,
- "pending_since": null,
+ "updated": 1798779686,
+ "pending_since": 1798779680.0776858,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
