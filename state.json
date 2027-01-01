@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92451/800000-rupees-will-not-build-a-safe-house-reconstruction-grant-should-be-increased-to-at-least-25-million-rupees-chief-minister-thapa-magar": 1798624887.4619346,
   "https://baahrakhari.com/detail/511800": 1798625456.6352792,
   "https://gorkhapatraonline.com/news/234495": 1798625456.6352792,
   "https://www.setopati.com/politics/406014": 1798625456.6352792,
@@ -1398,53 +1397,11 @@
   "https://english.onlinekhabar.com/rpp-parliamentary-party-meeting-held-without-leader-gyanendra-shahi-amendment-bill-approved.html": 1798797674.8236914,
   "https://baahrakhari.com/detail/511991": 1798797674.8236914,
   "https://english.onlinekhabar.com/dr-hem-nath-joshi-appointed-acting-vice-chancellor-of-geta-university.html": 1798797674.8236914,
-  "https://english.onlinekhabar.com/be-humanists-rather-than-feminists.html": 1798797674.8236914
+  "https://english.onlinekhabar.com/be-humanists-rather-than-feminists.html": 1798797674.8236914,
+  "https://baahrakhari.com/detail/511999": 1798798246.2217996,
+  "https://baahrakhari.com/detail/511998": 1798798246.2217996
  },
  "queue": [
-  {
-   "title": "नागरिकका हैरानी हट्दै",
-   "summary": "व्यक्तिगत घटना दर्ता गर्नु राज्यबाट प्रदान गरिने सेवा सुविधा समयमै प्राप्त गर्ने कानुनी आधार हो । यति मात्र होइन, यसबाट व्यक्तिको कानुनी पहिचान कायम हुन्छ, नीति निर्माण तथा योजना त...",
-   "link": "https://gorkhapatraonline.com/news/234642",
-   "source": "Gorkhapatra",
-   "ts": 1798769121,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399127/conversions/sampadakiya-nnew-original.jpg",
-   "lang": "ne",
-   "hl": "नागरिकका हैरानी हट्दै",
-   "en": "नागरिकका हैरानी हट्दै",
-   "ne": "नागरिकका हैरानी हट्दै",
-   "imp": 2,
-   "tags": [
-    "Citizens",
-    "नागरिक"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
-  {
-   "title": "ठगीमुक्त वैदेशिक रोजगारी",
-   "summary": "नेपाल सरकारले शासकीय सुधारका सय कार्यसूची र चालु आर्थिक वर्षको नीति तथा कार्यक्रममार्फत सुशासन, पारदर्शिता, जवाफदेहिता, भ्रष्टाचार नियन्त्रण, नागरिकमैत्री सेवा प्रवाह तथा प्रविधिमा...",
-   "link": "https://gorkhapatraonline.com/news/234641",
-   "source": "Gorkhapatra",
-   "ts": 1798768934,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399126/conversions/544-original.jpg",
-   "lang": "ne",
-   "hl": "ठगीमुक्त वैदेशिक रोजगारी",
-   "en": "ठगीमुक्त वैदेशिक रोजगारी",
-   "ne": "ठगीमुक्त वैदेशिक रोजगारी",
-   "imp": 2,
-   "tags": [
-    "ForeignEmployment",
-    "वैदेशिकरोजगारी"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
-   "hits": 2
-  },
   {
    "title": "Massive avalanche buries Kashmir village in India, leaving 65 dead",
    "summary": "NEW DELHI: A massive avalanche has killed at least 60 people in a remote village in Indian-administered Kashmir, according to reports. India's Federal Minister Jitendra Singh put the death toll at 65, saying that...",
@@ -1535,51 +1492,6 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Syria Seeks to Resume Security Talks With Israel Through Nepal's Foreign Minister",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1tTE1tbFZ2bjNINXNNMnZUd2ZJWmtGTGRGbk5FTXIyNURMN3dnNmVmRDBjazNGSW9IczlF?oc=5",
-   "source": "Howl.Link",
-   "ts": 1798769276,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Syria Seeks to Resume Security Talks With Israel Through Nepal's Foreign Minister",
-   "en": "Syria Seeks to Resume Security Talks With Israel Through Nepal's Foreign Minister",
-   "ne": "Syria Seeks to Resume Security Talks With Israel Through Nepal's Foreign Minister",
-   "imp": 2,
-   "tags": [
-    "Syria",
-    "Israel",
-    "ForeignMinister"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "Nepal Daily Life",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQczQ4bUVNRUdrUDk0T1o5Q0w1NmRxVzhKS1o3dFRLSS04Z2FrbUpPWW5QME44clVBODJRSjRNYUlnRE12TlM5LUZOVmI4NExCc1ZQX3FJNUdMS0k1aF95UFpTNDdvVXBPcnIwRm1Od2o4MUk5THRmdVBLYjBVWXZJVHpvdW5EVzNhOXIyQWh3WXc1V3I4OHF0MXNFZVB1V0hKeklnVWFQWnJjR0E?oc=5",
-   "source": "chronicleonline.com",
-   "ts": 1798769005,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Daily Life",
-   "en": "Nepal Daily Life",
-   "ne": "Nepal Daily Life",
-   "imp": 1,
-   "tags": [
-    "NepalDaily",
-    "Life"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
    "hits": 1
   },
   {
@@ -4594,29 +4506,6 @@
    "hits": 1
   },
   {
-   "title": "CIAA files corruption case against ayurvedic doctor over alleged fake academic certificates",
-   "summary": "Kathmandu, January 1 The Commission for the Investigation of Abuse of Authority (CIAA) has filed a corruption case against an Ayurvedic doctor accused of entering government service using fake academic certificates...",
-   "link": "https://english.onlinekhabar.com/ciaa-files-corruption-case-against-ayurvedic-doctor-over-alleged-fake-academic-certificates.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798796906,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2026/10/Akhtiyar-CIAA-Nepal.jpg",
-   "lang": "en",
-   "hl": "CIAA files corruption case against ayurvedic doctor over alleged fake academic certificates",
-   "en": "CIAA files corruption case against ayurvedic doctor over alleged fake academic certificates",
-   "ne": "CIAA files corruption case against ayurvedic doctor over alleged fake academic certificates",
-   "imp": 3,
-   "tags": [
-    "CIAA",
-    "Corruption",
-    "FakeCertificate"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "२५३१ विन्दुमा नेप्से, कारोबार रकम तीन अर्ब ८९ करोडमा सीमित",
    "summary": "नेप्सेसँगै कारोबार रकम पनि अघिल्लो दिनको तुलनामा घटेको छ।",
    "link": "https://www.setopati.com/kinmel/banking/406168",
@@ -4637,7 +4526,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कार्यव्यवस्था परामर्श समितिको बैठक सोमबार बस्ने",
@@ -4849,17 +4738,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798192902.8342414,
-   "en": "Doctors protest at Tribhuvan University Teaching Hospital demanding urgent action to save Prof Dr Govinda KC, on 15-day hunger strike",
-   "ne": "Doctors protest at Tribhuvan University Teaching Hospital demanding urgent action to save Prof Dr Govinda KC, on 15-day hunger strike",
-   "link": "https://myrepublica.nagariknetwork.com/news/doctors-protest-call-for-urgent-action-to-save-dr-govinda-kc-97-39.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1798193454.8466928,
    "en": "मधेसमा नेकपासँगको सहमति तोडिएको भन्दै एमाले अध्यक्ष ओलीमाथि प्रश्न",
@@ -13439,10 +13317,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798798249.9360182,
+   "en": "CIAA files corruption case against Ayurvedic doctor over fake certificates in Khotang",
+   "ne": "CIAA files corruption case against Ayurvedic doctor over fake certificates in Khotang",
+   "link": "https://english.onlinekhabar.com/ciaa-files-corruption-case-against-ayurvedic-doctor-over-alleged-fake-academic-certificates.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798797681,
- "pending_since": null,
+ "updated": 1798798250,
+ "pending_since": 1798798246.2217996,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
