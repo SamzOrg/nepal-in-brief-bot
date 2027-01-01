@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134955": 1798612848.9772537,
   "https://english.khabarhub.com/2026/30/581552/": 1798613451.5486042,
   "https://gorkhapatraonline.com/news/234480": 1798613451.5486042,
   "https://news.google.com/rss/articles/CBMinAJBVV95cUxQOVhGSk4yeC1xS1BKeFNWN21SQTg4SHVnRGkyeXcyWHNWYVNDS29QTWVGa1pIUVJiVTVUUHdzN0V5RngwQjhpVHRScU9lTjRDdkcyTWlrOUxTZ20yVDd0QldKVlF4dVRSakVueUIyUmlvdjlkZmhyMjZfRjFZR3RXc2NCRFE3cFBKNHZtVHFqY19nUTZwOS1PSnY2cEF2MVZLeHNLYXo3TVBiREYxeVVxMGFZNkp5OFdqYzQ3MzBNNTRhdVFHRVNmNnpkbXhqSnhyYlE5Q0pxeVBkYnU4eXM1V1RFaTJnT3NRYnQ4UW5zZEVubTNOZE1VMll0MFlLQTMtaDZfeVdwUzRaTU9kcjZucEtFYWtmVlVEc3RXWNIBogJBVV95cUxOU25xazNqbHdtSXp2UGk4bEhfNDlzRTFZVkljbmpmUTlVbW5ObmVpRGw0WXRfNzBfLXdwUk9uMUFYZ2JjT2llaWxlVGY5a2VQMndRT1BvRDZoQ0tral80Vmh0MW9pLVU0RHhjcGtJVVJ1dy1LcGhZc1ZvR1NRd1JBbFZSSmoxczJIR3o3R3FSS19YYk5PdVkwTEZHMTdvN1pMaDN6YW1tUlV6WWFTTFdha1k3ZnluWmExZkZCNTRzM3AwbXBwOER3WUdFc3VWeUh2Z1pFU29yYlJTM0QxVFZvLTZlQkZLbnBicFd2R0VIbVlWX3ZIUW8yNmJpRU9HSGJ3T21JdjU5V2IxbG44YjUwajZoZGdSQlU2RXhJZDB3NThVZw?oc=5": 1798613451.5486042,
@@ -1445,7 +1444,11 @@
   "https://www.setopati.com/kinmel/information-technology/406001": 1798785071.0104454,
   "https://english.onlinekhabar.com/avalanche-buries-in-jammu-and-kashmir.html": 1798785647.184663,
   "https://baahrakhari.com/detail/511968": 1798785647.184663,
-  "https://english.khabarhub.com/2027/01/581777/": 1798785647.184663
+  "https://english.khabarhub.com/2027/01/581777/": 1798785647.184663,
+  "http://english.ratopati.com/story/92539/foreign-films-dominate-nepali-box-office-in-2026": 1798786246.7979596,
+  "https://www.setopati.com/kinmel/others/406146": 1798786246.7979596,
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aLWVKNHA3Q3ZIUFNjaDJxRUJwRUxkeFhkLXcydjNWV25vc2o1ZEFlOXgxdkhMU29EWDBPUERURWNkRXVXR1ZKQWZKdm9zNHFtYXFB?oc=5": 1798786246.7979596,
+  "http://english.ratopati.com/story/92540/kashmir-avalanche-update-30-dead-26-still-missing": 1798786246.7979596
  },
  "queue": [
   {
@@ -4036,29 +4039,6 @@
    "hits": 1
   },
   {
-   "title": "Police seize weapon and ammunition in Kathmandu",
-   "summary": "Kathmandu, January 1 Police have recovered a weapon and a large quantity of ammunition in Kathmandu. A team from the District Police Range, Kathmandu, seized the weapon along with more than 20 rounds of ammunition. Only...",
-   "link": "https://english.onlinekhabar.com/police-seize-weapon-in-kathmandu.html",
-   "source": "Onlinekhabar EN",
-   "ts": 1798783887,
-   "weight": 3,
-   "img": "http://english.onlinekhabar.com/wp-content/uploads/2027/01/ktm-district-police-1024x500-1.jpg",
-   "lang": "en",
-   "hl": "Police seize weapon and ammunition in Kathmandu",
-   "en": "Police seize weapon and ammunition in Kathmandu",
-   "ne": "Police seize weapon and ammunition in Kathmandu",
-   "imp": 3,
-   "tags": [
-    "NepalPolice",
-    "Kathmandu",
-    "Seizure"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "Government Revitalizes Public Industries for Sustainability and Growth",
    "summary": "Kathmandu. The government has taken concrete steps to revive, improve management, and ensure the commercial sustainability of public industries that...",
    "link": "http://english.ratopati.com/story/92534/governments-strategy-to-revive-ailing-and-closed-industries-private-partnership-in-jute-mills-collaboration-with-the-military-in-the-textile-industry",
@@ -4171,20 +4151,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Nepal Med e.V., Germany, Donates Health Equipment Worth Rs. 7.71 Million to Trishuli Hospital and Establishes Relief Fund for Flood Victims",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aLWVKNHA3Q3ZIUFNjaDJxRUJwRUxkeFhkLXcydjNWV25vc2o1ZEFlOXgxdkhMU29EWDBPUERURWNkRXVXR1ZKQWZKdm9zNHFtYXFB?oc=5",
+   "source": "Sauraha Online",
+   "ts": 1798785864,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Nepal Med e.V., Germany, Donates Health Equipment Worth Rs. 7.71 Million to Trishuli Hospital and Establishes Relief Fund for Flood Victims",
+   "en": "Nepal Med e.V., Germany, Donates Health Equipment Worth Rs. 7.71 Million to Trishuli Hospital and Establishes Relief Fund for Flood Victims",
+   "ne": "Nepal Med e.V., Germany, Donates Health Equipment Worth Rs. 7.71 Million to Trishuli Hospital and Establishes Relief Fund for Flood Victims",
+   "imp": 3,
+   "tags": [
+    "TrishuliHospital",
+    "HealthEquipment",
+    "FloodRelief"
+   ],
+   "cat": "health",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798180856.9663439,
-   "en": "Siraha Sugarcane Farmers Face Unsold Crops and Low Jaggery Prices Despite Mill Operation",
-   "ne": "Siraha Sugarcane Farmers Face Unsold Crops and Low Jaggery Prices Despite Mill Operation",
-   "link": "http://english.ratopati.com/story/92100/farmers-in-siraha-are-making-sugarcane-in-turpin-after-sugarcane-is-not-sold-photos",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798181454.8934555,
    "en": "सिरहाको चिनी मिलमा किसानले गरे तालाबन्दी",
@@ -12764,9 +12756,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798786251.1594012,
+   "en": "Police seize weapon and over 20 rounds of ammunition in Kathmandu",
+   "ne": "Police seize weapon and over 20 rounds of ammunition in Kathmandu",
+   "link": "https://english.onlinekhabar.com/police-seize-weapon-in-kathmandu.html",
+   "source": "Onlinekhabar EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798785653,
+ "updated": 1798786252,
  "pending_since": 1798785071.0104454,
  "fb_blocks": [
   1790350880.4125228,
