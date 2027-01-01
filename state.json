@@ -1390,7 +1390,12 @@
   "https://gorkhapatraonline.com/news/234685": 1798804265.4317503,
   "https://www.setopati.com/social/406184": 1798804265.4317503,
   "https://baahrakhari.com/detail/512013": 1798804265.4317503,
-  "https://www.setopati.com/art/bollywood/406185": 1798804265.4317503
+  "https://www.setopati.com/art/bollywood/406185": 1798804265.4317503,
+  "https://english.khabarhub.com/2027/01/581808/": 1798804876.0987663,
+  "https://english.khabarhub.com/2027/01/581804/": 1798804876.0987663,
+  "https://kathmandupost.com/world/2027/01/01/israeli-strikes-kill-12-people-in-gaza-palestinian-officials-say": 1798804876.0987663,
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhYXVsYWc3cnE4NzRzSzNSakcyQ3ozVWg4Vzhibi02N196X2xPYXgxN0hwcDVqZkQ4amhUM2pOUnhJWl8yLU1BSU44OXJhUU51RWduSlJaR0VFVThtaFpZYVp5a0JlWTVVU3NaNjJhZ0xmRmQyZUJONUk0VjI?oc=5": 1798804876.0987663,
+  "https://gorkhapatraonline.com/news/234688": 1798804876.0987663
  },
  "queue": [
   {
@@ -3835,7 +3840,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नेताको अनुपस्थितिमा संसदीय दलले निर्णय लिएपछि राप्रपामा विवाद",
@@ -4599,29 +4604,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "Nepal Football League to kick off in Dharan on February 13",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHh5U1lHN1N6eEo1VjIxREgxaG9URzZhNGpoZTI3eFdYQ2VSZXMyR0xibFFaVUV4SExTZUt1aWpPVFFOZ2JyTFp5eGlUbHBmWHdTV24waTRDbWJscEhvQjRrQWNhZkZxYVJVQkNLY2JMdFp1SHd4VXBVY3ZiY2UzMElFeXExeG9QZk9DaGdfc2hPUjU1Q3BSRG14Y9IBXEFVX3lxTE43TWdkS1MwQVVGR0dPVDBrd3pjWG9Ma2xRS2F0cTNSRWtGendyWEhTQTZZeXRNTndmbkV2X1REc2NyTmF5ZzZEbW00UDVoNzRVeE5Dd1VIenpZd195?oc=5",
-   "source": "The Himalayan Times",
-   "ts": 1798803015,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Football League to kick off in Dharan on February 13",
-   "en": "Nepal Football League to kick off in Dharan on February 13",
-   "ne": "Nepal Football League to kick off in Dharan on February 13",
-   "imp": 3,
-   "tags": [
-    "NepalFootballLeague",
-    "Dharan",
-    "Football"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "सांसदहरूलाई नैतिकता सिकाउन खोज्दा खगेन्द्र सुनारमाथि नै उठ्यो प्रश्न!",
@@ -13338,10 +13320,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798804882.9483016,
+   "en": "Nepal Football League to kick off in Dharan on February 13",
+   "ne": "Nepal Football League to kick off in Dharan on February 13",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHh5U1lHN1N6eEo1VjIxREgxaG9URzZhNGpoZTI3eFdYQ2VSZXMyR0xibFFaVUV4SExTZUt1aWpPVFFOZ2JyTFp5eGlUbHBmWHdTV24waTRDbWJscEhvQjRrQWNhZkZxYVJVQkNLY2JMdFp1SHd4VXBVY3ZiY2UzMElFeXExeG9QZk9DaGdfc2hPUjU1Q3BSRG14Y9IBXEFVX3lxTE43TWdkS1MwQVVGR0dPVDBrd3pjWG9Ma2xRS2F0cTNSRWtGendyWEhTQTZZeXRNTndmbkV2X1REc2NyTmF5ZzZEbW00UDVoNzRVeE5Dd1VIenpZd195?oc=5",
+   "source": "The Himalayan Times",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798804272,
- "pending_since": null,
+ "updated": 1798804883,
+ "pending_since": 1798804876.0987663,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
