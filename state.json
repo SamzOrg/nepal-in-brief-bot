@@ -1402,28 +1402,6 @@
    "hits": 1
   },
   {
-   "title": "विराटनगरमा त्रिविको प्रादेशिक दीक्षान्त, दुई हजार १२ विद्यार्थी दीक्षित हुँदै",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511987",
-   "source": "Baahrakhari",
-   "ts": 1798794348,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "विराटनगरमा त्रिविको प्रादेशिक दीक्षान्त, दुई हजार १२ विद्यार्थी दीक्षित हुँदै",
-   "en": "विराटनगरमा त्रिविको प्रादेशिक दीक्षान्त, दुई हजार १२ विद्यार्थी दीक्षित हुँदै",
-   "ne": "विराटनगरमा त्रिविको प्रादेशिक दीक्षान्त, दुई हजार १२ विद्यार्थी दीक्षित हुँदै",
-   "imp": 2,
-   "tags": [
-    "Convocation",
-    "विराटनगर"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सुन्धारास्थित होटेलमा युवतीको मृत्यु प्रकरण : बलात्कारपछि घाँटी थिचेर हत्या भएको प्रहरीको निष्कर्ष",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511990",
@@ -1742,29 +1720,6 @@
    ],
    "cat": "sports",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Mount Everest - Solo Climb, Himalayas, Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0bHZpaEw4azRNblo1MVhYWFg4UDg1T2lHYTRXWTdsTHhMZlIwVW11TXhfOVFrNVNQekNrZnMzWkp2Xy15ZWhrYTYyWjdhQm9hWVNXTG90bUdNSERPZ3JFaTV0dHFFSWxzUllkOHpicHg?oc=5",
-   "source": "Britannica",
-   "ts": 1798794448,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Mount Everest - Solo Climb, Himalayas, Nepal",
-   "en": "Mount Everest - Solo Climb, Himalayas, Nepal",
-   "ne": "Mount Everest - Solo Climb, Himalayas, Nepal",
-   "imp": 1,
-   "tags": [
-    "MountEverest",
-    "Himalayas",
-    "Climbing"
-   ],
-   "cat": "sports",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -3091,29 +3046,6 @@
     "Madhesh",
     "RiceProduction",
     "धान"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Nepal Air Passengers 2026: 12.3 Million in 11 Months",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1MWmVaRl9SWjJXWENVaVAxZDdCdWhlM2lPWEFtbHMtVFI3X3pFWE51dmRxclN2UFplQWo3eEhTV2lnM2Q3am85RDUxX1VjNjlyWjlNQnVFQ2g2M3hydHRUNU5B?oc=5",
-   "source": "Aviation Nepal",
-   "ts": 1798794832,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Air Passengers 2026: 12.3 Million in 11 Months",
-   "en": "Nepal Air Passengers 2026: 12.3 Million in 11 Months",
-   "ne": "Nepal Air Passengers 2026: 12.3 Million in 11 Months",
-   "imp": 3,
-   "tags": [
-    "NepalAirlines",
-    "Tourism",
-    "Aviation"
    ],
    "cat": "economy",
    "val": 3,
@@ -11690,10 +11622,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798823455.6007662,
+   "en": "Nepal Airports Record 12.3M Passengers In First 11 Months Of 2026",
+   "ne": "Nepal Airports Record 12.3M Passengers In First 11 Months Of 2026",
+   "link": "https://aviationnepal.com/nepal-air-passengers-2026/",
+   "source": "Aviation Nepal",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798822913,
- "pending_since": null,
+ "updated": 1798823456,
+ "pending_since": 1798823448.1124063,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
