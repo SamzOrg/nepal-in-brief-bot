@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134950": 1798599066.078875,
-  "https://theannapurnaexpress.com/story/70055": 1798599066.078875,
-  "https://theannapurnaexpress.com/story/70054": 1798599066.078875,
   "https://gorkhapatraonline.com/news/234457": 1798599683.7530394,
   "https://baahrakhari.com/detail/511755": 1798599683.7530394,
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZC12QlNNRVpQTVRmcnkxdzBWWHhndzZsTnVINTlBMkREQl8zZWJ3SUdpLUNrWnFZY0dqTGE1akZaalIybktpYlAtT09FSkxFS2diMjN1d054VzBWUDhlaGMyM3JrQmV0XzlvdVdUNjA1amdqUFJkR3FGNE9TeGZ5amQzWVFCNWJtQjJjRjdPX3dnNW8?oc=5": 1798599683.7530394,
@@ -1448,7 +1445,14 @@
   "https://gorkhapatraonline.com/news/234646": 1798771858.5826116,
   "https://gorkhapatraonline.com/news/234645": 1798771858.5826116,
   "https://gorkhapatraonline.com/news/234644": 1798771858.5826116,
-  "https://gorkhapatraonline.com/news/234643": 1798771858.5826116
+  "https://gorkhapatraonline.com/news/234643": 1798771858.5826116,
+  "https://www.gorkhapatraonline.com/news/234650": 1798772479.9724185,
+  "https://www.gorkhapatraonline.com/news/234649": 1798772479.9724185,
+  "https://www.gorkhapatraonline.com/news/234648": 1798772479.9724185,
+  "https://www.gorkhapatraonline.com/news/234647": 1798772479.9724185,
+  "https://www.gorkhapatraonline.com/news/234646": 1798772479.9724185,
+  "https://www.gorkhapatraonline.com/news/234644": 1798772479.9724185,
+  "https://www.gorkhapatraonline.com/news/234643": 1798772479.9724185
  },
  "queue": [
   {
@@ -2560,7 +2564,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Heavy snow in Ghuchhilekh being cleared",
@@ -2581,29 +2585,6 @@
     "हिमपात"
    ],
    "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "एनएफएलको उद्घाटन खेलमा धरान र ललितपुरले खेल्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511945",
-   "source": "Baahrakhari",
-   "ts": 1798771173,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "एनएफएलको उद्घाटन खेलमा धरान र ललितपुरले खेल्ने",
-   "en": "एनएफएलको उद्घाटन खेलमा धरान र ललितपुरले खेल्ने",
-   "ne": "एनएफएलको उद्घाटन खेलमा धरान र ललितपुरले खेल्ने",
-   "imp": 3,
-   "tags": [
-    "NFL",
-    "Dharan",
-    "Lalitpur"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -2696,7 +2677,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Preparations for month-long bathing intensifying",
@@ -2741,7 +2722,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पोखरीमा डुबेर एक पुरुषको मृत्यु",
@@ -2764,7 +2745,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "हिमपातले सेताम्मे राराक्षेत्र",
@@ -2787,7 +2768,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "'हात्ती मेरो साथी' अभियान",
@@ -2809,7 +2790,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "नयाँ वर्ष सन् २०२७ : पोखरामा रमाउँदै पर्यटक",
@@ -2832,7 +2813,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -11415,10 +11396,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "health"
+  },
+  {
+   "ts": 1798772483.8482816,
+   "en": "एनएफएलको उद्घाटन खेलमा धरान र ललितपुर भिड्ने, फागुन १ देखि सुरु हुने",
+   "ne": "एनएफएलको उद्घाटन खेलमा धरान र ललितपुर भिड्ने, फागुन १ देखि सुरु हुने",
+   "link": "https://baahrakhari.com/detail/511945",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798771865,
- "pending_since": null,
+ "updated": 1798772485,
+ "pending_since": 1798772479.9724185,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
