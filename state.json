@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/art/art-activity/406003": 1798616455.0237038,
-  "https://baahrakhari.com/detail/511779": 1798616455.0237038,
   "https://english.khabarhub.com/2026/30/581563/": 1798617049.75871,
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOUpTRlhFMHM0ZGtmUnNZR25HU0QydVVaTGJTeTlRWFdMNm1zSXg4VkxOb0pzTnZJdWRhZGt6SGNvS0VoNG91eWV1UXlvRzBSV0xVSTNXVUVKVmYwUUpOUzdFT0x2UEh6LTBScjUzOHk5bGVCQVhmYmdMRm5GalZPVksxVnB2M3VjR0ltcFh6bUs0aldUcjRBMDZqYldTWGNYYU1KcWtGZEZQWnJ2Vi04bG1ORmhtV2R5WFdn?oc=5": 1798617049.75871,
   "https://baahrakhari.com/detail/511781": 1798617049.75871,
@@ -1430,7 +1428,9 @@
   "https://www.setopati.com/art/art-activity/406149": 1798789243.9391363,
   "https://kathmandupost.com/money/2027/01/01/nepal-records-highest-ever-tourist-arrivals-in-2026": 1798789243.9391363,
   "https://english.onlinekhabar.com/us-diplomat-urges-urgency.html": 1798789243.9391363,
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9URVNVamFtUFJOR0h0UXdzUnktVXQ0THlQX1pwSkRocWZvTGFpTmpRYS1Eb1NraExKcXdMY3hpWFNmM0ZzVk9jcXZMUUxWanNCdFF4N04xaXZOdldNaU12eHdn?oc=5": 1798789243.9391363
+  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9URVNVamFtUFJOR0h0UXdzUnktVXQ0THlQX1pwSkRocWZvTGFpTmpRYS1Eb1NraExKcXdMY3hpWFNmM0ZzVk9jcXZMUUxWanNCdFF4N04xaXZOdldNaU12eHdn?oc=5": 1798789243.9391363,
+  "https://risingnepaldaily.com/news/90496": 1798789843.8750203,
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVmx3LVB1eG10Vm5Sai05bjYwMjVJWVl0Wl9EVGEwM190MWM0OG5ZWHJPMS1udVY5eFJmbmxvRjB2RjVjQUFiZFc2QWM0UFFzSXdJRElldGRzQndEMmRZQVNySWIzQ21obEJtbE5oTXdyaFM5OVQ0c2ltbGVSNWhXWGkyVkZaNkd6RDVmVXlxbGZvMF9mVFNGaU5B?oc=5": 1798789843.8750203
  },
  "queue": [
   {
@@ -1948,7 +1948,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "यात्रापछि तयार पुस्तक लोकार्पण",
@@ -4343,29 +4343,6 @@
    "hits": 1
   },
   {
-   "title": "Ramraja Prasad Singh Health Sciences University Bill Discussed",
-   "summary": "Kathmandu. The chairperson of the Education, Health and Information Technology Committee, Dr. Ojaswi Sherchan, has proposed making the Health Minister...",
-   "link": "http://english.ratopati.com/story/92544/lets-make-the-health-minister-the-chancellor-of-the-academy-of-health-sciences-and-the-speaker-of-the-assembly-chairman-sherchan",
-   "source": "Ratopati EN",
-   "ts": 1798788426,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/dr-ojaswi-sherchan_o5axiIz9jH.webp",
-   "lang": "en",
-   "hl": "Ramraja Prasad Singh Health Sciences University Bill Discussed",
-   "en": "Ramraja Prasad Singh Health Sciences University Bill Discussed",
-   "ne": "Ramraja Prasad Singh Health Sciences University Bill Discussed",
-   "imp": 3,
-   "tags": [
-    "HealthUniversity",
-    "Bill",
-    "Parliament"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Prisoner who escaped Chitwan jail arrested in Gorkha",
    "summary": "CHITWAN: Police have arrested a prisoner who escaped from Chitwan Prison during the Gen Z protests and unrest in August 2025. The arrested individual has been identified as 26-year-old Subash Tamang of Rapti...",
    "link": "https://english.khabarhub.com/2027/01/581781/",
@@ -4838,17 +4815,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798184472.399131,
-   "en": "डा. गोविन्द केसीको जीवनरक्षाको माग गर्दै चिकित्सक संघद्वारा शिक्षण अस्पतालमा प्रदर्शन",
-   "ne": "डा. गोविन्द केसीको जीवनरक्षाको माग गर्दै चिकित्सक संघद्वारा शिक्षण अस्पतालमा प्रदर्शन",
-   "link": "https://baahrakhari.com/detail/511229",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "health"
-  },
   {
    "ts": 1798185055.3921614,
    "en": "Nepal Electricity Authority Orders 30-Day Cleanup of Wires on Poles",
@@ -13428,9 +13394,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798789846.6165175,
+   "en": "Health Minister Proposed as Chancellor of Ramraja Prasad Singh Health Sciences University",
+   "ne": "Health Minister Proposed as Chancellor of Ramraja Prasad Singh Health Sciences University",
+   "link": "http://english.ratopati.com/story/92544/lets-make-the-health-minister-the-chancellor-of-the-academy-of-health-sciences-and-the-speaker-of-the-assembly-chairman-sherchan",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1798789253,
+ "updated": 1798789847,
  "pending_since": 1798789243.9391363,
  "fb_blocks": [
   1790350880.4125228,
