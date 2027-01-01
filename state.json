@@ -1439,7 +1439,8 @@
   "https://gorkhapatraonline.com/news/234630": 1798767488.0555005,
   "https://kathmandupost.com/national/2027/01/01/lamsal-threatens-contractors-but-defends-army-over-kathmandu-tarai-expressway-delays": 1798767488.0555005,
   "https://gorkhapatraonline.com/news/234629": 1798767488.0555005,
-  "https://gorkhapatraonline.com/news/234628": 1798767488.0555005
+  "https://gorkhapatraonline.com/news/234628": 1798767488.0555005,
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNakE0UWpFN2wzejAwREx6R3p1UG9hR3dtT3N2cDdVVkFrWU9UWXh5WFRXemlnVnhXeDlMcVZoekI0YzVxODd4bWNSVW1oTldQdDd4QnlzZ0hJb3dieG9CcDlYN3lwcE84dnNDd0V3eUkwbzBJV2pGS2dQRjd6aVgwZ2JNVlR4aERCLXNoNnJkaTJ5anYydVF4Z0JuN0RkRm9QYVd2UVptRDc2cjJKWVQ3S2VzdlVvaUpoTDlob0Rn?oc=5": 1798767646.551359
  },
  "queue": [
   {
@@ -1824,28 +1825,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "42 landless squatters to receive land ownership certificates by mid-January",
-   "summary": "BANEPA: Forty-two landless squatter families in Torikhoriya, Ward No. 2 of Panauti Municipality, Kavrepalanchok, are set to receive land ownership certificates by mid-January as part of the first phase of a land...",
-   "link": "https://english.khabarhub.com/2027/01/581743/",
-   "source": "Khabarhub EN",
-   "ts": 1798767369,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2025/05/Land-ownership-certificate-400x220.jpg",
-   "lang": "en",
-   "hl": "42 landless squatters to receive land ownership certificates by mid-January",
-   "en": "42 landless squatters to receive land ownership certificates by mid-January",
-   "ne": "42 landless squatters to receive land ownership certificates by mid-January",
-   "imp": 3,
-   "tags": [
-    "Landless",
-    "Squatters"
-   ],
-   "cat": "society",
-   "val": 3,
    "teaser": false,
    "hits": 1
   },
@@ -10798,10 +10777,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798767650.1574793,
+   "en": "42 landless squatter families in Panauti to get land certificates by mid-January",
+   "ne": "42 landless squatter families in Panauti to get land certificates by mid-January",
+   "link": "https://english.khabarhub.com/2027/01/581743/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798767499,
- "pending_since": null,
+ "updated": 1798767651,
+ "pending_since": 1798767646.551359,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
