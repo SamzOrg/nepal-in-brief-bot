@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234503": 1798633876.3011615,
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcEstNV9mdVNEcUVfZ2VrQ3U3MS0tLUI2T1N1Y0NBN1RZdFp1ekdFZl9PQmU5NVk3Z3d0SFBGdzlSUUwyTG95R0p6ZzBBQm1RVHdJa25SWGsyb2xHMG1aUWFheFNGU2JlUk5EVzJPRktIWUl2NmJSWm1aUDNHc0xjUjZJOGtieVBhaEwxQ1ctb0s?oc=5": 1798633876.3011615,
   "https://www.setopati.com/kinmel/others/406036": 1798634455.4113693,
   "https://baahrakhari.com/detail/511822": 1798635681.3864024,
   "https://www.setopati.com/social/406038": 1798635681.3864024,
@@ -1384,7 +1382,8 @@
   "https://english.khabarhub.com/2027/01/581811/": 1798806665.3979652,
   "https://www.setopati.com/kinmel/medical/406188": 1798806665.3979652,
   "https://baahrakhari.com/detail/512020": 1798806665.3979652,
-  "https://baahrakhari.com/detail/512018": 1798806665.3979652
+  "https://baahrakhari.com/detail/512018": 1798806665.3979652,
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE45VEJuMVdOQ09Tb2FVU2RYTHN1YkpXd2dDaDExYjRmcDNGVnlzWk9GVjBhMlUtTklsQVA1VGtrekIyQlNDcDdLSmZFM3otOW9XZW5XOUxOalZOdmUtMnRYU0k2Mm4td1V3UVBsZEw0ODVBLVVmMmdsZHBYOA?oc=5": 1798807248.835895
  },
  "queue": [
   {
@@ -1409,52 +1408,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Cuba Faces Economic Crisis Amidst US Sanctions, President Calls for Unity",
-   "summary": "Cuba. President Miguel Diaz-Canel has thanked the Cuban people for facing difficult circumstances with patience and determination, calling for greater...",
-   "link": "http://english.ratopati.com/story/92525/cuban-president-urges-unity-amid-us-pressure",
-   "source": "Ratopati EN",
-   "ts": 1798778333,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cuban_president_miguel_diaz-canel_t3hhrngqou_qga2T6N8ez.webp",
-   "lang": "en",
-   "hl": "Cuba Faces Economic Crisis Amidst US Sanctions, President Calls for Unity",
-   "en": "Cuba Faces Economic Crisis Amidst US Sanctions, President Calls for Unity",
-   "ne": "Cuba Faces Economic Crisis Amidst US Sanctions, President Calls for Unity",
-   "imp": 1,
-   "tags": [
-    "Cuba",
-    "USSanctions",
-    "Economy"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Rural roads in Nawalpur to be upgraded",
-   "summary": "By Bomlal Giri,Nawalpur, Jan,1: Rural roads in various hilly areas of Nawalpur district are set to be upgraded within th...",
-   "link": "https://risingnepaldaily.com/news/90495",
-   "source": "Rising Nepal",
-   "ts": 1798778025,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Rural roads in Nawalpur to be upgraded",
-   "en": "Rural roads in Nawalpur to be upgraded",
-   "ne": "Rural roads in Nawalpur to be upgraded",
-   "imp": 2,
-   "tags": [
-    "Nawalpur",
-    "Roads",
-    "Infrastructure"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "पकिस्तानको बलुचिस्तानमा विद्रोहीसँगको झडपमा १८ सैनिकसहित दर्जनौँको मृत्यु",
@@ -1501,29 +1454,6 @@
    "val": 2,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "कक्षा १-३ मा दैनिक पाँच घण्टा १५ मिनेट पठनपाठन प्रस्ताव",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511956",
-   "source": "Baahrakhari",
-   "ts": 1798778160,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कक्षा १-३ मा दैनिक पाँच घण्टा १५ मिनेट पठनपाठन प्रस्ताव",
-   "en": "कक्षा १-३ मा दैनिक पाँच घण्टा १५ मिनेट पठनपाठन प्रस्ताव",
-   "ne": "कक्षा १-३ मा दैनिक पाँच घण्टा १५ मिनेट पठनपाठन प्रस्ताव",
-   "imp": 3,
-   "tags": [
-    "SchoolEducation",
-    "Curriculum",
-    "शिक्षा"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "नेपाली टोपी सांस्कृतिक पहिचानको प्रतीक हो : मुख्यमन्त्री भट्ट",
@@ -2479,30 +2409,6 @@
     "Gold"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सन् २०२६ मा सबैभन्दा धेरै 'ओडीआई' जित्ने नेपाल",
-   "summary": "भारत, इङ्ग्ल्यान्ड, दक्षिण अफ्रिकाजस्ता देशलाई पछि पार्दै नेपालले याे उपलब्धि हासिल गरेकाे हाे ।",
-   "link": "https://www.ujyaaloonline.com/detail/135015",
-   "source": "Ujyaalo",
-   "ts": 1798788060,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/nepali-cricket-team-1797591151.jpg",
-   "lang": "ne",
-   "hl": "सन् २०२६ मा सबैभन्दा धेरै 'ओडीआई' जित्ने नेपाल",
-   "en": "सन् २०२६ मा सबैभन्दा धेरै 'ओडीआई' जित्ने नेपाल",
-   "ne": "सन् २०२६ मा सबैभन्दा धेरै 'ओडीआई' जित्ने नेपाल",
-   "imp": 3,
-   "tags": [
-    "Cricket",
-    "Nepal",
-    "ODI",
-    "नेपाल"
-   ],
-   "cat": "sports",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -4565,29 +4471,6 @@
    "hits": 1
   },
   {
-   "title": "US returns two 200-year-old stolen statues to Nepal",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOSmE4em5pWmw0SHFvc0RGYjV6UUItR1g3VVRTZFZ6dG9sbGhXWjdiUnNCWDNSLUlqbUVRYmhVM0xXYVJEMmo4Yk9CcmlORXIwd2QxMUhDQW90Q2FLN09PMGZ5eHp3RkxzaGc4ZWFDNjU5SmJvZVBXbUEzV3pubEI5NFJKNWdzVnRZN1FXa2FpaW1aZVNBODMwclN3eFhUdUVYdkwtWF8wcG1OM1pNUXhxaHpXTlg3MF9iY0owbHh2LXB3bGVjM05ZOUFBVjByeC1PU0RZSGhBTVRXUjJCaXNISUxBV243aWZNbHJlQ1hyclBvbFF5QkhNWVlxUWFHNEM3TEFNY2ZLQ1F0QlBPaHdXZEU3MjJOeHFzTmk2LUZZSEFvOHo5RTR3MU8tdDlvTnFaM0VIUjZUalp1RVJ6?oc=5",
-   "source": "The Rising Nepal",
-   "ts": 1798791611,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "US returns two 200-year-old stolen statues to Nepal",
-   "en": "US returns two 200-year-old stolen statues to Nepal",
-   "ne": "US returns two 200-year-old stolen statues to Nepal",
-   "imp": 3,
-   "tags": [
-    "StolenStatues",
-    "CulturalHeritage",
-    "Nepal"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Senior Chinese Communist Party Delegation to Visit Nepal, Hold Talks with Key Political Leaders",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDdlUHFfNExBR25nNG1la09ZVlp6NmVnWlNmcVRlX3BHNXlIZEg4eVV0ZWhPWEJ2Q1pBTGMzanhrVEdmeXNmTDZ4Wkx1S2lVQnlIZGVXOGhfOFhTVEJpMnVhRkhjNHRjUmpWb3g3eU9FQkVHZHVJVWN3TkJBM3dOWFlMWjN4aUNvYTFz?oc=5",
@@ -4777,17 +4660,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798201881.349795,
-   "en": "Nepal issues fresh flood warning as water level rises at site of deadly flash flood",
-   "ne": "Nepal issues fresh flood warning as water level rises at site of deadly flash flood",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2piQzA2N2xVd09nTWxKNWwwYmNjQ0tGc0ZyUGlOalBpYkJrS2M2VVpIOWp2SmdVNEpVVGlBeXl6WUlzUTBkUXVlc0gwVFQ4TC02OE82R3czYndMRko2SGpQaE9NVmYxZlhFRlVzUkx0d2NKUElCWGtxZXlxd3hQWXV1VmlIWlpfd1FKTUt0ak9yckFfVlJIaTFmMnBHQkZmcHAwa0VjcV9JeGwteUE?oc=5",
-   "source": "DD News",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798202458.3143504,
    "en": "PM Balen Shah travels to Chitwan as Army Chief Sigdel stays at Kasara Barracks",
@@ -13367,10 +13239,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798807256.8771396,
+   "en": "सन् २०२६ मा नेपालले २६ ओडीआई खेल्दै १८ जीत हासिल गरी सबैभन्दा धेरै जित्ने टोली बन्यो",
+   "ne": "सन् २०२६ मा नेपालले २६ ओडीआई खेल्दै १८ जीत हासिल गरी सबैभन्दा धेरै जित्ने टोली बन्यो",
+   "link": "https://www.ujyaaloonline.com/detail/135015",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798806675,
- "pending_since": null,
+ "updated": 1798807257,
+ "pending_since": 1798807248.835895,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
