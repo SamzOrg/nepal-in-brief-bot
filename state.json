@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90409": 1798590676.1898465,
-  "https://baahrakhari.com/detail/511745": 1798590676.1898465,
   "https://www.gorkhapatraonline.com/news/234429": 1798591250.5501084,
   "https://www.gorkhapatraonline.com/news/234428": 1798591250.5501084,
   "https://www.gorkhapatraonline.com/news/234427": 1798591250.5501084,
@@ -1430,7 +1428,12 @@
   "https://risingnepaldaily.com/news/90472": 1798762852.2398543,
   "https://risingnepaldaily.com/news/90474": 1798763468.0394795,
   "https://www.ujyaaloonline.com/detail/135002": 1798763468.0394795,
-  "https://gorkhapatraonline.com/news/234616": 1798763468.0394795
+  "https://gorkhapatraonline.com/news/234616": 1798763468.0394795,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOF83TjNabHFNZG9YWHhSc0MtR0tOSklWTURNMk5ONmxqX3pseVpOZFlMRzBOLVZZejAwQmh2SC1EbTVWZm5xRkhWTnU2RnBuS0o3OUVablV1RzBDdGNodGY5SUNheTRxT0ZTY0owZUxLTHduMHVkYTNHUS1GRllzTWQtb2V4bllKS2NRR18xb3FCLWxYOWQzS2dFdFQ1c3VSdTJnNFo1bGZtUDAybThtNg?oc=5": 1798764047.2813907,
+  "https://gorkhapatraonline.com/news/234619": 1798764047.2813907,
+  "https://gorkhapatraonline.com/news/234618": 1798764047.2813907,
+  "http://english.ratopati.com/story/92519/what-is-the-foreign-currency-exchange-rate-for-today-for-which-country": 1798764047.2813907,
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43MjNydm5xTnZIbkZ4eDgyT0hfUXpqOUQ3ZnFMM1YtbmlrOFVOZ0FWRERwdE9PX3pWcWVONGFQQjdHMlVmcjN2Y083WDlfU3Fl?oc=5": 1798764047.2813907
  },
  "queue": [
   {
@@ -1541,7 +1544,7 @@
    "cat": "society",
    "val": 2,
    "teaser": false,
-   "hits": 3
+   "hits": 4
   },
   {
    "title": "Next Nepal Pvt. Ltd. - Software for Local Businesses",
@@ -10287,7 +10290,7 @@
    "cat": "disaster"
   }
  ],
- "updated": 1798763470,
+ "updated": 1798764049,
  "pending_since": 1798763468.0394795,
  "fb_blocks": [
   1790350880.4125228,
