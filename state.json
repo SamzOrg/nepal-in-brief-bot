@@ -1381,7 +1381,11 @@
   "https://baahrakhari.com/detail/511999": 1798798246.2217996,
   "https://baahrakhari.com/detail/511998": 1798798246.2217996,
   "https://english.khabarhub.com/2027/01/581790/": 1798798854.8988307,
-  "https://theannapurnaexpress.com/story/70132": 1798798854.8988307
+  "https://theannapurnaexpress.com/story/70132": 1798798854.8988307,
+  "https://www.setopati.com/social/406172": 1798799486.8603554,
+  "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sQkVNX3JjdlRUWjBQNkxEVXFLRS0zZFMwa3oxMHBocUhtU2E1MjR5b1V4SG9IaTZEZ2wwemlUanh4SS1GUWFCOS1pYVdyWGszY2J2VnEtZw?oc=5": 1798799486.8603554,
+  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPclpRXzdvRHEzdWxzX2JzQ0N0TnJ6d1hpTDVoWmNQcDUyZXpPZmZRazBYTFUzdTdURDdyQ1dLdS1xX0NkNVc4dU5nQW1qMVpXU3ZmdENWTE5QZ1BILTZWUnMxdi1pLWVmbmVjRHpqcXVRVW5fYlNDUlpXNHBQOFlaNFFLTkhJYnpTUEE?oc=5": 1798799486.8603554,
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0QzlvbFhKb1hEQlNNOUpaRGZJWkxGb2RNYlQzZG8zOEdjZE8yZHoyZEJkeDlvUmUyQXRzdUhNcFc3ekhTSmx5a2hkd19xQUNWVHNmUQ?oc=5": 1798799486.8603554
  },
  "queue": [
   {
@@ -1543,28 +1547,6 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "'हात्ती मेरो साथी' अभियान",
-   "summary": "बर्दिया समाचारदाता बर्दिया, पुस १७ गते । बर्दिया जिल्लाको मधुवन नगरपालिका-३, धनौरा मुक्त कमैया टोलका प्रकाश चौधरीलाई केही समय पहिलेसम्म हात्तीको डरले रातभरि निद्रा लाग्दैनथ्यो । खा...",
-   "link": "https://gorkhapatraonline.com/news/234644",
-   "source": "Gorkhapatra",
-   "ts": 1798770111,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399131/conversions/234-original.jpg",
-   "lang": "ne",
-   "hl": "'हात्ती मेरो साथी' अभियान",
-   "en": "'हात्ती मेरो साथी' अभियान",
-   "ne": "'हात्ती मेरो साथी' अभियान",
-   "imp": 2,
-   "tags": [
-    "ElephantConservation",
-    "हात्ती"
-   ],
-   "cat": "society",
-   "val": 1,
-   "teaser": true,
    "hits": 2
   },
   {
@@ -3495,30 +3477,6 @@
    "hits": 1
   },
   {
-   "title": "RSP Lawmaker Kamal Subedi Publishes First Parliamentary Report Card, Invites Public Scrutiny",
-   "summary": "KATHMANDU - Rastriya Swatantra Party (RSP) lawmaker Kamal Subedi, representing Dang Constituency No. 3, has released the first report card of his parliamentary term, detailing his legislative and constituency work from...",
-   "link": "https://theannapurnaexpress.com/story/70123",
-   "source": "Annapurna Express",
-   "ts": 1798774266.9998646,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "RSP Lawmaker Kamal Subedi Publishes First Parliamentary Report Card, Invites Public Scrutiny",
-   "en": "RSP Lawmaker Kamal Subedi Publishes First Parliamentary Report Card, Invites Public Scrutiny",
-   "ne": "RSP Lawmaker Kamal Subedi Publishes First Parliamentary Report Card, Invites Public Scrutiny",
-   "imp": 3,
-   "tags": [
-    "RSP",
-    "KamalSubedi",
-    "Parliament",
-    "ReportCard"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Pistol and Bullets Recovered in Tokha, Heroin Seized in Boudha",
    "summary": "Police have recovered a pistol and some rounds of bullets from Tokha in Kathmandu. A team from the District Police...",
    "link": "http://english.ratopati.com/story/92548/a-pistol-and-19-rounds-of-bullets-were-recovered-from-tokha-kathmandu",
@@ -3634,7 +3592,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Tehran to host talks as Trump says no attack 'imminent'",
@@ -4630,28 +4588,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798194069.9277418,
-   "en": "Prachanda says political stability remains uncertain in Nepal",
-   "ne": "Prachanda says political stability remains uncertain in Nepal",
-   "link": "https://english.khabarhub.com/2026/25/580971/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
-  {
-   "ts": 1798194678.9996183,
-   "en": "सरकारले नागरिकको संवैधानिक अधिकार कटौती गर्न खोज्यो : नेता नेपाल",
-   "ne": "सरकारले नागरिकको संवैधानिक अधिकार कटौती गर्न खोज्यो : नेता नेपाल",
-   "link": "https://baahrakhari.com/detail/511248",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798195306.8054216,
    "en": "UML Leader Yogesh Bhattarai Criticizes Koshi Province Government Change Attempt",
@@ -13220,9 +13156,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "education"
+  },
+  {
+   "ts": 1798799493.999354,
+   "en": "RSP Lawmaker Kamal Subedi Publishes First Parliamentary Report Card in Kathmandu",
+   "ne": "RSP Lawmaker Kamal Subedi Publishes First Parliamentary Report Card in Kathmandu",
+   "link": "https://theannapurnaexpress.com/story/70123",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798798861,
+ "updated": 1798799495,
  "pending_since": 1798798246.2217996,
  "fb_blocks": [
   1790350880.4125228,
