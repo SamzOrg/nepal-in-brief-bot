@@ -1,11 +1,5 @@
 {
  "seen": {
-  "https://www.gorkhapatraonline.com/news/234510": 1798642253.0014467,
-  "https://www.gorkhapatraonline.com/news/234509": 1798642253.0014467,
-  "https://www.gorkhapatraonline.com/news/234508": 1798642253.0014467,
-  "https://www.gorkhapatraonline.com/news/234506": 1798642253.0014467,
-  "https://www.gorkhapatraonline.com/news/234505": 1798642253.0014467,
-  "https://www.gorkhapatraonline.com/news/234504": 1798642253.0014467,
   "https://gorkhapatraonline.com/news/234511": 1798642911.0792065,
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQTIzSERjM1hQcmwtZTBSOFhvcTdBMWlTeEROZlFreVZ1aHRpdzlOS2s5bWgtRW55X3h3VHRyaFVHdHVueFFnMTUwR1NxaHdrLTNwSW9icmt0LWxTeWxrTmVKVU1ibTVXZEpBcS1mZ202YXdZaVhWY3FMQU9ubmxPZzZ1N240dldqb3A1UG9NRlk2RFUyeU45bXJUeVNfbnlORHNROWVKSGVGa3ZQMWFSLXlYUzBlNUNFZWd5VNIBwgFBVV95cUxOQ3dXb3RNV2xIUHp5a2QzUVJUMjlQOHJmWko4NXFPbWdyMFlGbnRsY3hEVjVWUG15M18xejktSVVxMDdEMW9xbHFJMnZVeUFDOEdLNHh2Y05yYTR0dk1mb3RvTlc5djZ3N3owclNCRUxERHBhdFdNLWFJekpuTGlOMDFVa2EwMl9GSklNZ1JFUjQwT0h2Q0pQWXpZYWtycEd3T3pQcjBMTXlOMkhxeXVhNVhyNTN3d2M3Y3MtRnhlSzFzUQ?oc=5": 1798642911.0792065,
   "https://baahrakhari.com/detail/511827": 1798642911.0792065,
@@ -1385,7 +1379,10 @@
   "https://baahrakhari.com/detail/512032": 1798814466.3286195,
   "https://theannapurnaexpress.com/story/70136": 1798814466.3286195,
   "https://www.setopati.com/social/406151": 1798814466.3286195,
-  "https://theannapurnaexpress.com/story/70135": 1798814466.3286195
+  "https://theannapurnaexpress.com/story/70135": 1798814466.3286195,
+  "https://english.khabarhub.com/2027/01/581838/": 1798815066.6251419,
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN056Wkk0aF9qUGo0OWs0WWRHc1RxWDBybHZJdTBNZGJrSEZvZHBDbVV5cFUzQkZ2enpBd1RobnlRN3lNZ3pEeUtsVjNpdW5sQjN3cTFGeHNXblpUUTlmN29IOEl3a2FfSVhJS2J2RGE2V1hYVFNXTGhxY0RsbkQwbzZ6Sk11TlVVc2FaZDYyZndMWGZMdXVaOE5VT0JHWUREZjV6Rlc2QVJtOUZoelFhX2NTUQ?oc=5": 1798815066.6251419,
+  "https://baahrakhari.com/detail/512034": 1798815066.6251419
  },
  "queue": [
   {
@@ -1432,52 +1429,6 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "अन्यायविरूद्ध प्रश्न उठाउने कथा 'जिउँदो मान्छे'",
-   "summary": "हास्य-व्यङ्ग्यको शैलीमा प्रस्तुत गरिएको नाटकले अन्याय, कुशासन, विभेद र शक्तिको दुरुपयोगविरुद्ध आवाज उठाउनुपर्ने विषयलाई मुख्य कथावस्तु बनाएको छ।",
-   "link": "https://www.setopati.com/art/ranga-manch/406140",
-   "source": "Setopati",
-   "ts": 1798786229,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "अन्यायविरूद्ध प्रश्न उठाउने कथा 'जिउँदो मान्छे'",
-   "en": "अन्यायविरूद्ध प्रश्न उठाउने कथा 'जिउँदो मान्छे'",
-   "ne": "अन्यायविरूद्ध प्रश्न उठाउने कथा 'जिउँदो मान्छे'",
-   "imp": 2,
-   "tags": [
-    "JiudoManchhe",
-    "Literature",
-    "Book"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "स्वास्थ्य विज्ञान प्रतिष्ठानको सभा अध्यक्षता प्रधानमन्त्रीले होइन, सहकुलपतिले गर्नुपर्छ : कार्की",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/511970",
-   "source": "Baahrakhari",
-   "ts": 1798786236,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "स्वास्थ्य विज्ञान प्रतिष्ठानको सभा अध्यक्षता प्रधानमन्त्रीले होइन, सहकुलपतिले गर्नुपर्छ : कार्की",
-   "en": "स्वास्थ्य विज्ञान प्रतिष्ठानको सभा अध्यक्षता प्रधानमन्त्रीले होइन, सहकुलपतिले गर्नुपर्छ : कार्की",
-   "ne": "स्वास्थ्य विज्ञान प्रतिष्ठानको सभा अध्यक्षता प्रधानमन्त्रीले होइन, सहकुलपतिले गर्नुपर्छ : कार्की",
-   "imp": 3,
-   "tags": [
-    "HealthAcademy",
-    "PrimeMinister",
-    "Education"
-   ],
-   "cat": "education",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3473,29 +3424,6 @@
    "hits": 1
   },
   {
-   "title": "India cites broader engagement with Nepal amid renewed border talks",
-   "summary": "New Delhi says the two countries remain engaged on economic, development and energy cooperation but does not directly address Kathmandu's claim that boundary talks have resumed.",
-   "link": "https://kathmandupost.com/national/2027/01/01/india-cites-broader-engagement-with-nepal-amid-renewed-border-talks",
-   "source": "Kathmandu Post",
-   "ts": 1798805827,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "India cites broader engagement with Nepal amid renewed border talks",
-   "en": "India cites broader engagement with Nepal amid renewed border talks",
-   "ne": "India cites broader engagement with Nepal amid renewed border talks",
-   "imp": 3,
-   "tags": [
-    "India",
-    "Nepal",
-    "BorderTalks"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "शनिबार पाँचखाल सबस्टेसन आसपासका क्षेत्रमा बिजुली जाने",
    "summary": "प्राधिकरणले पुस १८ गते शनिबार बिहान ११ बजेदेखि दिउँसो साढे १२ बजेसम्म विद्युत आपूर्ति अवरुद्ध हुने जनाएको छ।",
    "link": "https://www.setopati.com/kinmel/medical/406188",
@@ -3611,7 +3539,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "विराटनगर जुट मिल सञ्चालन गर्न तीन कम्पनीको चासो",
@@ -4039,17 +3967,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798210257.2169352,
-   "en": "विश्वभर बैंकिङ क्षेत्रमा साइबर आक्रमणको उच्च जोखिम, क्यानडा र भारतका केन्द्रीय बैंकद्वारा सचेत रहन आग्रह",
-   "ne": "विश्वभर बैंकिङ क्षेत्रमा साइबर आक्रमणको उच्च जोखिम, क्यानडा र भारतका केन्द्रीय बैंकद्वारा सचेत रहन आग्रह",
-   "link": "https://baahrakhari.com/detail/511273",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "tech"
-  },
   {
    "ts": 1798210891.0604324,
    "en": "Nepalis to make QR payments in India starting January 1",
@@ -12618,10 +12535,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798815070.3663583,
+   "en": "India cites broad cooperation with Nepal, sidestepping border talks update",
+   "ne": "India cites broad cooperation with Nepal, sidestepping border talks update",
+   "link": "https://kathmandupost.com/national/2027/01/01/india-cites-broader-engagement-with-nepal-amid-renewed-border-talks",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798814470,
- "pending_since": null,
+ "updated": 1798815071,
+ "pending_since": 1798815066.6251419,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
