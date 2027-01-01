@@ -1363,7 +1363,8 @@
   "https://www.gorkhapatraonline.com/news/234691": 1798826864.6319687,
   "https://www.gorkhapatraonline.com/news/234690": 1798826864.6319687,
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQUxCYlhlSTMzVnJGcWJ2QmVHZVNKeVJxU0k1N09TaHlISTRacFFYcFBBdWRqaFBYN2FzQUp0ak1GSGszVE1MeE1FZklnbEcza3BKVXJ6VWtVeER5TlE5a0hpU25SUjhQZXNsRFE1WVM0NVVSX1FuUnRDUU5hYTlzc2xjMmhnUQ?oc=5": 1798827652.0588264,
-  "https://gorkhapatraonline.com/news/234696": 1798827652.0588264
+  "https://gorkhapatraonline.com/news/234696": 1798827652.0588264,
+  "https://www.gorkhapatraonline.com/news/234696": 1798829448.4710653
  },
  "queue": [
   {
@@ -1413,29 +1414,6 @@
    "val": 3,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Khageshwar Joshi from Nepal ranks first in HackerOne's bug bounty; who else made it to the top 10?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMRTVKdF9LSnRvOGFDNC1XblU1NDVDQjFsY2pXbkdRTE1ISldheUZpRHNXcXZTOEhjUFJ6QWFYVEJTMU43N2pDZWdSYkJONXp1RFRZbzc1NHkxcmg3MkdFcDM3T0x0SEJxTmF1LWsyMjNyM1Zj?oc=5",
-   "source": "TechPana",
-   "ts": 1798800234,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Khageshwar Joshi from Nepal ranks first in HackerOne's bug bounty; who else made it to the top 10?",
-   "en": "Khageshwar Joshi from Nepal ranks first in HackerOne's bug bounty; who else made it to the top 10?",
-   "ne": "Khageshwar Joshi from Nepal ranks first in HackerOne's bug bounty; who else made it to the top 10?",
-   "imp": 2,
-   "tags": [
-    "HackerOne",
-    "KhageshwarJoshi",
-    "BugBounty"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "प्रेमिल भावमा सजिएको 'लजालु'मा बरूण र श्रितिका (भिडिओ)",
@@ -2080,28 +2058,6 @@
    "hits": 1
   },
   {
-   "title": "शहीद दशरथ चन्द विश्वविद्यालयको निमित्त उपकुलपतिमा प्राडा जोशी",
-   "summary": "काठमाडौँ, पुस १७ गते। कैलालीको गेटास्थित शहीद दशरथ चन्द स्वास्थ्य विज्ञान विश्वविद्यालय (गेटा विश्वविद्यालय) को निमित्त उपकुलपतिमा प्राडा हेमनाथ जोशी नियुक्त हुनुभएको छ। शिक्षा मन्...",
-   "link": "https://www.gorkhapatraonline.com/news/234683",
-   "source": "Gorkhapatra",
-   "ts": 1798800294,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399187/conversions/joshi-sir-original.jpg",
-   "lang": "ne",
-   "hl": "शहीद दशरथ चन्द विश्वविद्यालयको निमित्त उपकुलपतिमा प्राडा जोशी",
-   "en": "शहीद दशरथ चन्द विश्वविद्यालयको निमित्त उपकुलपतिमा प्राडा जोशी",
-   "ne": "शहीद दशरथ चन्द विश्वविद्यालयको निमित्त उपकुलपतिमा प्राडा जोशी",
-   "imp": 2,
-   "tags": [
-    "DashrathChandUniversity",
-    "PradaJoshi"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "जाडो मौसमलाई लक्षित गर्दै सीजी इलेक्ट्रोनिक्सले ल्यायो एलजी वासिङ मेसिनमा अफर",
    "summary": "",
    "link": "https://baahrakhari.com/detail/512030",
@@ -2581,7 +2537,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -11155,7 +11111,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1798828872,
+ "updated": 1798829450,
  "pending_since": 1798828282.8370554,
  "fb_blocks": [
   1790350880.4125228,
