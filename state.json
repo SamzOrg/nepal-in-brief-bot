@@ -1,17 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234457": 1798599683.7530394,
-  "https://baahrakhari.com/detail/511755": 1798599683.7530394,
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZC12QlNNRVpQTVRmcnkxdzBWWHhndzZsTnVINTlBMkREQl8zZWJ3SUdpLUNrWnFZY0dqTGE1akZaalIybktpYlAtT09FSkxFS2diMjN1d054VzBWUDhlaGMyM3JrQmV0XzlvdVdUNjA1amdqUFJkR3FGNE9TeGZ5amQzWVFCNWJtQjJjRjdPX3dnNW8?oc=5": 1798599683.7530394,
-  "https://www.setopati.com/kinmel/economy/405981": 1798599683.7530394,
-  "http://english.ratopati.com/story/92416/india-successfully-test-fires-pinaka-long-range-guided-rocket": 1798599683.7530394,
-  "https://theannapurnaexpress.com/story/70056": 1798599683.7530394,
-  "https://gorkhapatraonline.com/news/234456": 1798599683.7530394,
-  "https://baahrakhari.com/detail/511754": 1798599683.7530394,
-  "https://gorkhapatraonline.com/news/234455": 1798599683.7530394,
-  "https://gorkhapatraonline.com/news/234453": 1798599683.7530394,
-  "https://gorkhapatraonline.com/news/234452": 1798599683.7530394,
-  "https://gorkhapatraonline.com/news/234451": 1798599683.7530394,
   "https://www.setopati.com/politics/405982": 1798600254.818357,
   "https://baahrakhari.com/detail/511756": 1798600254.818357,
   "http://english.ratopati.com/story/92417/snowfall-and-avalanches-disrupt-life-in-north-india-five-workers-missing-in-chamba": 1798600254.818357,
@@ -1452,7 +1440,8 @@
   "https://www.gorkhapatraonline.com/news/234647": 1798772479.9724185,
   "https://www.gorkhapatraonline.com/news/234646": 1798772479.9724185,
   "https://www.gorkhapatraonline.com/news/234644": 1798772479.9724185,
-  "https://www.gorkhapatraonline.com/news/234643": 1798772479.9724185
+  "https://www.gorkhapatraonline.com/news/234643": 1798772479.9724185,
+  "https://theannapurnaexpress.com/story/70107": 1798773044.286035
  },
  "queue": [
   {
@@ -2064,29 +2053,6 @@
    "hits": 1
   },
   {
-   "title": "Lamsal threatens contractors but defends army over Kathmandu-Tarai Expressway delays",
-   "summary": "With physical progress at just 52 percent after nearly a decade, the minister blames past political leadership, while lawmakers demand scrutiny of delays and spending.",
-   "link": "https://kathmandupost.com/national/2027/01/01/lamsal-threatens-contractors-but-defends-army-over-kathmandu-tarai-expressway-delays",
-   "source": "Kathmandu Post",
-   "ts": 1798753089.042219,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Lamsal threatens contractors but defends army over Kathmandu-Tarai Expressway delays",
-   "en": "Lamsal threatens contractors but defends army over Kathmandu-Tarai Expressway delays",
-   "ne": "Lamsal threatens contractors but defends army over Kathmandu-Tarai Expressway delays",
-   "imp": 3,
-   "tags": [
-    "KathmanduTaraiExpressway",
-    "Lamsal",
-    "NepalArmy"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'सङ्घर्षले बुनेका साझा सपना' सार्वजनिक",
    "summary": "बर्दिया समाचारदाताबर्दिया, पुस १७ गते । बर्दियामा महिलाको सङ्घर्षको कथाका बारेमा लेखिएको पुस्तक 'सङ्घर्षले बुनेका साझा सपना' सार्वजनिक गरिएको छ । लुम्बिनी प्रदेशको कृषि, भूमि व्यवस...",
    "link": "https://gorkhapatraonline.com/news/234629",
@@ -2541,7 +2507,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पूरा भएन स्थानीयको माग",
@@ -2817,17 +2783,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798167686.722897,
-   "en": "Nepali Congress objects to alleged state surveillance on party president Gagan Kumar Thapa",
-   "ne": "Nepali Congress objects to alleged state surveillance on party president Gagan Kumar Thapa",
-   "link": "https://theannapurnaexpress.com/story/69925",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798168254.0844665,
    "en": "रास्वपा महामन्त्री आचार्यद्वारा डा. केसीका माग गम्भीरतापूर्वक लिन र वार्ता गर्न सरकारलाई आग्रह",
@@ -11407,9 +11362,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798773047.7296643,
+   "en": "Minister Lamsal defends army while blaming politicians for Kathmandu-Tarai Expressway delays",
+   "ne": "Minister Lamsal defends army while blaming politicians for Kathmandu-Tarai Expressway delays",
+   "link": "https://kathmandupost.com/national/2027/01/01/lamsal-threatens-contractors-but-defends-army-over-kathmandu-tarai-expressway-delays",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798772485,
+ "updated": 1798773049,
  "pending_since": 1798772479.9724185,
  "fb_blocks": [
   1790350880.4125228,
