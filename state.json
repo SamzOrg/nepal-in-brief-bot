@@ -1860,28 +1860,6 @@
    "hits": 1
   },
   {
-   "title": "शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित",
-   "summary": "सुत्केरी बिदासम्बन्धी व्यवस्थामा परिवर्तन गरेको छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/135006",
-   "source": "Ujyaalo",
-   "ts": 1798766640,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/education_mantralaya_shiksha_wd2MGCqph6.jpg",
-   "lang": "ne",
-   "hl": "शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित",
-   "en": "शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित",
-   "ne": "शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित",
-   "imp": 3,
-   "tags": [
-    "EducationMinistry",
-    "शिक्षा"
-   ],
-   "cat": "education",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "सन् २०२६ मा नेपाली खेलकुद",
    "summary": "काठमाडौँ, पुस १७ गते । एसियाको सबैभन्दा ठुलो खेलकुद मेला एसियाड, विश्वकप टी-२० क्रिकेट र १० औँ राष्ट्रिय खेलकुद आयोजनाको वर्ष भएकाले नेपाली खेलकुदका लागि सन् २०२६ सम्झनलायक रह्यो ।...",
    "link": "https://gorkhapatraonline.com/news/234632",
@@ -2219,17 +2197,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798163450.2295945,
-   "en": "Bagmati Province Faces Bidding Delays in Over 4,300 Infrastructure Projects",
-   "ne": "Bagmati Province Faces Bidding Delays in Over 4,300 Infrastructure Projects",
-   "link": "http://english.ratopati.com/story/92072/break-on-development-budget-in-bagmati-contracts-for-over-4000-projects-halted",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798164084.8667014,
    "en": "काभा महिला भलिबल लिग: नेपाल पुलिसद्वारा कीर्गिस्तान पराजित",
@@ -10809,9 +10776,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "sports"
+  },
+  {
+   "ts": 1798768881.936635,
+   "en": "शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित, सरुवा प्रक्रिया सहज",
+   "ne": "शिक्षा नियमावलीको एघारौँ संशोधन राजपत्रमा प्रकाशित, सरुवा प्रक्रिया सहज",
+   "link": "https://www.ujyaaloonline.com/detail/135006",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "education"
   }
  ],
- "updated": 1798768253,
+ "updated": 1798768882,
  "pending_since": 1798767646.551359,
  "fb_blocks": [
   1790350880.4125228,
