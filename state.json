@@ -1437,32 +1437,10 @@
   "https://www.gorkhapatraonline.com/news/234652": 1798777249.8075514,
   "https://www.gorkhapatraonline.com/news/234651": 1798777249.8075514,
   "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94eVR6cXZnWDZMUGI1QjV2Z0hKOERPS3lKa1J5VnFKZXJYU1ZqeWVuaXlRZjBfb1dCeHl1Q2ZKOUlhTlBtVWhyVGF6ekw1LXNVVnJHbjFB?oc=5": 1798777249.8075514,
-  "https://baahrakhari.com/detail/511955": 1798777891.8613884
+  "https://baahrakhari.com/detail/511955": 1798777891.8613884,
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qazJvLTYxdG95LTZXWUZtYUJVTkJqMkw4SFRXYlhSY1BFVk1rRnVWVnJVdzBfUnB4NVZhMTFuUUJ3bExmR2FhenEwUkRCWmQ4aW9HNGp4TE9MMUx6WWR3VjhxcktucTdhaGtsbHZkOUozdEtSd0xV?oc=5": 1798778443.74296
  },
  "queue": [
-  {
-   "title": "Preserving the past, shaping the future: Narendra Raj Prasai's journey through Nepali literature",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNmw2bFZ5UVVGUUdBSENyLUhBaWgxQWwzR3VaVmVIbEtzYTh6b3I1bUlWbFowMEI3ODFIRHdPSW1YTnFEVlZhUUpUc1c5ajlLZnJMOXFKN2NjeFhfWFVPV1pJeEoxMktMdW16QnVzcmxZUmNIUS01bG00cV9MMFB0OE93NzZfYm9xWGtRdlhwN2RxMGdzNnl2bTIzRmpEaUVkVl82c3o3Tl9DSWFuYWp5OUd1UGxndFRibnhzNlAzdl9wWElySDhNNWtn?oc=5",
-   "source": "Global Voices",
-   "ts": 1798749487,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Preserving the past, shaping the future: Narendra Raj Prasai's journey through Nepali literature",
-   "en": "Preserving the past, shaping the future: Narendra Raj Prasai's journey through Nepali literature",
-   "ne": "Preserving the past, shaping the future: Narendra Raj Prasai's journey through Nepali literature",
-   "imp": 2,
-   "tags": [
-    "NarendraRajPrasai",
-    "NepaliLiterature",
-    "साहित्य"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "'Run for Attire' to connect Basantapur and Patan on International Topi Day",
    "summary": "KATHMANDU: Bringing Nepal's cultural heritage and traditional attire to the streets, a five-kilometre cultural run will connect two historic landmarks, Basantapur Durbar Square and Patan Durbar Square, on the occasion...",
@@ -3249,30 +3227,6 @@
     "कर्मचारी"
    ],
    "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Tourist arrivals surge in Sauraha ahead of English New Year",
-   "summary": "The arrival of tourists has significantly increased in Sauraha, the touristic city of Chitwan district, on the occasion of English New Year. Hotels and restaurants are packed with domestic and foreign tourists arriving...",
-   "link": "https://theannapurnaexpress.com/story/70113",
-   "source": "Annapurna Express",
-   "ts": 1798762272.4002342,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tourist arrivals surge in Sauraha ahead of English New Year",
-   "en": "Tourist arrivals surge in Sauraha ahead of English New Year",
-   "ne": "Tourist arrivals surge in Sauraha ahead of English New Year",
-   "imp": 3,
-   "tags": [
-    "Tourism",
-    "Sauraha",
-    "Chitwan",
-    "पर्यटन"
-   ],
-   "cat": "economy",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -11881,9 +11835,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798778447.4148924,
+   "en": "Tourist arrivals surge in Sauraha of Chitwan for English New Year",
+   "ne": "Tourist arrivals surge in Sauraha of Chitwan for English New Year",
+   "link": "https://theannapurnaexpress.com/story/70113",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798777897,
+ "updated": 1798778448,
  "pending_since": 1798777249.8075514,
  "fb_blocks": [
   1790350880.4125228,
