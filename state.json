@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://english.khabarhub.com/2026/30/581488/": 1798597251.176357,
-  "https://kathmandupost.com/world/2026/12/30/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un": 1798597251.176357,
   "https://english.khabarhub.com/2026/30/581526/": 1798597872.9371367,
   "https://risingnepaldaily.com/news/90420": 1798597872.9371367,
   "https://gorkhapatraonline.com/news/234450": 1798597872.9371367,
@@ -1444,7 +1442,18 @@
   "https://gorkhapatraonline.com/news/234638": 1798769446.1112075,
   "https://gorkhapatraonline.com/news/234637": 1798769446.1112075,
   "https://gorkhapatraonline.com/news/234635": 1798769446.1112075,
-  "https://english.khabarhub.com/2027/01/581708/": 1798770047.2239814
+  "https://english.khabarhub.com/2027/01/581708/": 1798770047.2239814,
+  "https://baahrakhari.com/detail/511944": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234642": 1798770663.7484088,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV29vOEhjWUx0dzRTcVk1Tnp2WEliM3lzZXBsZUhSRm80Y3NrakM3MWFERDhRbmEyY2lNTXkxbWR0MTZuTDg5V2U5ak5ZbzBiYWNlaVJNbXZlUmdaYmZndXREdVlwdzlqLWpVWHV4NWFLTkxWVlFIMkQ0NjFCdFNaaG1KczZfZjNlSjdxRzl0aGVlenBVbEN3LW5iaVZnQ1BZNTgyQUtwRHdIdUtjSVRZ?oc=5": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234641": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234640": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234639": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234638": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234637": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234636": 1798770663.7484088,
+  "https://www.gorkhapatraonline.com/news/234635": 1798770663.7484088,
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaW51c0dLdlZMX2s2LVY0N3dMWkhaWm9UR0FLTGpEWS1BRDg5Tm1kaUtNY1hOUTR6d0daUFd4d2pJMllLM2w3YzJPcElIa010YU1Fb0NWMVItSXJKNENOQV9nLXRjNFlKNnVkLVE4dVdCY081Y1o1ZWl2SDFhTGJIYjkxeERWTU5HMHhaSF9lR0IxaEJBb1hYc9IBnAFBVV95cUxNVjRCV05zRkg3bkYxUGNlMF81SnM0ZENhc1prSENwS3BndEV3c1NTdm5QY3g4SWkyQ0ljVE5LWTZHREVSbHg0SDBSMGdvbWJxNVQzaWJqSVRVTTBMYzdTYmNMNW5paGZ5aGlOWG9TUU5jSHdUN1lzTmFpSVFzM0J6bWlsRDFoYU5fV0JtOVBKZmVCRUh6U0NIRktDOFE?oc=5": 1798770663.7484088
  },
  "queue": [
   {
@@ -1831,7 +1840,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सन् २०२६ मा नेपाली खेलकुद",
@@ -2144,7 +2153,7 @@
    "cat": "crime",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "23 soldiers killed, 45 terrorists killed in Balochistan and Khyber Pakhtunkhwa clashes",
@@ -2189,7 +2198,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "ट्रम्पले भने- क्युबामा अलपत्र अमेरिकी नागरिकको उद्धारको काम भइरहेको छ",
@@ -2304,7 +2313,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Disability Rights Deserve Recognition",
@@ -2418,7 +2427,7 @@
    "cat": "culture",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Opinion | Nepal needs to find a humane way to address the growing presence of monkeys in its cities",
@@ -2444,29 +2453,6 @@
    "hits": 1
   },
   {
-   "title": "Budget set, athletes ready, yet National Para Games remain in limbo",
-   "summary": "Minister Sasmit Pokharel admits para athletes remain in the shadows as the maiden Games stall without a new schedule.",
-   "link": "https://kathmandupost.com/sports/2027/01/01/budget-set-athletes-ready-yet-national-para-games-remain-in-limbo",
-   "source": "Kathmandu Post",
-   "ts": 1798755047.1549082,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Budget set, athletes ready, yet National Para Games remain in limbo",
-   "en": "Budget set, athletes ready, yet National Para Games remain in limbo",
-   "ne": "Budget set, athletes ready, yet National Para Games remain in limbo",
-   "imp": 3,
-   "tags": [
-    "ParaGames",
-    "Sports",
-    "Nepal"
-   ],
-   "cat": "sports",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "चार्टर्ड उडानमार्फत नेपालमा बैठक",
    "summary": "गोरखापत्र समाचारदाताकाठमाडौँ, पुस १७ गते । बैठक, सभा सम्मेलन तथा प्रदर्शनी (माइस) लगायतका पर्यटकीय गतिविधिका लागि नेपाल आउने पर्यटकको सङ्ख्या बढ्न थालेको छ । पछिल्लो समय छिमेकी मुल...",
    "link": "https://gorkhapatraonline.com/news/234639",
@@ -2487,7 +2473,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आजको राशिफल",
@@ -2509,7 +2495,7 @@
    "cat": "society",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "जनादेशसँगै सरकारप्रतिको भरोसा",
@@ -2532,7 +2518,7 @@
    "cat": "politics",
    "val": 1,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पेट्रोलियम पदार्थ र एलपी ग्यासको मूल्य यथावत",
@@ -2555,21 +2541,10 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1798165257.3610551,
-   "en": "Zelensky and Putin say 48-hour Christmas truce holding as allies urge extension",
-   "ne": "Zelensky and Putin say 48-hour Christmas truce holding as allies urge extension",
-   "link": "https://theannapurnaexpress.com/story/69920",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1798165869.7256591,
    "en": "'Taking cooperation to new heights': PM Modi, Nepal PM Shah review progress on key agreements",
@@ -11149,9 +11124,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798770668.5338142,
+   "en": "Nepal's 1st National Para Games Delayed Despite Rs35M Budget Allocation",
+   "ne": "Nepal's 1st National Para Games Delayed Despite Rs35M Budget Allocation",
+   "link": "https://kathmandupost.com/sports/2027/01/01/budget-set-athletes-ready-yet-national-para-games-remain-in-limbo",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798770060,
+ "updated": 1798770671,
  "pending_since": 1798770047.2239814,
  "fb_blocks": [
   1790350880.4125228,
