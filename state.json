@@ -1,9 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRE1FTGdRaDBEb08yNzI3ejVOeG5NWTFYZERjQWM0OVBFQzYxSWh6T3d4VFJvV0x2NGhEWHRJcmZHRFotYlV0UlNuTklwWnZERUxTTkVZa0FmQmZ0dTFJR20xQWx6ejNKVkVjTEY1Q2c2NGl3TVBVSFh1YUNaSDlXY3NFdUFmNTYxUjdvVVdLZW9jVE53TDBrbEpOYTJwcEJLam5nWkhOMjNBakw0M0Vlc0J3?oc=5": 1798596653.102856,
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMEFLeHFLa1BxUHRPZUNxRWRtUjc3d1RWVmNrOXVQY21nUlFpaVRUV3phYVd3cjVhRy1HekdqRURTM0ZreU5FS1Zfc1RTMEFmY0FLODJzTDlwUFVMdlpsOHFZX0diWldRSjk2aEp5Z3FFSjYtNG5mcjh4R0EydGU4akx1ZnZTT252V0FMaXdWQ2lsOUxjMWZpaEw3cU4tZ0h6SlE?oc=5": 1798596653.102856,
-  "https://theannapurnaexpress.com/story/70051": 1798596653.102856,
-  "https://theannapurnaexpress.com/story/70050": 1798596653.102856,
   "https://english.khabarhub.com/2026/30/581488/": 1798597251.176357,
   "https://kathmandupost.com/world/2026/12/30/france-uk-make-rare-break-with-nato-ally-us-over-cuba-strikes-at-un": 1798597251.176357,
   "https://english.khabarhub.com/2026/30/581526/": 1798597872.9371367,
@@ -1447,7 +1443,8 @@
   "https://kathmandupost.com/national/2027/01/01/ex-chief-and-dozens-accused-of-milking-dairy-corporation-of-rs246-million": 1798769446.1112075,
   "https://gorkhapatraonline.com/news/234638": 1798769446.1112075,
   "https://gorkhapatraonline.com/news/234637": 1798769446.1112075,
-  "https://gorkhapatraonline.com/news/234635": 1798769446.1112075
+  "https://gorkhapatraonline.com/news/234635": 1798769446.1112075,
+  "https://english.khabarhub.com/2027/01/581708/": 1798770047.2239814
  },
  "queue": [
   {
@@ -2195,28 +2192,6 @@
    "hits": 1
   },
   {
-   "title": "Sugar mills begin crushing as cane harvest gathers pace",
-   "summary": "By Our Correspondent,Sarlahi, Jan,1: Most sugar mills in the Tarai region have started operations from Wednesday, with f...",
-   "link": "https://risingnepaldaily.com/news/90483",
-   "source": "Rising Nepal",
-   "ts": 1798769042,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Sugar mills begin crushing as cane harvest gathers pace",
-   "en": "Sugar mills begin crushing as cane harvest gathers pace",
-   "ne": "Sugar mills begin crushing as cane harvest gathers pace",
-   "imp": 3,
-   "tags": [
-    "SugarMills",
-    "Agriculture"
-   ],
-   "cat": "economy",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "ट्रम्पले भने- क्युबामा अलपत्र अमेरिकी नागरिकको उद्धारको काम भइरहेको छ",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511943",
@@ -2259,29 +2234,6 @@
     "Dwarikas"
    ],
    "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Opinion | 2026 shook Nepal. The government can make 2027 better",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX2dQdDhnbVVnZzZfUEU5bXh2UkdXS09qTGtUU2taOEMyQWtiLTNVM3JvVzZFZklSMG1naWdidEgtdkJScTByLW03NDUyR1VCNU5FUkQ0ZzN5SnBvbjFhbTFpM21oZE5iQ2Z6TTBVZGFLdThkcEFRMTdkSXlPU1p0NnRVMHBnZDFuZ2hEZFI3WWM5eG1jQldsbnB0Qk9DeXdv?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798767790,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Opinion | 2026 shook Nepal. The government can make 2027 better",
-   "en": "Opinion | 2026 shook Nepal. The government can make 2027 better",
-   "ne": "Opinion | 2026 shook Nepal. The government can make 2027 better",
-   "imp": 3,
-   "tags": [
-    "Nepal",
-    "Politics",
-    "Opinion"
-   ],
-   "cat": "politics",
    "val": 2,
    "teaser": false,
    "hits": 1
@@ -2469,28 +2421,6 @@
    "hits": 1
   },
   {
-   "title": "Make Business Environment Fair",
-   "summary": "Not every business that fails has done something dishonest. Raw materials get costlier; customers disappear or the marke...",
-   "link": "https://risingnepaldaily.com/news/90481",
-   "source": "Rising Nepal",
-   "ts": 1798768063,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Make Business Environment Fair",
-   "en": "Make Business Environment Fair",
-   "ne": "Make Business Environment Fair",
-   "imp": 3,
-   "tags": [
-    "Business",
-    "Economy"
-   ],
-   "cat": "economy",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "Opinion | Nepal needs to find a humane way to address the growing presence of monkeys in its cities",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd3RIaW8zSHBjbW40ZHR4YXJtYjFlc1dXNk5lNlNHZEpicldEOWtJZUJNVnJ4dHJ4aHBvdU52Z2N5TEczbmhHNzJQbUlJbVNYaC1wYlRWWVBuTWN1VFBDaTF0cllhajlwM05mYXlhLUhydzVKdlJ0M0lBV1N0WGMtZGptYzdSZTBnZnpqZDZsWGF2bkg3WUItUngxdWhFbTJGNENJc1NNaFdGenJUdG1ueElQOFBRajdYY3JfeUZvaEU4TDRRQVhGVHJVV1BsZEk?oc=5",
@@ -2629,17 +2559,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798164661.4436154,
-   "en": "Trump to sign bill tightening US AI chip export controls on China, Beijing warns of retaliation",
-   "ne": "Trump to sign bill tightening US AI chip export controls on China, Beijing warns of retaliation",
-   "link": "https://theannapurnaexpress.com/story/69921",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "world"
-  },
   {
    "ts": 1798165257.3610551,
    "en": "Zelensky and Putin say 48-hour Christmas truce holding as allies urge extension",
@@ -11219,10 +11138,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798770057.3839135,
+   "en": "Opinion: Looking back at the political tumult and crises of Nepal in 2026",
+   "ne": "Opinion: Looking back at the political tumult and crises of Nepal in 2026",
+   "link": "https://kathmandupost.com/editorial/2026/12/31/2026-shook-nepal-the-government-can-make-2027-better",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798769457,
- "pending_since": null,
+ "updated": 1798770060,
+ "pending_since": 1798770047.2239814,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
