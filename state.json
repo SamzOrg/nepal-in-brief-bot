@@ -1424,51 +1424,6 @@
    "hits": 1
   },
   {
-   "title": "सञ्जय लीला भन्सालीको फिल्मबाट सार्वजनिक भयो रणवीरको नयाँ लुक",
-   "summary": "'लभ एन्ड वार' हिन्दी, तमिल र तेलुगु भाषामा प्रदर्शन हुनेछ। फिल्म आईम्याक्समा समेत प्रदर्शन गर्ने तयारी छ।",
-   "link": "https://www.setopati.com/art/bollywood/406163",
-   "source": "Setopati",
-   "ts": 1798793400,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "सञ्जय लीला भन्सालीको फिल्मबाट सार्वजनिक भयो रणवीरको नयाँ लुक",
-   "en": "सञ्जय लीला भन्सालीको फिल्मबाट सार्वजनिक भयो रणवीरको नयाँ लुक",
-   "ne": "सञ्जय लीला भन्सालीको फिल्मबाट सार्वजनिक भयो रणवीरको नयाँ लुक",
-   "imp": 1,
-   "tags": [
-    "RanbirKapoor",
-    "Bollywood",
-    "चलचित्र"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "बेलायतमा १८ वर्षमुनिका व्यक्तिका लागि जीवनभर धूम्रपानमा प्रतिबन्ध लागू",
-   "summary": "बेलायत पुस्तागत रूपमा धूम्रपान प्रतिबन्ध लागू गर्ने विश्वकै दोस्रो देश बनेकाे छ ।",
-   "link": "https://www.ujyaaloonline.com/detail/135017",
-   "source": "Ujyaalo",
-   "ts": 1798793160,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/used_cigarette_muHtcQyIZc.jpg",
-   "lang": "ne",
-   "hl": "बेलायतमा १८ वर्षमुनिका व्यक्तिका लागि जीवनभर धूम्रपानमा प्रतिबन्ध लागू",
-   "en": "बेलायतमा १८ वर्षमुनिका व्यक्तिका लागि जीवनभर धूम्रपानमा प्रतिबन्ध लागू",
-   "ne": "बेलायतमा १८ वर्षमुनिका व्यक्तिका लागि जीवनभर धूम्रपानमा प्रतिबन्ध लागू",
-   "imp": 1,
-   "tags": [
-    "SmokingBan",
-    "बेलायत"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "विराटनगरमा त्रिविको प्रादेशिक दीक्षान्त, दुई हजार १२ विद्यार्थी दीक्षित हुँदै",
    "summary": "",
    "link": "https://baahrakhari.com/detail/511987",
@@ -2157,29 +2112,6 @@
     "राप्रपा"
    ],
    "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Two Arrested for Aiding Murder Suspect in Kathmandu Hotel",
-   "summary": "Kathmandu. Have you ever lent your vehicle to someone you trust? Or booked a hotel room in your name for...",
-   "link": "http://english.ratopati.com/story/92558/sundhara-incident-two-more-people-trapped-after-dhirendra-bam-was-given-a-motorcycle-and-booked-a-hotel-room",
-   "source": "Ratopati EN",
-   "ts": 1798800978,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/cr_zjfmTHWsb4.webp",
-   "lang": "en",
-   "hl": "Two Arrested for Aiding Murder Suspect in Kathmandu Hotel",
-   "en": "Two Arrested for Aiding Murder Suspect in Kathmandu Hotel",
-   "ne": "Two Arrested for Aiding Murder Suspect in Kathmandu Hotel",
-   "imp": 3,
-   "tags": [
-    "Murder",
-    "Kathmandu",
-    "HotelCrime"
-   ],
-   "cat": "crime",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3188,17 +3120,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798216856.572117,
-   "en": "अर्घाखाँचीमा जिप दुर्घटना हुँदा चालकसहित दुई जनाको मृत्यु",
-   "ne": "अर्घाखाँचीमा जिप दुर्घटना हुँदा चालकसहित दुई जनाको मृत्यु",
-   "link": "https://www.setopati.com/social/405684",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798217466.0281188,
    "en": "Nepal one step away from 2027 ODI World Cup with new qualifier format",
@@ -11767,9 +11688,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798822250.008762,
+   "en": "Two Arrested in Kathmandu for Aiding Murder Suspect",
+   "ne": "Two Arrested in Kathmandu for Aiding Murder Suspect",
+   "link": "http://english.ratopati.com/story/92558/sundhara-incident-two-more-people-trapped-after-dhirendra-bam-was-given-a-motorcycle-and-booked-a-hotel-room",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798821649,
+ "updated": 1798822250,
  "pending_since": 1798821067.219997,
  "fb_blocks": [
   1790350880.4125228,
