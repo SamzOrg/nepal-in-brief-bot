@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511831": 1798653696.2141442,
-  "https://gorkhapatraonline.com/news/234520": 1798653696.2141442,
   "https://www.gorkhapatraonline.com/news/234520": 1798656051.8903663,
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMEMyOTZ6REJaa05uY1gzZk04LWcwUXFiaHRNSTdDLTZrbUd4Mk9WZ3U3TVBCZENkdzctTkI0ZWhyNHo1UE1wSGdLa3VHLXZpcmMxR1VDcUdzUmE2aHhfT0JkY05KMWZlNjJIQm5JNWQ0X3liY3JEZFdyTTQwN3gzTTc2WjZOM2xPNFd4T0w5YUE0UlRnak5B?oc=5": 1798656051.8903663,
   "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQ2Q2ZHUwVUhpbzkxYlN0VF9tRG9xU0lOQUI0cC04YURDOERCLXRPemUzWWpjcEkxTjJfblJzbGxTSE01eUpWbzZmR05YZUdjcmdTeTBzNlJ6b19GNTR2bUYtNjhDaUJuVXhhRGp6bTB0b2lEdmhCUk45dGxsUXNPU3VtdVRTNVFWZDVtbzFXMWhwRTdONGoxSXFlc21UTUQzWnRfdzkxZkh3elBsbVZxZjRsbmR6RzNoWlJ0ejNHekJ0Rmp2ejRDUXpUcDlvaVE?oc=5": 1798656051.8903663,
@@ -1362,7 +1360,13 @@
   "https://gorkhapatraonline.com/news/234695": 1798825250.523508,
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOUxYWWlLeHJZMllIWTRXd0ZHc1hIaExqRXVLZzJUWTNqaDM3MVZETGF1Tk1YU1BpVWVmdi1zZEEtX0JLLUx6NnlBQ2hvTHB0Wi13R3FHTkR2dm1jUGVMek9wYklUM0lYc3BsMV9EZ0lHUXVzazFaemN4dk1oQXZicVdURTAzNXVXaTVfZ05uQUpwdXVZSXVtbFdPWGNsNnVUX0NYZkhKazJRNVVwaHc?oc=5": 1798825250.523508,
   "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc05xRnNEampndlgwNGFvY0J4clloR0t5a2FLSi13RHJBVW81ckk5RjlYb0RYQUZMMk14aE54S0lwQkN4a3FDcFUxNHNoLVBUM0hjMG8wZTVjSkVWN2VRYnVPYi1oLWhPT2JXc2ppaHlQSDZjT0RTajZsXzI0dV9pam82TlRDdkZvdlZ1dmZwRDFCYTIzT3Y1aGtrQXo5dnM3cWtHTFJhdnlzb2hWbE9uWjdTaVFxQ09IMXEyY0JPeFJrbjBMVnBqWlN0NjJEcERoWm03QXBKWHZHLU1M0gHiAUFVX3lxTE9FTV8temJyVjZPNjdUc1Vna0xqV2kyalk1WGM3YWtoZWlWM0NyN0VldndNU3BRaVZUaEsxaHlkMGcweEV6T09tdmpQUG8waHU0bEZvZ0VSMlVoa3FlekpFeHBnb3JtT3VTaXF3U2VOaTM0T25fdVZ6SllnWTJGd1k3VDRvVmtKYWhERnFCUzQzMmZ3alFZbHpyTkpBc3EtdW5OR2NqZ1dPOVJSNTRBTDJsbmpsYUcxZFVPcC1tdkE0aWhOREdoM1RBYkNtbkp2clZQY1ZkXzR3ZzAzMm1VQ3NEdkE?oc=5": 1798825250.523508,
-  "https://gorkhapatraonline.com/news/234693": 1798825250.523508
+  "https://gorkhapatraonline.com/news/234693": 1798825250.523508,
+  "https://www.gorkhapatraonline.com/news/234695": 1798826864.6319687,
+  "https://www.gorkhapatraonline.com/news/234694": 1798826864.6319687,
+  "https://www.gorkhapatraonline.com/news/234693": 1798826864.6319687,
+  "https://www.gorkhapatraonline.com/news/234692": 1798826864.6319687,
+  "https://www.gorkhapatraonline.com/news/234691": 1798826864.6319687,
+  "https://www.gorkhapatraonline.com/news/234690": 1798826864.6319687
  },
  "queue": [
   {
@@ -2691,7 +2695,7 @@
    "cat": "politics",
    "val": 2,
    "teaser": true,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Today's News in a Nutshell",
@@ -2736,7 +2740,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सञ्चारमन्त्रीद्वारा ककनीको पूर्वाधार विकासबारे स्थानीयसँग छलफल",
@@ -2760,7 +2764,7 @@
    "cat": "politics",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "बारामा मधेस प्रदेशकै बढी धान उत्पादन",
@@ -2807,7 +2811,7 @@
    "cat": "disaster",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "सरकारी निर्माण कम्पनीमार्फत भञ्ज्याङ-बेलासे सडक बन्ने",
@@ -2830,7 +2834,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Nepal Records Highest-Ever Tourist Arrivals in 2026; India Remains Top Source Market",
@@ -2899,7 +2903,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
@@ -11473,7 +11477,7 @@
    "cat": "economy"
   }
  ],
- "updated": 1798826483,
+ "updated": 1798826867,
  "pending_since": 1798825846.7355015,
  "fb_blocks": [
   1790350880.4125228,
