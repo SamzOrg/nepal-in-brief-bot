@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234461": 1798602652.4736176,
   "https://theannapurnaexpress.com/story/70061": 1798603854.4438126,
   "https://english.khabarhub.com/2026/30/581534/": 1798603854.4438126,
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQk04X2F4bzFaM3lvdzhyLThIejdWaVVRWWtyS1pkWUswZ0VIR1RpNnBVVHBXT1FESUNLcENLWXNOa28wc0pFdDIzM1kzZDVuWFFXbVRLY0JfZTg1djN6cDd2czg1cTI2Vl91SFFfTkt0WkxKMTctTHJtTW50blhGcUtIVGlmUlR1cWc?oc=5": 1798603854.4438126,
@@ -2645,29 +2644,6 @@
    "hits": 1
   },
   {
-   "title": "सञ्चालन नहुँदै भत्कियो भ्यु टावर",
-   "summary": "बाजुरा समाचारदाताबाजुरा, पुस १७ गते । बाजुराको बुढीगङ्गा नगरपालिका-४, बार्जुकोटमा निर्माण गरिएको बार्जुकोट भ्यु टावर सञ्चालन नहुँदै भत्किन थालेको छ । आन्तरिक तथा बाह्य पर्यटकलाई भि...",
-   "link": "https://gorkhapatraonline.com/news/234648",
-   "source": "Gorkhapatra",
-   "ts": 1798771483,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399135/conversions/4433-original.jpg",
-   "lang": "ne",
-   "hl": "सञ्चालन नहुँदै भत्कियो भ्यु टावर",
-   "en": "सञ्चालन नहुँदै भत्कियो भ्यु टावर",
-   "ne": "सञ्चालन नहुँदै भत्कियो भ्यु टावर",
-   "imp": 3,
-   "tags": [
-    "ViewTower",
-    "Corruption",
-    "भ्यूटावर"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "पोखरीमा डुबेर एक पुरुषको मृत्यु",
    "summary": "लीलाराज खड्काझापा, पुस १७ गते । झापामा पोखरीमा डुबेर एक पुरुषको मृत्यु भएको छ । भद्रपुर नगरपालिका-४ लुरुङ टोलस्थित जनकल्याण आधारभूत विद्यालयको पोखरीमा डुबेर स्थानीय ५७ वर्षीय शुकबह...",
    "link": "https://gorkhapatraonline.com/news/234647",
@@ -3077,17 +3053,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798170663.623509,
-   "en": "भारतबाट एक्जिम बैंकमार्फत प्राप्त हुने १ खर्ब ८४ अर्ब ऋण परिचालनमा कडा सर्त र चुनौती",
-   "ne": "भारतबाट एक्जिम बैंकमार्फत प्राप्त हुने १ खर्ब ८४ अर्ब ऋण परिचालनमा कडा सर्त र चुनौती",
-   "link": "https://baahrakhari.com/detail/511199",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798171323.4968562,
    "en": "Minister Timilsina pledges land ownership certificates for landless families in Dailekh",
@@ -11667,9 +11632,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "society"
+  },
+  {
+   "ts": 1798776105.0517573,
+   "en": "बाजुराको बार्जुकोट भ्यु टावर सञ्चालन नहुँदै भत्किन थाल्यो",
+   "ne": "बाजुराको बार्जुकोट भ्यु टावर सञ्चालन नहुँदै भत्किन थाल्यो",
+   "link": "https://gorkhapatraonline.com/news/234648",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798775452,
+ "updated": 1798776107,
  "pending_since": 1798774846.4026437,
  "fb_blocks": [
   1790350880.4125228,
