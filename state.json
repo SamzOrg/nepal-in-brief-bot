@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://www.setopati.com/social/406005": 1798617687.5412188,
-  "https://baahrakhari.com/detail/511782": 1798617687.5412188,
-  "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wcWFVNy1DU1gzOVRxSnJsS09GVk40MjlKSEcwS3J2eDZfbVEtT0g4Y2FHR1hrTGZzdVE5V0lqcnhOSU1TUkxndWNIMGpubk51Wm01UE9wTVpFZmZiSi14MTlqb29tTnpZeWRDNkpOTnBERDVZWDJoX1BLONIBe0FVX3lxTE1FNE5QV3J1MWE2OXltMXpJRjZvX2thVmEtRHdMTC1kWENkaUhsZXlaWGs5aWlGV1RuSkw3SkNsZjRHVmlNNTdiLUZWZTRBT0VuNHhWWVJVSTNOWlo2M3pSV0FjeFlxNkNLZmstMWhzWVBKeXM4c3UwRFg5WQ?oc=5": 1798617687.5412188,
   "https://risingnepaldaily.com/news/90431": 1798618252.8215284,
   "https://gorkhapatraonline.com/news/234488": 1798618252.8215284,
   "https://www.ujyaaloonline.com/detail/134960": 1798618856.7200153,
@@ -1430,7 +1427,13 @@
   "https://baahrakhari.com/detail/511977": 1798790476.410374,
   "https://gorkhapatraonline.com/news/234671": 1798790476.410374,
   "http://english.ratopati.com/story/92545/construction-entrepreneurs-object-to-government-introducing-new-standards-in-hachuwa": 1798790476.410374,
-  "https://gorkhapatraonline.com/news/234670": 1798790476.410374
+  "https://gorkhapatraonline.com/news/234670": 1798790476.410374,
+  "https://risingnepaldaily.com/news/90501": 1798791046.192627,
+  "http://english.ratopati.com/story/92549/flood-and-earthquake-reconstruction-investment-conference-to-be-held-within-march-to-raise-resources": 1798791046.192627,
+  "https://english.onlinekhabar.com/police-arrest-prisoner-who-escaped-during-gen-z-protests.html": 1798791046.192627,
+  "https://baahrakhari.com/detail/511981": 1798791046.192627,
+  "https://risingnepaldaily.com/news/90500": 1798791046.192627,
+  "https://baahrakhari.com/detail/511979": 1798791046.192627
  },
  "queue": [
   {
@@ -1454,29 +1457,6 @@
    "cat": "economy",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "December witnesses warmer nights",
-   "summary": "Kathmandu, Jan,1: Most weather stations across Nepal recorded lower daytime temperatures and higher nighttime temperatur...",
-   "link": "https://risingnepaldaily.com/news/90473",
-   "source": "Rising Nepal",
-   "ts": 1798762203,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "December witnesses warmer nights",
-   "en": "December witnesses warmer nights",
-   "ne": "December witnesses warmer nights",
-   "imp": 1,
-   "tags": [
-    "Weather",
-    "Climate",
-    "December"
-   ],
-   "cat": "world",
-   "val": 1,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -4297,30 +4277,6 @@
    "hits": 1
   },
   {
-   "title": "Prisoner who escaped Chitwan jail arrested in Gorkha",
-   "summary": "CHITWAN: Police have arrested a prisoner who escaped from Chitwan Prison during the Gen Z protests and unrest in August 2025. The arrested individual has been identified as 26-year-old Subash Tamang of Rapti...",
-   "link": "https://english.khabarhub.com/2027/01/581781/",
-   "source": "Khabarhub EN",
-   "ts": 1798788405,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2025/09/pakrau-khabarhub-400x220.jpeg",
-   "lang": "en",
-   "hl": "Prisoner who escaped Chitwan jail arrested in Gorkha",
-   "en": "Prisoner who escaped Chitwan jail arrested in Gorkha",
-   "ne": "Prisoner who escaped Chitwan jail arrested in Gorkha",
-   "imp": 3,
-   "tags": [
-    "ChitwanJail",
-    "Prisoner",
-    "Gorkha",
-    "Police"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "स्वास्थ्य विज्ञान प्रतिष्ठानको कुलपति र सभाको अध्यक्ष स्वास्थ्य मन्त्रीलाई बनाऔंः सभापति शेरचन",
    "summary": "शिक्षा, स्वास्थ्य तथा सूचना प्रविधि समितिका सभापति डा. ओजश्वी शेरचनले रामराजाप्रसाद सिंह स्वास्थ्य विज्ञान प्रतिष्ठानको कुलपति र सभाको अध्यक्ष स्वास्थ्य मन्त्रीलाई बनाउन प्रस्ताव गरेकी छन्।",
    "link": "https://www.setopati.com/politics/406155",
@@ -5121,20 +5077,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "जापानमा नयाँ वर्षको पहिलो दिन आगलागी, सातजनाको मृत्यु",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511979",
+   "source": "Baahrakhari",
+   "ts": 1798790479,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "जापानमा नयाँ वर्षको पहिलो दिन आगलागी, सातजनाको मृत्यु",
+   "en": "जापानमा नयाँ वर्षको पहिलो दिन आगलागी, सातजनाको मृत्यु",
+   "ne": "जापानमा नयाँ वर्षको पहिलो दिन आगलागी, सातजनाको मृत्यु",
+   "imp": 1,
+   "tags": [
+    "Japan",
+    "Fire",
+    "SevenDeaths"
+   ],
+   "cat": "disaster",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798185703.5464747,
-   "en": "सरकारले संसद्मा पेस गरेका पाँचवटा अध्यादेश अस्वीकृत गर्न कांग्रेसको प्रस्ताव",
-   "ne": "सरकारले संसद्मा पेस गरेका पाँचवटा अध्यादेश अस्वीकृत गर्न कांग्रेसको प्रस्ताव",
-   "link": "https://www.setopati.com/politics/405649",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798186270.3839827,
    "en": "RSP keeps municipal and ward committees in Madhesh Province",
@@ -13714,10 +13682,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798791050.3148632,
+   "en": "Escaped Chitwan Prison Inmate Subash Tamang Arrested in Gorkha",
+   "ne": "Escaped Chitwan Prison Inmate Subash Tamang Arrested in Gorkha",
+   "link": "https://english.khabarhub.com/2027/01/581781/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798790483,
- "pending_since": null,
+ "updated": 1798791050,
+ "pending_since": 1798791046.192627,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
