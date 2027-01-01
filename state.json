@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://risingnepaldaily.com/news/90413": 1798593646.851945,
   "https://www.ujyaaloonline.com/detail/134945": 1798594269.6640253,
   "https://baahrakhari.com/detail/511748": 1798594269.6640253,
   "https://gorkhapatraonline.com/news/234442": 1798594269.6640253,
@@ -1434,7 +1433,13 @@
   "https://gorkhapatraonline.com/news/234621": 1798765276.1498082,
   "https://gorkhapatraonline.com/news/234620": 1798765276.1498082,
   "http://english.ratopati.com/story/92521/syrian-president-sends-message-of-security-talks-to-israel-through-foreign-minister-khanal": 1798765847.0069,
-  "https://www.ujyaaloonline.com/detail/135005": 1798765847.0069
+  "https://www.ujyaaloonline.com/detail/135005": 1798765847.0069,
+  "https://www.gorkhapatraonline.com/news/234633": 1798767065.1177409,
+  "https://www.gorkhapatraonline.com/news/234627": 1798767065.1177409,
+  "https://www.gorkhapatraonline.com/news/234626": 1798767065.1177409,
+  "https://www.gorkhapatraonline.com/news/234625": 1798767065.1177409,
+  "https://www.gorkhapatraonline.com/news/234624": 1798767065.1177409,
+  "https://news.google.com/rss/articles/CBMic0FVX3lxTE0ycWozTlRhbTVmUTNZNDBjQzNZSFN5My1CaURXZ2VrN3JqWnpldjJ3SVhVYk5zdjlseVRlSDNPTEZVMVZoejZqMmlSVDN1amloTEhmazBWMmh0NU42ODRDb0hReVpqOXdEc3FLSUVnazFlM00?oc=5": 1798767065.1177409
  },
  "queue": [
   {
@@ -1684,7 +1689,7 @@
    "cat": "economy",
    "val": 2,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "हिमपातपछि गुल्जार मुक्तिनाथ, अफसिजनमै पर्यटक बढ्ने आशा",
@@ -1775,30 +1780,7 @@
    "cat": "crime",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
-   "summary": "काठमाडौँ, पुस १७ गते । जिल्ला न्यायाधीशलाई मेलमिलापकर्ताका रूपमा काम नदिने पक्षमा प्रतिनिधि सभाको कानुन, न्याय तथा मानव अधिकार समिति एकमत देखिएको छ । मेलमिलापसम्बन्धी (दोस्रो संशोध...",
-   "link": "https://gorkhapatraonline.com/news/234621",
-   "source": "Gorkhapatra",
-   "ts": 1798763962,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399105/conversions/sobita-gautam-5-original.jpg",
-   "lang": "ne",
-   "hl": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
-   "en": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
-   "ne": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
-   "imp": 3,
-   "tags": [
-    "Judiciary",
-    "Mediation",
-    "न्यायाधीश"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "शिक्षक सरुवामा सहजता",
@@ -1847,17 +1829,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798161655.4412642,
-   "en": "Stalled Lete-Dhampu Bridge Construction Resumes in Mustang After Seven Years",
-   "ne": "Stalled Lete-Dhampu Bridge Construction Resumes in Mustang After Seven Years",
-   "link": "https://english.khabarhub.com/2026/25/580898/",
-   "source": "Khabarhub EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798162271.9369953,
    "en": "Gokarneshwar Municipality to build 12-room hostel for flood-orphaned children",
@@ -10437,9 +10408,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798767073.3578482,
+   "en": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
+   "ne": "न्यायाधीशलाई मेलमिलापकर्ता नबनाउन सुझाव",
+   "link": "https://gorkhapatraonline.com/news/234621",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798766454,
+ "updated": 1798767075,
  "pending_since": 1798765847.0069,
  "fb_blocks": [
   1790350880.4125228,
