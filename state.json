@@ -1,15 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134952": 1798604451.417901,
-  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uU1lFSkstdjF3ZVNYOGRDUUtHNzRfZ0hfX29XRmluSG1fZXBMR3Jqd1VoOC0yVDlfZFYxVWZXb3pPQXR0SmF2TmxpMkF0OWlsOEVtTUdxWEtGdV9jV05ZeFNxaEg?oc=5": 1798604451.417901,
-  "https://www.gorkhapatraonline.com/news/234467": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234466": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234461": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234465": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234464": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234463": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234462": 1798605073.4833777,
-  "https://www.gorkhapatraonline.com/news/234460": 1798605073.4833777,
   "https://risingnepaldaily.com/news/90423": 1798605651.3999662,
   "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xTEc3cjVWdk04Y3JQWG9hcTBtRmowR3pXSXRYM1UtdmlBTkpJVTllVlc5Mk94YUZ2RmxmMWJpb0V4bTBnRkNuNWNtZGx1T19VZmRmZlRPa2FGa01naTNEZl85VEVtWmtpSjZ4YmtOQWhYSUN0Y1JSa0JNbw?oc=5": 1798605651.3999662,
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdTVudXJRcmRCdy1KWnBMalR0Yks1cW1rUnd3dDZHcnBpU3E5c1RET2doQTBvV21qY2RINXh6blVtSV8tWFI1cG13emJXNDFCTzY3b0EwOV9wUVNmdVhXUHZQa1ZtSjVLeFhGdDFyTHpFTHFzRGhWd0FBYlBsU0pTUDE3N3ItYktUM0ZyRVp2UWFkbDJCWlFzZ3FCUWVGVmZXeXhjckpZek5GcGdNZmlEWnA4dVc1X2tYX1Y1WS1QT0duY1h4cFE?oc=5": 1798605651.3999662,
@@ -1446,7 +1436,8 @@
   "https://www.gorkhapatraonline.com/news/234654": 1798777249.8075514,
   "https://www.gorkhapatraonline.com/news/234652": 1798777249.8075514,
   "https://www.gorkhapatraonline.com/news/234651": 1798777249.8075514,
-  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94eVR6cXZnWDZMUGI1QjV2Z0hKOERPS3lKa1J5VnFKZXJYU1ZqeWVuaXlRZjBfb1dCeHl1Q2ZKOUlhTlBtVWhyVGF6ekw1LXNVVnJHbjFB?oc=5": 1798777249.8075514
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94eVR6cXZnWDZMUGI1QjV2Z0hKOERPS3lKa1J5VnFKZXJYU1ZqeWVuaXlRZjBfb1dCeHl1Q2ZKOUlhTlBtVWhyVGF6ekw1LXNVVnJHbjFB?oc=5": 1798777249.8075514,
+  "https://baahrakhari.com/detail/511955": 1798777891.8613884
  },
  "queue": [
   {
@@ -3195,29 +3186,6 @@
    "hits": 1
   },
   {
-   "title": "Experts suggest relocating four settlements of Jaljala Rural Municipality",
-   "summary": "A team of experts has suggested relocating four settlements of Jaljala Rural Municipality of Parbat that are at the risk of landslide.Geologists from the National Disaster Risk Reduction and Management Authority...",
-   "link": "https://theannapurnaexpress.com/story/70114",
-   "source": "Annapurna Express",
-   "ts": 1798762272.4002342,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Experts suggest relocating four settlements of Jaljala Rural Municipality",
-   "en": "Experts suggest relocating four settlements of Jaljala Rural Municipality",
-   "ne": "Experts suggest relocating four settlements of Jaljala Rural Municipality",
-   "imp": 3,
-   "tags": [
-    "Jaljala",
-    "Parbat",
-    "Landslide"
-   ],
-   "cat": "disaster",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Bridging Maternal Care Gaps",
    "summary": "In the last few decades, there has been remarkable progress in maternal health in Nepal. More women are having antenatal...",
    "link": "https://risingnepaldaily.com/news/90491",
@@ -3308,31 +3276,32 @@
    "val": 3,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "हेटौँडामा दुई मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु, तीनजना घाइते",
+   "summary": "",
+   "link": "https://baahrakhari.com/detail/511955",
+   "source": "Baahrakhari",
+   "ts": 1798777840,
+   "weight": 2,
+   "img": null,
+   "lang": "ne",
+   "hl": "हेटौँडामा दुई मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु, तीनजना घाइते",
+   "en": "हेटौँडामा दुई मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु, तीनजना घाइते",
+   "ne": "हेटौँडामा दुई मोटरसाइकल ठोक्किँदा भारतीय नागरिकको मृत्यु, तीनजना घाइते",
+   "imp": 3,
+   "tags": [
+    "Hetauda",
+    "Accident",
+    "दुर्घटना"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798172458.1494637,
-   "en": "How AI is transforming Nepal's classrooms",
-   "ne": "How AI is transforming Nepal's classrooms",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tR0FvVWt3ajJtcDZpMHpaQkVXM0ZNQm5SRjY2d3RqcUZ4dzAyZzRPYk1DSF8xSGY3cWZFd05RVmlWWHFNRHlhRXROZ3FWU1dUbzZXdmdRc3dKZFFKMnduV1YxcFdSMl81cXlSQVpUcFVVUQ?oc=5",
-   "source": "Nepali Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "education"
-  },
-  {
-   "ts": 1798173078.6483562,
-   "en": "Nepal's annual inflation hits 6.08% as living costs surge across board",
-   "ne": "Nepal's annual inflation hits 6.08% as living costs surge across board",
-   "link": "https://theannapurnaexpress.com/story/69930",
-   "source": "Annapurna Express",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798173654.5221906,
    "en": "युक्रेनले छिट्टै प्याट्रियट क्षेप्यास्त्र पाउने ट्रम्पको घोषणा",
@@ -11901,9 +11870,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798777896.1940548,
+   "en": "Experts advise relocating four landslide-risk settlements in Parbat's Jaljala Rural Municipality",
+   "ne": "Experts advise relocating four landslide-risk settlements in Parbat's Jaljala Rural Municipality",
+   "link": "https://theannapurnaexpress.com/story/70114",
+   "source": "Annapurna Express",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798777257,
+ "updated": 1798777897,
  "pending_since": 1798777249.8075514,
  "fb_blocks": [
   1790350880.4125228,
