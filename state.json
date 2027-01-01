@@ -1434,51 +1434,6 @@
    "hits": 2
   },
   {
-   "title": "Today's News in a Nutshell",
-   "summary": "KATHMANDU: Khabarhub brings you a glimpse of major developments of the day in Nepal, including politics, business/economy, sports, entertainment, and more. Court remands former minister, ex-chief secretary and three...",
-   "link": "https://english.khabarhub.com/2027/01/581814/",
-   "source": "Khabarhub EN",
-   "ts": 1798818328,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2024/05/News-Nutshell-640x360.jpg",
-   "lang": "en",
-   "hl": "Today's News in a Nutshell",
-   "en": "Today's News in a Nutshell",
-   "ne": "Today's News in a Nutshell",
-   "imp": 1,
-   "tags": [
-    "NewsInANutshell",
-    "DailyNews"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयको भवन उद्घाटन",
-   "summary": "सरिता दाहालहेटौंडा, पुस १७ गते । बागमती प्रदेशको कृषि, पशुपन्छी, वन तथा वातावरण मन्त्री रमा आले मगरले मन्त्रालयको भवनजस्तै सेवा प्रवाह पनि सुन्दर र व्यवस्थित बनाउन कर्मचारीहरूलाई न...",
-   "link": "https://gorkhapatraonline.com/news/234691",
-   "source": "Gorkhapatra",
-   "ts": 1798818400,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399197/conversions/vawan-original.jpg",
-   "lang": "ne",
-   "hl": "कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयको भवन उद्घाटन",
-   "en": "कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयको भवन उद्घाटन",
-   "ne": "कृषि, पशुपन्छी, वन तथा वातावरण मन्त्रालयको भवन उद्घाटन",
-   "imp": 2,
-   "tags": [
-    "MinistryOfAgriculture",
-    "BuildingInauguration",
-    "मन्त्रालय"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "थारू आयोगको प्रतिवेदन गण्डकी प्रदेश प्रमुखसमक्ष पेस",
    "summary": "फडिन्द्र अधिकारीकास्की, पुस १७ गते । थारू आयोग नेपालले गण्डकी प्रदेशका प्रदेश प्रमुखसमक्ष वार्षिक प्रतिवेदन पेस गरेको छ । आयोगका कार्यवाहक अध्यक्ष सुवोधसिंह थारु र सदस्य भोलाराम चौ...",
    "link": "https://gorkhapatraonline.com/news/234696",
@@ -1524,17 +1479,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798242068.840484,
-   "en": "How the Nepal flood happened: Tracing its path of destruction",
-   "ne": "How the Nepal flood happened: Tracing its path of destruction",
-   "link": "https://www.straitstimes.com/videos/6404193272112",
-   "source": "The Straits Times",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798245663.8946998,
    "en": "Dr. Govinda KC Ends 26th Hunger Strike Following 7-Point Government Deal",
@@ -10094,7 +10038,7 @@
    "cat": "crime"
   }
  ],
- "updated": 1798846871,
+ "updated": 1798847462,
  "pending_since": 1798845646.5686998,
  "fb_blocks": [
   1790350880.4125228,
