@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://thehimalayantimes.com/nepal/tamu-lhosar-celebrated-across-nepal-as-gurung-community-welcomes-new-year": 1798607452.7994573,
   "https://www.setopati.com/kinmel/jewellery/405990": 1798608059.7782493,
   "https://www.ujyaaloonline.com/detail/134953": 1798608059.7782493,
   "https://baahrakhari.com/detail/511767": 1798608059.7782493,
@@ -1437,7 +1436,9 @@
   "http://english.ratopati.com/story/92527/earthquake-took-her-legs-flood-took-her-livelihood-12-year-old-sanjumaya-searching-for-a-kingdom": 1798779680.0776858,
   "https://www.setopati.com/social/406134": 1798780246.1313584,
   "https://gorkhapatraonline.com/news/234661": 1798780246.1313584,
-  "https://english.khabarhub.com/2027/01/581761/": 1798780246.1313584
+  "https://english.khabarhub.com/2027/01/581761/": 1798780246.1313584,
+  "https://theannapurnaexpress.com/story/70118": 1798780846.1515694,
+  "https://english.khabarhub.com/2027/01/581766/": 1798780846.1515694
  },
  "queue": [
   {
@@ -3120,27 +3121,6 @@
    "hits": 1
   },
   {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wNGxBdW96dmpDT3FodVZJRk1RSm1iM0dodXNBTU5ORGQydE8xcG5uQW9HNVl1TE4zWkxodndMQTVENHQtM2JVQ0lCTXBvbkwzYkFGdHNCYVIxdlFxTllFWERmZ0t0c3RfS2xKOW8wLUdPaWxpcXlSNXlMc2I?oc=5",
-   "source": "myRepublica",
-   "ts": 1798751794,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Uncertainty And Uneasy Hope",
    "summary": "When looking back at 2026, I found the year more despairing than hopeful. After tensions escalated in the Middle East, t...",
    "link": "https://risingnepaldaily.com/news/90492",
@@ -3622,17 +3602,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798175455.761581,
-   "en": "कंगोको किन्शासामा बाढी र पहिरोमा परी ११५ जनाको ज्यान गयो, १२ बेपत्ता",
-   "ne": "कंगोको किन्शासामा बाढी र पहिरोमा परी ११५ जनाको ज्यान गयो, १२ बेपत्ता",
-   "link": "https://www.ujyaaloonline.com/detail/134797",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798176060.8477354,
    "en": "Weary of Disasters, Nepal's Flood Victims Try to Rebuild. Again.",
@@ -12212,9 +12181,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798780849.7718544,
+   "en": "One killed, three injured in two-motorcycle collision in Hetauda",
+   "ne": "One killed, three injured in two-motorcycle collision in Hetauda",
+   "link": "https://english.khabarhub.com/2027/01/581766/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798780251,
+ "updated": 1798780850,
  "pending_since": 1798779680.0776858,
  "fb_blocks": [
   1790350880.4125228,
