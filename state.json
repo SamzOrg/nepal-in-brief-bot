@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZThJenJjSWsxRTVlRFowcW1RUmZXQV9iOWNpZWk4UlJETFhKbWNOS1ZKY2liQmcyamlNU3hKRzdueGZJNDBab1V1c21GV2J4Q1BpcGk2cHR3UnRYVzJaRXlFX0xYeDJaeHowVjd3?oc=5": 1798709468.8583193,
   "http://english.ratopati.com/story/92499/congress-is-mocking-bps-reconciliation-policy": 1798710650.7502205,
   "https://gorkhapatraonline.com/news/234583": 1798710650.7502205,
   "https://www.setopati.com/kinmel/economy/406088": 1798710650.7502205,
@@ -1308,7 +1307,8 @@
   "https://baahrakhari.com/detail/512086": 1798882265.9399617,
   "https://gorkhapatraonline.com/news/234754": 1798882265.9399617,
   "https://baahrakhari.com/detail/512085": 1798882265.9399617,
-  "https://baahrakhari.com/detail/512084": 1798882265.9399617
+  "https://baahrakhari.com/detail/512084": 1798882265.9399617,
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ25mcEdpdUhrZlpvYzNRRldwLVBZMUNBQ1FIQ2UzRkdJZ3J6Y1F6azNibmkwSlNRLTJBODVvVUFTVjR5X3psRWh6SlBYa296VHk1UUxaWUVsZndITHVRUW9ucHQwbF9qUUlTNEtHMXpvdTNvU0FGcl80T3BYQ2h3Q1ZtZWZpUXJaLUxmZ0RBUUNGLWtsZXl1ZzhZdEg4MjFlZ0cwcFU2a0Jza2hhaG9mZdIBtgFBVV95cUxOdHlmZVk1enFyM0JIaEo3UFA0XzQtVDFuaXJTdFJ5X2JYVzRTc2JLWkFSXy03TmlOUUExM3hTYVhxU3MxNzVNU3FpcTVLRGlFMlVFUE9RU1JOX3dSRm9FVFBQbW9ZTkZxQTVrdVA1SmYwa3VwbTk3M0p6aEJsWl9RMXZoenVuMHRYWGc5Z0xzekRDZ2hmX0p1RGVCRWFNenl4blEyRFlaeVlOYVQzYlMwdmNJQ05nUQ?oc=5": 1798882843.0172448
  },
  "queue": [
   {
@@ -1471,29 +1471,6 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "शिक्षण विधिमा एआई",
-   "summary": "अहिले विश्वमा एआई अर्थात् कृत्रिम बुद्धिमत्ताले विज्ञान, प्रविधि, सञ्चार, उत्पादन, अर्थतन्त्र र मानव जीवनका सबै क्षेत्रमा अभूतपूर्व परिवर्तन ल्याइरहेको छ । एआई, स्वचालन, रोबोटिक्स...",
-   "link": "https://gorkhapatraonline.com/news/234712",
-   "source": "Gorkhapatra",
-   "ts": 1798853897,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399230/conversions/433-original.jpg",
-   "lang": "ne",
-   "hl": "शिक्षण विधिमा एआई",
-   "en": "शिक्षण विधिमा एआई",
-   "ne": "शिक्षण विधिमा एआई",
-   "imp": 2,
-   "tags": [
-    "TeachingMethod",
-    "Education",
-    "एआई"
-   ],
-   "cat": "education",
-   "val": 1,
-   "teaser": true,
    "hits": 2
   },
   {
@@ -3340,29 +3317,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Green Data Centers: 1,200 MW Dry-Season Limit",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1FYa0xudVp6c01oMDhNMVlXelRBMlhMQ2JPYjRpY1psdVFiMklOblJMSFRxNmxTcjhHQU5IUHlvRmhNd1BUWnhNWlJkblhyNzBidFJKY2pHb2ttbHRxNzFXNjR3a1NNNUtzQ0o2T2h1ZW5CdFpaVUM1V0pTbmJhM2tiZXF4dDJsTm9lRjhid2Y?oc=5",
-   "source": "shattered.io",
-   "ts": 1798881483,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Green Data Centers: 1,200 MW Dry-Season Limit",
-   "en": "Nepal Green Data Centers: 1,200 MW Dry-Season Limit",
-   "ne": "Nepal Green Data Centers: 1,200 MW Dry-Season Limit",
-   "imp": 3,
-   "tags": [
-    "GreenDataCenter",
-    "Nepal",
-    "Energy"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "घोडाघोडी सिमसार क्षेत्रको संरक्षणमा सबैको हातेमालो आवश्यक",
    "summary": "कैलाली, पुस १८ गते । विश्व सिमसार क्षेत्र कैलालीको घोडाघोडी ताल क्षेत्रमा हिउँदे चरा गणना कार्य सुरु भएको छ । चरा संरक्षण नेटवर्कको आयोजना तथा घोडाघोडी नगरपालिका, डिभिजन वन कार्या...",
    "link": "https://gorkhapatraonline.com/news/234756",
@@ -3525,17 +3479,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798277473.6100156,
-   "en": "Overcrowding and poor facilities leave Karnali inmates in dire conditions",
-   "ne": "Overcrowding and poor facilities leave Karnali inmates in dire conditions",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQS1tbmc0bnVkRXM4NWczXzhfb2w0b0trcjlsTzdsOVctY2owMFpXV2MxTVkyYUI1WU0xUUhQM0dSaFpqN3ZhXzdlazgyeVRSMGFsVkI3U1NHcDhPMS1ndUJaT1J6OTZmclBYYXJ3aUt3ZUl0ZmkwdkdkZm5rRklwUGFzR3Nac2taRjJUWjIyV2JyLVRqRVVzRkliMUxkZmUtMlRCS1p0MGFDaWYyWElhVE1HRGYwRWZucFFSUWtyYzdEdk10ZUdB?oc=5",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1798278059.8390934,
    "en": "45-year-old woman seriously injured as fire destroys three houses in Jhapa",
@@ -12115,10 +12058,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "tech"
+  },
+  {
+   "ts": 1798882849.3181806,
+   "en": "Nepal Green Data Centers Face 1,200 MW Dry-Season Limit",
+   "ne": "Nepal Green Data Centers Face 1,200 MW Dry-Season Limit",
+   "link": "https://shattered.io/nepal-green-data-center-opportunity-risk-1200-mw-dry-season-jan-2/",
+   "source": "shattered.io",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1798882270,
- "pending_since": null,
+ "updated": 1798882850,
+ "pending_since": 1798882843.0172448,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
