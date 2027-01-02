@@ -1,8 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHpVQjAwTm8xaXlZR3JVRl9sOW51TU1LSTNIcVpmT3NTR0RqZk44R0pDSWloODZwRkpHY1NwRGlEdkdRY3EzdnV1TmY3M1U2T0N2a1V2eGhoZVc3elJpRVRfUC1kNldWcWxWM1N1Yy0wQk5TQjdWbkJrQ1pnUkdhcVlOdkRza2YxTHlXN3pBSnFEUEg3T3ZhcWFxc0V3ZG5fZDI5MA?oc=5": 1798703451.1269062,
-  "http://english.ratopati.com/story/92493/nepals-higher-education-amid-changing-economics-and-politics": 1798703451.1269062,
-  "https://english.onlinekhabar.com/mp-kharel-peacekeepers-deaths-syria.html": 1798703451.1269062,
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnhUdllnSGl2V0x4VG9hOXhBamo2Ul9WcXBHVzdRYVMxZjZ6c1QwLXNFU0VtTHpmSTVVelJ4b05tV0puME1CLVI0NlgtY2k0SDJubDNVQms4bXY0ellzSllMeml2Q2tkd1FyZFdHTUZlNHVkMGRkc29WRzQ4WVZTczhHa2hoekdkUnpmZkRTdWxNYm5sOWM0Zl96T1BOOHBTRm1oMFRQdnNwWDlIdzZndlJKOEdTeTQyckVSTNIBXEFVX3lxTE9sR1FhVzBVQ0labEFpa1ZuVHA1T3p2OWtVeW55dGdRNE4tSVN2NFcwSlNrbDRlX1FYN1BPVXJFY2dvZTVmOVFnNnQ5YUpLRmtDY3I2bDdhYjFZbnNP?oc=5": 1798704083.487152,
   "https://www.gorkhapatraonline.com/news/234575": 1798704083.487152,
   "https://www.gorkhapatraonline.com/news/234574": 1798704083.487152,
@@ -1364,7 +1361,9 @@
   "https://baahrakhari.com/detail/512068": 1798876247.0968156,
   "https://gorkhapatraonline.com/news/234749": 1798876247.0968156,
   "https://baahrakhari.com/detail/512077": 1798876247.0968156,
-  "https://baahrakhari.com/detail/512076": 1798876247.0968156
+  "https://baahrakhari.com/detail/512076": 1798876247.0968156,
+  "http://english.ratopati.com/story/92603/tribhuvan-university-gold-medalists-demand-our-investment-should-not-be-wasted-lets-create-an-environment-that-sustains-talent": 1798876876.3817863,
+  "https://baahrakhari.com/detail/512080": 1798876876.3817863
  },
  "queue": [
   {
@@ -3678,30 +3677,7 @@
    "cat": "education",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "अमेरिका र इजरायलमाथि 'विनाशकारी प्रहार' गर्ने इरानको चेतावनी",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512079",
-   "source": "Baahrakhari",
-   "ts": 1798875057,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "अमेरिका र इजरायलमाथि 'विनाशकारी प्रहार' गर्ने इरानको चेतावनी",
-   "en": "अमेरिका र इजरायलमाथि 'विनाशकारी प्रहार' गर्ने इरानको चेतावनी",
-   "ne": "अमेरिका र इजरायलमाथि 'विनाशकारी प्रहार' गर्ने इरानको चेतावनी",
-   "imp": 3,
-   "tags": [
-    "Iran",
-    "Warning",
-    "USIsrael"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "आबुधाबीमा इरानी हमला आकाशमै नष्ट गरेपछि खसेको भग्नावशेष लागेर एक नेपाली घाइते",
@@ -4024,17 +4000,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798271456.689583,
-   "en": "CPN-UML's Bartaula Accuses PM Shah of Avoiding Parliament",
-   "ne": "CPN-UML's Bartaula Accuses PM Shah of Avoiding Parliament",
-   "link": "http://english.ratopati.com/story/92205/prime-minister-not-ready-to-talk-to-mps-bartaula",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798272089.2075934,
    "en": "Nepal: Nearly nine years after SC directive, govt proposes voting rights for citizens abroad",
@@ -12625,10 +12590,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798876880.2144845,
+   "en": "अमेरिका र इजरायलमाथि विनाशकारी प्रहार गर्ने इरानको चेतावनी",
+   "ne": "अमेरिका र इजरायलमाथि विनाशकारी प्रहार गर्ने इरानको चेतावनी",
+   "link": "https://baahrakhari.com/detail/512079",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798876253,
- "pending_since": null,
+ "updated": 1798876881,
+ "pending_since": 1798876876.3817863,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
