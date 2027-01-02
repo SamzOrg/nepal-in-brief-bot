@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tR0hvczlqakd1UDdDUWVIZU9RYV92LVhrM29EbUtsa2g3eFp2RlNxNHJoQVFpOThZM294TnlDVFoyUzNKLUdlS1R0OFdlbHl5QXBLSTNHaWpYb0NLZGVSY25pWDdOUGhmaGhkdW5Ua2tCa19mUGpn?oc=5": 1798693874.385778,
-  "https://kathmandupost.com/national/2026/12/31/nepal-deports-27-chinese-nationals-for-violating-visa-rules": 1798693874.385778,
   "https://gorkhapatraonline.com/news/234558": 1798694454.220304,
   "https://gorkhapatraonline.com/news/234559": 1798694454.220304,
   "https://www.ujyaaloonline.com/detail/134982": 1798695071.5375257,
@@ -1401,7 +1399,9 @@
   "http://english.ratopati.com/story/92587/civilians-killed-in-iran-by-us-and-israeli-attacks-thousands-take-to-the-streets-of-tehran-in-protest": 1798866078.3005157,
   "https://www.ujyaaloonline.com/detail/135042": 1798866664.6946476,
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzJCRTFyOFJ5Q2Uzb29KdHJMMmxrcTRveUVuVkFKR2EySTNhXzZhVWdQZk12OFVDejdUUnQ4Wm5acDN5Qk0zeXF1Zkw5V3lzSzRhN0hkVUNQdzd4eHpLSnhkM29VZEFCLTJYeFFtRXhxNXg5VXlFcUZmNDM1NzFNak1mZVg5cmRDbFd1Z3FJVzgtaWtzOW14SU1nMVJzdlBKTlV4TUFFdw?oc=5": 1798866664.6946476,
-  "http://english.ratopati.com/story/92589/one-killed-as-debris-from-air-defense-system-falls-in-dubai": 1798866664.6946476
+  "http://english.ratopati.com/story/92589/one-killed-as-debris-from-air-defense-system-falls-in-dubai": 1798866664.6946476,
+  "http://english.ratopati.com/story/92590/ministry-of-energy-linking-irrigation-with-production": 1798867242.7538745,
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVJRX1hXUTZVRThzYi03UGY0MWs1V1lHX2R4bTdGVU5OVWw3U0tCazVrQ2pRRTBYZjNUV0JqdUEwa05ORkpGTWdOUG5HUm93WGZwcDNiVWtLeEQ2d0kxQjVoeUhQdDNORHNHTFRRckNldzk0Y18wSHl6WWZKZHFicFBEODVUcnRvQ3BqVkw2amFQOXpLT1dhcHJQeEFiTlA2UnFfQ0xINjhZajMyTTVCbThyTUx0SG9jQXJZNFpod0h3eHVlZGFzTUVCdFBoajFpaEJxaGkycDQxalBC0gHiAUFVX3lxTE1QSFAzZGpIenNOamctbzlGSVBBdGFwN0p5YVFRLVRnT3FoaU9pcTlkQmVYQ0w3cVZIdDA1bEZqOWVONVNBYk9qaEhMSHNEeTJTZ011MWtkZWVWZ29pZzdIeTBaZEhKV2JfTXVnR21CeGNIZnVodF9PZjBqSm1tcWlsekRPbVk1NkJaM1NnQktEZEZHaGV4TC1CUk1yWWZfSGRVcXQycm44Z2VfcjgteG41dHg0SGI4b2V5aGNIYkx2ZUwteTJSY3pMYWFFSjRtZUhMamFXVlRQMFZRLV94bTFKbFE?oc=5": 1798867242.7538745
  },
  "queue": [
   {
@@ -2623,29 +2623,6 @@
    "val": 2,
    "teaser": false,
    "hits": 2
-  },
-  {
-   "title": "Nepal pushes for operationalising promised access to Gujarat and Odisha ports",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdllxdGloWFJRWG9sR0JKX2NRV2hjOEIzcEZwaVA4cWNSVjkwaVUxS2FPR3ZxaXF5eXBHTHVMZnBueXlGdTU0dTBzNjJLUWlPNnQyck0ySjQ5TDY4djhDdlhnMEJGbkR4UGx4QXA0VFNqZm5JSzRFUXFQQzgtUFFhRy01ZlMzUlRheUhtRnZMZUZ0b3BHWnJXc2xHd0JUczFqRG0yaTJUb2toTVJkb2lqbkJQaFVWUDZYR1ZIYQ?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798858170,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal pushes for operationalising promised access to Gujarat and Odisha ports",
-   "en": "Nepal pushes for operationalising promised access to Gujarat and Odisha ports",
-   "ne": "Nepal pushes for operationalising promised access to Gujarat and Odisha ports",
-   "imp": 3,
-   "tags": [
-    "GujaratPort",
-    "OdishaPort",
-    "Trade"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "Snow leopard spotted in Mustang",
@@ -12080,9 +12057,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798867250.4747584,
+   "en": "Nepal and India accelerate talks to operationalize access to Gujarat and Odisha ports",
+   "ne": "Nepal and India accelerate talks to operationalize access to Gujarat and Odisha ports",
+   "link": "https://kathmandupost.com/money/2027/01/02/nepal-pushes-for-operationalising-promised-access-to-gujarat-and-odisha-ports",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798866672,
+ "updated": 1798867252,
  "pending_since": 1798865445.0227587,
  "fb_blocks": [
   1790350880.4125228,
