@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234610": 1798737069.5303006,
   "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS2NBbFk3VF9tTTMtY0hpOFFTbVlVYXJ3MFFxOEI1OXA2THRHbmgzdjNqd0s3U1pyYlI3czdNdzhkX0hFUUcxdGpnNVYzWDRNd3FCMXRNVUFNZGdzdDJSTDhwb3VvOWRrUHhCWFZEcE9LM1hhZzJ2NTg4U3phT3FLNGo1LUxidExydV9QcV93U2h3LXNtbWtTQkRidk0?oc=5": 1798738847.9734333,
   "https://gorkhapatraonline.com/news/234612": 1798739448.397788,
   "https://baahrakhari.com/detail/511936": 1798739448.397788,
@@ -1328,29 +1327,6 @@
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmtxVjBYd2NrbWdRUUcwYktFRVlWQU9PUWM1b2d4Slozb1BkZElOMXJxVkktdzJ5SXh6VlJfdkVQbm9reS05RjNtVzlaR1JfQi11dnVFVkNmYnJUVGJOR2d1SlBRMC1kc1VuSHhucW01Z1MyQmFqZnlWaVFpUTA3bEdlY3ozdE5sbXFnVXh5aFFNT0c0dzBqNUNNOEZWWmhTTnpETFQ2YUpwc3p3ZDVj?oc=5": 1798909847.5508943
  },
  "queue": [
-  {
-   "title": "Widow hopes to fulfil diving dream after husband's death in Nepal tragedy",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTUxTEJGZnhMZjdPazZucEdNOXpYWHpvQWM2Q0NQUUVvLVQ4UkRraTEwOGFWVmpyUTY3NnVxY2hWSTZSVXNyMThCYjRSMk9IRExaUEZOZjZQUk1OS0g0QVhVel9CdXplMGlOaGpoV3ZleW1XTkd1RFU5bVl0NTFvVEZvdnVHUlJCTGtjbmdPLUtVYVV0YnVYX0d0aUFQUnNsY190OV9ETTNETUpoUXJHS3JldEtCSXhI0gG-AUFVX3lxTE9GNXNzSkZMQzVQd1FzREVqOGJMWGk2S2d6dVhCbFRydmlLTHRjRUh5X1h6dXFZa3FwM1NPT2xkakNGVFFlczJFbDB1RDhBdkJQMElkc2l5QlJraWpQalpyVW9kbmVIU2ZVaVJsdV9WZ0hVbDFnbE1DVl9kbHI2R3BFQlc5YnE2WWJNUlJxUHFGay1hVHlZVUdIMWwzVzBwd2xnR3BmOHBRQkVsRV9HNWhNcWZpZW5tX1lZWGw4aUE?oc=5",
-   "source": "NST Online",
-   "ts": 1798881192,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Widow hopes to fulfil diving dream after husband's death in Nepal tragedy",
-   "en": "Widow hopes to fulfil diving dream after husband's death in Nepal tragedy",
-   "ne": "Widow hopes to fulfil diving dream after husband's death in Nepal tragedy",
-   "imp": 2,
-   "tags": [
-    "Nepal",
-    "Widow",
-    "Diving"
-   ],
-   "cat": "society",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
   {
    "title": "एउटा शिक्षकको संघर्ष र संकल्पको कथा",
    "summary": "घर खरानी भयो, तर विश्वास खरानी भएन। जागिर गयो, तर काम गर्ने इच्छा हराएन। विरोध भयो, तर उद्देश्य रोकिएन।",
@@ -3075,17 +3051,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798305053.470712,
-   "en": "लोकतन्त्रको पुनर्बहालीका लागि आगामी निर्वाचनमा एमाले विजयी हुनुपर्छ: उपाध्यक्ष बादल",
-   "ne": "लोकतन्त्रको पुनर्बहालीका लागि आगामी निर्वाचनमा एमाले विजयी हुनुपर्छ: उपाध्यक्ष बादल",
-   "link": "https://www.setopati.com/politics/405716",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798323656.1192584,
    "en": "नुवाकोटको सामरीमा परालको आगो निभाउने क्रममा ३० वर्षीया महिलाको मृत्यु",
@@ -11667,7 +11632,7 @@
    "cat": "politics"
   }
  ],
- "updated": 1798909851,
+ "updated": 1798910448,
  "pending_since": 1798908647.7055933,
  "fb_blocks": [
   1790350880.4125228,
