@@ -3628,28 +3628,6 @@
    "hits": 1
   },
   {
-   "title": "US, Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
-   "summary": "Strikes targeted Iranian nuclear and military sites and Supreme Leader Mojtaba Khamenei, as Tehran threatened retaliation across the Middle East.",
-   "link": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
-   "source": "Kathmandu Post",
-   "ts": 1798853468.489781,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "US, Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
-   "en": "US, Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
-   "ne": "US, Israel renew strikes on Iran as Tehran threatens retaliation across Middle East",
-   "imp": 3,
-   "tags": [
-    "Israel",
-    "Iran"
-   ],
-   "cat": "world",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Skilling inmates for creative works and earning in Manang",
    "summary": "Manang, Jan 2: The District Prison in Manang has launched reform by imparting skill-based training to the inmates here....",
    "link": "https://risingnepaldaily.com/news/90534",
@@ -3826,17 +3804,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798263651.22585,
-   "en": "गौरव श्रेष्ठले चितवन एफसीबाट नेपाल फुटबल लिग खेल्ने",
-   "ne": "गौरव श्रेष्ठले चितवन एफसीबाट नेपाल फुटबल लिग खेल्ने",
-   "link": "https://baahrakhari.com/detail/511304",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1798264254.9778736,
    "en": "Police Arrest Two with 50kg Ganja in Morang",
@@ -12416,9 +12383,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798869049.5880527,
+   "en": "US and Israel launch major strikes on Iran targeting nuclear and military facilities",
+   "ne": "US and Israel launch major strikes on Iran targeting nuclear and military facilities",
+   "link": "https://kathmandupost.com/world/2027/01/02/us-israel-renew-strikes-on-iran-as-tehran-threatens-retaliation-across-middle-east",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798868455,
+ "updated": 1798869051,
  "pending_since": 1798868444.0931504,
  "fb_blocks": [
   1790350880.4125228,
