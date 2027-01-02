@@ -1302,32 +1302,10 @@
   "https://www.setopati.com/literature/405938": 1798896068.287851,
   "https://baahrakhari.com/detail/512104": 1798896068.287851,
   "https://www.setopati.com/social/406229": 1798896068.287851,
-  "https://www.gorkhapatraonline.com/news/234778": 1798897144.4842284
+  "https://www.gorkhapatraonline.com/news/234778": 1798897144.4842284,
+  "http://english.ratopati.com/story/92628/security-of-nepalis-in-west-asia-is-the-governments-top-priority-foreign-minister-khanal": 1798898477.4939811
  },
  "queue": [
-  {
-   "title": "निशा अधिकारीको नियुक्तिको बचाउ गर्दै क्रान्तिशिखाले भनिन्- चुनावमा पराजित हुँदैमा योग्यता र क्षमता समाप्त हुँदैन",
-   "summary": "'योग्यता र रास्वपा पर्यायवाची शब्द होइनन्। रास्वपामा आबद्ध हुँदैमा कोही योग्य भइहाल्ने अनि रास्वपामा आबद्ध नभएकै कारण कोही अयोग्य हुने, यस्तो पनि हुन्छ?' उनले प्रश्न गरेकी छन्।",
-   "link": "https://www.setopati.com/politics/406214",
-   "source": "Setopati",
-   "ts": 1798869540,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "निशा अधिकारीको नियुक्तिको बचाउ गर्दै क्रान्तिशिखाले भनिन्- चुनावमा पराजित हुँदैमा योग्यता र क्षमता समाप्त हुँदैन",
-   "en": "निशा अधिकारीको नियुक्तिको बचाउ गर्दै क्रान्तिशिखाले भनिन्- चुनावमा पराजित हुँदैमा योग्यता र क्षमता समाप्त हुँदैन",
-   "ne": "निशा अधिकारीको नियुक्तिको बचाउ गर्दै क्रान्तिशिखाले भनिन्- चुनावमा पराजित हुँदैमा योग्यता र क्षमता समाप्त हुँदैन",
-   "imp": 2,
-   "tags": [
-    "NishaAdhikari",
-    "KrantiShikha",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Indian Citizen Dies, Two Injured in Dubai After Missile Debris Hits Building",
    "summary": "Dubai. In Dubai's Nad Al Sheba area, debris fell on a building when the air defense system intercepted a missile,...",
@@ -2538,29 +2516,6 @@
    "val": 2,
    "teaser": false,
    "hits": 3
-  },
-  {
-   "title": "पछिल्लो आक्रमणबाट इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो",
-   "summary": "",
-   "link": "https://www.ujyaaloonline.com/detail/135052",
-   "source": "Ujyaalo",
-   "ts": 1798888814,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/1-1798864103.jpg",
-   "lang": "ne",
-   "hl": "पछिल्लो आक्रमणबाट इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो",
-   "en": "पछिल्लो आक्रमणबाट इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो",
-   "ne": "पछिल्लो आक्रमणबाट इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो",
-   "imp": 3,
-   "tags": [
-    "Iran",
-    "FarsProvince",
-    "Airstrike"
-   ],
-   "cat": "world",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
   },
   {
    "title": "QatarEnergy Halts Port Operations Amidst Regional Military Conflict",
@@ -11667,9 +11622,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798898482.6841004,
+   "en": "अमेरिका-इजरायलको संयुक्त आक्रमणले इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो, २० जना घाइते",
+   "ne": "अमेरिका-इजरायलको संयुक्त आक्रमणले इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो, २० जना घाइते",
+   "link": "https://www.ujyaaloonline.com/detail/135052",
+   "source": "Ujyaalo",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798897876,
+ "updated": 1798898483,
  "pending_since": 1798896689.1575513,
  "fb_blocks": [
   1790350880.4125228,
