@@ -1354,7 +1354,8 @@
   "https://gorkhapatraonline.com/news/234697": 1798851046.9624052,
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGUxNUgyeFRlOEdaYWs3eG1kZk5LcjExMG1ORTZ5RHBzTmNrSE00R2tsV1dDeEJDajQ2UjE1Ui11RWVBbUh3X21oOFpYd0FTdlJ6OWYxVkhvZUxuSkxyMDVBTkV0NVNlWGpON000emxCMzhEdk1VSHFZd1duQkt0U0hxUjg4STlrQzNweHFBaHVVSmR4cXhVUUVFU0pHNGFmZ2xnM3g2cjNGa21LU1E?oc=5": 1798851698.3775961,
   "https://english.khabarhub.com/2027/02/581859/": 1798851698.3775961,
-  "https://risingnepaldaily.com/news/90518": 1798852262.3998175
+  "https://risingnepaldaily.com/news/90518": 1798852262.3998175,
+  "https://risingnepaldaily.com/news/90522": 1798852845.7987504
  },
  "queue": [
   {
@@ -1680,28 +1681,6 @@
    ],
    "cat": "culture",
    "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मोबाइल फोन चलाए झैँ सजिलो ई भोटिङ",
-   "summary": "काठमाडौँ, पुस १८ गते । कागजको लामो मतपत्र, मसीले चिह्न लगाउनुपर्ने, घन्टौँ लामो मतदान र कैयौँ दिनसम्म कुर्नुपर्ने मतगणनाभन्दा फरक भइरहेको छ राजनीतिक दलहरूको महाधिवेशनको निर्वाचन प्...",
-   "link": "https://gorkhapatraonline.com/news/234697",
-   "source": "Gorkhapatra",
-   "ts": 1798848405,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399203/conversions/Untitled-1-original.jpg",
-   "lang": "ne",
-   "hl": "मोबाइल फोन चलाए झैँ सजिलो ई भोटिङ",
-   "en": "मोबाइल फोन चलाए झैँ सजिलो ई भोटिङ",
-   "ne": "मोबाइल फोन चलाए झैँ सजिलो ई भोटिङ",
-   "imp": 3,
-   "tags": [
-    "EVoting",
-    "Mobile"
-   ],
-   "cat": "tech",
-   "val": 2,
    "teaser": false,
    "hits": 1
   },
@@ -10320,9 +10299,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798852852.3034096,
+   "en": "नेपालका राजनीतिक दलका महाधिवेशनमा बढ्दै ई भोटिङ प्रविधिको प्रयोग",
+   "ne": "नेपालका राजनीतिक दलका महाधिवेशनमा बढ्दै ई भोटिङ प्रविधिको प्रयोग",
+   "link": "https://gorkhapatraonline.com/news/234697",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "tech"
   }
  ],
- "updated": 1798852268,
+ "updated": 1798852854,
  "pending_since": 1798851698.3775961,
  "fb_blocks": [
   1790350880.4125228,
