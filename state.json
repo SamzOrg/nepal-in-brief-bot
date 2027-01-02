@@ -1416,7 +1416,10 @@
   "https://kathmandupost.com/art-culture/2027/01/02/revisiting-the-enigma-that-was-manabendra-nath-roy": 1798864848.842755,
   "https://gorkhapatraonline.com/news/234741": 1798864848.842755,
   "https://baahrakhari.com/detail/512062": 1798864848.842755,
-  "https://baahrakhari.com/detail/512061": 1798864848.842755
+  "https://baahrakhari.com/detail/512061": 1798864848.842755,
+  "https://baahrakhari.com/detail/512069": 1798865445.0227587,
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcnQwMWxma0N5d3JqQU8tQmlTSHFqLUxoREx0d0thYUVxcXo0VVVBY3FlSXFZWUVBQ2xCTElMdXdsT1M0U0dSenhzQzU2cFdJOTlyNzNtTXozWU1wbWJfVFV0V1Z3TjdIN2kwM1JzUU5ycG15M3pyZXlvdmF4VUtiV25Od0MzckNkdVBZOURveGRZaWJPXzJlLUpIUWJFNk9Nd29QMXRZenpfa0phdFZ2ZVUwRVMzWHI3Z3NNWGE4blAxQQ?oc=5": 1798865445.0227587,
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM0hMR2IwYVFMemtCUWw5c1M0dnF3QlkwOGdGZHRLQVhmZXluMGZDbktaVkd5WDU1TlJib3IyazV3MExlVzI2V3U4SFBKVzJnSVowcTlRWmdMbkdCODc2ZFRnZVdFdDZCbjEzUjdGcUREaVJrQTdTelVZUlR2QkVRS0lLVFRDTy1QOEpzejgxNk82LTdiS0RWUjU2b3FRemdwUmFMNXU0OWdIRXhaUEtuUXcyWldFSnYwQ0t5bFg0U3dfalhUZ1N5cE9qNFgzekNyUWJTTklHR2ZQZ3laUW9oSmtveEJuc3g5anc?oc=5": 1798865445.0227587
  },
  "queue": [
   {
@@ -3109,7 +3112,7 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 2
+   "hits": 3
   },
   {
    "title": "लाप्चाबाट देखिने मानसरोवर र कैलास",
@@ -3291,29 +3294,6 @@
    "cat": "other",
    "val": 1,
    "teaser": true,
-   "hits": 1
-  },
-  {
-   "title": "Nepal offers insurance to help farmers coexist with wildlife",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZ1E0MmVJTWpEcWxMSnN2cUUtRkI1bkh2dWlselZvVVNhYmlKS0MtMnRQTnIxRjRKTTVVQ054VG54QzViUDB0UjBMNElDOEYwZC13eG9HRUo5M0pDUmF0VnVSX0Zwa1BUclNrd2VtQnRtQkxUUmdXaWpjdGhuX2pINUZ4RHBMZ0pGMWw2WE5jNDFvLXFMUTFSczRld2lzR0d5bVlPUDZn?oc=5",
-   "source": "Nikkei Asia",
-   "ts": 1798862880,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal offers insurance to help farmers coexist with wildlife",
-   "en": "Nepal offers insurance to help farmers coexist with wildlife",
-   "ne": "Nepal offers insurance to help farmers coexist with wildlife",
-   "imp": 3,
-   "tags": [
-    "Wildlife",
-    "Insurance",
-    "Farmers"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
    "hits": 1
   },
   {
@@ -3584,17 +3564,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798260061.2358346,
-   "en": "Nepal-India border security meet ends",
-   "ne": "Nepal-India border security meet ends",
-   "link": "https://www.hamropatro.com/en/news/detail/1798257197648859615-nepal-india-border-security-meet-ends",
-   "source": "Hamro Patro",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798260680.2489834,
    "en": "US$21.6M Fund for Nepal Flood Victims Delayed Due to Procedural Lapses",
@@ -12174,10 +12143,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798865448.3817356,
+   "en": "Nepal launches wildlife insurance pilot scheme to help farmers coexist with animals",
+   "ne": "Nepal launches wildlife insurance pilot scheme to help farmers coexist with animals",
+   "link": "https://asia.nikkei.com/business/insurance/nepal-offers-insurance-to-help-farmers-coexist-with-wildlife",
+   "source": "Nikkei Asia",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798864856,
- "pending_since": null,
+ "updated": 1798865449,
+ "pending_since": 1798865445.0227587,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
