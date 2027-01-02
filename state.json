@@ -2345,29 +2345,6 @@
    "hits": 1
   },
   {
-   "title": "New rules allow birth, death registration where people live",
-   "summary": "The revised regulations let people register births, deaths, marriages and divorces outside their permanent-address wards, with the Kathmandu Valley set for the first rollout.",
-   "link": "https://kathmandupost.com/national/2027/01/02/new-rules-allow-birth-death-registration-where-people-live",
-   "source": "Kathmandu Post",
-   "ts": 1798842664.8174453,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "New rules allow birth, death registration where people live",
-   "en": "New rules allow birth, death registration where people live",
-   "ne": "New rules allow birth, death registration where people live",
-   "imp": 3,
-   "tags": [
-    "Government",
-    "VitalRegistration",
-    "Nepal"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Colombia Conducts Airstrikes on Drug Terrorist Group Stronghold After Attacks",
    "summary": "Santander. Colombia carried out airstrikes on the strategic strongholds of 'drug terrorist' groups in the La Guajira region on Friday...",
    "link": "http://english.ratopati.com/story/92572/military-operation-in-colombia-29-dead",
@@ -3642,28 +3619,6 @@
    "hits": 1
   },
   {
-   "title": "Conservationists demand relocation of festival venue",
-   "summary": "Makwanpur, Jan 2: Conservationists and local residents have demanded the relocation of venue allotted for the 11th Natio...",
-   "link": "https://risingnepaldaily.com/news/90533",
-   "source": "Rising Nepal",
-   "ts": 1798865791,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Conservationists demand relocation of festival venue",
-   "en": "Conservationists demand relocation of festival venue",
-   "ne": "Conservationists demand relocation of festival venue",
-   "imp": 3,
-   "tags": [
-    "Conservationists",
-    "Festival"
-   ],
-   "cat": "culture",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Chitwan Festival 16th Edition to Begin January 10",
    "summary": "Chitwan. The Chitwan Festival, established as Nepal's leading and Chitwan's proud and glorious presentation, is set to begin from Poush...",
    "link": "http://english.ratopati.com/story/92586/the-16th-edition-of-chitwan-festival-will-begin-on-poush-10-with-priority-given-to-agriculture-and-tourism",
@@ -3732,17 +3687,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798264892.3581111,
-   "en": "चितवनको इच्छाकामनास्थित चेपाङ वस्तीमा पुगेर रास्वपा सभापति लामिछानेले स्थानीयका समस्या सुने",
-   "ne": "चितवनको इच्छाकामनास्थित चेपाङ वस्तीमा पुगेर रास्वपा सभापति लामिछानेले स्थानीयका समस्या सुने",
-   "link": "https://www.setopati.com/politics/405699",
-   "source": "Setopati",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798265451.6931005,
    "en": "काठमाडौँका संवेदनशील क्षेत्रको निषेधाज्ञा थप दुई महिना बढ्यो",
@@ -12322,9 +12266,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "disaster"
+  },
+  {
+   "ts": 1798869983.811132,
+   "en": "Nepal allows vital event registration at current residence with new rules",
+   "ne": "Nepal allows vital event registration at current residence with new rules",
+   "link": "https://kathmandupost.com/national/2027/01/02/new-rules-allow-birth-death-registration-where-people-live",
+   "source": "Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "society"
   }
  ],
- "updated": 1798869699,
+ "updated": 1798869985,
  "pending_since": 1798868444.0931504,
  "fb_blocks": [
   1790350880.4125228,
