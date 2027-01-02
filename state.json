@@ -1324,7 +1324,8 @@
   "https://www.setopati.com/sports/football/406243": 1798907463.873683,
   "http://english.ratopati.com/story/92638/no-more-talks-the-answer-will-be-with-bombs": 1798907463.873683,
   "https://www.setopati.com/sports/football/406245": 1798907463.873683,
-  "https://theannapurnaexpress.com/story/70150": 1798909284.924014
+  "https://theannapurnaexpress.com/story/70150": 1798909284.924014,
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbmtxVjBYd2NrbWdRUUcwYktFRVlWQU9PUWM1b2d4Slozb1BkZElOMXJxVkktdzJ5SXh6VlJfdkVQbm9reS05RjNtVzlaR1JfQi11dnVFVkNmYnJUVGJOR2d1SlBRMC1kc1VuSHhucW01Z1MyQmFqZnlWaVFpUTA3bEdlY3ozdE5sbXFnVXh5aFFNT0c0dzBqNUNNOEZWWmhTTnpETFQ2YUpwc3p3ZDVj?oc=5": 1798909847.5508943
  },
  "queue": [
   {
@@ -2166,28 +2167,6 @@
     "YouthTraining"
    ],
    "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "NRN Representative Dr. Hemraj Sharma Demands Amendment to Citizenship Law",
-   "summary": "Kathmandu. Non-Resident Nepali Association (NRNA) representative Dr. Hemraj Sharma has demanded that the legal provision that Nepali citizenship obtained by...",
-   "link": "http://english.ratopati.com/story/92626/lets-make-continuity-of-citizenship-for-descendants-a-common-issue-of-national-consensus-dr-hemraj-sharma",
-   "source": "Ratopati EN",
-   "ts": 1798891743,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/hemraj_8vvyNb3YKd.webp",
-   "lang": "en",
-   "hl": "NRN Representative Dr. Hemraj Sharma Demands Amendment to Citizenship Law",
-   "en": "NRN Representative Dr. Hemraj Sharma Demands Amendment to Citizenship Law",
-   "ne": "NRN Representative Dr. Hemraj Sharma Demands Amendment to Citizenship Law",
-   "imp": 3,
-   "tags": [
-    "NRN",
-    "CitizenshipLaw"
-   ],
-   "cat": "politics",
    "val": 3,
    "teaser": false,
    "hits": 1
@@ -3096,17 +3075,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798304493.9051628,
-   "en": "Narayankaji Shrestha Affirms Leftist Unity Policy with CPN-UML",
-   "ne": "Narayankaji Shrestha Affirms Leftist Unity Policy with CPN-UML",
-   "link": "http://english.ratopati.com/story/92229/the-policy-of-leftist-unity-with-uml-has-not-changed-narayan-kaji-shrestha",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798305053.470712,
    "en": "लोकतन्त्रको पुनर्बहालीका लागि आगामी निर्वाचनमा एमाले विजयी हुनुपर्छ: उपाध्यक्ष बादल",
@@ -11686,9 +11654,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798909850.9438286,
+   "en": "Dr. Hemraj Sharma Demands Amendment to Citizenship Law at NRNA Convention",
+   "ne": "Dr. Hemraj Sharma Demands Amendment to Citizenship Law at NRNA Convention",
+   "link": "http://english.ratopati.com/story/92626/lets-make-continuity-of-citizenship-for-descendants-a-common-issue-of-national-consensus-dr-hemraj-sharma",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798909293,
+ "updated": 1798909851,
  "pending_since": 1798908647.7055933,
  "fb_blocks": [
   1790350880.4125228,
