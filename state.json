@@ -2589,28 +2589,6 @@
    "hits": 2
   },
   {
-   "title": "Are Nepali footballers finally taking fitness seriously?",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLU1FbmNlMnZhcmxSNHNYZkxkdm9xY1RtZUt6Y0Jpb1BMdFgtWWxaQWpMYjNfYzdrQm1zV0cwSnlUcWkxWUY4UlVvQl94WmlyRmdRODh1YUFtRnNRZTZ2Z2tiYkhCcERpX1NCZWlHNEx1OU9KM3F0N2FMNWx4Q0pWR1pXLVJKamFaV09qWkNHdU12bnlrOW1ZRXRVX1l1azFz?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798858765,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Are Nepali footballers finally taking fitness seriously?",
-   "en": "Are Nepali footballers finally taking fitness seriously?",
-   "ne": "Are Nepali footballers finally taking fitness seriously?",
-   "imp": 3,
-   "tags": [
-    "NepaliFootball",
-    "Fitness"
-   ],
-   "cat": "sports",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "विराटनगर जुट मिल सञ्चालन गर्न ३ कम्पनीले देखाए चासो",
    "summary": "१ दशकभन्दा लामो समयदेखि बन्द रहेको जुट मिल सञ्चालनका लागि भारतका २ र नेपालका एउटा कम्पनीले चासो देखाएका हुन् ।",
    "link": "https://www.ujyaaloonline.com/detail/135038",
@@ -2923,17 +2901,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798256455.5724888,
-   "en": "Nepal floods: Families bury loved ones after months of waiting | DW News",
-   "ne": "Nepal floods: Families bury loved ones after months of waiting | DW News",
-   "link": "https://www.modernghana.com/videonews/dw/1/778103",
-   "source": "Modern Ghana",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
   {
    "ts": 1798257051.248729,
    "en": "आयरल्यान्ड पठाइदिने भन्दै ९२ लाख ५० हजार ठगी गर्ने युवती पक्राउ",
@@ -11513,9 +11480,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798861851.0297112,
+   "en": "Physio Suraj Bhusal urges mandatory PCMA ahead of Xtreme Nepal Football League",
+   "ne": "Physio Suraj Bhusal urges mandatory PCMA ahead of Xtreme Nepal Football League",
+   "link": "https://kathmandupost.com/sports/2027/01/02/are-nepali-footballers-finally-taking-fitness-seriously",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "sports"
   }
  ],
- "updated": 1798861252,
+ "updated": 1798861853,
  "pending_since": 1798860047.4561167,
  "fb_blocks": [
   1790350880.4125228,
