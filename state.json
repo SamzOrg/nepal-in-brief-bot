@@ -1,7 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92475/brentford-wins-defeating-10-man-coventry": 1798684269.2245317,
-  "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWU1jT3dFenFXaF8yUmpQZHU2TmFEblBjSHFSeE85T3pZNFIzdDZLdDA2VnlpeUJsU19NZGt1WWs0WlhEaHhRMXdyZ3BybGpqVkhrWXNHQW5LeUxmcTdLVEtQTDRDLS1IcS11S0tCakZCRGRMc0ZqTWo4Y3JMVU93d2lfdHVWRkZFZi1VZ3d30gGOAUFVX3lxTE5MaU44NmJTQ1hEcjBsTHgyQTRlSTJIZ1FuUEZwRWxCRG43VC1NbzlxRmVzUEtEelNqajJ5cDN5LUx1SzcwZDVkRldsZ19jbF9POFRleXFNVHV1NnF5TzhmalZzUU54UjgteFFlN1R0QnlteDFHOVdPQ3VGV2lrTnhuMFVmYVNNME1zcG94Tmc?oc=5": 1798684269.2245317,
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd3BKODJSQndSNllXT2hEMDlnWGE0WTR6dVVJOWtwVkZna2lTdXBlQm9qQ19tMGpQTV80YlJ0RkxhZHNmR21EVVhDaWxiV0hwMFNaNExsa1RhSkcwSUtEUXlIY1FnMENmSmw2dDdkRmdCTzAyTWNDRm5jbVFqeFdwbXpwVzh5a2JhN0twRWJIeWhJWFhDRTk5blVmR1BWTTVCUG5yNkVBWUo5Q3NaUkRIdUkzdW5vX3pXQ29KTEZCdzFRX1VuQTdqR1pNY3VMMEkt?oc=5": 1798684852.3872721,
   "http://english.ratopati.com/story/92476/new-proposal-before-the-legislative-assembly-creates-stir-in-nrna": 1798685453.0615778,
   "https://risingnepaldaily.com/news/90454": 1798686079.8786085,
@@ -1378,7 +1376,14 @@
   "http://english.ratopati.com/story/92571/why-are-these-israeli-teenagers-who-grew-up-in-the-middle-of-war-refusing-to-join-the-army": 1798857064.0978332,
   "https://www.gorkhapatraonline.com/news/234720": 1798857064.0978332,
   "https://kathmandupost.com/national/2027/01/02/four-kukur-ghars-installed-inside-singha-durbar-1798855912": 1798857064.0978332,
-  "https://www.gorkhapatraonline.com/news/234718": 1798857064.0978332
+  "https://www.gorkhapatraonline.com/news/234718": 1798857064.0978332,
+  "https://english.khabarhub.com/2027/02/581878/": 1798857646.331924,
+  "https://gorkhapatraonline.com/news/234722": 1798857646.331924,
+  "https://gorkhapatraonline.com/news/234721": 1798857646.331924,
+  "https://gorkhapatraonline.com/news/234720": 1798857646.331924,
+  "https://gorkhapatraonline.com/news/234718": 1798857646.331924,
+  "http://english.ratopati.com/story/92574/senior-advisor-to-iranian-supreme-leader-killed-in-us-israeli-strike": 1798857646.331924,
+  "https://kathmandupost.com/national/2027/01/02/sundhara-hotel-death-police-conclude-woman-was-raped-and-strangled": 1798857646.331924
  },
  "queue": [
   {
@@ -2326,7 +2331,7 @@
    "cat": "economy",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Petrol price in Nepal today, 2 January 2027: Rs 200 a litre; diesel Rs 200, cooking gas Rs 2,060",
@@ -2443,29 +2448,6 @@
    "hits": 1
   },
   {
-   "title": "कांग्रेस लुम्बिनीको अधिवेशन आज, सभापति थापाले उद्घाटन गर्ने",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512051",
-   "source": "Baahrakhari",
-   "ts": 1798856187,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कांग्रेस लुम्बिनीको अधिवेशन आज, सभापति थापाले उद्घाटन गर्ने",
-   "en": "कांग्रेस लुम्बिनीको अधिवेशन आज, सभापति थापाले उद्घाटन गर्ने",
-   "ne": "कांग्रेस लुम्बिनीको अधिवेशन आज, सभापति थापाले उद्घाटन गर्ने",
-   "imp": 3,
-   "tags": [
-    "NepaliCongress",
-    "Lumbini",
-    "Politics"
-   ],
-   "cat": "politics",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Colombia Conducts Airstrikes on Drug Terrorist Group Stronghold After Attacks",
    "summary": "Santander. Colombia carried out airstrikes on the strategic strongholds of 'drug terrorist' groups in the La Guajira region on Friday...",
    "link": "http://english.ratopati.com/story/92572/military-operation-in-colombia-29-dead",
@@ -2508,7 +2490,7 @@
    "cat": "health",
    "val": 1,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "खुल्दैनन् प्रश्नका पर्दाहरू",
@@ -2577,7 +2559,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "Four 'Kukur Ghars' installed inside Singha Durbar",
@@ -2623,21 +2605,34 @@
    "cat": "culture",
    "val": 3,
    "teaser": false,
+   "hits": 2
+  },
+  {
+   "title": "Sundhara hotel death: Police conclude woman was raped and strangled",
+   "summary": "An autopsy confirmed death by manual strangulation. Police have recommended imprisonment until death for the main suspect, while two others have been arrested over their alleged roles in the case.",
+   "link": "https://kathmandupost.com/national/2027/01/02/sundhara-hotel-death-police-conclude-woman-was-raped-and-strangled",
+   "source": "Kathmandu Post",
+   "ts": 1798843247.2080128,
+   "weight": 3,
+   "img": null,
+   "lang": "en",
+   "hl": "Sundhara hotel death: Police conclude woman was raped and strangled",
+   "en": "Sundhara hotel death: Police conclude woman was raped and strangled",
+   "ne": "Sundhara hotel death: Police conclude woman was raped and strangled",
+   "imp": 3,
+   "tags": [
+    "Sundhara",
+    "Kathmandu",
+    "Crime",
+    "अपराध"
+   ],
+   "cat": "crime",
+   "val": 3,
+   "teaser": false,
    "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798252277.9769447,
-   "en": "Nepal plans legal framework for citizens abroad to vote in elections",
-   "ne": "Nepal plans legal framework for citizens abroad to vote in elections",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeG5WZS1FZFY1X05fMlB3eE05WTlkanlxd1kyVkFxYjFLM2hDZnU0enh0c2NmSFdwZHd0SGxlRGhfNlJHOVBLTS1iZVREbkFqRFlta1lJaC1aOTNqWW5KQXoxR1FHVXA5bzl0WVRkRVpjaU1Cd2xycktMdzc4VVQ4STd0VWllTDRUMW5BcDZzanJNcjNoWHFDVmI1RnluUm5jQXo4NXZodkNVZWpxUnFOUDZvM0o?oc=5",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798252852.631957,
    "en": "Govt plans Tuesday end to House session; opposition demands extended debate",
@@ -11217,10 +11212,21 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798857650.4730406,
+   "en": "नेपाली कांग्रेस लुम्बिनी प्रदेश अधिवेशन आज बुटवलमा, सभापति थापाले उद्घाटन गर्ने",
+   "ne": "नेपाली कांग्रेस लुम्बिनी प्रदेश अधिवेशन आज बुटवलमा, सभापति थापाले उद्घाटन गर्ने",
+   "link": "https://baahrakhari.com/detail/512051",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798857072,
- "pending_since": null,
+ "updated": 1798857652,
+ "pending_since": 1798857646.331924,
  "fb_blocks": [
   1790350880.4125228,
   1790370654.0389931
