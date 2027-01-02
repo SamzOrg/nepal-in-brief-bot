@@ -1,6 +1,5 @@
 {
  "seen": {
-  "http://english.ratopati.com/story/92469/chelseas-impressive-4-0-win-over-ipswich-caicedo-scores-twice": 1798679452.6921911,
   "https://www.setopati.com/social/406050": 1798680068.736353,
   "https://www.gorkhapatraonline.com/news/234529": 1798680068.736353,
   "https://www.gorkhapatraonline.com/news/234528": 1798680068.736353,
@@ -1354,7 +1353,8 @@
   "https://baahrakhari.com/detail/512041": 1798851046.9624052,
   "https://gorkhapatraonline.com/news/234697": 1798851046.9624052,
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGUxNUgyeFRlOEdaYWs3eG1kZk5LcjExMG1ORTZ5RHBzTmNrSE00R2tsV1dDeEJDajQ2UjE1Ui11RWVBbUh3X21oOFpYd0FTdlJ6OWYxVkhvZUxuSkxyMDVBTkV0NVNlWGpON000emxCMzhEdk1VSHFZd1duQkt0U0hxUjg4STlrQzNweHFBaHVVSmR4cXhVUUVFU0pHNGFmZ2xnM3g2cjNGa21LU1E?oc=5": 1798851698.3775961,
-  "https://english.khabarhub.com/2027/02/581859/": 1798851698.3775961
+  "https://english.khabarhub.com/2027/02/581859/": 1798851698.3775961,
+  "https://risingnepaldaily.com/news/90518": 1798852262.3998175
  },
  "queue": [
   {
@@ -1663,27 +1663,6 @@
    "hits": 1
   },
   {
-   "title": "स्थापना गरिँदै पूर्वाधार न्यायाधिकरण",
-   "summary": "सार्वजनिक पूर्वाधार निर्माणसम्बन्धी विवादलाई नियमित अदालतको प्रक्रियाबाट अलग गरी विशिष्टीकृत न्यायिक संरचनामार्फत निरूपण गर्ने अवधारणा विवाद निरूपणमा ९० दिनको समयसीमा, न्यायाधिकरणम...",
-   "link": "https://gorkhapatraonline.com/news/234699",
-   "source": "Gorkhapatra",
-   "ts": 1798849775,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399207/conversions/Gemini_Generated_Image-original.jpg",
-   "lang": "ne",
-   "hl": "स्थापना गरिँदै पूर्वाधार न्यायाधिकरण",
-   "en": "स्थापना गरिँदै पूर्वाधार न्यायाधिकरण",
-   "ne": "स्थापना गरिँदै पूर्वाधार न्यायाधिकरण",
-   "imp": 3,
-   "tags": [
-    "InfrastructureCourt"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "रातो भात",
    "summary": "",
    "link": "https://baahrakhari.com/detail/512041",
@@ -1725,20 +1704,32 @@
    "val": 2,
    "teaser": false,
    "hits": 1
+  },
+  {
+   "title": "Rescuers search for avalanche survivors in Kashmir",
+   "summary": "Srinagar, Jan. 2: Rescuers were searching through thick layers of snow Friday for survivors and bodies, a day after Indi...",
+   "link": "https://risingnepaldaily.com/news/90518",
+   "source": "Rising Nepal",
+   "ts": 1798851979,
+   "weight": 2,
+   "img": null,
+   "lang": "en",
+   "hl": "Rescuers search for avalanche survivors in Kashmir",
+   "en": "Rescuers search for avalanche survivors in Kashmir",
+   "ne": "Rescuers search for avalanche survivors in Kashmir",
+   "imp": 1,
+   "tags": [
+    "Kashmir",
+    "Avalanche",
+    "Rescue"
+   ],
+   "cat": "world",
+   "val": 3,
+   "teaser": false,
+   "hits": 1
   }
  ],
  "posted": [
-  {
-   "ts": 1798247461.5997722,
-   "en": "राष्ट्रिय गौरवका आयोजनाको पुनर्मूल्याङ्कन सुरु, काम नभएका हट्न सक्ने",
-   "ne": "राष्ट्रिय गौरवका आयोजनाको पुनर्मूल्याङ्कन सुरु, काम नभएका हट्न सक्ने",
-   "link": "https://gorkhapatraonline.com/news/233996",
-   "source": "Gorkhapatra",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798248058.4940321,
    "en": "आजदेखि मंगलबारसम्म देशका विभिन्न स्थानमा वर्षा र हिमपातको सम्भावना",
@@ -10318,9 +10309,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798852267.227168,
+   "en": "पूर्वाधार निर्माणका विवाद शीघ्र निरूपण गर्न न्यायाधिकरण स्थापना गरिँदै",
+   "ne": "पूर्वाधार निर्माणका विवाद शीघ्र निरूपण गर्न न्यायाधिकरण स्थापना गरिँदै",
+   "link": "https://gorkhapatraonline.com/news/234699",
+   "source": "Gorkhapatra",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "politics"
   }
  ],
- "updated": 1798851724,
+ "updated": 1798852268,
  "pending_since": 1798851698.3775961,
  "fb_blocks": [
   1790350880.4125228,
