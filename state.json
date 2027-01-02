@@ -1,7 +1,5 @@
 {
  "seen": {
-  "https://gorkhapatraonline.com/news/234592": 1798719082.4597332,
-  "https://gorkhapatraonline.com/news/234591": 1798719082.4597332,
   "https://risingnepaldaily.com/news/90471": 1798719653.0285494,
   "https://risingnepaldaily.com/news/90469": 1798719653.0285494,
   "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xM1V3M3NZUmdadm5sdE5vSFJaSDFTNzJpQldRa2VGRlBfekhnQXkwRy1MU2F0dmRTTkYtYVBEYklhdnBlYzhFbFMyQTVzUm5RcElyaGJIMmIxSFpoS3MyQVQ3VjhSUEZFb1luaEZPQTI4dllDSHlFU0x3dkRkZ2M?oc=5": 1798719653.0285494,
@@ -1306,7 +1304,13 @@
   "https://www.setopati.com/social/406226": 1798890648.4428515,
   "https://english.khabarhub.com/2027/02/581922/": 1798891276.6712804,
   "https://www.setopati.com/politics/406228": 1798891844.777755,
-  "https://baahrakhari.com/detail/512102": 1798891844.777755
+  "https://baahrakhari.com/detail/512102": 1798891844.777755,
+  "https://risingnepaldaily.com/news/90545": 1798892447.894286,
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ3F1ekE0QnZhczJWcmdkUlE0Q3BQTGNpQ2g2STVRdVVyYWhOY0lmam4wVUR4VUZNRjlWeVN6Z2p1MjJlYkJpbndFV2NHWm9vYjBPQ3F0Y21oVlNKV0hfbG4zV1c4NzI4YmRNS0U5NWh3eUJ3Sjh1ZzhfSlBUUnp1US1Qb2xKek5Bc3l3ZFB5Wkx3M204X0lPdnNMOVlVb2J6cVk0NEhxeUtoU3BHamFuMU9aOFZHUE5adjRvSjN0TQ?oc=5": 1798892447.894286,
+  "https://www.gorkhapatraonline.com/news/234771": 1798892447.894286,
+  "https://www.gorkhapatraonline.com/news/234770": 1798892447.894286,
+  "https://www.gorkhapatraonline.com/news/234768": 1798892447.894286,
+  "https://kathmandupost.com/national/2027/01/02/nepal-urges-citizens-in-west-asia-to-stay-alert-and-defer-travel": 1798892447.894286
  },
  "queue": [
   {
@@ -1353,29 +1357,6 @@
    "hits": 1
   },
   {
-   "title": "कञ्चनपुरमा रास्वपाको 'हामी आउँदैछौँ, टोल-टोलमा' अभियान",
-   "summary": "कञ्चनपुर, पुस १८ गते । राष्ट्रिय स्वतन्त्र पार्टी (रास्वपा)ले सञ्चालन गरेको 'हामी आउँदैछौँ, टोल-टोलमा' अभियान कञ्चनपुरमा औपचारिक रूपमा शुभारम्भ गरिएको छ । रास्वपाको केन्द्रीय कार्य...",
-   "link": "https://gorkhapatraonline.com/news/234744",
-   "source": "Gorkhapatra",
-   "ts": 1798863441,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399271/conversions/1000184167-original.jpg",
-   "lang": "ne",
-   "hl": "कञ्चनपुरमा रास्वपाको 'हामी आउँदैछौँ, टोल-टोलमा' अभियान",
-   "en": "कञ्चनपुरमा रास्वपाको 'हामी आउँदैछौँ, टोल-टोलमा' अभियान",
-   "ne": "कञ्चनपुरमा रास्वपाको 'हामी आउँदैछौँ, टोल-टोलमा' अभियान",
-   "imp": 2,
-   "tags": [
-    "RSP",
-    "Kanchanpur",
-    "रास्वपा"
-   ],
-   "cat": "politics",
-   "val": 2,
-   "teaser": false,
-   "hits": 2
-  },
-  {
    "title": "घिरौँला किलोको १२०, यस्तो छ तरकारी र फलफूलको थोक मूल्य",
    "summary": "घिरौँला प्रतिकिलो १२०, फर्सी पाकेको प्रतिकिलो ७०, फर्सी हरियो (लाम्चो) प्रतिकिलो ५०, हरियो फर्सी (डल्लो) प्रतिकिलो ५० र भिन्डीको प्रतिकिलो १०० रुपैयाँ कायम गरिएको छ ।",
    "link": "https://baahrakhari.com/detail/512064",
@@ -1395,71 +1376,6 @@
    ],
    "cat": "economy",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "मोजा [कथा]",
-   "summary": "'बसमा यात्रारत सबैलाई रुघा लागेको होस्' यस्तो इच्छा पूर्ति हुन सम्भव छैन तर दुर्गन्ध; जुन यथार्थ थियो, आक्रामक नै थियो । आमतवरबाट निक्र्योल गर्न बाँकी एउटा कुरा थियो- त्यो नाक खिहि...",
-   "link": "https://gorkhapatraonline.com/news/234743",
-   "source": "Gorkhapatra",
-   "ts": 1798863225,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399270/conversions/4334-original.jpg",
-   "lang": "ne",
-   "hl": "मोजा [कथा]",
-   "en": "मोजा [कथा]",
-   "ne": "मोजा [कथा]",
-   "imp": 1,
-   "tags": [
-    "Story",
-    "कथा"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "दान' संस्कृति र डिजिटल युग",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512063",
-   "source": "Baahrakhari",
-   "ts": 1798863586,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "दान' संस्कृति र डिजिटल युग",
-   "en": "दान' संस्कृति र डिजिटल युग",
-   "ne": "दान' संस्कृति र डिजिटल युग",
-   "imp": 2,
-   "tags": [
-    "DigitalCulture",
-    "Culture"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "कम्बल",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512062",
-   "source": "Baahrakhari",
-   "ts": 1798863282,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "कम्बल",
-   "en": "कम्बल",
-   "ne": "कम्बल",
-   "imp": 1,
-   "tags": [
-    "Story"
-   ],
-   "cat": "culture",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -2961,30 +2877,7 @@
    "cat": "world",
    "val": 2,
    "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Arms smuggling racket from Nepal busted in Gorakhpur, 3 held",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZLZENvdlpDelJKVzZPWEtPQUNIQzU0dFlhRnNwMDVjNXFlcHZXY2JXNFhiLS1RVUhYQ3VMQno3RGRfTTdSb2trYVdaM05kNHM4V3VYVFdwMF9oZFh2NWgwVDdJLWI3d2RpSDdka1hfdXhrQU80c0VWVzVHd0JJY01icWFXeG9LaVlXRV82STV1SXIxTmJIaDlVS04xeXpIVmRSOGFWUE9iMnBQWC1GR3paZ3NRdFpuREHSAb8BQVVfeXFMUExKRkwzbnVHaWhhb0tzREdxRlhYaHF4a216WmVCZ2JxLV9GN2hDMUhkZldMX0tEX3dHelJhVGFDTUVGWWJ2Nnd1UXpZTjJIT2lMSGRYV19Bb0Z5TGlpWFBUWk9TS050VUZiRUdlWjZYUHh0RlcxVXF1SWNrR1lnSE84QVNEcjY4MHV1NVl0LWNpRTY4N3ZTdTFGVjdYTGNpYWJPY2NaSjRRQnhTZk1pb1BoNTdsbzdDOWVnd0Q0RzQ?oc=5",
-   "source": "Mathrubhumi English",
-   "ts": 1798888890,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Arms smuggling racket from Nepal busted in Gorakhpur, 3 held",
-   "en": "Arms smuggling racket from Nepal busted in Gorakhpur, 3 held",
-   "ne": "Arms smuggling racket from Nepal busted in Gorakhpur, 3 held",
-   "imp": 3,
-   "tags": [
-    "ArmsSmuggling",
-    "Gorakhpur",
-    "BorderCrime"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "पछिल्लो आक्रमणबाट इरानको दक्षिणी फार्स प्रान्तमा १३ जनाको ज्यान गयो",
@@ -3053,7 +2946,7 @@
    "cat": "society",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "कुहिरोको घुम्टोभित्र लुकेको स्वर्ग",
@@ -3122,21 +3015,10 @@
    "cat": "crime",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   }
  ],
  "posted": [
-  {
-   "ts": 1798287055.142007,
-   "en": "गालीगलौजको प्रदूषण अत्यधिक बढ्यो : कुलमान घिसिङ",
-   "ne": "गालीगलौजको प्रदूषण अत्यधिक बढ्यो : कुलमान घिसिङ",
-   "link": "https://baahrakhari.com/detail/511376",
-   "source": "Baahrakhari",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "society"
-  },
   {
    "ts": 1798287662.501754,
    "en": "Nepal Imposes 2-Month Protest Restrictions Across 6 Sensitive Zones in Kathmandu",
@@ -11716,9 +11598,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798892451.4473891,
+   "en": "Three Arrested in Gorakhpur for Nepal Arms Smuggling Racket",
+   "ne": "Three Arrested in Gorakhpur for Nepal Arms Smuggling Racket",
+   "link": "https://english.mathrubhumi.com/news/crime/arms-smuggling-racket-from-nepal-busted-in-gorakhpur-three-held-ptil1wbpgel",
+   "source": "Mathrubhumi English",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798891850,
+ "updated": 1798892452,
  "pending_since": 1798890648.4428515,
  "fb_blocks": [
   1790350880.4125228,
