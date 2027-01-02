@@ -1328,7 +1328,8 @@
   "https://baahrakhari.com/detail/512077": 1798876247.0968156,
   "https://baahrakhari.com/detail/512076": 1798876247.0968156,
   "http://english.ratopati.com/story/92603/tribhuvan-university-gold-medalists-demand-our-investment-should-not-be-wasted-lets-create-an-environment-that-sustains-talent": 1798876876.3817863,
-  "https://baahrakhari.com/detail/512080": 1798876876.3817863
+  "https://baahrakhari.com/detail/512080": 1798876876.3817863,
+  "https://gorkhapatraonline.com/news/234753": 1798878047.6462638
  },
  "queue": [
   {
@@ -3602,29 +3603,6 @@
    "hits": 2
   },
   {
-   "title": "आबुधाबीमा इरानी हमला आकाशमै नष्ट गरेपछि खसेको भग्नावशेष लागेर एक नेपाली घाइते",
-   "summary": "अबुधाबीको स्वेइहान क्षेत्रमा रहेको एक कम्पनीको प्रशासनिक भवनमा शनिबार भग्नावशेष खसेको हो।",
-   "link": "https://www.setopati.com/social/406216",
-   "source": "Setopati",
-   "ts": 1798874280,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "आबुधाबीमा इरानी हमला आकाशमै नष्ट गरेपछि खसेको भग्नावशेष लागेर एक नेपाली घाइते",
-   "en": "आबुधाबीमा इरानी हमला आकाशमै नष्ट गरेपछि खसेको भग्नावशेष लागेर एक नेपाली घाइते",
-   "ne": "आबुधाबीमा इरानी हमला आकाशमै नष्ट गरेपछि खसेको भग्नावशेष लागेर एक नेपाली घाइते",
-   "imp": 3,
-   "tags": [
-    "AbuDhabi",
-    "Airstrike",
-    "NepaliInjured"
-   ],
-   "cat": "disaster",
-   "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Green Data Center: Opportunity or Risk for Nepal? An assessment of electricity, noise pollution, e-waste, and land usage.",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XRFdnQUJYRENqbUtNWG01T1FNcVlLOHI0MnJ1dmM0ZFlmOUNHNVNWY1ZvaXJTRWtGdmphTWxCRVJrQTNQYVZDTHlXcDRQUzZtd2hwS0s5b2NNQ1IzWUZKcW1vRU54Wi1vMU9PUkZTNTZJWlE?oc=5",
@@ -3900,17 +3878,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798272658.1248956,
-   "en": "Super Eagles Legend Ahmed Musa Leaves Kano Pillars For Nepal's Birgunj All Stars",
-   "ne": "Super Eagles Legend Ahmed Musa Leaves Kano Pillars For Nepal's Birgunj All Stars",
-   "link": "https://www.pulse.ng/story/ahmed-musa-nepal-transfer-kano-pillars-npfl-2026122607411879462",
-   "source": "Pulse Nigeria",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "sports"
-  },
   {
    "ts": 1798273272.7079637,
    "en": "MACC gets three more days to hold Malaysian diplomatic officer in Nepal worker fees graft probe",
@@ -12501,9 +12468,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798878052.7778654,
+   "en": "यूएईको आबुधाबीमा इरानी हमलाको भग्नावशेष लाग्दा एक नेपाली घाइते",
+   "ne": "यूएईको आबुधाबीमा इरानी हमलाको भग्नावशेष लाग्दा एक नेपाली घाइते",
+   "link": "https://www.setopati.com/social/406216",
+   "source": "Setopati",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "disaster"
   }
  ],
- "updated": 1798877460,
+ "updated": 1798878054,
  "pending_since": 1798876876.3817863,
  "fb_blocks": [
   1790350880.4125228,
