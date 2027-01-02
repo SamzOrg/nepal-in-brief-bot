@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://kathmandupost.com/politics/2026/12/31/madhav-nepal-ordered-to-post-rs10m-bail-in-land-swap-case": 1798729849.9591234,
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZnpWQVlVRkR3S2o5LThQYTAzYzMzMS0tM0dILWlTVGh5WkZrVHZRQVpMeE9Hby1fUjZsb2tDT3VPRDV4UkMyVlBNM1FaM3JGWVFGNlIwdW5mQl81R0JOelRmTzlnSEtTSzNWdTYtNEJXd1hsekVlSnE0Qkh4anZGdUtibl8zQTd5TVpLUDZIcEN6NXZHNmVsYWR2NnFXYnhkRTBZTl9YdzFmT2NrUGxnN1hXYW5zblVadTg4ZE5BRDFKS1FIVUR2XzBBcnNfLUpUMGFzQkdxNHIxWG5vX2c?oc=5": 1798731073.1209044,
   "http://english.ratopati.com/story/92515/ratopati-effect-railway-level-crossing-at-pidari-chowk-being-repaired-sita-chowk-gate-being-made-official": 1798731073.1209044,
   "https://baahrakhari.com/detail/511928": 1798731655.3750656,
@@ -1323,7 +1322,10 @@
   "https://www.gorkhapatraonline.com/news/234779": 1798902076.0443745,
   "http://english.ratopati.com/story/92632/war-zones-are-expanding-the-number-of-dead-and-injured-is-increasing-in-five-countries": 1798902076.0443745,
   "http://english.ratopati.com/story/92608/we-sold-it-even-though-we-lost-rs-6-per-liter-now-the-days-when-farmers-milk-was-not-sold-are-gone-video": 1798902076.0443745,
-  "https://gorkhapatraonline.com/news/234782": 1798902646.6174715
+  "https://gorkhapatraonline.com/news/234782": 1798902646.6174715,
+  "http://english.ratopati.com/story/92636/nepal-is-paying-the-price-of-war-despite-not-siding-with-any-country-bishwa-prakash-sharma": 1798903247.600071,
+  "https://kathmandupost.com/national/2027/01/02/regional-tensions-disrupt-gulf-flights-forcing-nepal-airlines-to-reschedule-doha-and-dubai-services": 1798903247.600071,
+  "https://baahrakhari.com/detail/512114": 1798903247.600071
  },
  "queue": [
   {
@@ -1463,28 +1465,6 @@
    "hits": 3
   },
   {
-   "title": "पूर्वाधार निर्माणमा स्थानीयको आवश्यकतालाई ध्यान दिनुपर्ने",
-   "summary": "भक्तपुुर, पुुस १८ गते । सूर्यविनायक नगरपालिकाका प्रतिनिधिले करिब पाँच वर्षमा गरेका काम बारेमा धमाधम सार्वजनिक सुुनुवाइमार्फत स्थानीय नागरिकलाई स्पष्ट पार्न थालेका छन् । २०७९ सालमा...",
-   "link": "https://gorkhapatraonline.com/news/234750",
-   "source": "Gorkhapatra",
-   "ts": 1798874004,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399282/conversions/darbajanik-sunuwai-original.jpg",
-   "lang": "ne",
-   "hl": "पूर्वाधार निर्माणमा स्थानीयको आवश्यकतालाई ध्यान दिनुपर्ने",
-   "en": "पूर्वाधार निर्माणमा स्थानीयको आवश्यकतालाई ध्यान दिनुपर्ने",
-   "ne": "पूर्वाधार निर्माणमा स्थानीयको आवश्यकतालाई ध्यान दिनुपर्ने",
-   "imp": 2,
-   "tags": [
-    "LocalNeeds",
-    "Construction"
-   ],
-   "cat": "infrastructure",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "समालोचना कृतिमा दृष्टि",
    "summary": "",
    "link": "https://baahrakhari.com/detail/512068",
@@ -1502,29 +1482,6 @@
     "Art"
    ],
    "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "युरोपका शीर्ष लिगमा अप्रत्याशित उपाधि दाबेदार",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512077",
-   "source": "Baahrakhari",
-   "ts": 1798874040,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "युरोपका शीर्ष लिगमा अप्रत्याशित उपाधि दाबेदार",
-   "en": "युरोपका शीर्ष लिगमा अप्रत्याशित उपाधि दाबेदार",
-   "ne": "युरोपका शीर्ष लिगमा अप्रत्याशित उपाधि दाबेदार",
-   "imp": 2,
-   "tags": [
-    "EuropeanLeagues",
-    "Unexpected",
-    "TitleRace"
-   ],
-   "cat": "sports",
    "val": 1,
    "teaser": false,
    "hits": 1
@@ -3167,29 +3124,6 @@
    "hits": 1
   },
   {
-   "title": "Nepal Airlines postpones night flights to Doha and Dubai",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmpoU2RWMDZaczhtVkR3SEdsOHVUajN6aFJVZ2M4MllDQXBtamRiWjE3R2xUOHVoR2ZjdjItejhURk9UaXlnU205NDdkZXRfaWwtRWVIUjJ5UVZDdG1OZk9VQXVFbDlBNXFoeXpBTi10Znk1NDNsN2FSaE05YzFUUk5NMTNfemhqNEZZaFR0OW5BUkxESzYyY1dyMmRuLWphQWNRWA?oc=5",
-   "source": "The Kathmandu Post",
-   "ts": 1798899899,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "Nepal Airlines postpones night flights to Doha and Dubai",
-   "en": "Nepal Airlines postpones night flights to Doha and Dubai",
-   "ne": "Nepal Airlines postpones night flights to Doha and Dubai",
-   "imp": 3,
-   "tags": [
-    "NepalAirlines",
-    "Doha",
-    "Dubai"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "'जलवायु न्यायको सवालमा बालअधिकारको मुद्दा प्राथमिकतामा राख्नुपर्छ'",
    "summary": "काठमाडौँ, पुस १८ गते । जलवायु न्याय र बालअधिकारको सवाल सँगसँगै उठाउनुपर्नेमा सरोकारवालाले जोड दिएका छन् । राष्ट्रिय सभाका उपाध्यक्ष लिला कुमारी भण्डारीले नेपाल गुडवीभ फाउण्डेसनको ३...",
    "link": "https://www.gorkhapatraonline.com/news/234780",
@@ -3303,28 +3237,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798297858.6045218,
-   "en": "पश्चिमी न्यून चापीय प्रणालीको प्रभावले देशका केही ठाउँमा वर्षा र हिमपात",
-   "ne": "पश्चिमी न्यून चापीय प्रणालीको प्रभावले देशका केही ठाउँमा वर्षा र हिमपात",
-   "link": "https://www.ujyaaloonline.com/detail/134843",
-   "source": "Ujyaalo",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "disaster"
-  },
-  {
-   "ts": 1798298130.6714828,
-   "en": "NRNA to Implement Rs 10 Billion Collective Investment Project",
-   "ne": "NRNA to Implement Rs 10 Billion Collective Investment Project",
-   "link": "https://myrepublica.nagariknetwork.com/news/nrna-implementing-rs-10-billion-collective-investment-projects-58-93.html",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798298478.3938153,
    "en": "Kulman Ghising Claims Ujyalo Nepal Party Will Win Upcoming Elections",
@@ -11904,9 +11816,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798903264.8854315,
+   "en": "Nepal Airlines Postpones Saturday Flights to Doha and Dubai to Sunday",
+   "ne": "Nepal Airlines Postpones Saturday Flights to Doha and Dubai to Sunday",
+   "link": "https://kathmandupost.com/national/2027/01/02/nepal-airlines-postpones-night-flights-to-doha-and-dubai",
+   "source": "The Kathmandu Post",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798902652,
+ "updated": 1798903268,
  "pending_since": 1798902646.6174715,
  "fb_blocks": [
   1790350880.4125228,
