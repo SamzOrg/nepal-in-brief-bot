@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://baahrakhari.com/detail/511932": 1798734666.058219,
   "https://baahrakhari.com/detail/511935": 1798736483.404783,
   "https://gorkhapatraonline.com/news/234609": 1798736483.404783,
   "https://www.setopati.com/sports/cricket/406117": 1798736483.404783,
@@ -1336,29 +1335,6 @@
   "https://www.setopati.com/sports/football/406245": 1798907463.873683
  },
  "queue": [
-  {
-   "title": "इरानमा हमलापछि मध्यपूर्वमा तनाव, अहिलेसम्म के-के भयो?",
-   "summary": "अमेरिका र इसराइलले शुक्रबार राति इरानमाथि संयुक्त आक्रमण गरेपछि तेहरानले इसराइलसहित मध्यपूर्वका कम्तीमा सात देशमा क्षेप्यास्त्र र ड्रोन प्रहार गरेको छ।",
-   "link": "https://www.setopati.com/politics/406219",
-   "source": "Setopati",
-   "ts": 1798879021,
-   "weight": 3,
-   "img": null,
-   "lang": "ne",
-   "hl": "इरानमा हमलापछि मध्यपूर्वमा तनाव, अहिलेसम्म के-के भयो?",
-   "en": "इरानमा हमलापछि मध्यपूर्वमा तनाव, अहिलेसम्म के-के भयो?",
-   "ne": "इरानमा हमलापछि मध्यपूर्वमा तनाव, अहिलेसम्म के-के भयो?",
-   "imp": 2,
-   "tags": [
-    "Iran",
-    "MiddleEast",
-    "इरान"
-   ],
-   "cat": "world",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
   {
    "title": "Widow hopes to fulfil diving dream after husband's death in Nepal tragedy",
    "summary": "",
@@ -2816,28 +2792,6 @@
    "hits": 1
   },
   {
-   "title": "Man Arrested for Allegedly Killing Wife with Iron Sickle in Morang",
-   "summary": "Morang. Police have arrested a husband on suspicion of killing his wife by hitting her with an iron sickle in...",
-   "link": "http://english.ratopati.com/story/92633/husband-arrested-for-murdering-wife",
-   "source": "Ratopati EN",
-   "ts": 1798900616,
-   "weight": 2,
-   "img": "https://npcdn.ratopati.com/media/news/untitled-2_AzZDzX8gZX.webp",
-   "lang": "en",
-   "hl": "Man Arrested for Allegedly Killing Wife with Iron Sickle in Morang",
-   "en": "Man Arrested for Allegedly Killing Wife with Iron Sickle in Morang",
-   "ne": "Man Arrested for Allegedly Killing Wife with Iron Sickle in Morang",
-   "imp": 3,
-   "tags": [
-    "Morang",
-    "Murder"
-   ],
-   "cat": "crime",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "त्रिविको प्रशासनिक काम छरितो बनाउने शिक्षामन्त्री पोखरेलको प्रतिबद्धता",
    "summary": "काठमाडौँ, पुस १८ गते । शिक्षा तथा खेलकुदमन्त्री सस्मित पोखरेलले त्रिभुवन विश्वविद्यालयका प्रशासनिक कामलाई छरितो बनाउन प्रदेश तथा क्याम्पसलाई थप स्वायत्तता प्रदान गर्ने तयारी भइरहेक...",
    "link": "https://www.gorkhapatraonline.com/news/234779",
@@ -3288,17 +3242,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798302676.042501,
-   "en": "AI-generated signboards and banners proliferate across Kathmandu, threatening local artists",
-   "ne": "AI-generated signboards and banners proliferate across Kathmandu, threatening local artists",
-   "link": "https://kathmandupost.com/art-culture/2026/12/26/as-ai-takes-over-nepal-s-signboards-local-artists-fear-for-their-future",
-   "source": "The Kathmandu Post",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "culture"
-  },
   {
    "ts": 1798303254.73258,
    "en": "Nepal Proposes Sweeping School Curriculum Reform with Book-Free Fridays",
@@ -11878,9 +11821,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "politics"
+  },
+  {
+   "ts": 1798908054.7081494,
+   "en": "Morang Man Arrested for Allegedly Killing Wife with Iron Sickle",
+   "ne": "Morang Man Arrested for Allegedly Killing Wife with Iron Sickle",
+   "link": "http://english.ratopati.com/story/92633/husband-arrested-for-murdering-wife",
+   "source": "Ratopati EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "crime"
   }
  ],
- "updated": 1798907469,
+ "updated": 1798908055,
  "pending_since": null,
  "fb_blocks": [
   1790350880.4125228,
