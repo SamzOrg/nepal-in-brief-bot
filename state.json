@@ -1343,32 +1343,11 @@
   "https://www.gorkhapatraonline.com/news/234742": 1798875063.6020513,
   "https://www.gorkhapatraonline.com/news/234746": 1798875063.6020513,
   "https://www.gorkhapatraonline.com/news/234744": 1798875063.6020513,
-  "https://www.gorkhapatraonline.com/news/234743": 1798875063.6020513
+  "https://www.gorkhapatraonline.com/news/234743": 1798875063.6020513,
+  "https://www.setopati.com/politics/406217": 1798875644.6772056,
+  "https://kathmandupost.com/money/2027/01/02/direct-flights-to-gulf-continue-but-indigo-cancellations-hit-nepal-travellers": 1798875644.6772056
  },
  "queue": [
-  {
-   "title": "ब्राजिलका फुटबलर सालेसको २४ वर्षको उमेरमा निधन",
-   "summary": "गएकाे महिना प्रशिक्षण सत्रका क्रममा टाउकोमा गम्भीर चोट लागेका सालेसकाे उपचारका क्रममा निधन भएकाे हाे ।",
-   "link": "https://www.ujyaaloonline.com/detail/135030",
-   "source": "Ujyaalo",
-   "ts": 1798846307,
-   "weight": 2,
-   "img": "https://www.ujyaaloonline.com/uploads/posts/1-1798846193.jpg",
-   "lang": "ne",
-   "hl": "ब्राजिलका फुटबलर सालेसको २४ वर्षको उमेरमा निधन",
-   "en": "ब्राजिलका फुटबलर सालेसको २४ वर्षको उमेरमा निधन",
-   "ne": "ब्राजिलका फुटबलर सालेसको २४ वर्षको उमेरमा निधन",
-   "imp": 1,
-   "tags": [
-    "Brazil",
-    "Football",
-    "Sales"
-   ],
-   "cat": "sports",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
   {
    "title": "Respecting Roots, Questioning Rules",
    "summary": "Everyone has come across a comment section where two strangers are in a full-blown text war because one questioned the o...",
@@ -3525,29 +3504,6 @@
    "hits": 1
   },
   {
-   "title": "Patan Museum ranks among World's Top 100 Art Museums",
-   "summary": "LALITPUR: Nepal's historic Patan Museum has earned international recognition after securing 83rd place on the World's Top 100 Art Museums list for 2026, becoming the only museum from Nepal to feature in the global...",
-   "link": "https://english.khabarhub.com/2027/02/581896/",
-   "source": "Khabarhub EN",
-   "ts": 1798871179,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2027/01/Patan-Museum-400x220.jpg",
-   "lang": "en",
-   "hl": "Patan Museum ranks among World's Top 100 Art Museums",
-   "en": "Patan Museum ranks among World's Top 100 Art Museums",
-   "ne": "Patan Museum ranks among World's Top 100 Art Museums",
-   "imp": 3,
-   "tags": [
-    "PatanMuseum",
-    "ArtMuseum",
-    "Lalitpur"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Nepal Rastra Bank unveils strategic plan for 2027-2031",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcVJOXzR0MUNGZ1BfY1RwQVNwalJIQ3E5dlZ5XzVJWW00TmdBeWMxTDlueHBWUE5td1NzRi1xZEc1MVUtOGxwYmxhMlJCVXVaYmVyam52NkNoX0JsSUp1eldLRUxzNkN0STIyY291N2FhdGZCbXhEbG9uTTdBQ0FVVWMzdjdoZ1duaDVHdk1DXzg?oc=5",
@@ -3617,17 +3573,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798270275.829733,
-   "en": "90% of Nepal's data relies on foreign clouds; policy indecision hinders the expansion of domestic data centers.",
-   "ne": "90% of Nepal's data relies on foreign clouds; policy indecision hinders the expansion of domestic data centers.",
-   "link": "https://techpana.com/en/nepal-foreign-cloud-data-dependence/",
-   "source": "TechPana",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "tech"
-  },
   {
    "ts": 1798270856.1833038,
    "en": "घोप्टेभीरको पहिरो",
@@ -12218,9 +12163,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "economy"
+  },
+  {
+   "ts": 1798875648.564465,
+   "en": "Nepal's Patan Museum Ranks 83rd in World's Top 100 Art Museums for 2026",
+   "ne": "Nepal's Patan Museum Ranks 83rd in World's Top 100 Art Museums for 2026",
+   "link": "https://english.khabarhub.com/2027/02/581896/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "culture"
   }
  ],
- "updated": 1798875069,
+ "updated": 1798875649,
  "pending_since": 1798873844.7504716,
  "fb_blocks": [
   1790350880.4125228,
