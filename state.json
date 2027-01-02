@@ -1,6 +1,5 @@
 {
  "seen": {
-  "https://www.ujyaaloonline.com/detail/134999": 1798720850.842092,
   "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GbWlwY0lwcXlGM1o4bGRlMXNrRkhUT1NfcDE5SkFQOEk4dDZ4VXlyOTBNZnF6TWxoZUstc0JYTklSUkdxWHhKV01IQ0JocURqOWFwUVFfdWhHaURNS0pQTnFrVTNzUHhzRVVWeG11NDUyVVpBcWFF?oc=5": 1798721447.228365,
   "http://english.ratopati.com/story/92512/trump-considering-further-strikes-against-iran-us-media": 1798721447.228365,
   "https://www.setopati.com/social/406082": 1798721447.228365,
@@ -1329,7 +1328,10 @@
   "https://gorkhapatraonline.com/news/234773": 1798893064.469374,
   "https://gorkhapatraonline.com/news/234772": 1798893064.469374,
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDa1ZwVVpiRFF5VllpUUI3c1BuNXp5RFp4dFdjVEwyNENCME5NS3p3RmNYMXVWdnZOM3l0Q1hHbHJWMmxKX1JidzZWdUVsOTVwd2FnLUItSQ?oc=5": 1798893648.2437994,
-  "https://theannapurnaexpress.com/story/70147": 1798893648.2437994
+  "https://theannapurnaexpress.com/story/70147": 1798893648.2437994,
+  "https://www.setopati.com/social/406230": 1798894244.9417949,
+  "http://english.ratopati.com/story/92625/mrcsn-takes-action-against-ai-songs-action-taken-against-over-200-songs": 1798894244.9417949,
+  "https://kathmandupost.com/world/2027/01/02/reaction-to-renewed-us-and-israeli-strikes-on-iran": 1798894244.9417949
  },
  "queue": [
   {
@@ -1463,27 +1465,6 @@
    "val": 2,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "प्रभावकारी बन्दै कोखदेखि शोकसम्मको कार्यक्रम",
-   "summary": "काठमाडोँ, पुुस १७ गते । काठमाडौँको तारकेश्वर नगरपालिकाले कोखदेखि शोकसम्म कार्यक्रम सञ्चालन गरेसँगै यसको प्रभावकारिता बढ्दै गएको छ । कोखदेखि शोकसम्म कार्यक्रम अन्तर्गत नगरपालिकाभित्...",
-   "link": "https://gorkhapatraonline.com/news/234742",
-   "source": "Gorkhapatra",
-   "ts": 1798865297,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399276/conversions/tarakeshor-kokha-dekhi-shoksamma-original.jpg",
-   "lang": "ne",
-   "hl": "प्रभावकारी बन्दै कोखदेखि शोकसम्मको कार्यक्रम",
-   "en": "प्रभावकारी बन्दै कोखदेखि शोकसम्मको कार्यक्रम",
-   "ne": "प्रभावकारी बन्दै कोखदेखि शोकसम्मको कार्यक्रम",
-   "imp": 2,
-   "tags": [
-    "Program"
-   ],
-   "cat": "culture",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
   },
   {
    "title": "कालभैरवमा भक्तजन",
@@ -3015,28 +2996,6 @@
    "hits": 1
   },
   {
-   "title": "पश्चिम एसियामा रहेका नेपालीका लागि परराष्ट्र मन्त्रालयको ६ बुँदे सूचनामा के छ ?",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512103",
-   "source": "Baahrakhari",
-   "ts": 1798891944,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "पश्चिम एसियामा रहेका नेपालीका लागि परराष्ट्र मन्त्रालयको ६ बुँदे सूचनामा के छ ?",
-   "en": "पश्चिम एसियामा रहेका नेपालीका लागि परराष्ट्र मन्त्रालयको ६ बुँदे सूचनामा के छ ?",
-   "ne": "पश्चिम एसियामा रहेका नेपालीका लागि परराष्ट्र मन्त्रालयको ६ बुँदे सूचनामा के छ ?",
-   "imp": 4,
-   "tags": [
-    "WestAsia",
-    "MoFA"
-   ],
-   "cat": "world",
-   "val": 1,
-   "teaser": true,
-   "hits": 1
-  },
-  {
    "title": "इसराइलले अमेरिकालाई भन्यो- खामेनी मारिएको हुन सक्ने बलियो संकेत भेटियो",
    "summary": "'यदि उनी त्यो भवनमा थिए भने उनी मारिएका छन्। भवन पूर्ण रूपमा ध्वस्त भएको छ,' ती अमेरिकी अधिकारीले एक्सियससँग भनेका छन्।",
    "link": "https://www.setopati.com/politics/406227",
@@ -3295,7 +3254,7 @@
    "cat": "world",
    "val": 3,
    "teaser": false,
-   "hits": 1
+   "hits": 2
   },
   {
    "title": "तराईमा बाक्लो हुस्सु र शीतलहर : जनजीवन प्रभावित",
@@ -3345,17 +3304,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798288858.5798447,
-   "en": "Investors gain Rs 36 billion as NEPSE improves slightly by 2.20 points",
-   "ne": "Investors gain Rs 36 billion as NEPSE improves slightly by 2.20 points",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWJJMUc2SWZvMHljU2ZIdjBEck1VaGdra1FRRWMxZFhwRklsV2hUbFJTQ3BKMTAxNnUxSVdseDRpYktQc0lvc2dYN21LWGVTci1BS01jekZ6LTRwdTVaVm96Y2tSem1hV3EzYkFrOXBYRHI4WXFialJYRzNfcmp5MEE4R055Y0MzZGFhM1FCaHlia3lDNEYxUEJrMUZic2ZDQXhRa1pocFNUc0FQWmMxTS1iaHJuNGpfY0xrdjctVmNjdw?oc=5",
-   "source": "myRepublica",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "economy"
-  },
   {
    "ts": 1798289456.3832636,
    "en": "दबाबमा नभई प्रमाणका आधारमा मात्र कानूनी कारबाही हुन्छ : गृहमन्त्री गुरुङ",
@@ -11935,9 +11883,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "world"
+  },
+  {
+   "ts": 1798894249.7950196,
+   "en": "पश्चिम एसियामा युद्धपछि नेपाली नागरिकका लागि परराष्ट्र मन्त्रालयले ६ बुँदे सुरक्षा सूचना जारी",
+   "ne": "पश्चिम एसियामा युद्धपछि नेपाली नागरिकका लागि परराष्ट्र मन्त्रालयले ६ बुँदे सुरक्षा सूचना जारी",
+   "link": "https://baahrakhari.com/detail/512103",
+   "source": "Baahrakhari",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "world"
   }
  ],
- "updated": 1798893654,
+ "updated": 1798894251,
  "pending_since": 1798893648.2437994,
  "fb_blocks": [
   1790350880.4125228,
