@@ -1286,7 +1286,10 @@
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ25mcEdpdUhrZlpvYzNRRldwLVBZMUNBQ1FIQ2UzRkdJZ3J6Y1F6azNibmkwSlNRLTJBODVvVUFTVjR5X3psRWh6SlBYa296VHk1UUxaWUVsZndITHVRUW9ucHQwbF9qUUlTNEtHMXpvdTNvU0FGcl80T3BYQ2h3Q1ZtZWZpUXJaLUxmZ0RBUUNGLWtsZXl1ZzhZdEg4MjFlZ0cwcFU2a0Jza2hhaG9mZdIBtgFBVV95cUxOdHlmZVk1enFyM0JIaEo3UFA0XzQtVDFuaXJTdFJ5X2JYVzRTc2JLWkFSXy03TmlOUUExM3hTYVhxU3MxNzVNU3FpcTVLRGlFMlVFUE9RU1JOX3dSRm9FVFBQbW9ZTkZxQTVrdVA1SmYwa3VwbTk3M0p6aEJsWl9RMXZoenVuMHRYWGc5Z0xzekRDZ2hmX0p1RGVCRWFNenl4blEyRFlaeVlOYVQzYlMwdmNJQ05nUQ?oc=5": 1798882843.0172448,
   "http://english.ratopati.com/story/92611/disaster-risk-cannot-be-prevented-without-studying-glacial-lakes-and-river-systems-bishnu-poudel": 1798883465.7784486,
   "https://kathmandupost.com/province-no-5/2027/01/02/two-killed-in-auto-rickshaw-accident-in-dang": 1798883465.7784486,
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVNnUDJ0dUVhbU9uX0tLei1YcGU3c09vdGo3OW1zdHRUUFotV2tvQXczYUwxckIwV2E4LWF2c2VJaVp0TjJBY21GSGw4YmQwWWtXQU00RHE0VG9SN0k2VkduMUd5THFObUV0SXZEU1ZQTk92WWNJdTk1TXh2MElVVVdNdnN3VGxyeXpJTHZLUmt3WGc3N01GVUlCNTdlYTZnMExsaWZ5ZXg?oc=5": 1798884090.7131772
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVNnUDJ0dUVhbU9uX0tLei1YcGU3c09vdGo3OW1zdHRUUFotV2tvQXczYUwxckIwV2E4LWF2c2VJaVp0TjJBY21GSGw4YmQwWWtXQU00RHE0VG9SN0k2VkduMUd5THFObUV0SXZEU1ZQTk92WWNJdTk1TXh2MElVVVdNdnN3VGxyeXpJTHZLUmt3WGc3N01GVUlCNTdlYTZnMExsaWZ5ZXg?oc=5": 1798884090.7131772,
+  "https://www.setopati.com/politics/406222": 1798884642.7357652,
+  "https://kathmandupost.com/national/2027/01/02/nepalis-in-kuwait-and-iraq-urged-to-remain-vigilant-amid-regional-tensions": 1798884642.7357652,
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1RTT2Y5QmQ3eXFQRmttTGUxVlByZDdfY1ByVGVBTlBYdnVEcXg2T2hlZUFhQy1LVFBKbHJGZlA3Nm9fUU16MXRvUHVjZU5mVFVqbVI0NFdXUS10WUptYi13RHdQSHJ3SUVyakg3bkV3cE14M0Vfd3lNem9GbW8tX01RWnhGSVBjZHlnRWZDSmIyN05HWlcwZmM3c0NybUhQMktOYVpMRnJVZE5UcDJMeklKekJlM2s?oc=5": 1798884642.7357652
  },
  "queue": [
   {
@@ -1358,28 +1361,6 @@
    "hits": 2
   },
   {
-   "title": "SKorean voting systems exporter under probe",
-   "summary": "Seoul, Jan. 2: A South Korean company that exports voting systems globally is under investigation as part of a wider pro...",
-   "link": "https://risingnepaldaily.com/news/90520",
-   "source": "Rising Nepal",
-   "ts": 1798855357,
-   "weight": 2,
-   "img": null,
-   "lang": "en",
-   "hl": "SKorean voting systems exporter under probe",
-   "en": "SKorean voting systems exporter under probe",
-   "ne": "SKorean voting systems exporter under probe",
-   "imp": 1,
-   "tags": [
-    "SouthKorea",
-    "VotingSystem"
-   ],
-   "cat": "tech",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Colombia Conducts Airstrikes on Drug Terrorist Group Stronghold After Attacks",
    "summary": "Santander. Colombia carried out airstrikes on the strategic strongholds of 'drug terrorist' groups in the La Guajira region on Friday...",
    "link": "http://english.ratopati.com/story/92572/military-operation-in-colombia-29-dead",
@@ -1398,52 +1379,6 @@
    ],
    "cat": "world",
    "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "सहरी स्वास्थ्य प्रणाली",
-   "summary": "नेपालको स्वास्थ्य प्रणालीले विगत तीन दशकमा उल्लेखनीय प्रगति गरेको छ । मातृ तथा शिशु स्वास्थ्य, खोप, परिवार नियोजन, पोषण, सरुवा रोग नियन्त्रण र आधारभूत स्वास्थ्यसेवाको विस्तारमा समु...",
-   "link": "https://www.gorkhapatraonline.com/news/234721",
-   "source": "Gorkhapatra",
-   "ts": 1798855687,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399243/conversions/44565-original.jpg",
-   "lang": "ne",
-   "hl": "सहरी स्वास्थ्य प्रणाली",
-   "en": "सहरी स्वास्थ्य प्रणाली",
-   "ne": "सहरी स्वास्थ्य प्रणाली",
-   "imp": 2,
-   "tags": [
-    "Health",
-    "UrbanHealth",
-    "सहरीस्वास्थ्य"
-   ],
-   "cat": "health",
-   "val": 1,
-   "teaser": false,
-   "hits": 2
-  },
-  {
-   "title": "खुल्दैनन् प्रश्नका पर्दाहरू",
-   "summary": "",
-   "link": "https://baahrakhari.com/detail/512050",
-   "source": "Baahrakhari",
-   "ts": 1798855658,
-   "weight": 2,
-   "img": null,
-   "lang": "ne",
-   "hl": "खुल्दैनन् प्रश्नका पर्दाहरू",
-   "en": "खुल्दैनन् प्रश्नका पर्दाहरू",
-   "ne": "खुल्दैनन् प्रश्नका पर्दाहरू",
-   "imp": 1,
-   "tags": [
-    "Literature",
-    "Opinion",
-    "साहित्य"
-   ],
-   "cat": "culture",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -1469,52 +1404,6 @@
    "val": 3,
    "teaser": false,
    "hits": 1
-  },
-  {
-   "title": "देशभरका सिमसार क्षेत्रमा जलपन्छी गणना हुँदै",
-   "summary": "काठमाडौँ, पुस १८ गते । नेपालमा आजदेखि एसियाली जलपन्छी गणना सुरु हुँदैछ । नेपाल पन्छीविद् सङ्घको संयोजनमा देशभरका विभिन्न सिमसार क्षेत्रमा आगामी माघ ३ गतेसम्म गणना सञ्चालन हुन लागेक...",
-   "link": "https://www.gorkhapatraonline.com/news/234720",
-   "source": "Gorkhapatra",
-   "ts": 1798855629,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399240/conversions/bird-original.jpg",
-   "lang": "ne",
-   "hl": "देशभरका सिमसार क्षेत्रमा जलपन्छी गणना हुँदै",
-   "en": "देशभरका सिमसार क्षेत्रमा जलपन्छी गणना हुँदै",
-   "ne": "देशभरका सिमसार क्षेत्रमा जलपन्छी गणना हुँदै",
-   "imp": 2,
-   "tags": [
-    "BirdCensus",
-    "Wetlands",
-    "জলपन्छीगणना"
-   ],
-   "cat": "society",
-   "val": 3,
-   "teaser": false,
-   "hits": 6
-  },
-  {
-   "title": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित थामी भाषा",
-   "summary": "",
-   "link": "https://www.gorkhapatraonline.com/news/234718",
-   "source": "Gorkhapatra",
-   "ts": 1798855536,
-   "weight": 3,
-   "img": "https://gorkhapatraonline.com/storage/media/399238/conversions/6-original.jpg",
-   "lang": "ne",
-   "hl": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित थामी भाषा",
-   "en": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित थामी भाषा",
-   "ne": "समावेशीकरणको दिशामा नयाँ फड्को : गोरखापत्रद्वारा प्रकाशित थामी भाषा",
-   "imp": 2,
-   "tags": [
-    "Gorkhapatra",
-    "ThamiLanguage",
-    "Inclusion"
-   ],
-   "cat": "culture",
-   "val": 3,
-   "teaser": false,
-   "hits": 4
   },
   {
    "title": "करोडौँ लगानीको बसपार्क अलपत्र",
@@ -2122,27 +2011,6 @@
    ],
    "cat": "society",
    "val": 2,
-   "teaser": false,
-   "hits": 1
-  },
-  {
-   "title": "Tag",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2R0JsLVVIQUVKdG1NVHJkNlMzMjY4SVRPT3d4WHZaWkVCZFFKeG9IYlZlRjd4LTF3dmx5Y0Z5MGNYZGRhWEhZM0xZWjJoQXlLQlEtWWJaU2Fkdzc2QXpiM0MtTVRjLXB5RG9mNUJ1SDg4dWJOcmMwcHhn?oc=5",
-   "source": "myRepublica",
-   "ts": 1798855773,
-   "weight": 3,
-   "img": null,
-   "lang": "en",
-   "hl": "Tag",
-   "en": "Tag",
-   "ne": "Tag",
-   "imp": 1,
-   "tags": [
-    "Tag"
-   ],
-   "cat": "other",
-   "val": 1,
    "teaser": false,
    "hits": 1
   },
@@ -3156,29 +3024,6 @@
    "hits": 1
   },
   {
-   "title": "Kathmandu-Tarai/Madhesh Expressway targeted for completion by 2030",
-   "summary": "KATHMANDU: The Nepali Army (NA) has reaffirmed its commitment to completing the Kathmandu-Tarai/Madhesh Expressway by Chaitra 2086 BS (March/April 2030), as efforts continue to resolve a longstanding dispute over the...",
-   "link": "https://english.khabarhub.com/2027/02/581903/",
-   "source": "Khabarhub EN",
-   "ts": 1798879755,
-   "weight": 2,
-   "img": "https://english.khabarhub.com/wp-content/uploads/2020/02/Fast-Track-Cover-640x360.png",
-   "lang": "en",
-   "hl": "Kathmandu-Tarai/Madhesh Expressway targeted for completion by 2030",
-   "en": "Kathmandu-Tarai/Madhesh Expressway targeted for completion by 2030",
-   "ne": "Kathmandu-Tarai/Madhesh Expressway targeted for completion by 2030",
-   "imp": 3,
-   "tags": [
-    "FastTrack",
-    "KathmanduTarai",
-    "Infrastructure"
-   ],
-   "cat": "economy",
-   "val": 3,
-   "teaser": false,
-   "hits": 1
-  },
-  {
    "title": "Cash Dividend vs Bonus Share in Nepal: Which Is Better?",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiamM2R3BST1pseFJHeEV4YW56Wl9qMnFabGRUcW13MG1XcmdxTmoyT2JrX21jeGdrVjBMN21IdFRpOVV4NGtUcHdLUTROTXg3QnBhTDR2NzBjdmJmMUhfbkI0T0E?oc=5",
@@ -3296,17 +3141,6 @@
   }
  ],
  "posted": [
-  {
-   "ts": 1798279291.2876077,
-   "en": "Ex-Bagmati CM Bahadur Singh Lama Criticizes Current Provincial Government as Weaker",
-   "ne": "Ex-Bagmati CM Bahadur Singh Lama Criticizes Current Provincial Government as Weaker",
-   "link": "http://english.ratopati.com/story/92215/chief-minister-thapa-under-pressure",
-   "source": "Ratopati EN",
-   "n_fb": 0,
-   "n_ig": 0,
-   "brk": false,
-   "cat": "politics"
-  },
   {
    "ts": 1798279852.6268728,
    "en": "काठमाडौंको ज्ञानेश्वरमा बस पल्टियो, आठजना घाइते",
@@ -11886,9 +11720,20 @@
    "n_ig": 0,
    "brk": false,
    "cat": "crime"
+  },
+  {
+   "ts": 1798884652.1865807,
+   "en": "Kathmandu-Tarai/Madhesh Expressway slated for completion by March-April 2030, 70.98 km route",
+   "ne": "Kathmandu-Tarai/Madhesh Expressway slated for completion by March-April 2030, 70.98 km route",
+   "link": "https://english.khabarhub.com/2027/02/581903/",
+   "source": "Khabarhub EN",
+   "n_fb": 0,
+   "n_ig": 0,
+   "brk": false,
+   "cat": "economy"
   }
  ],
- "updated": 1798884096,
+ "updated": 1798884652,
  "pending_since": 1798882843.0172448,
  "fb_blocks": [
   1790350880.4125228,
